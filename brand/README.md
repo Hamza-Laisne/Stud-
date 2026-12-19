@@ -6,10 +6,31 @@ Tous les supports (site, imprimés, réseaux sociaux) partagent un seul fichier 
 
 ---
 
-## 1. Logo
+## 1. Logo · « L’élan 3D », effet bulle (décembre 2026)
+
+Choisi par Hamza parmi trois pistes. Il reprend son dessin d’origine (`marketing/assets/logo-stud-plus.png`) : le mot STUD penché, en relief, la barre du T en « − » rouge et le « + » jaune en exposant. L’effet bulle ajoute des lettres gonflées et arrondies, un contour foncé, un reflet brillant sur le dessus et une ombre douce.
 
 | Fichier | Usage |
 |---|---|
+| `logo-stud-plus.svg` | Version principale (lettres bleues) : fond blanc, papier ou jaune. |
+| `logo-stud-plus-fond-sombre.svg` | Lettres blanches, relief bleu clair : sur `--ink`. |
+| `logo-stud-plus-blanc.svg` | Lettres blanches, contour encre : sur `--blue`, sur le corail, sur `--ink`. |
+| `logo-stud-plus-encre.svg` | Monochrome encre, sans reflet : impression une couleur, tampon. |
+| `icone-stud-plus.svg` | Icône carrée (S bulle + « + », fond bleu) : photo de profil, favicon. |
+| `icone-stud-plus-sombre.svg` | Icône carrée, fond encre. |
+| `png/photo-de-profil-1080.png` | **À mettre en photo de profil** Instagram, Facebook, Google Business, WhatsApp Business. |
+| `png/logo-stud-plus-*-2000.png` | Le logo en image, pour Canva, Word, un devis, une signature. |
+| `png/planche-logo.png` | Toutes les versions côte à côte. |
+| `plat/` | L’ancienne version plate (archivée). |
+
+Construction : `outils/generer-logo.py` (lettres vectorisées depuis Bricolage Grotesque 800, T dessiné à la main : barre rouge inclinée à −4°, « + » incliné à +12°, l’ensemble penché à −10°). Pour retoucher le logo, modifier ce script puis copier les fichiers produits ici.
+
+### Règles d’usage
+- **Taille minimale** : 120 px de large à l’écran, 30 mm à l’impression. En dessous, utiliser l’icône.
+- **À faire** : version principale sur fond clair ou jaune ; version « blanc » sur bleu ou corail ; version « fond sombre » sur encre.
+- **À ne pas faire** : déformer, recolorer, ajouter une ombre ou un contour en plus, recomposer le mot dans une autre police.
+
+---|---|
 | `logo-stud-plus.svg` | Version principale, sur fond blanc ou papier (`--paper`). |
 | `logo-stud-plus-fond-sombre.svg` | Lettres blanches, trait corail, « + » jaune : sur `--ink` ou `--blue`. |
 | `logo-stud-plus-blanc.svg` | Monochrome blanc : sur photo, sur fond bleu chargé, en marquage. |
