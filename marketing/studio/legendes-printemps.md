@@ -5,6 +5,8 @@
 >
 > **Ce qui change par rapport à la série précédente** : des fonds variés (jaune, corail, encre, papier, bleu) pour que le fil ne se ressemble pas, une typographie géante lisible en miniature, des formats qui font réagir (défi A/B/C, vrai ou faux) et des fiches qu'on enregistre. Les commentaires et les enregistrements sont ce qui fait le plus monter un post.
 >
+> **Niveau affiché** : chaque exo et chaque fiche porte un badge « Niveau … » en haut à droite (21 : 5e · 22, 23, 24 : 3e · 26 : 1re · 27 : 6e). Pour le changer : objet `NIVEAUX` dans le générateur.
+>
 > Mêmes règles que d'habitude :
 > - le prix est toujours « 25 € de l'heure » avec la mention « après crédit d'impôt immédiat » ;
 > - aucun avis, aucune statistique inventée, aucun acompte ;
@@ -21,7 +23,7 @@
 | Jeu. 4 mars | 18 h | 22 · La plume et la boule de bowling | Carrousel 3 | Commentaires (vrai ou faux) |
 | Dim. 7 mars | 18 h | 27 · L'escalier des unités | Carrousel 2 | Enregistrements, collégiens |
 | Mer. 10 mars | 18 h | 23 · (a + b)² ≠ a² + b² | Carrousel 3 | Enregistrements |
-| Ven. 12 mars | 18 h | 24 · L'éclair plus chaud que le Soleil | Carrousel 2 | Partages, portée |
+| Ven. 12 mars | 18 h | 24 · Fiche : les 6 formules de physique du brevet (niveau 3e) | Carrousel 2 | Enregistrements, collégiens |
 
 **Le soir de chaque défi** (posts 21 et 22), répondez aux commentaires sans donner la réponse : « Glissez jusqu'à la slide 2 😉 ».
 
@@ -62,16 +64,16 @@
 >
 > #maths #identitesremarquables #brevet #college #lycee #paris #iledefrance #coursparticuliers
 
-## Post 24 · L'éclair
-> Un éclair est environ 5 fois plus chaud que la surface du Soleil. ⚡☀️
+## Post 24 · Fiche : les 6 formules de physique du brevet (niveau 3e)
+> 📌 Les 6 formules de physique à connaître pour le brevet (niveau 3e).
 >
-> Et c'est lui qui fabrique le tonnerre. Glissez pour les chiffres.
+> Vitesse, poids, loi d'Ohm, puissance, énergie, énergie cinétique : tout tient sur une slide. Et sur la slide 2, le piège qui fait perdre des points même avec la bonne formule.
 >
-> La physique, c'est ça : comprendre ce qu'on voit tous les jours.
+> Enregistrez-la et envoyez-la à un camarade de 3e qui révise le brevet.
 >
-> Cours particuliers de physique-chimie et de maths à domicile, de la 6e à la terminale, à Paris et dans toute l'Île-de-France · 📲 07 82 92 38 89
+> Cours de physique-chimie et de maths à domicile, de la 6e à la terminale, à Paris et dans toute l'Île-de-France · 📲 07 82 92 38 89
 >
-> #physique #sciences #lesaviezvous #eclair #college #paris #iledefrance #coursparticuliers
+> #physiquechimie #brevet #3eme #fichederevision #college #paris #iledefrance #coursparticuliers
 
 ## Post 25 · Mauvaise note : 4 phrases à éviter
 > Votre enfant rentre avec un 7/20 en maths. Que lui dire ce soir ? 👇
@@ -126,7 +128,7 @@
 - **Priorités de calcul** : 8 + 2 × 5 = 8 + 10 = 18 (programme de 5e).
 - **Chute dans le vide** : sans frottement de l'air, tous les corps ont la même accélération g ≈ 9,8 m/s² (programme de 3e et de seconde). L'expérience de la plume et de la boule de bowling a été filmée en 2014 dans la Space Power Facility de la NASA (Ohio), la plus grande chambre à vide du monde, pour l'émission *Human Universe* de la BBC.
 - **(a + b)²** : a² + 2ab + b² (programme de 3e). Contrôle avec a = b = 1 : 4 ≠ 2.
-- **Éclair** : selon le National Weather Service américain (NOAA), un éclair chauffe l'air à environ 50 000 °F, soit environ 27 700 °C (arrondi à ≈ 30 000 °C sur le visuel). La surface du Soleil est à environ 10 000 °F, soit environ 5 500 °C. Le rapport est d'environ 5. Le tonnerre vient de la dilatation brutale de l'air chauffé.
+- **Formules de physique (3e)** : programme du cycle 4 (v = d/t, P = m × g, U = R × I, P = U × I, E = P × t, Ec = ½ m v²). 90 km/h ÷ 3,6 = 25 m/s. Le post de l'éclair a été retiré à la demande de Hamza.
 - **Dérivées** : programme de 1re spécialité (fonctions usuelles, exponentielle, produit et quotient).
 - **Conversions** : 1 m² = 100 cm × 100 cm = 10 000 cm² ; 1 m³ = 1 000 dm³ = 1 000 L.
 - **Premier cours** : ce post décrit le fonctionnement du site (compte rendu en ligne, pas d'acompte). **À vérifier par Hamza** : l'échange de 10 minutes avant le premier cours correspond-il à ce qu'il fait ?

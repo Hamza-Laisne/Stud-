@@ -15,6 +15,11 @@ const WA = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><pat
 
 const LOGO = { dark: 'logo-stud-plus-blanc.svg', blue: 'logo-stud-plus-blanc.svg', paper: 'logo-stud-plus.svg', yellow: 'logo-stud-plus-encre.svg', coral: 'logo-stud-plus-encre.svg' };
 
+const NIVEAUX = {
+  'post-21': '5<sup>e</sup>', 'post-22': '3<sup>e</sup>', 'post-23': '3<sup>e</sup>',
+  'post-24': '3<sup>e</sup>', 'post-26': '1<sup>re</sup>', 'post-27': '6<sup>e</sup>',
+};
+
 function page({ nom, titre, bg, pill, pillCls = 'pill-yellow', count, next, body, css = '', deco = '', note = '' }) {
   const foot = next === 'CTA'
     ? `<div class="foot"><span class="count muted">${count}</span><span class="swipe">${WA}07 82 92 38 89</span></div>`
@@ -40,7 +45,7 @@ function page({ nom, titre, bg, pill, pillCls = 'pill-yellow', count, next, body
 <div class="canvas post bg-${bg}">
 ${deco}
 <div class="inner">
-  <div class="head"><img src="../../../brand/${LOGO[bg]}" alt="Stud+"><span class="pill ${pillCls}">${pill}</span></div>
+  <div class="head"><img src="../../../brand/${LOGO[bg]}" alt="Stud+"><span class="hr">${NIVEAUX[nom.slice(0, 7)] ? `<span class="lvl">Niveau ${NIVEAUX[nom.slice(0, 7)]}</span>` : ''}<span class="pill ${pillCls}">${pill}</span></span></div>
   <div class="grow">
 ${body}
   </div>
@@ -118,7 +123,7 @@ out.push(page({
 out.push(page({
   nom: 'post-23-carre-somme-1', titre: 'Post 23 · (a + b)² (1/3)', bg: 'coral', pill: 'Erreur classique', pillCls: 'pill-ghost" style="background:var(--ink);color:var(--white);border:0', count: '1 / 3', next: 'La preuve',
   css: `.eq{margin-top:60px;font-size:190px;white-space:nowrap;color:var(--ink)}.eq .w{color:var(--white)}.no{margin-top:46px}.sub{margin-top:50px;font-size:40px;line-height:1.3;font-weight:600}`,
-  body: `  <p class="kicker">Collège et lycée</p>
+  body: `  <p class="kicker">L’identité remarquable</p>
   <p class="mega eq">(a + b)²<br><span class="w">= a² + b²</span>&nbsp;?</p>
   <span class="sticker no" style="--r:-5deg;font-size:64px">Non. Jamais.</span>
   <p class="sub">Une erreur qu’on croise dans beaucoup de copies.<br>Voici pourquoi c’est faux, en une image.</p>`,
@@ -154,25 +159,32 @@ out.push(page({
   <p class="tip"><b>Le réflexe&nbsp;:</b> en cas de doute, testez avec a = 1 et b = 1. (1 + 1)² = 4, et 1² + 1² = 2. La fausse formule tombe tout de suite.</p>`,
 }));
 
-/* ---------- Post 24 · L'éclair (2 slides) ---------- */
+/* ---------- Post 24 · Fiche formules de physique, niveau 3e (2 slides) ---------- */
 out.push(page({
-  nom: 'post-24-eclair-1', titre: "Post 24 · L'éclair (1/2)", bg: 'dark', pill: 'Le saviez-vous&nbsp;?', count: '1 / 2', next: 'Les chiffres',
-  deco: '<div class="glow" style="width:700px;height:700px;background:#FFC531;right:-220px;top:-80px;opacity:.45"></div>',
-  css: `.bolt{display:block;width:190px;filter:drop-shadow(0 0 40px rgba(255,197,49,.8))}.h{margin-top:40px;font-size:112px;line-height:.98;letter-spacing:-.035em}.s{margin-top:40px;font-size:40px;line-height:1.3;color:var(--muted-dark);font-weight:600}`,
-  body: `  <svg class="bolt" viewBox="0 0 200 320" aria-hidden="true"><path d="M120 0L20 180h70L60 320 190 120h-80L150 0z" fill="#FFC531"/></svg>
-  <h1 class="h">Un éclair est environ <span class="y">5&nbsp;fois plus chaud</span> que la surface du Soleil.</h1>
-  <p class="s">Et c’est lui qui fabrique le bruit du tonnerre. Glissez.</p>`,
+  nom: 'post-24-fiche-physique-1', titre: 'Post 24 · Fiche formules de physique (1/2)', bg: 'blue', pill: 'Fiche à enregistrer', count: '1 / 2', next: 'Le piège',
+  css: `.fiche{margin-top:34px}.fiche td{height:98px;font-size:40px;padding:0 24px}.fiche th{padding:18px 24px}.fiche td.g{font-family:var(--font-body);font-size:27px;font-weight:700;white-space:normal;line-height:1.2}.fiche td.u{font-family:var(--font-body);font-size:24px;font-weight:600;color:var(--muted);white-space:normal;line-height:1.3}`,
+  body: `  <h2 class="t-l">Les 6 formules de physique <span class="hl">du brevet.</span></h2>
+  <table class="fiche">
+    <tr><th>Grandeur</th><th>Formule</th><th>Unités</th></tr>
+    <tr><td class="g">Vitesse</td><td>v = d / t</td><td class="u">m/s · m · s</td></tr>
+    <tr><td class="g">Poids</td><td>P = m × g</td><td class="u">N · kg · N/kg</td></tr>
+    <tr class="hi"><td class="g">Loi d’Ohm</td><td>U = R × I</td><td class="u">V · Ω · A</td></tr>
+    <tr><td class="g">Puissance électrique</td><td>P = U × I</td><td class="u">W · V · A</td></tr>
+    <tr><td class="g">Énergie</td><td>E = P × t</td><td class="u">J · W · s</td></tr>
+    <tr class="hi"><td class="g">Énergie cinétique</td><td>E<small>c</small> = ½ m v²</td><td class="u">J · kg · m/s</td></tr>
+  </table>`,
 }));
 out.push(page({
-  nom: 'post-24-eclair-2', titre: "Post 24 · L'éclair (2/2)", bg: 'dark', pill: 'Les chiffres', count: '2 / 2', next: 'CTA',
-  css: `.bars{margin-top:46px}.bars .lab{color:var(--white)}.ex2{margin-top:50px;font-size:34px;line-height:1.42;color:var(--muted-dark)}.ex2 b{color:var(--white)}`,
-  body: `  <p class="kicker">Température, en degrés Celsius</p>
-  <h2 class="t-m">Le tonnerre&nbsp;? <span class="hl">De l’air qui explose de chaleur.</span></h2>
-  <div class="bars">
-    <div><div class="lab"><span>Surface du Soleil</span><b>≈ 5&nbsp;500&nbsp;°C</b></div><div class="track"><div class="fill" style="width:18%;background:#FF5B4A"></div></div></div>
-    <div><div class="lab"><span>Un éclair</span><b class="y">≈ 30&nbsp;000&nbsp;°C</b></div><div class="track"><div class="fill" style="width:100%;background:linear-gradient(90deg,#FF5B4A,#FFC531)"></div></div></div>
+  nom: 'post-24-fiche-physique-2', titre: 'Post 24 · Fiche formules de physique (2/2)', bg: 'paper', pill: 'Le piège', pillCls: 'pill-blue', count: '2 / 2', next: 'SAVE',
+  css: `.g{margin-top:36px;display:grid;gap:24px}.g .slab{display:flex;justify-content:space-between;align-items:center;gap:20px}.g .slab .big{font-size:52px;white-space:nowrap}.g .slab span.k{font-size:30px;font-weight:700;line-height:1.25}.tp{margin-top:34px;font-size:34px;line-height:1.38}`,
+  body: `  <p class="kicker">Avant de calculer</p>
+  <h2 class="t-l">Le piège, ce sont <span class="c7">les unités.</span></h2>
+  <div class="g">
+    <div class="slab y"><span class="k">km/h → m/s<br>÷ 3,6</span><span class="big">90 km/h = 25 m/s</span></div>
+    <div class="slab"><span class="k">g → kg<br>÷ 1&nbsp;000</span><span class="big">500 g = 0,5 kg</span></div>
+    <div class="slab b"><span class="k">min → s<br>× 60</span><span class="big">2 min = 120 s</span></div>
   </div>
-  <p class="ex2">En une fraction de seconde, l’air traversé par l’éclair est chauffé d’un coup. <b>Il se dilate brutalement et crée une onde sonore&nbsp;: le tonnerre.</b> On le voit en physique-chimie, avec la vitesse du son.</p>`,
+  <p class="tp"><b>Le réflexe&nbsp;:</b> tout en mètres, kilogrammes et secondes avant de remplacer dans la formule. Sinon, le résultat est faux même avec la bonne formule.</p>`,
 }));
 
 /* ---------- Post 25 · Mauvaise note : ne dites pas / dites plutôt (6 slides) ---------- */
@@ -214,7 +226,7 @@ out.push(page({
 
 /* ---------- Post 26 · Fiche dérivées (2 slides) ---------- */
 out.push(page({
-  nom: 'post-26-fiche-derivees-1', titre: 'Post 26 · Fiche dérivées (1/2)', bg: 'yellow', pill: 'Fiche 1<sup>re</sup> · Terminale', pillCls: 'pill-ghost" style="background:var(--ink);color:var(--yellow);border:0', count: '1 / 2', next: 'Les opérations',
+  nom: 'post-26-fiche-derivees-1', titre: 'Post 26 · Fiche dérivées (1/2)', bg: 'yellow', pill: 'Fiche à enregistrer', pillCls: 'pill-ghost" style="background:var(--ink);color:var(--yellow);border:0', count: '1 / 2', next: 'Les opérations',
   css: `.fiche{margin-top:34px}.fiche td{height:100px}`,
   body: `  <h2 class="t-l">Les dérivées <span class="u-mark">à connaître par cœur.</span></h2>
   <table class="fiche">
@@ -245,7 +257,7 @@ out.push(page({
 const units = ['km', 'hm', 'dam', 'm', 'dm', 'cm', 'mm'];
 const stairs = units.map((u, i) => `<rect x="${i * 128}" y="${i * 58}" width="124" height="${420 - i * 58}" rx="14" fill="${u === 'm' ? '#FFC531' : '#FFFFFF'}" fill-opacity="${u === 'm' ? 1 : .14}"/><text x="${i * 128 + 62}" y="${i * 58 + 56}" text-anchor="middle" font-family="Bricolage Grotesque" font-weight="800" font-size="44" fill="${u === 'm' ? '#0A0F1F' : '#FFFFFF'}">${u}</text>`).join('');
 out.push(page({
-  nom: 'post-27-escalier-unites-1', titre: "Post 27 · L'escalier des unités (1/2)", bg: 'blue', pill: 'Collège', count: '1 / 2', next: 'Le piège',
+  nom: 'post-27-escalier-unites-1', titre: "Post 27 · L'escalier des unités (1/2)", bg: 'blue', pill: 'Méthode', count: '1 / 2', next: 'Le piège',
   css: `.st{margin-top:44px;display:block}.r{margin-top:34px;display:flex;gap:20px;flex-wrap:wrap}.r .sticker{font-size:34px}.ex3{margin-top:40px;font-size:38px;font-weight:600;color:#DCE4FF}.ex3 b{font-family:var(--font-display);font-weight:800;color:var(--white);font-size:46px}`,
   body: `  <h2 class="t-l">Convertir sans se tromper&nbsp;: <span class="hl">l’escalier.</span></h2>
   <svg class="st" width="900" height="420" viewBox="0 0 900 420" aria-hidden="true">${stairs}</svg>

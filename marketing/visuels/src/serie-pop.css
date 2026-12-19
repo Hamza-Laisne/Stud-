@@ -85,7 +85,7 @@
 .save svg { width: 26px; height: 26px; }
 
 /* --- Tableau « fiche » ------------------------------------------------------ */
-.fiche { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--white); border: 4px solid var(--ink); border-radius: 28px; overflow: hidden; box-shadow: 12px 12px 0 var(--ink); }
+.fiche { color: var(--ink); width: 100%; border-collapse: separate; border-spacing: 0; background: var(--white); border: 4px solid var(--ink); border-radius: 28px; overflow: hidden; box-shadow: 12px 12px 0 var(--ink); }
 .fiche th { background: var(--ink); color: var(--white); font-size: 24px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; text-align: left; padding: 20px 30px; }
 .fiche td { padding: 0 30px; height: 104px; border-top: 2px solid var(--line); font-family: var(--font-display); font-weight: 700; font-size: 46px; letter-spacing: -.01em; white-space: nowrap; }
 .fiche td + td { border-left: 2px solid var(--line); }
@@ -106,3 +106,12 @@
 .bullets li { display: grid; grid-template-columns: 52px 1fr; gap: 22px; align-items: start; font-size: 34px; line-height: 1.32; }
 .bullets li b { font-weight: 700; }
 .bullets .check { width: 52px; height: 52px; margin-top: -4px; }
+
+/* --- Badge de niveau (en-tête des exos et des fiches) --------------------- */
+.head .hr { display: flex; align-items: center; gap: 14px; }
+.lvl {
+  display: inline-flex; align-items: center; font-family: var(--font-display); font-weight: 800; font-size: 33px; letter-spacing: -.01em;
+  padding: 10px 22px; border-radius: var(--radius-pill); background: var(--white); color: var(--ink); border: 3px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink); transform: rotate(-3deg);
+}
+.lvl sup { font-size: .6em; }
