@@ -1,0 +1,108 @@
+/* Stud+ · série « pop » (posts 21 à 28, printemps 2027)
+   Objectif : arrêter le défilement. Contrastes forts, typographie géante, autocollants,
+   variété de fonds (jaune, corail, encre, papier, bleu) pour un fil qui ne se ressemble pas.
+   S'ajoute à brand/tokens.css, commun.css et serie-2027.css. */
+
+/* --- Fonds supplémentaires ------------------------------------------------ */
+.bg-yellow { background: var(--yellow); color: var(--ink); }
+.bg-coral { background: var(--coral); color: var(--ink); }
+.bg-yellow::after, .bg-coral::after {
+  content: ""; position: absolute; inset: 0;
+  background:
+    linear-gradient(rgba(10,15,31,.07) 1px, transparent 1px) 0 0 / 54px 54px,
+    linear-gradient(90deg, rgba(10,15,31,.07) 1px, transparent 1px) 0 0 / 54px 54px;
+}
+.bg-yellow .kicker, .bg-coral .kicker { color: var(--ink); opacity: .75; }
+.bg-yellow .hl, .bg-coral .hl { color: var(--blue-700); }
+.bg-coral .hl { color: var(--white); }
+.bg-yellow .swipe, .bg-coral .swipe { background: var(--ink); color: var(--white); }
+.bg-yellow .foot .muted, .bg-coral .foot .muted { color: var(--ink); opacity: .7; }
+.bg-yellow .plus { --c: var(--white); }
+.bg-coral .plus { --c: var(--yellow); }
+
+/* Lueur derrière un objet sur fond sombre */
+.glow { position: absolute; border-radius: 50%; filter: blur(90px); opacity: .55; z-index: 0; pointer-events: none; }
+
+/* --- Typographie géante ----------------------------------------------------- */
+.mega { font-family: var(--font-display); font-weight: 800; letter-spacing: -.045em; line-height: .88; }
+.t-xxl { font-size: 128px; line-height: .95; letter-spacing: -.035em; }
+.u-mark { background: linear-gradient(transparent 62%, var(--yellow) 62%, var(--yellow) 92%, transparent 92%); padding: 0 .06em; }
+.bg-yellow .u-mark { background: linear-gradient(transparent 62%, var(--white) 62%, var(--white) 92%, transparent 92%); }
+
+/* --- Autocollants (bord encre + ombre décalée) ------------------------------ */
+.sticker {
+  display: inline-flex; align-items: center; gap: 14px; align-self: flex-start;
+  font-family: var(--font-display); font-weight: 800; letter-spacing: -.01em; font-size: 40px; line-height: 1;
+  padding: 18px 28px; border-radius: 18px; border: 4px solid var(--ink);
+  background: var(--white); color: var(--ink); box-shadow: 8px 8px 0 var(--ink); transform: rotate(var(--r, -4deg));
+}
+.sticker.y { background: var(--yellow); }
+.sticker.m { background: var(--mint); }
+.sticker.c { background: var(--coral); }
+.sticker.b { background: var(--blue); color: var(--white); }
+.bg-dark .sticker, .bg-blue .sticker { border-color: var(--ink); }
+
+/* Carte « brutaliste » : bord encre, ombre pleine */
+.slab { background: var(--white); color: var(--ink); border: 4px solid var(--ink); border-radius: 28px; box-shadow: 12px 12px 0 var(--ink); padding: 34px 38px; }
+.slab.y { background: var(--yellow); }
+.slab.m { background: #D6F7EC; }
+.slab.c { background: #FFE3DF; }
+.slab.b { background: var(--blue-soft); }
+
+/* --- Verdict (vrai / faux) --------------------------------------------------- */
+.verdict {
+  display: inline-block; align-self: flex-start; font-family: var(--font-display); font-weight: 800;
+  font-size: 150px; line-height: 1; letter-spacing: -.03em; padding: 14px 40px 22px;
+  border: 10px solid currentColor; border-radius: 30px; transform: rotate(-6deg);
+}
+.verdict.no { color: var(--coral); }
+.verdict.yes { color: var(--mint); }
+
+/* --- « Évitez / Dites plutôt » --------------------------------------------- */
+.say { display: grid; gap: 26px; }
+.say .bad, .say .good {
+  position: relative; border-radius: 28px; padding: 30px 34px 32px 34px; font-size: 40px; line-height: 1.25;
+  font-family: var(--font-display); font-weight: 700; letter-spacing: -.015em;
+}
+.say .bad { background: #FFE3DF; color: #5C1A12; border: 4px solid var(--coral-700); }
+.say .bad span.q { text-decoration: line-through; text-decoration-color: rgba(217,58,43,.55); text-decoration-thickness: 3px; }
+.say .good { background: #D6F7EC; color: #06392B; border: 4px solid var(--mint-700); box-shadow: 12px 12px 0 var(--ink); }
+.say .tag {
+  display: flex; align-items: center; gap: 10px; margin-bottom: 12px;
+  font-family: var(--font-body); font-size: 22px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em;
+}
+.say .bad .tag { color: var(--coral-700); }
+.say .good .tag { color: var(--mint-700); }
+.say .tag svg { width: 28px; height: 28px; }
+.why { margin-top: 30px; font-size: 32px; line-height: 1.4; color: var(--muted); }
+.why b { color: var(--ink); }
+
+/* --- Badge « Enregistrez » ---------------------------------------------- */
+.save {
+  display: inline-flex; align-items: center; gap: 12px; font-weight: 800; font-size: 24px; text-transform: uppercase; letter-spacing: .07em;
+  padding: 12px 20px; border-radius: var(--radius-pill); background: var(--ink); color: var(--yellow);
+}
+.save svg { width: 26px; height: 26px; }
+
+/* --- Tableau « fiche » ------------------------------------------------------ */
+.fiche { width: 100%; border-collapse: separate; border-spacing: 0; background: var(--white); border: 4px solid var(--ink); border-radius: 28px; overflow: hidden; box-shadow: 12px 12px 0 var(--ink); }
+.fiche th { background: var(--ink); color: var(--white); font-size: 24px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; text-align: left; padding: 20px 30px; }
+.fiche td { padding: 0 30px; height: 104px; border-top: 2px solid var(--line); font-family: var(--font-display); font-weight: 700; font-size: 46px; letter-spacing: -.01em; white-space: nowrap; }
+.fiche td + td { border-left: 2px solid var(--line); }
+.fiche tr.hi td { background: #FFF6DC; }
+.fiche .arrow { color: var(--blue); }
+.fiche small { font-size: .6em; }
+
+/* --- Barres de comparaison ------------------------------------------------ */
+.bars { display: grid; gap: 34px; }
+.bars .lab { display: flex; justify-content: space-between; align-items: baseline; font-size: 30px; font-weight: 700; margin-bottom: 14px; }
+.bars .lab b { font-family: var(--font-display); font-weight: 800; font-size: 54px; letter-spacing: -.02em; }
+.bars .track { height: 64px; border-radius: 20px; background: rgba(255,255,255,.08); overflow: hidden; }
+.bars .fill { height: 100%; border-radius: 20px; }
+
+/* --- Étapes de la chronologie (premier cours) ------------------------------- */
+.when { display: inline-block; align-self: flex-start; font-size: 24px; font-weight: 800; text-transform: uppercase; letter-spacing: .08em; padding: 10px 18px; border-radius: 12px; background: var(--ink); color: var(--yellow); }
+.bullets { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
+.bullets li { display: grid; grid-template-columns: 52px 1fr; gap: 22px; align-items: start; font-size: 34px; line-height: 1.32; }
+.bullets li b { font-weight: 700; }
+.bullets .check { width: 52px; height: 52px; margin-top: -4px; }

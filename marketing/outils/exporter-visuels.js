@@ -63,11 +63,17 @@ const visuels = {
   'google-business-logo': [720, 720],
 };
 
+// Série « pop » (posts 21 et suivants, générés par generer-serie-pop.js) : ajoutés automatiquement.
+for (const f of fs.readdirSync(src)) {
+  const m = f.match(/^(post-(2[1-9]|[3-9]\d)-.+)\.html$/);
+  if (m && !visuels[m[1]]) visuels[m[1]] = [1080, 1350];
+}
+
 (async () => {
   const filtre = process.argv[2];
   const browser = await chromium.launch();
   for (const [nom, [w, h]] of Object.entries(visuels)) {
-    if (filtre && nom !== filtre) continue;
+    if (filtre && !nom.startsWith(filtre)) continue;
     const fichier = path.join(src, nom + '.html');
     if (!fs.existsSync(fichier)) { console.warn('Absent :', nom); continue; }
     const page = await browser.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: 1 });
