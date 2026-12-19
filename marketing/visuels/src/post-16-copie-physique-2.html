@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Post 16 · La copie corrigée, physique-chimie (2/4) · Pourquoi c'est faux</title>
+<!--
+Copie reconstituée pour l'exemple (aucune copie d'élève réelle).
+Combustion du méthane. Erreur : CH4 + 2 O2 -> CO2 + H4O2 (atomes comptés justes : C 1/1, H 4/4, O 4/4, mais l'élève a modifié un indice : H4O2 n'est pas de l'eau).
+Correct : CH4 + 2 O2 -> CO2 + 2 H2O ; réactifs C1 H4 O4, produits C1 H4 O4 (vérifié par verif.py).
+Niveau : 4e (conservation des atomes, combustion du méthane) et seconde (ajuster une équation de réaction).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../brand/tokens.css">
+<link rel="stylesheet" href="commun.css">
+<link rel="stylesheet" href="serie-2027.css">
+<style>
+.mol { margin-top: 44px; display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.mol .big { font-size: 110px; margin-top: 10px; }
+.mol sub, h2 sub { font-size: .55em; vertical-align: -.2em; line-height: 0; }
+.tag { display: inline-block; margin-top: 16px; font-size: 22px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding: 7px 14px; border-radius: 99px; }
+.tag.ok { background: var(--mint); color: var(--ink); }
+.tag.no { background: #FFE3DF; color: var(--coral-700); }
+.moral { margin-top: 44px; font-size: 38px; line-height: 1.35; }
+</style>
+</head>
+<body>
+<div class="canvas post bg-paper">
+<span class="plus" style="--s:80px; right:80px; top:210px"></span>
+<div class="inner">
+  <div class="head"><img src="../../../brand/logo-stud-plus.svg" alt="Stud+"><span class="pill pill-blue">La copie corrigée</span></div>
+  <div class="grow">
+  <p class="kicker">Pourquoi c’est faux</p>
+  <h2 class="t-l"><span class="hl">H<sub>4</sub>O<sub>2</sub></span>, ce n’est pas de l’eau.</h2>
+  <div class="mol">
+    <div class="box"><p class="label">L’eau</p><p class="big">H<sub>2</sub>O</p><p class="tag ok">La bonne molécule</p></div>
+    <div class="box"><p class="label">Sur la copie</p><p class="big c7">H<sub>4</sub>O<sub>2</sub></p><p class="tag no">Plus de l’eau</p></div>
+  </div>
+  <p class="moral">En changeant un petit chiffre (un indice), on change <b>la molécule</b> elle-même.</p>
+  </div>
+  <div class="foot"><span class="count muted">2 / 4</span><span class="swipe">La bonne méthode<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</div>
+</div>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Post 15 · La copie corrigée, maths (2/4) · Pourquoi c'est faux</title>
+<!--
+Copie reconstituée pour l'exemple (aucune copie d'élève réelle).
+Erreur : (x + 3)² = x² + 9. Test x = 1 : (1 + 3)² = 16 alors que 1² + 9 = 10.
+Bonne méthode : (a + b)² = a² + 2ab + b², donc (x + 3)² = x² + 6x + 9 ; x = 1 : 1 + 6 + 9 = 16.
+Niveau : 3e (double distributivité) et seconde (identités remarquables).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../brand/tokens.css">
+<link rel="stylesheet" href="commun.css">
+<link rel="stylesheet" href="serie-2027.css">
+<style>
+.test { margin-top: 36px; display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+.test .big { font-size: 60px; margin-top: 6px; white-space: nowrap; }
+.why { margin-top: 36px; display: grid; grid-template-columns: 380px 1fr; gap: 40px; align-items: center; }
+.sq { width: 380px; height: 380px; display: block; }
+.why p { font-size: 36px; line-height: 1.35; }
+</style>
+</head>
+<body>
+<div class="canvas post bg-paper">
+<span class="plus" style="--s:80px; right:80px; top:210px"></span>
+<div class="inner">
+  <div class="head"><img src="../../../brand/logo-stud-plus.svg" alt="Stud+"><span class="pill pill-blue">La copie corrigée</span></div>
+  <div class="grow">
+  <p class="kicker">Pourquoi c’est faux</p>
+  <h2 class="t-l">Testez avec <span class="hl">x = 1.</span></h2>
+  <div class="test">
+    <div class="box"><p class="label">Le vrai calcul</p><p class="big">(1 + 3)² = <span class="b7">16</span></p></div>
+    <div class="box"><p class="label">La copie</p><p class="big">1² + 9 = <span class="c7">10</span></p></div>
+  </div>
+  <div class="why">
+    <svg class="sq" viewBox="0 0 420 420" aria-hidden="true">
+<rect x="10" y="10" width="270" height="270" fill="#E8EDFF"/>
+<rect x="280" y="10" width="130" height="270" fill="#FFC531"/>
+<rect x="10" y="280" width="270" height="130" fill="#FFC531"/>
+<rect x="280" y="280" width="130" height="130" fill="#16C79A"/>
+<rect x="10" y="10" width="400" height="400" fill="none" stroke="#0A0F1F" stroke-width="4"/>
+<path d="M280 10V410M10 280H410" stroke="#0A0F1F" stroke-width="3"/>
+<g font-family="Bricolage Grotesque" font-weight="800" text-anchor="middle" fill="#0A0F1F">
+<text x="145" y="160" font-size="54" fill="#2449D8">x²</text>
+<text x="345" y="160" font-size="46">3x</text>
+<text x="145" y="360" font-size="46">3x</text>
+<text x="345" y="362" font-size="46">9</text></g>
+</svg>
+    <p>Un carré de côté <b class="f">x + 3</b>, ce n’est pas x² + 9&nbsp;: il manque <b class="c7">les deux rectangles 3x</b>.</p>
+  </div>
+  </div>
+  <div class="foot"><span class="count muted">2 / 4</span><span class="swipe">La bonne méthode<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</div>
+</div>
+</body>
+</html>

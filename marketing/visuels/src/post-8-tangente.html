@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Post Instagram 8 · L’équation de la tangente en 3 lignes (1080 × 1350)</title>
+<!--
+  Contenu mathématique vérifié :
+  Tangente à la courbe de f au point d’abscisse a : y = f′(a)(x − a) + f(a).
+  Exemple f(x) = x², a = 3 : f(3) = 9 ; f′(x) = 2x donc f′(3) = 6 ;
+  y = 6(x − 3) + 9 = 6x − 18 + 9 = 6x − 9.
+  Contrôles : en x = 3, 6 × 3 − 9 = 9 (le point est sur la tangente) ;
+  x² − (6x − 9) = (x − 3)² ≥ 0, nul seulement en 3 (tangence) ;
+  en x = 0, y = −9 (ordonnée à l’origine).
+  Graphique généré par un calcul exact (repère orthogonal : 1 unité = 52 px en x,
+  1 unité = 12 px en y ; parabole tracée par une courbe de Bézier quadratique
+  de contrôle ((a + b)/2 ; ab), qui coïncide exactement avec y = x²).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../brand/tokens.css">
+<link rel="stylesheet" href="commun.css">
+<style>
+.eyebrow { margin-top: 44px; color: var(--coral-700); }
+h1 { margin-top: 8px; font-size: 88px; line-height: 1; }
+h1 span { color: var(--blue); }
+.f { font-family: var(--font-display); font-weight: 700; white-space: nowrap; letter-spacing: -.005em; }
+.formula { margin-top: 30px; background: var(--ink); color: var(--white); border-radius: var(--radius-lg); padding: 26px 34px 30px; box-shadow: 0 24px 48px -20px rgba(10,15,31,.45); }
+.formula small .f { display: inline; margin: 0; text-transform: none; letter-spacing: 0; font-size: 25px; color: var(--white); }
+.formula small { display: block; font-size: 21px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--muted-dark); }
+.formula .f { display: block; margin-top: 6px; font-size: 62px; font-weight: 800; letter-spacing: -.02em; color: var(--yellow); line-height: 1.05; }
+.grid2 { margin-top: 26px; display: grid; grid-template-columns: 1fr 392px; gap: 20px; }
+.ex { font-size: 22px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--blue-700); }
+.ex .m { text-transform: none; letter-spacing: 0; color: var(--muted); font-weight: 600; font-size: 24px; margin-left: 4px; }
+.ex .f { text-transform: none; letter-spacing: 0; font-size: 26px; color: var(--ink); }
+.col { display: flex; flex-direction: column; }
+.steps { margin-top: 14px; flex: 1; display: grid; grid-auto-rows: 1fr; gap: 14px; }
+.step { background: var(--white); border: 1px solid var(--line); border-radius: 24px; padding: 20px 22px 22px; display: grid; grid-template-columns: 54px 1fr; gap: 18px; align-content: center; box-shadow: var(--shadow-soft); }
+.num { width: 54px; height: 54px; border-radius: 16px; background: var(--ink); color: var(--yellow); display: grid; place-items: center; font-family: var(--font-display); font-weight: 800; font-size: 30px; }
+.step h2 { font-size: 29px; letter-spacing: -.015em; line-height: 1.12; }
+.step h2 .f { font-weight: 800; }
+.step p { margin-top: 8px; font-size: 27px; color: var(--blue-700); line-height: 1.3; }
+.step p .f + .f { margin-left: 4px; }
+.step p .so { font-family: var(--font-body); font-weight: 500; color: var(--muted); font-size: 23px; }
+.step.last { background: var(--blue); border-color: var(--blue); color: var(--white); box-shadow: var(--shadow-lift); }
+.step.last p { color: var(--white); }
+.step.last p b { color: var(--yellow); }
+.plot { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-soft); padding: 18px 10px 8px; display: flex; flex-direction: column; align-items: center; }
+.graph { display: block; width: 360px; height: auto; }
+.legend { display: flex; gap: 22px; font-family: var(--font-display); font-weight: 800; font-size: 24px; padding: 2px 0 6px; }
+.legend span { display: inline-flex; align-items: center; gap: 10px; white-space: nowrap; }
+.legend i { width: 28px; height: 5px; border-radius: 3px; display: block; }
+.lg-p { color: var(--blue-700); } .lg-p i { background: var(--blue); }
+.lg-t { color: var(--coral-700); } .lg-t i { background: var(--coral); }
+.g-grid { stroke: rgba(47,91,255,.12); stroke-width: 1; fill: none; }
+.g-axis { stroke: var(--ink); stroke-width: 2; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+.g-dash { stroke: var(--muted); stroke-width: 2; stroke-dasharray: 6 6; fill: none; }
+.g-par { stroke: var(--blue); stroke-width: 5; fill: none; stroke-linecap: round; }
+.g-tan { stroke: var(--coral); stroke-width: 5; fill: none; stroke-linecap: round; }
+.g-pt { fill: var(--yellow); stroke: var(--ink); stroke-width: 3; }
+.g-pt2 { fill: var(--white); stroke: var(--coral-700); stroke-width: 3.5; }
+.g-lbl { font-family: var(--font-body); font-size: 19px; font-weight: 600; fill: var(--muted); }
+.g-b { fill: var(--ink); font-weight: 700; }
+.g-name { font-family: var(--font-display); font-size: 23px; font-weight: 800; }
+.g-pn { fill: var(--blue-700); }
+.g-tn { fill: var(--coral-700); }
+.foot { color: var(--muted); padding-top: 24px; }
+.foot b { color: var(--ink); }
+.foot .tel { color: var(--ink); }
+</style>
+</head>
+<body>
+<div class="canvas post bg-paper">
+  <span class="plus" style="--s:96px; right:84px; top:230px"></span>
+  <div class="inner">
+    <div class="head">
+      <img src="../../../brand/logo-stud-plus.svg" alt="Stud+">
+      <span class="pill pill-blue">Fiche méthode</span>
+    </div>
+
+    <p class="eyebrow">Maths · Première et terminale</p>
+    <h1>La tangente<br><span>en 3 lignes.</span></h1>
+
+    <div class="formula">
+      <small>Équation de la tangente au point d’abscisse <span class="f">a</span></small>
+      <span class="f">y = f′(a)(x − a) + f(a)</span>
+    </div>
+
+    <div class="grid2">
+      <div class="col">
+        <p class="ex">Exemple&nbsp;: <span class="m"><span class="f">f(x) = x²</span> en <span class="f">a = 3</span></span></p>
+        <div class="steps">
+          <article class="step">
+            <span class="num">1</span>
+            <div>
+              <h2>Calculer <span class="f">f(a)</span></h2>
+              <p><span class="f">f(3) = 3² = 9</span></p>
+            </div>
+          </article>
+          <article class="step">
+            <span class="num">2</span>
+            <div>
+              <h2>Calculer <span class="f">f′(x)</span>, puis <span class="f">f′(a)</span></h2>
+              <p><span class="f">f′(x) = 2x</span> <span class="so">donc</span> <span class="f">f′(3) = 6</span></p>
+            </div>
+          </article>
+          <article class="step last">
+            <span class="num">3</span>
+            <div>
+              <h2>Remplacer et développer</h2>
+              <p><span class="f">y = 6(x − 3) + 9</span><br><span class="f">y = <b>6x − 9</b></span></p>
+            </div>
+          </article>
+        </div>
+      </div>
+      <figure class="plot" style="margin:0">
+        <div class="legend"><span class="lg-p"><i></i>y = x²</span><span class="lg-t"><i></i>y = 6x − 9</span></div>
+<svg class="graph" viewBox="0 0 378 504" width="378" height="504" role="img" aria-label="Parabole y = x² et sa tangente y = 6x − 9 au point (3 ; 9)">
+<path class="g-grid" d="M46 470V14M150 470V14M202 470V14M254 470V14M306 470V14M358 470V14M46 446H358M46 410H358M46 374H358M46 302H358M46 266H358M46 230H358M46 194H358M46 158H358M46 122H358M46 86H358M46 50H358M46 14H358"/>
+<path class="g-axis" d="M46 338H368M98 470V8"/>
+<path class="g-axis" d="M360 332l9 6-9 6M92 14l6-9 6 9" fill="none"/>
+<path class="g-axis" d="M46 333v10M150 333v10M202 333v10M254 333v10M306 333v10M358 333v10M93 446h10M93 410h10M93 374h10M93 302h10M93 266h10M93 230h10M93 194h10M93 158h10M93 122h10M93 86h10M93 50h10"/>
+<text class="g-lbl" x="202" y="366" text-anchor="middle">2</text>
+<text class="g-lbl" x="306" y="366" text-anchor="middle">4</text>
+<text class="g-lbl" x="358" y="366" text-anchor="middle">5</text>
+<text class="g-lbl" x="147" y="366" text-anchor="end">1</text>
+<text class="g-lbl" x="46" y="366" text-anchor="middle">−1</text>
+<path class="g-dash" d="M254 338V230M98 230H254"/>
+<path class="g-par" d="M46 326Q202 398 358 38"/>
+<path class="g-tan" d="M85 464L358 86"/>
+<circle class="g-pt" cx="254" cy="230" r="9"/>
+<circle class="g-pt2" cx="98" cy="446" r="8"/>
+<text class="g-lbl g-b" x="254" y="366" text-anchor="middle">3</text>
+<text class="g-lbl g-b" x="86" y="237" text-anchor="end">9</text>
+<text class="g-lbl g-b" x="82" y="453" text-anchor="end">−9</text>
+</svg>
+      </figure>
+    </div>
+
+    <div class="foot">
+      <span><b>Vérifiez toujours&nbsp;:</b><br>le point de contact est sur la tangente.</span>
+      <span class="tel">07&nbsp;82&nbsp;92&nbsp;38&nbsp;89</span>
+    </div>
+  </div>
+</div>
+</body>
+</html>

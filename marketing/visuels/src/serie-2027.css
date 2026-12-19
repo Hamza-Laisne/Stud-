@@ -1,0 +1,138 @@
+/* Stud+ · composants des carrousels de janvier-février 2027 (posts 12 à 20, story 3)
+   S'ajoute à brand/tokens.css et commun.css, sans rien redéfinir de la charte.
+   Unités en px (export 1:1, 1080 × 1350). */
+
+/* --- Pied de slide : compteur et invitation à glisser ------------------- */
+.foot .count { font-family: var(--font-display); font-weight: 800; font-size: 26px; letter-spacing: .02em; }
+.swipe {
+  display: inline-flex; align-items: center; gap: 14px; font-weight: 700; font-size: 26px;
+  padding: 14px 18px 14px 26px; border-radius: var(--radius-pill); background: var(--ink); color: var(--white);
+}
+.swipe svg { width: 30px; height: 30px; }
+.bg-dark .swipe, .bg-blue .swipe { background: var(--yellow); color: var(--ink); }
+.foot .muted { color: var(--muted); }
+.bg-dark .foot .muted { color: var(--muted-dark); }
+.bg-blue .foot .muted { color: #DCE4FF; }
+.foot .tel { color: inherit; }
+
+/* --- Zone de contenu : centrée entre l'en-tête et le pied ----------------- */
+.grow { flex: 1; min-height: 0; display: flex; flex-direction: column; justify-content: safe center; padding: 24px 0 40px; }
+.grow > :first-child { margin-top: 0; }
+/* Les titres laissent la colonne de droite libre pour le « + » (jamais sur du texte) */
+.grow > h1, .grow > h2 { max-width: 800px; }
+
+/* --- Titres de série ------------------------------------------------------ */
+.kicker { margin-top: 56px; font-size: 26px; font-weight: 700; text-transform: uppercase; letter-spacing: var(--tracking-caps); color: var(--coral-700); }
+.bg-dark .kicker, .bg-blue .kicker { color: var(--yellow); }
+.t-xl { font-size: 104px; line-height: .98; }
+.t-l { font-size: 84px; line-height: 1; }
+.t-m { font-size: 68px; line-height: 1.04; }
+.t-s { font-size: 56px; line-height: 1.06; }
+.kicker + h1, .kicker + h2 { margin-top: 12px; }
+.hl { color: var(--blue); }
+.bg-dark .hl, .bg-blue .hl { color: var(--yellow); }
+.lead2 { margin-top: 26px; font-size: 36px; line-height: 1.35; color: var(--muted); }
+.bg-dark .lead2 { color: var(--muted-dark); }
+.bg-blue .lead2 { color: #DCE4FF; }
+.f { font-family: var(--font-display); font-weight: 800; letter-spacing: -.01em; white-space: nowrap; }
+
+/* --- QCM (énigmes) ---------------------------------------------------------- */
+.qcm { margin-top: 44px; display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.opt {
+  display: flex; align-items: center; gap: 20px; padding: 24px 26px; border-radius: 24px;
+  background: var(--ink-2); border: 1.5px solid rgba(255,255,255,.12); color: var(--white);
+  font-family: var(--font-display); font-weight: 700; font-size: 40px; letter-spacing: -.015em; line-height: 1.1;
+}
+.opt i {
+  flex: none; width: 58px; height: 58px; border-radius: 16px; display: grid; place-items: center;
+  background: var(--yellow); color: var(--ink); font-style: normal; font-weight: 800; font-size: 32px;
+}
+.bg-paper .opt { background: var(--white); border-color: var(--line); color: var(--ink); box-shadow: var(--shadow-soft); }
+.bg-paper .opt i { background: var(--blue-soft); color: var(--blue-700); }
+.opt.good { background: var(--mint); border-color: var(--mint); color: var(--ink); }
+.bg-paper .opt.good i, .opt.good i { background: var(--ink); color: var(--white); }
+.opt.off { opacity: .5; }
+.ask-com { margin-top: 30px; display: flex; align-items: center; gap: 16px; font-size: 30px; font-weight: 600; }
+.ask-com svg { width: 40px; height: 40px; flex: none; }
+
+/* --- Cartes de contenu ------------------------------------------------------- */
+.box { background: var(--white); border: 1px solid var(--line); border-radius: var(--radius-lg); box-shadow: var(--shadow-soft); padding: 34px 38px; }
+.box-ink { background: var(--ink); color: var(--white); border-radius: var(--radius-lg); padding: 34px 38px; box-shadow: 0 24px 48px -20px rgba(10,15,31,.45); }
+.box-blue { background: var(--blue); color: var(--white); border-radius: var(--radius-lg); padding: 34px 38px; box-shadow: var(--shadow-lift); }
+.box-soft { background: var(--blue-soft); border-radius: var(--radius-lg); padding: 30px 36px; }
+.box-yellow { background: var(--yellow); color: var(--ink); border-radius: var(--radius-lg); padding: 30px 36px; }
+.label { font-size: 22px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); }
+.box-ink .label { color: var(--muted-dark); }
+.box-blue .label { color: #DCE4FF; }
+.box-yellow .label { color: var(--ink); }
+.big { font-family: var(--font-display); font-weight: 800; letter-spacing: -.02em; line-height: 1.05; }
+.y { color: var(--yellow); }
+.b7 { color: var(--blue-700); }
+.m7 { color: var(--mint-700); }
+.c7 { color: var(--coral-700); }
+
+/* --- Prix : toujours avec sa mention ----------------------------------------- */
+.price { display: inline-flex; flex-direction: column; align-items: flex-start; background: var(--yellow); color: var(--ink); border-radius: var(--radius-lg); padding: 22px 32px 20px; }
+.price b { white-space: nowrap; font-family: var(--font-display); font-weight: 800; letter-spacing: -.025em; line-height: 1; font-size: 96px; }
+.price b small { font-size: .45em; letter-spacing: -.01em; }
+.price em { font-style: normal; margin-top: 8px; font-size: 24px; font-weight: 600; }
+
+/* --- Liste numérotée ------------------------------------------------------- */
+.steps2 { list-style: none; margin: 0; padding: 0; display: grid; gap: 18px; }
+.steps2 li { display: grid; grid-template-columns: 64px 1fr; gap: 22px; align-items: center; background: var(--white); color: var(--ink); border: 1px solid var(--line); border-radius: 24px; padding: 22px 26px; box-shadow: var(--shadow-soft); font-size: 32px; line-height: 1.3; }
+.steps2 li b { font-weight: 700; }
+.steps2 .n { width: 64px; height: 64px; border-radius: 18px; background: var(--ink); color: var(--yellow); display: grid; place-items: center; font-family: var(--font-display); font-weight: 800; font-size: 34px; }
+.steps2 .ic { width: 64px; height: 64px; border-radius: 18px; background: var(--blue); display: grid; place-items: center; }
+.steps2 .ic svg { width: 34px; height: 34px; }
+.steps2 li.hi { background: var(--yellow); border-color: var(--yellow); }
+
+/* --- La copie (papier Seyès) ---------------------------------------------- */
+.hand { font-family: "Caveat", cursive; font-weight: 600; }
+.sheet {
+  position: relative; background-color: #FFFFFF; border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(10,15,31,.06), 0 30px 60px -24px rgba(10,15,31,.35);
+  background-image:
+    linear-gradient(90deg, transparent 118px, rgba(217,58,43,.55) 118px, rgba(217,58,43,.55) 120px, transparent 120px),
+    linear-gradient(rgba(47,91,255,.28) 1.5px, transparent 1.5px),
+    linear-gradient(rgba(47,91,255,.10) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(47,91,255,.10) 1px, transparent 1px);
+  background-size: 100% 100%, 100% 48px, 100% 12px, 48px 100%;
+  background-position: 0 0, 0 -1px, 0 -1px, 120px 0;
+  color: #1C2A66; transform: rotate(-1.2deg);
+}
+.sheet .line { display: block; height: 96px; line-height: 106px; padding-left: 150px; font-size: 66px; white-space: nowrap; }
+.sheet .q { display: block; height: 96px; line-height: 106px; padding-left: 150px; color: var(--ink); font-family: var(--font-body); font-size: 28px; font-weight: 600; }
+.red { color: var(--coral-700); }
+.strike { position: relative; display: inline-block; }
+.strike::after { content: ""; position: absolute; left: -10px; right: -10px; top: 50%; height: 6px; background: var(--coral-700); border-radius: 3px; transform: rotate(-5deg); }
+.stamp {
+  position: absolute; z-index: 2; padding: 10px 18px; border: 4px solid var(--coral-700); border-radius: 12px; color: var(--coral-700);
+  font-weight: 800; font-size: 24px; letter-spacing: .08em; text-transform: uppercase; background: rgba(255,255,255,.92); transform: rotate(-6deg);
+}
+.ex-note { font-size: 22px; color: var(--muted); font-weight: 600; }
+
+/* --- Téléphone (espace de suivi, maquette) ------------------------------- */
+.phone { width: 560px; border-radius: 64px; background: var(--ink); padding: 16px; box-shadow: 0 40px 80px -30px rgba(10,15,31,.55); flex: none; }
+.screen { background: var(--paper); border-radius: 50px; overflow: hidden; padding: 22px 24px 28px; position: relative; }
+.notch { width: 140px; height: 30px; border-radius: 99px; background: var(--ink); margin: 0 auto 18px; }
+.app-h { display: flex; justify-content: space-between; align-items: center; }
+.app-h .who { display: flex; align-items: center; gap: 14px; }
+.app-h .av { width: 52px; height: 52px; border-radius: 50%; background: var(--blue); color: var(--white); display: grid; place-items: center; font-family: var(--font-display); font-weight: 800; font-size: 26px; }
+.app-h b { display: block; font-size: 24px; }
+.app-h span.s { font-size: 18px; color: var(--muted); }
+.tile { background: var(--white); border: 1px solid var(--line); border-radius: 22px; padding: 18px 20px; margin-top: 14px; color: var(--ink); }
+.tile .bt { font-size: 16px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; color: var(--muted); display: flex; justify-content: space-between; }
+.tile .bt i { font-style: normal; text-transform: none; letter-spacing: 0; color: var(--blue-700); }
+.tile p { margin-top: 8px; font-size: 21px; line-height: 1.35; }
+.tile.focus { border: 3px solid var(--blue); box-shadow: var(--shadow-lift); }
+.tile.dim { opacity: .45; }
+.row { display: flex; gap: 12px; align-items: flex-start; margin-top: 10px; font-size: 21px; line-height: 1.35; }
+.dot2 { flex: none; width: 14px; height: 14px; border-radius: 50%; margin-top: 8px; }
+.chk { flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--mint) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230A0F1F' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4L18 8'/%3E%3C/svg%3E") center / 66% no-repeat; }
+.todo2 { flex: none; width: 28px; height: 28px; border-radius: 50%; border: 2.5px dashed #B8BED3; }
+.datechip { display: inline-block; background: var(--yellow); color: var(--ink); font-weight: 700; font-size: 17px; border-radius: 8px; padding: 3px 10px; }
+.bar2 { height: 12px; background: var(--line); border-radius: 99px; margin-top: 12px; overflow: hidden; }
+.bar2 span { display: block; height: 100%; background: var(--mint); border-radius: inherit; }
+
+.callout { background: var(--white); color: var(--ink); border-radius: 24px; padding: 26px 28px; box-shadow: var(--shadow-soft); border: 1px solid var(--line); font-size: 29px; line-height: 1.3; }
+.callout b { font-family: var(--font-display); font-weight: 800; font-size: 36px; letter-spacing: -.015em; display: block; margin-bottom: 8px; line-height: 1.05; }

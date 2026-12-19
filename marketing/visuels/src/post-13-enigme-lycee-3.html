@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Post 13 · Énigme lycée (3/3) · La solution</title>
+<!--
+Énigme vérifiée par calcul (scratchpad verif.py) :
+Épaisseur après n pliages : e(n) = 0,1 mm × 2^n (suite géométrique de raison 2).
+e(10) = 102,4 mm ≈ 10 cm ; e(20) ≈ 104,9 m ; e(41) ≈ 219 902 km ; e(42) ≈ 439 805 km.
+Distance moyenne Terre-Lune : 384 400 km. Plus petit n : 42 (log2(3,844e12) ≈ 41,81).
+Niveau : seconde (puissances) et première spécialité maths (suites géométriques).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../brand/tokens.css">
+<link rel="stylesheet" href="commun.css">
+<link rel="stylesheet" href="serie-2027.css">
+<style>
+.rows { margin-top: 44px; display: grid; gap: 22px; }
+.r { display: grid; grid-template-columns: 1fr; gap: 6px; padding: 30px 36px; }
+.r .big { font-size: 72px; }
+.tag { justify-self: start; margin-top: 8px; font-size: 22px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; padding: 7px 14px; border-radius: 99px; }
+.tag.no { background: var(--blue-soft); color: var(--blue-700); }
+.tag.ok { background: var(--mint); color: var(--ink); }
+.moral { margin-top: 36px; font-size: 36px; line-height: 1.35; font-weight: 600; }
+
+.ff { font-size: 27px; }
+.ff b { font-weight: 700; }
+.ff .r { text-align: right; }
+.ff .r .muted { display: block; font-size: 22px; font-weight: 700; text-transform: uppercase; letter-spacing: .07em; margin-bottom: 4px; }
+</style>
+</head>
+<body>
+<div class="canvas post bg-paper">
+<span class="plus" style="--s:80px; right:80px; top:210px"></span>
+<div class="inner">
+  <div class="head"><img src="../../../brand/logo-stud-plus.svg" alt="Stud+"><span class="pill pill-blue">L’énigme de la semaine</span></div>
+  <div class="grow">
+  <p class="kicker">La solution · Réponse A</p>
+  <h2 class="t-l"><span class="hl">42 pliages</span> suffisent.</h2>
+  <div class="rows">
+    <div class="box r"><span class="label">41 pliages</span><span class="big">≈ 219&nbsp;902&nbsp;km</span><span class="tag no">Pas assez</span></div>
+    <div class="box-ink r"><span class="label">42 pliages</span><span class="big y">≈ 439&nbsp;805&nbsp;km</span><span class="tag ok">La Lune est dépassée</span></div>
+  </div>
+  <p class="moral">En vrai, impossible de plier autant. Mais c’est ça, l’exponentielle&nbsp;!</p>
+  </div>
+  <div class="foot ff"><span><b>Une énigme par semaine&nbsp;:</b><br><span class="muted">abonnez-vous&nbsp;!</span></span><span class="r"><span class="muted">Un blocage&nbsp;?</span><span class="tel">07&nbsp;82&nbsp;92&nbsp;38&nbsp;89</span></span></div>
+</div>
+</div>
+</body>
+</html>

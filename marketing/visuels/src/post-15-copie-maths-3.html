@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Post 15 · La copie corrigée, maths (3/4) · La bonne méthode</title>
+<!--
+Copie reconstituée pour l'exemple (aucune copie d'élève réelle).
+Erreur : (x + 3)² = x² + 9. Test x = 1 : (1 + 3)² = 16 alors que 1² + 9 = 10.
+Bonne méthode : (a + b)² = a² + 2ab + b², donc (x + 3)² = x² + 6x + 9 ; x = 1 : 1 + 6 + 9 = 16.
+Niveau : 3e (double distributivité) et seconde (identités remarquables).
+-->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400..700&family=Caveat:wght@500..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../brand/tokens.css">
+<link rel="stylesheet" href="commun.css">
+<link rel="stylesheet" href="serie-2027.css">
+<style>
+.qm { position: absolute; left: 40px; bottom: 40px; font-size: 96px; transform: rotate(-8deg); }
+.mul { font-family: var(--font-body); font-weight: 500; font-size: .7em; }
+.sheet { margin-top: 40px; padding: 24px 0 36px; }
+.sheet .num { position: absolute; left: 34px; font-family: "Caveat", cursive; font-size: 44px; color: #1C2A66; }
+.exn { margin-top: 26px; }
+
+.fx { margin-top: 40px; }
+.fx .big { font-size: 74px; white-space: nowrap; }
+.sheet .ok { color: var(--mint-700); }
+.chk-l { margin-top: 36px; display: flex; align-items: center; gap: 18px; font-size: 36px; font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="canvas post bg-paper">
+<span class="plus" style="--s:80px; right:80px; top:210px"></span>
+<div class="inner">
+  <div class="head"><img src="../../../brand/logo-stud-plus.svg" alt="Stud+"><span class="pill pill-blue">La copie corrigée</span></div>
+  <div class="grow">
+  <p class="kicker">La bonne méthode</p>
+  <h2 class="t-l">Une identité <span class="hl">à connaître par cœur.</span></h2>
+  <div class="box-ink fx"><p class="big y">(a + b)² = a² + 2ab + b²</p></div>
+  <div class="sheet">
+    <span class="line hand">Ici a = x et b = 3, donc 2ab = 6x.</span>
+    <span class="line hand">A = <span class="ok">x² + 6x + 9</span></span>
+  </div>
+  <p class="chk-l"><span class="check"></span>Test avec x = 1&nbsp;: 1 + 6 + 9 = 16. Juste&nbsp;!</p>
+  </div>
+  <div class="foot"><span class="count muted">3 / 4</span><span class="swipe">La suite<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
+</div>
+</div>
+</body>
+</html>
