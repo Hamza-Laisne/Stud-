@@ -1,0 +1,68 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400..800&family=Outfit:wght@400..900&family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400..700&display=swap">
+<style>
+body{background:#EEF0F7;margin:0;padding:40px;font-family:Inter}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:28px;width:1720px}
+.m{background:#fff;border-radius:28px}
+header{display:flex;align-items:baseline;gap:14px;padding:22px 28px 6px}
+header .n{font:800 30px Sora;color:#2F5BFF}header b{font:800 30px Sora;color:#0A0F1F;white-space:nowrap}header span{font:500 18px Inter;color:#4A5270}
+.row{display:grid;grid-template-columns:1.35fr 1fr;gap:14px;padding:14px 28px 28px}
+.big{height:250px;border-radius:18px;border:1px solid #E3E6F0;display:grid;place-items:center;font-size:84px}
+.side{display:grid;gap:14px;grid-template-rows:118px 118px}
+.dk{border-radius:18px;background:#0A0F1F;display:grid;place-items:center;font-size:40px}
+.bt{display:grid;grid-template-columns:118px 1fr;gap:14px}
+.av{width:118px;height:118px;border-radius:50%;display:grid;place-items:center;font-size:44px;overflow:hidden}
+.yl{border-radius:18px;display:grid;place-items:center;font-size:36px;background:#FFC531;background-image:linear-gradient(rgba(10,15,31,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(10,15,31,.07) 1px,transparent 1px);background-size:18px 18px}
+.st{display:inline-flex;align-items:center;line-height:1;white-space:nowrap;padding:.15em .32em .2em;border:.055em solid var(--bd);border-radius:var(--r,.2em);box-shadow:var(--sx,.09em) var(--sx,.09em) 0 var(--sh);background:var(--bg);color:var(--fg);transform:rotate(var(--rot,-3deg));position:relative}
+.w{letter-spacing:-.03em}
+.p{display:inline-block;width:.5em;height:.5em;margin-left:.05em}
+.p svg{display:block;width:100%;height:100%}
+.ticket{-webkit-mask:radial-gradient(circle .16em at 0 50%,#0000 98%,#000) left/51% 100% no-repeat,radial-gradient(circle .16em at 100% 50%,#0000 98%,#000) right/51% 100% no-repeat}
+.dot{position:absolute;right:-.28em;top:-.3em;width:.62em;height:.62em;border-radius:50%;background:#2F5BFF;border:.05em solid var(--bd);display:grid;place-items:center;box-shadow:.05em .05em 0 var(--sh);transform:rotate(8deg)}
+.dot svg{width:56%;height:56%}
+</style></head><body><div class="g" id="g"></div><script>{
+const BANDS={};
+function band(f,w){const k=f+w;if(BANDS[k])return BANDS[k];
+ const fs=200,cv=document.createElement('canvas');cv.width=300;cv.height=320;const x=cv.getContext('2d');
+ x.font=`${w} ${fs}px "${f}"`;x.textBaseline='alphabetic';const m=x.measureText('t');const by=250;x.fillText('t',40,by);
+ const d=x.getImageData(0,0,300,320).data,rows=[];
+ for(let y=0;y<320;y++){let a=-1,b=-1;for(let i=0;i<300;i++){if(d[(y*300+i)*4+3]>128){if(a<0)a=i;b=i}}rows.push(a<0?0:b-a+1)}
+ const ys=rows.map((v,i)=>v?i:-1).filter(i=>i>=0);if(!ys.length)return null;const top=ys[0],bot=ys[ys.length-1];
+ const mid=rows.slice(Math.round(top+(bot-top)*.55),Math.round(top+(bot-top)*.8)).filter(Boolean).sort((p,q)=>p-q);const stem=mid[Math.floor(mid.length/2)]||1;
+ let b0=-1,b1=-1;for(let y=top;y<top+(bot-top)*.7;y++){if(rows[y]>stem*1.35){if(b0<0)b0=y;b1=y}}
+ if(b0<0)return null;
+ const A=m.fontBoundingBoxAscent,D=m.fontBoundingBoxDescent,base=(fs-(A+D))/2+A;
+ const r={t:(base-(by-b0))/fs-.004,b:1-(base-(by-b1-1))/fs-.004};
+ if(document.fonts&&document.fonts.check(`${w} 20px "${f}"`))BANDS[k]=r;return r}
+
+const K='#0A0F1F',B='#2F5BFF',Y='#FFC531',C='#FF5B4A',W='#fff';
+const plus=c=>`<span class="p" style="color:${c}"><svg viewBox="0 0 10 10"><rect x="3.3" y="0" width="3.4" height="10" rx=".5" fill="currentColor"/><rect x="0" y="3.3" width="10" height="3.4" rx=".5" fill="currentColor"/></svg></span>`;
+function word(v,txt='stud'){const bd=v.bar&&band(v.font,v.wt);
+ return [...txt].map(ch=>ch==='t'&&bd?`<span style="position:relative;display:inline-block">t<span style="position:absolute;left:0;top:0;color:${v.bar};clip-path:inset(${bd.t}em -1em ${bd.b}em -1em)">t</span></span>`:ch).join('')}
+// v: font, wt, bg, fg, pc, bar, bd, sh, r, rot, extra
+function st(v,ground){
+ const dark=ground==='k';const bd=dark&&v.bd===K?W:v.bd, sh=dark&&v.sh===K?W:v.sh;
+ let bg=v.bg; if(ground==='y'&&bg===Y)bg=W;
+ const minus=v.minus?`<span style="display:inline-block;width:.42em;height:.12em;background:${C};border-radius:.03em;margin-right:.1em;align-self:center"></span>`:'';
+ const pl=v.dot?'':plus(bg===W&&v.pc!==B&&v.pc!==C?B:v.pc);
+ const dot=v.dot?`<span class="dot"><svg viewBox="0 0 10 10"><rect x="3.3" y="0" width="3.4" height="10" rx=".5" fill="#fff"/><rect x="0" y="3.3" width="10" height="3.4" rx=".5" fill="#fff"/></svg></span>`:'';
+ return `<span class="st ${v.cls||''}" style="--bd:${bd};--sh:${sh};--bg:${bg};--fg:${v.fg};--r:${v.r||'.2em'};--rot:${v.rot??'-3deg'};${v.sx?'--sx:'+v.sx+';':''}">${minus}<span class="w" style="font-family:'${v.font}';font-weight:${v.wt}">${word(v)}</span>${pl}${dot}</span>`}
+function av(v){const s={...v,minus:false};return `<span class="st" style="--bd:${K};--sh:${K};--bg:${v.bg===W?Y:v.bg};--fg:${v.fg};--r:${v.r||'.2em'};--rot:${v.rot??'-3deg'};font-size:1em"><span class="w" style="font-family:'${v.font}';font-weight:${v.wt}">s</span>${v.dot?plus(B):plus(v.pc)}</span>`}
+const base={font:'Bricolage Grotesque',wt:800,bg:Y,fg:K,pc:B,bar:C,bd:K,sh:K};
+const V=[
+['Étiquette, la vôtre','Jaune, penchée, ombre noire : la base que vous avez choisie.',{}],
+['Étiquette droite','Même chose, posée droite : plus calme, plus « marque ».',{rot:'0deg'}],
+['Pilule','Bords entièrement arrondis, plus doux, plus moderne.',{r:'1em',rot:'-2deg'}],
+['Ombre bleue','Étiquette blanche, contour noir, ombre bleue.',{bg:W,sh:B}],
+['Étiquette bleue','Fond bleu, lettres blanches, + jaune.',{bg:B,fg:W,pc:Y,bar:C}],
+['Double étiquette','Le « + » devient une petite pastille bleue collée sur le coin.',{dot:true}],
+['Ticket','Encoches sur les côtés, comme un ticket : « votre place en cours ».',{cls:'ticket',r:'.12em',rot:'-2deg'}],
+['Moins devant','Un vrai « − » corail dans l’étiquette, avant le nom.',{minus:true,bar:null}],
+['Étiquette Sora','La même étiquette avec la typo du logo actuel, plus nette.',{font:'Sora',wt:700}],
+['Étiquette noire','Fond noir, lettres jaunes, contour et ombre jaunes : très visible.',{bg:K,fg:Y,pc:W,bar:C,bd:Y,sh:Y}],
+['Grosse ombre','Ombre plus décalée, effet plus « pop ».',{sx:'.16em'}],
+['Sans la barre','L’étiquette seule, barre du t noire.',{bar:null}],
+].map(([n,d,o])=>[n,d,{...base,...o}]);
+function draw(){document.getElementById('g').innerHTML=V.map(([n,d,v],i)=>`<div class="m"><header><span class="n">${i+1}</span><b>${n}</b><span>${d}</span></header><div class="row"><div class="big">${st(v,'w')}</div><div class="side"><div class="dk">${st(v,'k')}</div><div class="bt"><div class="av" style="background:${v.bg===Y||v.bg===W?'#2F5BFF':'#FFC531'}">${av(v)}</div><div class="yl">${st(v,'y')}</div></div></div></div></div>`).join('')}
+draw();document.fonts.ready.then(()=>setTimeout(draw,200));
+}</script></body></html>
