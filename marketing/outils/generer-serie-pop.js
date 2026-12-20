@@ -66,7 +66,7 @@ const out = [];
 out.push(page({
   nom: 'post-21-calcul-piege-1', titre: 'Post 21 · Le calcul piège (1/2)', bg: 'yellow', pill: 'Défi', pillCls: 'pill-ghost" style="background:var(--ink);color:var(--yellow);border:0', count: '1 / 2', next: 'Réponse',
   deco: '<span class="plus" style="--s:150px; right:60px; top:190px"></span>',
-  css: `.calc{margin-top:44px;font-size:214px;white-space:nowrap}.ch{margin-top:50px;display:flex;gap:26px}.ch .sticker{font-size:64px;flex:1;justify-content:center;padding:26px 0}.calc .q{color:var(--blue-700)}.rule{margin-top:46px;font-size:40px;line-height:1.3;font-weight:600}.rule b{font-weight:800}`,
+  css: `.calc{margin-top:44px;font-size:214px;white-space:nowrap}.ch{margin-top:50px;display:flex;gap:24px}.ch .sticker{font-size:52px;padding:20px 32px}.calc .q{color:var(--blue-700)}.rule{margin-top:46px;font-size:40px;line-height:1.3;font-weight:600}.rule b{font-weight:800}`,
   body: `  <span class="sticker" style="--r:-3deg">Sans calculatrice&nbsp;!</span>
   <p class="mega calc">8&nbsp;+&nbsp;2&nbsp;×&nbsp;5 =&nbsp;<span class="q">?</span></p>
   <div class="ch"><span class="sticker" style="--r:0deg">A · 50</span><span class="sticker" style="--r:0deg">B · 18</span><span class="sticker" style="--r:0deg">C · 60</span></div>
