@@ -157,7 +157,7 @@ const OPT={
  cas:[['lower','stud'],['cap','Stud'],['upper','STUD']],
  ital:[[0,'Droit'],[1,'Penché']],
  plus:[['expo','En exposant'],['ligne','Sur la ligne'],['pastille','Pastille'],['rond','Rond'],['grand','Grand']],
- acc:[['none','Aucune'],['s','Le S'],['t','Le T']],
+ acc:[['barre','Barre du t (−)'],['none','Aucune'],['s','Le S'],['t','Le T']],
  sym:[['none','Aucun'],['carre','Carré s+'],['rond','Rond S'],['tampon','Étiquette']]
 };
 const PISTES=[
@@ -174,13 +174,27 @@ let S={...PISTES[0].c},ground='w',hist=[],favs=[],db=null,pick=0;
 const $=id=>document.getElementById(id);
 const esc=v=>String(v).replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
 const dark=g=>g==='k'||g==='b';
+const BANDS={};
+function band(f,w){const k=f+w;if(BANDS[k])return BANDS[k];
+ const fs=200,cv=document.createElement('canvas');cv.width=300;cv.height=320;const x=cv.getContext('2d');
+ x.font=`${w} ${fs}px "${f}"`;x.textBaseline='alphabetic';const m=x.measureText('t');const by=250;x.fillText('t',40,by);
+ const d=x.getImageData(0,0,300,320).data,rows=[];
+ for(let y=0;y<320;y++){let a=-1,b=-1;for(let i=0;i<300;i++){if(d[(y*300+i)*4+3]>128){if(a<0)a=i;b=i}}rows.push(a<0?0:b-a+1)}
+ const ys=rows.map((v,i)=>v?i:-1).filter(i=>i>=0);if(!ys.length)return null;const top=ys[0],bot=ys[ys.length-1];
+ const mid=rows.slice(Math.round(top+(bot-top)*.55),Math.round(top+(bot-top)*.8)).filter(Boolean).sort((p,q)=>p-q);const stem=mid[Math.floor(mid.length/2)]||1;
+ let b0=-1,b1=-1;for(let y=top;y<top+(bot-top)*.7;y++){if(rows[y]>stem*1.35){if(b0<0)b0=y;b1=y}}
+ if(b0<0)return null;
+ const A=m.fontBoundingBoxAscent,D=m.fontBoundingBoxDescent,base=(fs-(A+D))/2+A;
+ const r={t:(base-(by-b0))/fs-.004,b:1-(base-(by-b1-1))/fs-.004};
+ if(document.fonts&&document.fonts.check(`${w} 20px "${f}"`))BANDS[k]=r;return r}
 function plusCol(s,g){let c=s.pcol;if(c==='k'&&dark(g))c='y';if((c==='b'&&g==='b')||(c==='y'&&g==='y'))c=g==='b'?'y':'b';return COLS[c]}
 function plusSVG(th){const a=5-th/2;return `<svg viewBox="0 0 10 10"><rect x="${a}" y="0" width="${th}" height="10" rx="${th*.12}" fill="currentColor"/><rect x="0" y="${a}" width="10" height="${th}" rx="${th*.12}" fill="currentColor"/></svg>`}
 function logo(s,g,opt={}){
  const ink=dark(g)?'#FFFFFF':'#0A0F1F',pc=plusCol(s,g),th=1.6+(s.weight-400)/500*1.6;
  let w=s.cas==='upper'?'STUD':s.cas==='cap'?'Stud':'stud';
  const accC=s.acc==='none'?null:(s.pcol==='k'?COLS.c:pc);
- const ws=[...w].map((ch,i)=>{const on=accC&&((s.acc==='s'&&i===0)||(s.acc==='t'&&i===1));return on?`<span style="color:${accC}">${ch}</span>`:ch}).join('');
+ const barC=s.pcol==='c'?COLS.b:COLS.c;
+ const ws=[...w].map((ch,i)=>{if(s.acc==='barre'&&ch==='t'){const bd=band(s.font,s.weight);if(bd)return `<span style="position:relative;display:inline-block">t<span aria-hidden="true" style="position:absolute;left:0;top:0;color:${barC};clip-path:inset(${bd.t}em -1em ${bd.b}em -1em)">t</span></span>`}const on=accC&&((s.acc==='s'&&i===0)||(s.acc==='t'&&i===1));return on?`<span style="color:${accC}">${ch}</span>`:ch}).join('');
  const capH=s.cas==='upper'?.72:.74;
  let px='';
  const fg=(c)=>{const l=c==='#FFC531'||c==='#FFFFFF'||c==='#16C79A';return l?'#0A0F1F':'#FFFFFF'};
