@@ -6,12 +6,32 @@ Tous les supports (site, imprimés, réseaux sociaux) partagent un seul fichier 
 
 ---
 
-## 1. Logo · « L’élan 3D », effet bulle (décembre 2026)
+## 1. Logo · « stud+ » (décembre 2026)
 
-Choisi par Hamza parmi trois pistes. Il reprend son dessin d’origine (`marketing/assets/logo-stud-plus.png`) : le mot STUD penché, en relief, la barre du T en « − » rouge et le « + » jaune en exposant. L’effet bulle ajoute des lettres gonflées et arrondies, un contour foncé, un reflet brillant sur le dessus et une ombre douce.
+Un mot simple, net, en minuscules. **La barre du t en corail, c’est le « − » ; le « + » à la fin, c’est ce qu’on y gagne** : l’idée du dessin d’origine de Hamza (`marketing/assets/logo-stud-plus.png`), dite sobrement. Planche complète : `png/planche-logo.png`.
 
-| Fichier | Usage |
-|---|---|
+Construction (`outils/generer-logo.py`) : lettres Sora Bold vectorisées, approche resserrée. Le « + » est dessiné comme une lettre : fût vertical aussi épais que le fût du t, barre aussi épaisse que la barre du t, aligné sur le haut du d, hauteur 0,62 × la hauteur du d.
+
+| Fichier | Fond | Couleurs |
+|---|---|---|
+| `logo-stud-plus.svg` | blanc, papier | encre, barre corail, « + » bleu |
+| `logo-stud-plus-fond-sombre.svg` | encre | blanc, barre corail, « + » jaune |
+| `logo-stud-plus-blanc.svg` | bleu | blanc, « + » jaune |
+| `logo-stud-plus-sur-jaune.svg` | jaune | encre, « + » bleu |
+| `logo-stud-plus-sur-corail.svg` | corail | encre, « + » blanc |
+| `logo-stud-plus-encre.svg` / `-blanc-uni.svg` | impression une couleur | tout encre / tout blanc |
+| `icone-stud-plus.svg` (+ `-sombre`, `-blanc`) | photo de profil, favicon | « s+ » |
+| `png/photo-de-profil-1080.png` | **à mettre en photo de profil** (Instagram, Facebook, Google, WhatsApp Business) | |
+| `png/logo-stud-plus-*-2000.png` | Canva, Word, devis, signature | |
+| `variantes/` | deux variantes non retenues (tout encre ; barre et « + » bleus) | |
+| `plat/` | l’ancienne version plate (archivée) | |
+
+### Règles d’usage
+- **Zone de protection** : un espace libre au moins égal à la hauteur du « + » tout autour.
+- **Taille minimale** : 80 px de large à l’écran, 20 mm à l’impression. En dessous, utiliser l’icône « s+ ».
+- **À ne pas faire** : déformer, ajouter une ombre, un relief ou un contour, changer les couleurs hors du tableau ci-dessus, recomposer le mot dans une autre police.
+
+---|---|
 | `logo-stud-plus.svg` | Version principale (lettres bleues) : fond blanc, papier ou jaune. |
 | `logo-stud-plus-fond-sombre.svg` | Lettres blanches, relief bleu clair : sur `--ink`. |
 | `logo-stud-plus-blanc.svg` | Lettres blanches, contour encre : sur `--blue`, sur le corail, sur `--ink`. |
