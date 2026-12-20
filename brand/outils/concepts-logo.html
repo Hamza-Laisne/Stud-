@@ -1,0 +1,97 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400..800&family=Manrope:wght@400..800&family=Outfit:wght@400..900&family=Lexend:wght@400..900&family=Space+Grotesk:wght@400..700&family=Plus+Jakarta+Sans:wght@400..800&family=Unbounded:wght@400..900&family=Archivo:wght@400..900&family=Fraunces:opsz,wght@9..144,400..900&family=Caveat:wght@700&family=Inter:wght@400..700&display=swap">
+<style>
+body{background:#EEF0F7;margin:0;padding:40px;font-family:Inter}
+.g{display:grid;grid-template-columns:1fr 1fr;gap:28px;width:1720px}
+.m{background:#fff;border-radius:28px;overflow:hidden}
+header{display:flex;align-items:baseline;gap:14px;padding:22px 28px 6px}
+header .n{font:800 30px Sora;color:#2F5BFF}header b{font:800 30px Sora;color:#0A0F1F;white-space:nowrap}
+header span{font:500 18px Inter;color:#4A5270}
+.row{display:grid;grid-template-columns:1.35fr 1fr;gap:14px;padding:14px 28px 28px}
+.big{height:230px;border-radius:18px;display:grid;place-items:center;border:1px solid #E3E6F0;font-size:76px}
+.side{display:grid;gap:14px;grid-template-rows:108px 108px}
+.dk{border-radius:18px;background:#0A0F1F;display:grid;place-items:center;font-size:40px}
+.bt{display:grid;grid-template-columns:108px 1fr;gap:14px}
+.av{width:108px;height:108px;border-radius:50%;overflow:hidden}
+.av svg{width:100%;height:100%;display:block}
+.bl{border-radius:18px;background:#2F5BFF;display:grid;place-items:center;font-size:34px}
+.lk{display:inline-flex;align-items:center;gap:.25em;line-height:1;white-space:nowrap}
+.lk .ic{width:1.15em;height:1.15em;flex:none}.lk .ic svg{width:100%;height:100%;display:block}
+.w{font-family:Sora;font-weight:700;letter-spacing:-.03em}
+</style></head><body><div class="g" id="g"></div>
+<script>
+const BANDS={};
+function band(f,w){const k=f+w;if(BANDS[k])return BANDS[k];
+ const fs=200,cv=document.createElement('canvas');cv.width=300;cv.height=320;const x=cv.getContext('2d');
+ x.font=`${w} ${fs}px "${f}"`;x.textBaseline='alphabetic';const m=x.measureText('t');const by=250;x.fillText('t',40,by);
+ const d=x.getImageData(0,0,300,320).data,rows=[];
+ for(let y=0;y<320;y++){let a=-1,b=-1;for(let i=0;i<300;i++){if(d[(y*300+i)*4+3]>128){if(a<0)a=i;b=i}}rows.push(a<0?0:b-a+1)}
+ const ys=rows.map((v,i)=>v?i:-1).filter(i=>i>=0);if(!ys.length)return null;const top=ys[0],bot=ys[ys.length-1];
+ const mid=rows.slice(Math.round(top+(bot-top)*.55),Math.round(top+(bot-top)*.8)).filter(Boolean).sort((p,q)=>p-q);const stem=mid[Math.floor(mid.length/2)]||1;
+ let b0=-1,b1=-1;for(let y=top;y<top+(bot-top)*.7;y++){if(rows[y]>stem*1.35){if(b0<0)b0=y;b1=y}}
+ if(b0<0)return null;
+ const A=m.fontBoundingBoxAscent,D=m.fontBoundingBoxDescent,base=(fs-(A+D))/2+A;
+ const r={t:(base-(by-b0))/fs-.004,b:1-(base-(by-b1-1))/fs-.004};
+ if(document.fonts&&document.fonts.check(`${w} 20px "${f}"`))BANDS[k]=r;return r}
+const K='#0A0F1F',B='#2F5BFF',Y='#FFC531',C='#FF5B4A',W='#FFFFFF';
+// palettes: light ground, dark ground, blue ground
+const P={w:{ink:K,a:B,b:C,y:Y,on:W},k:{ink:W,a:Y,b:C,y:Y,on:K},b:{ink:W,a:Y,b:K,y:Y,on:B}};
+const plus=(cx,cy,s,t,col)=>`<rect x="${cx-t/2}" y="${cy-s/2}" width="${t}" height="${s}" rx="${t*.18}" fill="${col}"/><rect x="${cx-s/2}" y="${cy-t/2}" width="${s}" height="${t}" rx="${t*.18}" fill="${col}"/>`;
+const svg=(b,vb='0 0 100 100')=>`<svg viewBox="${vb}">${b}</svg>`;
+const wm=(p,o={})=>`<span class="w" style="color:${p.ink};font-family:${o.f||'Sora'};font-weight:${o.wt||700};${o.st||''}">${o.txt||'stud'}<span style="color:${o.pc?o.pc(p):p.a};font-family:Sora;font-weight:800">+</span></span>`;
+const lk=(icon,word)=>`<span class="lk"><span class="ic">${icon}</span>${word}</span>`;
+// each concept: n, d, icon(p) -> svg (100x100, transparent), lock(p) -> html, av(p) -> profile svg
+const CON=[
+{n:'Du moins au plus',d:'Un « − » corail rejoint par un « + » : la progression en un coup d’œil.',
+ icon:p=>svg(`<circle cx="34" cy="50" r="27" fill="${C}"/><rect x="20" y="45.5" width="28" height="9" rx="2" fill="${W}"/><circle cx="66" cy="50" r="27" fill="${p===P.b?W:B}"/>${plus(66,50,28,9,p===P.b?B:W)}`),
+ lock:p=>lk(CON[0].icon(p),wm(p,{}))},
+{n:'Courbe de progrès',d:'Une courbe qui monte et finit sur un « + ».',
+ icon:p=>svg(`<polyline points="10,80 34,58 52,66 78,30" fill="none" stroke="${p.ink}" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>${plus(82,22,26,9,p.a)}`),
+ lock:p=>lk(CON[1].icon(p),wm(p,{}))},
+{n:'Le repère',d:'Les axes x et y d’un graphique forment le « + ». Maths, directement.',
+ icon:p=>svg(`<rect width="100" height="100" rx="24" fill="${p===P.b?W:B}"/><g stroke="${p===P.b?B:W}" stroke-width="7" stroke-linecap="round"><line x1="50" y1="86" x2="50" y2="18"/><line x1="14" y1="50" x2="82" y2="50"/></g><path d="M43 24 L50 14 L57 24Z M76 43 L86 50 L76 57Z" fill="${p===P.b?B:W}"/><circle cx="70" cy="30" r="8" fill="${Y}"/>`),
+ lock:p=>lk(CON[2].icon(p),wm(p,{f:'Lexend',wt:700}))},
+{n:'Intégrale',d:'Le S devient le signe ∫ des maths. Clin d’œil pour les lycéens.',
+ icon:p=>svg(`<path d="M66 14 C54 6 44 16 47 32 L53 68 C56 84 46 94 34 86" fill="none" stroke="${p.ink}" stroke-width="10" stroke-linecap="round"/>${plus(76,24,22,7,p.a)}`),
+ lock:p=>`<span class="lk" style="gap:0"><span class="ic" style="width:.78em;height:1.25em;margin-right:-.06em">${svg(`<path d="M54 12 C44 4 32 14 36 32 L44 78 C47 96 36 108 22 98" fill="none" stroke="${p.ink}" stroke-width="12" stroke-linecap="round"/>`,'0 0 70 110')}</span>${wm(p,{txt:'tud',f:'Fraunces',wt:800,st:'letter-spacing:-.02em;'})}</span>`},
+{n:'Racine carrée',d:'Le symbole √ qui enveloppe le nom : sérieux et matheux.',
+ icon:p=>svg(`<path d="M8 58 L20 52 L34 84 L54 16 L92 16" fill="none" stroke="${p.ink}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>${plus(73,52,30,9,p.a)}`),
+ lock:p=>`<span class="lk" style="position:relative;padding:.18em 0 0 .62em">${svg(`<path d="M3 48 L12 44 L22 78 L38 4 L400 4" fill="none" stroke="${p.ink}" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`,'0 0 400 84').replace('<svg','<svg preserveAspectRatio="none" style="position:absolute;left:0;top:-.02em;width:100%;height:1.2em;overflow:visible"')}${wm(p,{f:'Manrope',wt:800})}</span>`},
+{n:'Orbite',d:'Un « + » au centre d’une orbite d’atome : la physique-chimie.',
+ icon:p=>svg(`<ellipse cx="50" cy="50" rx="44" ry="18" fill="none" stroke="${p.ink}" stroke-width="5" transform="rotate(-30 50 50)"/><ellipse cx="50" cy="50" rx="44" ry="18" fill="none" stroke="${p.ink}" stroke-width="5" transform="rotate(30 50 50)" opacity=".35"/>${plus(50,50,30,10,p.a)}<circle cx="86" cy="29" r="6" fill="${C}"/>`),
+ lock:p=>lk(CON[5].icon(p),wm(p,{f:'Outfit',wt:700}))},
+{n:'La bulle',d:'Une bulle de dialogue avec un « + » : on vous explique, on vous écoute.',
+ icon:p=>svg(`<path d="M20 12 H80 A12 12 0 0 1 92 24 V64 A12 12 0 0 1 80 76 H44 L26 92 V76 H20 A12 12 0 0 1 8 64 V24 A12 12 0 0 1 20 12Z" fill="${p===P.b?W:B}"/>${plus(50,44,34,10,p===P.b?B:Y)}`),
+ lock:p=>lk(CON[6].icon(p),wm(p,{f:'Plus Jakarta Sans',wt:800}))},
+{n:'Marche par marche',d:'Trois marches qui montent vers un « + ».',
+ icon:p=>svg(`<path d="M8 90 H36 V68 H60 V46 H84 V90Z" fill="${p.ink}"/><rect x="8" y="84" width="76" height="6" fill="${p.ink}"/>${plus(72,22,28,9,p.a)}`),
+ lock:p=>lk(CON[7].icon(p),wm(p,{}))},
+{n:'Le cahier',d:'Un carreau de cahier de maths avec un « + » tracé au feutre.',
+ icon:p=>svg(`<rect width="100" height="100" rx="22" fill="${W}" stroke="${p===P.w?'#E3E6F0':'none'}" stroke-width="3"/><g stroke="#7C98FF" stroke-width="1.6" opacity=".55">${[20,35,50,65,80].map(v=>`<line x1="${v}" y1="6" x2="${v}" y2="94"/><line x1="6" y1="${v}" x2="94" y2="${v}"/>`).join('')}</g><path d="M50 22 L49 78 M22 51 L78 49" stroke="${C}" stroke-width="11" stroke-linecap="round"/>`),
+ lock:p=>lk(CON[8].icon(p),wm(p,{f:'Space Grotesk',wt:700,pc:()=>C}))},
+{n:'Au tableau',d:'Écrit à la main, comme à la craie : humain et chaleureux.',
+ icon:p=>svg(`<rect width="100" height="100" rx="22" fill="${K}"/><text x="50" y="70" text-anchor="middle" font-family="Caveat" font-weight="700" font-size="64" fill="${W}">s<tspan fill="${Y}">+</tspan></text>`),
+ lock:p=>`<span style="font-family:Caveat;font-weight:700;font-size:1.3em;color:${p.ink};line-height:1">Stud<span style="color:${p===P.w?C:Y}">+</span></span>`},
+{n:'Écusson',d:'Un blason d’école : rassurant pour les parents, haut de gamme.',
+ icon:p=>svg(`<path d="M50 6 L88 18 V48 C88 72 70 88 50 96 C30 88 12 72 12 48 V18Z" fill="${p===P.k?W:K}"/><text x="46" y="68" text-anchor="middle" font-family="Fraunces" font-weight="800" font-size="50" fill="${p===P.k?K:W}">S</text>${plus(70,36,18,6,Y)}`),
+ lock:p=>lk(CON[10].icon(p),wm(p,{f:'Fraunces',wt:800,st:'letter-spacing:-.01em;',txt:'Stud'}))},
+{n:'S géométrique',d:'Un S construit avec deux arcs parfaits, comme au compas.',
+ icon:p=>svg(`<path d="M68 30 A18 18 0 1 0 50 48 A18 18 0 1 1 32 66" fill="none" stroke="${p.ink}" stroke-width="13"/>${plus(80,18,22,7,p.a)}`),
+ lock:p=>lk(CON[11].icon(p),wm(p,{f:'Lexend',wt:600}))},
+{n:'Règle et crayon',d:'Le « + » est fait d’une règle et d’un crayon croisés.',
+ icon:p=>svg(`<g transform="rotate(0 50 50)"><rect x="40" y="6" width="20" height="88" rx="3" fill="${Y}"/>${[16,28,40,52,64,76].map((v,i)=>`<line x1="40" y1="${v}" x2="${i%2?48:52}" y2="${v}" stroke="${K}" stroke-width="2.5"/>`).join('')}<path d="M6 40 H74 L92 50 L74 60 H6Z" fill="${C}"/><path d="M74 40 L92 50 L74 60Z" fill="#F6D6B8"/><path d="M86 47 L92 50 L86 53Z" fill="${K}"/><rect x="6" y="40" width="10" height="20" fill="${p===P.w?K:W}" opacity=".85"/></g>`),
+ lock:p=>lk(CON[12].icon(p),wm(p,{f:'Outfit',wt:800}))},
+{n:'Flèche vers le haut',d:'Un « + » dont la branche du haut devient une flèche : ça monte.',
+ icon:p=>svg(`<rect width="100" height="100" rx="24" fill="${p===P.b?W:K}"/><rect x="43" y="30" width="14" height="56" rx="3" fill="${p===P.b?B:W}"/><rect x="16" y="50" width="68" height="14" rx="3" fill="${p===P.b?B:W}"/><path d="M50 10 L72 36 H28Z" fill="${Y}"/>`),
+ lock:p=>lk(CON[13].icon(p),wm(p,{f:'Archivo',wt:900,st:'font-style:italic;letter-spacing:-.02em;',txt:'STUD',pc:()=>Y}))},
+{n:'Pixel',d:'Un S en petits carrés, comme une case de quadrillage : moderne, ludique.',
+ icon:p=>{const S=['####','#...','####','...#','####'];let r='';S.forEach((row,y)=>[...row].forEach((c,x)=>{if(c==='#')r+=`<rect x="${12+x*15}" y="${14+y*15}" width="13" height="13" rx="2.5" fill="${p.ink}"/>`}));return svg(r+plus(84,20,22,7,p.a))},
+ lock:p=>lk(CON[14].icon(p),wm(p,{f:'Space Grotesk',wt:700}))},
+{n:'Version actuelle',d:'Pour comparer : barre du t en corail, « + » bleu.',
+ icon:p=>svg(`<rect width="100" height="100" rx="24" fill="${B}"/><text x="42" y="72" text-anchor="middle" font-family="Sora" font-weight="700" font-size="64" fill="${W}">s</text>${plus(72,28,22,7,Y)}`),
+ lock:p=>`<span class="w" style="color:${p.ink}">s<span style="position:relative;display:inline-block">t<span style="position:absolute;left:0;top:0;color:${C};clip-path:inset(${band('Sora',700).t}em -1em ${band('Sora',700).b}em -1em)">t</span></span>ud<span style="color:${p.a};font-size:.62em;vertical-align:.62em">+</span></span>`},
+];
+function av(c){return `<div class="av" style="background:${B}">${svg(`<rect width="100" height="100" fill="${B}"/><g transform="translate(20 20) scale(.6)">${c.icon(P.b).replace(/^<svg[^>]*>|<\/svg>$/g,'')}</g>`)}</div>`}
+document.fonts.ready.then(()=>{});const start=+location.hash.slice(1)||0;
+document.getElementById('g').innerHTML=CON.slice(start,start+8).map((c,i)=>`<div class="m"><header><span class="n">${start+i+1}</span><b>${c.n}</b><span>${c.d}</span></header><div class="row"><div class="big">${c.lock(P.w)}</div><div class="side"><div class="dk">${c.lock(P.k)}</div><div class="bt">${av(c)}<div class="bl">${c.lock(P.b)}</div></div></div></div></div>`).join('');
+</script></body></html>
