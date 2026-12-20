@@ -1,0 +1,3 @@
+Bricolage Grotesque (instance opsz 96, wght 800), Copyright 2022 The Bricolage Grotesque Project Authors.
+Distribuée sous SIL Open Font License 1.1 : https://openfontlicense.org
+Source : Google Fonts.

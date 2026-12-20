@@ -6,69 +6,34 @@ Tous les supports (site, imprimés, réseaux sociaux) partagent un seul fichier 
 
 ---
 
-## 1. Logo · « stud+ » (décembre 2026)
+## 1. Logo · « stud+ » en étiquette (décembre 2026)
 
-Un mot simple, net, en minuscules. **La barre du t en corail, c’est le « − » ; le « + » à la fin, c’est ce qu’on y gagne** : l’idée du dessin d’origine de Hamza (`marketing/assets/logo-stud-plus.png`), dite sobrement. Planche complète : `png/planche-logo.png`.
+Le logo est le mot **stud+** posé sur une **étiquette** : le style des stickers des posts.
+- Typo : Bricolage Grotesque ExtraBold (celle des titres des posts), lettres vectorisées.
+- La barre du t est en corail : le « − ». Le « + » est bleu. On passe du moins au plus.
+- Étiquette jaune, contour épais et ombre nette décalée, penchée de 3°.
+- Fichiers générés par `outils/generer-logo-etiquette.py` (ne pas retoucher les SVG à la main).
 
-Construction (`outils/generer-logo.py`) : lettres Sora Bold vectorisées, approche resserrée. Le « + » est dessiné comme une lettre : fût vertical aussi épais que le fût du t, barre aussi épaisse que la barre du t, aligné sur le haut du d, hauteur 0,62 × la hauteur du d.
+| Fichier | Quand l'utiliser |
+|---|---|
+| `logo-stud-plus.svg` | Fond blanc ou clair (logo principal) |
+| `logo-stud-plus-fond-sombre.svg` | Fond encre : contour et ombre blancs |
+| `logo-stud-plus-blanc.svg` | Fond bleu |
+| `logo-stud-plus-sur-jaune.svg` | Fond jaune : l'étiquette passe en blanc |
+| `logo-stud-plus-sur-corail.svg` | Fond corail |
+| `logo-stud-plus-encre.svg` | Une seule couleur (impression, tampon) |
+| `logo-stud-plus-blanc-uni.svg` | Une seule couleur, en négatif |
+| `logo-stud-plus-mot.svg` / `-mot-blanc.svg` | Sans étiquette : très petites tailles, documents |
+| `icone-stud-plus*.svg` | Version courte « s+ » : photo de profil, favicon |
 
-| Fichier | Fond | Couleurs |
-|---|---|---|
-| `logo-stud-plus.svg` | blanc, papier | encre, barre corail, « + » bleu |
-| `logo-stud-plus-fond-sombre.svg` | encre | blanc, barre corail, « + » jaune |
-| `logo-stud-plus-blanc.svg` | bleu | blanc, « + » jaune |
-| `logo-stud-plus-sur-jaune.svg` | jaune | encre, « + » bleu |
-| `logo-stud-plus-sur-corail.svg` | corail | encre, « + » blanc |
-| `logo-stud-plus-encre.svg` / `-blanc-uni.svg` | impression une couleur | tout encre / tout blanc |
-| `icone-stud-plus.svg` (+ `-sombre`, `-blanc`) | photo de profil, favicon | « s+ » |
-| `png/photo-de-profil-1080.png` | **à mettre en photo de profil** (Instagram, Facebook, Google, WhatsApp Business) | |
-| `png/logo-stud-plus-*-2000.png` | Canva, Word, devis, signature | |
-| `variantes/` | deux variantes non retenues (tout encre ; barre et « + » bleus) | |
-| `plat/` | l’ancienne version plate (archivée) | |
+PNG prêts à l'emploi dans `png/` : photo de profil 1080, logo 2000 px.
 
-### Règles d’usage
-- **Zone de protection** : un espace libre au moins égal à la hauteur du « + » tout autour.
-- **Taille minimale** : 80 px de large à l’écran, 20 mm à l’impression. En dessous, utiliser l’icône « s+ ».
-- **À ne pas faire** : déformer, ajouter une ombre, un relief ou un contour, changer les couleurs hors du tableau ci-dessus, recomposer le mot dans une autre police.
+Règles :
+- l'étiquette ne se déforme pas et ne change pas d'angle ;
+- sur un fond jaune, utiliser la version blanche ;
+- en dessous de 24 px de haut, utiliser la version sans étiquette.
 
----|---|
-| `logo-stud-plus.svg` | Version principale (lettres bleues) : fond blanc, papier ou jaune. |
-| `logo-stud-plus-fond-sombre.svg` | Lettres blanches, relief bleu clair : sur `--ink`. |
-| `logo-stud-plus-blanc.svg` | Lettres blanches, contour encre : sur `--blue`, sur le corail, sur `--ink`. |
-| `logo-stud-plus-encre.svg` | Monochrome encre, sans reflet : impression une couleur, tampon. |
-| `icone-stud-plus.svg` | Icône carrée (S bulle + « + », fond bleu) : photo de profil, favicon. |
-| `icone-stud-plus-sombre.svg` | Icône carrée, fond encre. |
-| `png/photo-de-profil-1080.png` | **À mettre en photo de profil** Instagram, Facebook, Google Business, WhatsApp Business. |
-| `png/logo-stud-plus-*-2000.png` | Le logo en image, pour Canva, Word, un devis, une signature. |
-| `png/planche-logo.png` | Toutes les versions côte à côte. |
-| `plat/` | L’ancienne version plate (archivée). |
-
-Construction : `outils/generer-logo.py` (lettres vectorisées depuis Bricolage Grotesque 800, T dessiné à la main : barre rouge inclinée à −4°, « + » incliné à +12°, l’ensemble penché à −10°). Pour retoucher le logo, modifier ce script puis copier les fichiers produits ici.
-
-### Règles d’usage
-- **Taille minimale** : 120 px de large à l’écran, 30 mm à l’impression. En dessous, utiliser l’icône.
-- **À faire** : version principale sur fond clair ou jaune ; version « blanc » sur bleu ou corail ; version « fond sombre » sur encre.
-- **À ne pas faire** : déformer, recolorer, ajouter une ombre ou un contour en plus, recomposer le mot dans une autre police.
-
----|---|
-| `logo-stud-plus.svg` | Version principale, sur fond blanc ou papier (`--paper`). |
-| `logo-stud-plus-fond-sombre.svg` | Lettres blanches, trait corail, « + » jaune : sur `--ink` ou `--blue`. |
-| `logo-stud-plus-blanc.svg` | Monochrome blanc : sur photo, sur fond bleu chargé, en marquage. |
-| `logo-stud-plus-encre.svg` | Monochrome encre : impression une couleur, tampon, fax. |
-| `icone-stud-plus.svg` | Icône carrée (fond bleu) : avatar, favicon, appli. |
-| `icone-stud-plus-sombre.svg` | Icône carrée (fond encre). |
-
-**L’original reste disponible.** Le logo 3D dessiné par Hamza (`marketing/assets/logo-stud-plus.png`, `icon-512.png` à la racine) n’est pas remplacé. La version plate en est une transcription vectorielle fidèle : le même mot « STUD », la barre du T en rouge (le « moins »), le « + » jaune en exposant. Elle sert aux nouveaux supports parce qu’elle reste nette à toutes les tailles et s’imprime sans perte. L’appli existante garde ses icônes d’origine.
-
-Construction : lettres en Bricolage Grotesque ExtraBold vectorisées, approche resserrée ; barre du T inclinée à −6° ; « + » incliné à +12°, placé en exposant après le D.
-
-### Règles d’usage
-- **Zone de protection** : un espace libre au moins égal à la hauteur de la barre rouge tout autour du logo.
-- **Taille minimale** : 24 mm de large en impression, 96 px à l’écran. En dessous, utiliser l’icône carrée.
-- **À faire** : logo principal sur fond clair, version « fond sombre » sur `--ink` ou `--blue`, versions monochromes quand la couleur n’est pas possible.
-- **À ne pas faire** : déformer, changer les couleurs, ajouter une ombre ou un contour, poser la version principale (bleue) sur un fond bleu, poser le logo sur une photo chargée sans aplat, recomposer le mot dans une autre police.
-
----
+L'ancien logo « stud+ » Sora est archivé dans `archives/sora/`, les pistes explorées dans `propositions/`.
 
 ## 2. Couleurs
 
