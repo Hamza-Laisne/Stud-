@@ -112,16 +112,19 @@ sup{font-size:.6em;line-height:0}
 
 /* Accueil */
 .hero{padding-block:clamp(40px,7vw,88px) clamp(64px,8vw,104px)}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:clamp(32px,5vw,64px);align-items:center}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:clamp(32px,4vw,48px);align-items:center}
 .hero h1{font-size:clamp(46px,7.4vw,92px);line-height:.98;margin-top:22px}
 .hero .sub{margin-top:24px;font-size:clamp(17px,1.8vw,20px);font-weight:500;max-width:560px}
 .hero .sub b{font-weight:800}
 .cta{display:flex;flex-wrap:wrap;gap:16px;margin-top:30px}
+.trust{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px 20px;font-size:15px;font-weight:700}
+.trust li{display:flex;align-items:center;gap:6px}
+.trust svg{width:18px;height:18px;flex:none}
 .price{display:inline-flex;flex-direction:column;align-items:flex-start;gap:6px;margin-top:34px;transform:rotate(-2deg);padding:16px 24px}
 .price b{font:800 clamp(44px,5vw,58px)/1 var(--d);letter-spacing:-.03em;white-space:nowrap}
 .price b small{font-size:.42em;letter-spacing:0}
 .price span{font-size:14px;font-weight:600;line-height:1.3;color:var(--muted)}
-@media(max-width:520px){.plus-d{display:none}}
+@media(max-width:520px){.plus-d{display:none}.hero .tag{font-size:11px;letter-spacing:.05em;padding:8px 12px}.cta .btn{width:100%}}
 @media(max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
 
 /* Exemple d'espace de suivi */
@@ -130,8 +133,8 @@ sup{font-size:.6em;line-height:0}
 .app-bar b{font:800 18px/1.1 var(--d)}
 .app-bar span{display:block;font-size:13px;opacity:.85;font-weight:600}
 .app-bar .tag{margin-left:auto;background:var(--yellow);color:var(--ink);font-size:11px}
-.tabs{display:flex;gap:6px;padding:12px 14px 0;overflow-x:auto;scrollbar-width:none}
-.tab{flex:none;border:2px solid var(--ink);background:#fff;border-radius:999px;padding:8px 14px;font:700 14px var(--b);cursor:pointer;color:var(--ink)}
+.tabs{display:flex;gap:5px;padding:12px 12px 0;overflow-x:auto;scrollbar-width:none}
+.tab{flex:none;border:2px solid var(--ink);background:#fff;border-radius:999px;padding:7px 11px;font:700 13px var(--b);cursor:pointer;color:var(--ink)}
 .tab[aria-selected="true"]{background:var(--ink);color:var(--yellow)}
 .panel{padding:16px 20px 22px}
 .panel h3{font-size:20px}
@@ -161,7 +164,7 @@ sup{font-size:.6em;line-height:0}
 .facts b{display:block;font:800 22px/1.1 var(--d)}
 .facts span{display:block;margin-top:6px;font-size:15px;color:var(--muted)}
 @media(max-width:900px){.facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:480px){.facts{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.facts{gap:14px}.facts .slab{padding:14px;border-radius:16px;box-shadow:5px 5px 0 var(--ink)}.facts b{font-size:18px}.facts span{font-size:13px}}
 
 /* Pourquoi */
 .bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
@@ -227,7 +230,9 @@ sup{font-size:.6em;line-height:0}
 .plan li svg{width:22px;height:22px;flex:none;color:var(--mint-700)}
 .plan.y li svg{color:var(--ink)}
 .plan .sticker{position:absolute;top:-18px;right:16px;font-size:15px}
-.plan{position:relative}
+.plan{position:relative;display:flex;flex-direction:column}
+.plan .btn{margin-top:auto}
+.plan ul{margin-bottom:22px}
 .ai{margin-top:28px}
 .ai h3{font-size:22px}
 .ai ol{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;counter-reset:a}
@@ -256,7 +261,7 @@ sup{font-size:.6em;line-height:0}
 .res .tot small{display:block;font-size:13px;font-weight:600}
 .res .tot strong{font:800 34px var(--d);white-space:nowrap;font-variant-numeric:tabular-nums}
 .res b{font-variant-numeric:tabular-nums}
-.sim .btn,.plan .btn{width:100%;margin-top:22px}
+.sim .btn{width:100%;margin-top:22px}.plan .btn{width:100%}
 .note{margin-top:14px;font-size:13px;color:var(--muted)}
 @media(max-width:980px){.pricing{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:620px){.plans,.ai ol{grid-template-columns:minmax(0,1fr)}}
@@ -296,7 +301,7 @@ sup{font-size:.6em;line-height:0}
 @media(max-width:900px){.faq-grid{grid-template-columns:minmax(0,1fr)}}
 
 /* Contact */
-.contact-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.contact-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
 .contact h2{font-size:clamp(38px,5.6vw,64px)}
 .contact .lead{margin-top:18px;font-size:18px;color:#DCE4FF;max-width:520px}
 .phone{margin-top:28px;display:inline-block}
@@ -313,6 +318,7 @@ form textarea{min-height:110px;resize:vertical}
 form [aria-invalid="true"]{border-color:var(--coral-700);background:#FFF3F1}
 .err{margin-top:12px;color:var(--coral-700);font-weight:700;font-size:14px}
 form .btn{width:100%;margin-top:20px}
+.ok{margin-top:14px;padding:12px 14px;border:2px solid var(--ink);border-radius:12px;background:#D6F7EC;font-weight:700;font-size:14px}
 .fine{margin-top:12px;font-size:13px;color:var(--muted)}
 @media(max-width:900px){.contact-grid{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:480px){.row2{grid-template-columns:minmax(0,1fr)}}
@@ -440,6 +446,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
         <a class="btn btn-ink" href="https://wa.me/33782923889?text=Bonjour%20Hamza%2C%20je%20souhaite%20r%C3%A9server%20un%20premier%20%C3%A9change%20pour%20mon%20enfant." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Réserver un premier échange</a>
         <a class="btn btn-w" href="#suivi">Comment ça marche</a>
       </div>
+      <ul class="trust in d3"><li><svg><use href="#i-check"/></svg>Sans engagement</li><li><svg><use href="#i-check"/></svg>Facturé en fin de mois</li><li><svg><use href="#i-check"/></svg>Paris et Île-de-France</li></ul>
       <div class="slab price in d4"><b>25&nbsp;€ <small>de l’heure</small></b></div>
     </div>
 
@@ -728,7 +735,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
   <div class="wrap">
     <div class="head rv">
       <span class="kicker">Les défis Stud+</span>
-      <h2>4 défis, 5 secondes chacun. <span class="hl">As-tu le niveau&nbsp;?</span></h2>
+      <h2>4 défis, 5 secondes chacun. <span class="hl">As‑tu le niveau&nbsp;?</span></h2>
       <p>Chaque semaine, des défis sans calculatrice en vidéo, de la 6<sup>e</sup> à la terminale, à retrouver sur TikTok et Instagram.</p>
     </div>
     <div class="vids">
@@ -793,6 +800,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
       <label for="c-msg">Besoins et disponibilités<textarea id="c-msg" name="msg" placeholder="Ex. Difficultés sur les fonctions, contrôle le 20 janvier. Disponible le mercredi après-midi."></textarea></label>
       <p class="err" id="c-err" role="alert" hidden>Merci de remplir votre prénom, votre ville, la classe et la matière.</p>
       <button class="btn btn-ink" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg>Envoyer sur WhatsApp</button>
+      <p class="ok" id="c-ok" role="status" hidden>WhatsApp s’est ouvert avec votre message. Il ne reste plus qu’à appuyer sur « Envoyer ».</p>
       <p class="fine">Le bouton ouvre WhatsApp avec votre message prérempli. Rien n’est envoyé sans votre validation.</p>
     </form>
   </div>
@@ -960,11 +968,13 @@ document.getElementById('lead').addEventListener('submit', e => {
   req.forEach(k => f.elements[k].setAttribute('aria-invalid', !v(k)));
   const ok = req.every(k => v(k));
   document.getElementById('c-err').hidden = ok;
+  document.getElementById('c-ok').hidden = true;
   if (!ok) { f.querySelector('[aria-invalid="true"]').focus(); return; }
   const msg = `Bonjour Hamza, je suis ${v('name')} (${v('city')}). Je cherche des cours de ${v('subject').toLowerCase()} pour mon enfant en ${v('level')}.` + (v('msg') ? `\n\n${v('msg')}` : '');
   const a = document.createElement('a');
   a.href = 'https://wa.me/33782923889?text=' + encodeURIComponent(msg); a.target = '_blank'; a.rel = 'noopener';
   document.body.appendChild(a); a.click(); a.remove();
+  document.getElementById('c-ok').hidden = false;
 });
 
 if (matchMedia('(prefers-reduced-motion: no-preference)').matches && 'IntersectionObserver' in window) {
