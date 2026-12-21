@@ -17,6 +17,7 @@
 <meta name="theme-color" content="#FFC531">
 <link rel="icon" type="image/png" href="../favicon.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<script>document.documentElement.classList.add('js')</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400;500;600;700;800&display=swap">
@@ -298,6 +299,52 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
 .js .pre{opacity:0;transform:translateY(24px)}
 .rv{transition:opacity .5s,transform .5s}
 @media(prefers-reduced-motion:reduce){.rv{transition:none}.btn{transition:none}html{scroll-behavior:auto}}
+
+/* ---------- Animations ---------- */
+.nav{transition:box-shadow .25s}
+.nav-in{transition:height .25s}
+.nav.sc{box-shadow:0 6px 0 rgba(10,15,31,.08)}
+.nav.sc .nav-in{height:60px}
+.ul{position:relative;white-space:nowrap}
+.ul svg{position:absolute;left:-2%;bottom:-.12em;width:104%;height:.32em;overflow:visible}
+.ul path{fill:none;stroke:var(--coral);stroke-width:7;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420}
+.float{animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.panel:not([hidden]){animation:pin .35s ease both}
+@keyframes pin{from{opacity:0;transform:translateY(8px)}}
+.chart .line{stroke-dasharray:400;stroke-dashoffset:400}
+.panel:not([hidden]) .chart .line{animation:draw 1.2s .15s ease forwards}
+@keyframes draw{to{stroke-dashoffset:0}}
+.tabs .tab{position:relative;overflow:hidden}
+.marq{background:var(--blue);color:#fff;border-block:3px solid var(--ink);overflow:hidden;margin-top:clamp(40px,6vw,64px)}
+.marq-in{display:flex;gap:56px;width:max-content;padding:18px 0;animation:marq 38s linear infinite;font:800 clamp(22px,2.6vw,30px)/1 var(--d);white-space:nowrap}
+.marq-in span{display:flex;align-items:center;gap:56px}
+.marq-in span::after{content:"+";color:var(--yellow)}
+@keyframes marq{to{transform:translateX(-50%)}}
+.lift{transition:transform .2s,box-shadow .2s,opacity .5s}
+.lift:hover{transform:translate(-3px,-3px)!important;box-shadow:calc(var(--shx,8px) + 4px) calc(var(--shx,8px) + 4px) 0 var(--ink)}
+.prog.sw>*{animation:pin .4s ease both}
+.prog.sw>*:nth-child(2){animation-delay:.07s}.prog.sw>*:nth-child(3){animation-delay:.14s}
+.faq details[open] .ans{animation:pin .3s ease both}
+.faq summary::after{transition:transform .25s}
+.faq details[open] summary::after{transform:translateY(-50%) rotate(180deg)}
+.bump{animation:bump .35s ease}
+@keyframes bump{40%{transform:scale(1.12)}}
+.vids figure{transition:transform .3s}
+.vids figure:hover{transform:rotate(0) scale(1.04)!important}
+.vids video{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;display:block}
+.js .hero .in{opacity:0;animation:hin .7s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes hin{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.js .hero .price.in{animation:pricein .6s cubic-bezier(.3,1.6,.5,1) forwards}
+@keyframes pricein{from{opacity:0;transform:scale(.6) rotate(-8deg)}to{opacity:1;transform:rotate(-2deg)}}
+.js .hero .in.d1{animation-delay:.12s}.js .hero .in.d2{animation-delay:.28s}.js .hero .in.d3{animation-delay:.44s}.js .hero .in.d4{animation-delay:.7s}.js .hero .in.d5{animation-delay:.35s}
+.js .ul path{animation:draw .8s 1s ease forwards}
+@media(prefers-reduced-motion:reduce){
+  .float,.marq-in,.panel:not([hidden]),.prog.sw>*,.faq details[open] .ans,.bump{animation:none!important}
+  .js .hero .in{animation:none!important;opacity:1}
+  .ul path,.chart .line{stroke-dashoffset:0!important;animation:none!important}
+  .lift,.vids figure,.nav,.nav-in{transition:none}
+}
 </style>
 </head>
 <body>
@@ -328,17 +375,17 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
   <svg class="plus-d" style="--s:110px;--c:#fff;right:4%;top:28px" aria-hidden="true"><use href="#i-plus"/></svg>
   <div class="wrap hero-grid">
     <div>
-      <span class="tag">Maths · Physique-chimie · 6<sup>e</sup> à terminale</span>
-      <h1>Les maths et la physique, enfin <span class="hl">sous contrôle.</span></h1>
-      <p class="sub">Cours particuliers à domicile, à Paris et dans toute l’Île-de-France, en séances de 2&nbsp;h. <b>Et un espace de suivi en ligne où les parents voient chaque progrès.</b></p>
-      <div class="cta">
+      <span class="tag in">Maths · Physique-chimie · 6<sup>e</sup> à terminale</span>
+      <h1 class="in d1">Les maths et la physique, enfin <span class="hl ul">sous contrôle.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 80 4, 200 2, 297 10"/></svg></span></h1>
+      <p class="sub in d2">Cours particuliers à domicile, à Paris et dans toute l’Île-de-France, en séances de 2&nbsp;h. <b>Et un espace de suivi en ligne où les parents voient chaque progrès.</b></p>
+      <div class="cta in d3">
         <a class="btn btn-ink" href="https://wa.me/33782923889?text=Bonjour%20Hamza%2C%20je%20souhaite%20r%C3%A9server%20un%20premier%20%C3%A9change%20pour%20mon%20enfant." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Réserver un premier échange</a>
         <a class="btn btn-w" href="#suivi">Comment ça marche</a>
       </div>
-      <div class="slab price"><b>25&nbsp;€ <small>de l’heure</small></b><span>après crédit d’impôt<br>immédiat, à domicile</span></div>
+      <div class="slab price in d4"><b>25&nbsp;€ <small>de l’heure</small></b><span>après crédit d’impôt<br>immédiat, à domicile</span></div>
     </div>
 
-    <div class="slab app" role="region" aria-label="Exemple d’espace de suivi élève">
+    <div class="float in d5"><div class="slab app" role="region" aria-label="Exemple d’espace de suivi élève">
       <div class="app-bar"><div><b>Espace élève</b><span>1<sup>re</sup> · spécialité maths</span></div><span class="tag">Exemple</span></div>
       <div class="tabs" role="tablist" aria-label="Rubriques de l’espace de suivi">
         <button class="tab" role="tab" id="t-cr" aria-controls="p-cr" aria-selected="true">Compte rendu</button>
@@ -387,14 +434,14 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
               <line x1="34" y1="140" x2="350" y2="140" stroke="#0A0F1F" stroke-width="2"/>
               <text x="50" y="162" text-anchor="middle">sept.</text><text x="125" y="162" text-anchor="middle">oct.</text><text x="200" y="162" text-anchor="middle">nov.</text><text x="275" y="162" text-anchor="middle">déc.</text><text x="340" y="162" text-anchor="middle">janv.</text>
             </g>
-            <path d="M50 104 L125 96 L200 84 L275 72 L340 68" fill="none" stroke="#2F5BFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path class="line" d="M50 104 L125 96 L200 84 L275 72 L340 68" fill="none" stroke="#2F5BFF" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
             <g fill="#fff" stroke="#0A0F1F" stroke-width="3"><circle cx="50" cy="104" r="6"/><circle cx="125" cy="96" r="6"/><circle cx="200" cy="84" r="6"/><circle cx="275" cy="72" r="6"/></g>
             <circle cx="340" cy="68" r="8" fill="#FFC531" stroke="#0A0F1F" stroke-width="3"/>
             <g font-family="Inter, sans-serif" font-size="13" font-weight="800" fill="#0A0F1F"><text x="50" y="90" text-anchor="middle">9,5</text><text x="340" y="52" text-anchor="middle">14</text></g>
           </svg>
         </div>
       </div>
-    </div>
+    </div></div>
   </div>
 </section>
 
@@ -406,6 +453,8 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
     <div class="slab b"><b>Suivi en ligne</b><span>Devoirs, comptes rendus et notes, partagés</span></div>
   </div>
 </div>
+
+<div class="marq" aria-hidden="true"><div class="marq-in"><span>a² + b² = c²</span><span>U = R × I</span><span>v = d ÷ t</span><span>f′(x) = 2x</span><span>P = m × g</span><span>(a + b)² = a² + 2ab + b²</span><span>E = ½ m v²</span><span>Δ = b² − 4ac</span><span>pH = 7</span><span>sin² x + cos² x = 1</span><span>a² + b² = c²</span><span>U = R × I</span><span>v = d ÷ t</span><span>f′(x) = 2x</span><span>P = m × g</span><span>(a + b)² = a² + 2ab + b²</span><span>E = ½ m v²</span><span>Δ = b² − 4ac</span><span>pH = 7</span><span>sin² x + cos² x = 1</span></div></div>
 
 <section class="band" id="suivi">
   <div class="wrap">
@@ -603,7 +652,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
       <p>Chaque semaine, des défis sans calculatrice en vidéo, de la 6<sup>e</sup> à la terminale, à retrouver sur TikTok et Instagram.</p>
     </div>
     <div class="vids">
-      <figure class="rv" style="--r:-2deg"><img src="img/video-01-defis-5e.jpg" alt="Défi vidéo : as-tu vraiment le niveau 5e ?" loading="eager" width="540" height="960"></figure>
+      <figure class="rv" style="--r:-2deg"><video src="img/video-01-defis-5e.mp4" poster="img/video-01-defis-5e.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Défi vidéo : as-tu vraiment le niveau 5e ?"></video></figure>
       <figure class="rv" style="--r:2deg"><img src="img/video-02-defis-4e.jpg" alt="Défi vidéo : as-tu vraiment le niveau 4e ?" loading="eager" width="540" height="960"></figure>
       <figure class="rv" style="--r:-1deg"><img src="img/video-07-defis-tle.jpg" alt="Défi vidéo : as-tu vraiment le niveau terminale ?" loading="eager" width="540" height="960"></figure>
       <figure class="rv" style="--r:3deg"><img src="img/video-12-pc-tle.jpg" alt="Défi vidéo de physique-chimie : as-tu vraiment le niveau terminale ?" loading="eager" width="540" height="960"></figure>
@@ -699,11 +748,31 @@ function tabs(buttons, onSelect) {
   });
 }
 const appTabs = [...document.querySelectorAll('.tab')];
+let auto = true;
+appTabs.forEach(b => b.addEventListener('click', () => { auto = false; }));
 tabs(appTabs, t => appTabs.forEach(x => {
   const on = x === t;
   x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1;
   document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
 }));
+
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  let k = 0;
+  setInterval(() => {
+    if (!auto || document.hidden) return;
+    k = (k + 1) % appTabs.length;
+    const t = appTabs[k];
+    appTabs.forEach(x => { const on = x === t; x.setAttribute('aria-selected', on); x.tabIndex = on ? 0 : -1; document.getElementById(x.getAttribute('aria-controls')).hidden = !on; });
+  }, 3800);
+}
+
+const nav = document.querySelector('.nav');
+addEventListener('scroll', () => nav.classList.toggle('sc', scrollY > 12), { passive: true });
+
+document.querySelectorAll('.bento .slab, .steps .slab, .plan, .facts .slab, .stack .slab, .offer').forEach(el => el.classList.add('lift'));
+
+/* Apparition en cascade : chaque carte d'un même groupe arrive un peu après la précédente */
+document.querySelectorAll('.bento, .steps, .facts, .plans, .vids, .stack').forEach(g => [...g.children].forEach((c, i) => { c.style.transitionDelay = (i * 90) + 'ms'; }));
 
 const PROG = {
   college: {
@@ -736,7 +805,9 @@ function showLevel(b) {
   document.getElementById('pp').replaceChildren(...li(d.p));
   document.getElementById('pe').textContent = d.e;
   document.getElementById('pd').textContent = d.d;
-  document.getElementById('prog').setAttribute('aria-labelledby', b.id);
+  const pr = document.getElementById('prog');
+  pr.setAttribute('aria-labelledby', b.id);
+  pr.classList.remove('sw'); void pr.offsetWidth; pr.classList.add('sw');
 }
 tabs(lvBtns, showLevel);
 showLevel(lvBtns[0]);
@@ -752,7 +823,12 @@ function sim() {
   document.getElementById('n-unit').textContent = n > 1 ? 'séances' : 'séance';
   document.getElementById('r-total').textContent = fmt(total);
   document.getElementById('r-credit').textContent = '− ' + fmt(total - pay);
-  document.getElementById('r-pay').textContent = fmt(pay);
+  const rp = document.getElementById('r-pay');
+  const from = parseFloat((rp.textContent || '0').replace(/[^0-9,]/g, '').replace(',', '.')) || 0;
+  const t0 = performance.now(), reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const step = now => { const k = reduce ? 1 : Math.min(1, (now - t0) / 350); rp.textContent = fmt(Math.round(from + (pay - from) * k)); if (k < 1) requestAnimationFrame(step); };
+  requestAnimationFrame(step);
+  rp.classList.remove('bump'); void rp.offsetWidth; rp.classList.add('bump');
   document.getElementById('r-detail').textContent = 'par mois, soit ' + fmt(rate) + ' de l’heure' + (rate === 35 ? ' pour les deux' : '');
   document.getElementById('n-minus').disabled = n <= 1;
   document.getElementById('n-plus').disabled = n >= 4;
@@ -784,7 +860,7 @@ document.getElementById('lead').addEventListener('submit', e => {
 if (matchMedia('(prefers-reduced-motion: no-preference)').matches && 'IntersectionObserver' in window) {
   const els = [...document.querySelectorAll('.rv')].filter(el => el.getBoundingClientRect().top > innerHeight);
   els.forEach(el => el.classList.add('pre'));
-  const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { en.target.classList.remove('pre'); io.unobserve(en.target); } }), { rootMargin: '0px 0px -8% 0px' });
+  const io = new IntersectionObserver(es => es.forEach(en => { if (en.isIntersecting) { const t = en.target; t.classList.remove('pre'); io.unobserve(t); setTimeout(() => { t.style.transitionDelay = ''; }, 1200); } }), { rootMargin: '0px 0px -8% 0px' });
   els.forEach(el => io.observe(el));
 }
 }
