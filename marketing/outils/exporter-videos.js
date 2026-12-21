@@ -34,7 +34,7 @@ const filtre = process.argv[2] || '';
     // Son : voix off, bruitages et musique, mixés par mixer-son.py.
     // Deux fichiers : <nom>.mp4 (avec musique, pour les Reels) et <nom>-tiktok.mp4 (sans musique : on ajoute un son tendance dans l'appli).
     const d = await page.evaluate(() => ({ ...document.body.dataset }));
-    const reperes = { sfx: d.sfx ? JSON.parse(d.sfx) : [], voix: d.audio ? [path.resolve(SRC, d.audio), Number(d.audioStart || 0)] : null };
+    const reperes = { sfx: d.sfx ? JSON.parse(d.sfx) : [], voix: d.voix ? JSON.parse(d.voix).map(([c, t]) => [path.resolve(SRC, c), t]) : [] };
     fs.writeFileSync(path.join(tmp, 'reperes.json'), JSON.stringify(reperes));
     const versions = [['', d.musique ? path.resolve(SRC, d.musique) : null]];
     if (d.musique) versions.push(['-tiktok', null]);

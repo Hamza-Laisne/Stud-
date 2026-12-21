@@ -12,7 +12,8 @@ const VOIX_DEBUT = 0.15;
 const MUSIQUE = ''; // pas de musique (choix de Hamza). Une musique reste dispo : '../audio/musique-quiz.mp3'
 const THINK = 5;     // temps pour répondre (compte à rebours 5 → 1)
 const SEG = 13;      // durée d'un défi : question, 5 s de réflexion, puis 5 s pour lire la correction
-const OUTRO = 3;     // question finale (score), sans publicité
+const OUTRO = 4.4;   // question finale parlée : « Combien avez-vous eu de bonnes réponses ? Dites-le-nous en commentaire ! »
+const VOIX_FIN = '../audio/voix-fin-a.mp3';
 
 // Une vidéo = un seul niveau, pour viser les bons élèves et les bons parents.
 // q : [calcul (HTML), [A, B, C], index bonne réponse, explication (HTML), piège]
@@ -98,7 +99,7 @@ function page(v) {
   const tO = INTRO + n * SEG;
   const sfx = [[0.05, 'pop', 0.8, 1], [1.75, 'whoosh', 0.8, 1.2]]
     .concat(...v.q.map((q, i) => sonsSegment(i, INTRO + i * SEG, q[1].length)))
-    .concat([[tO - 0.12, 'whoosh', 1, 1], [tO + 0.1, 'pop', 1, 1], [tO + 0.35, 'pop', 1, 1.1], [tO + 0.6, 'ding', 0.8, 1.1]])
+    .concat([[tO - 0.12, 'whoosh', 1, 1], [tO + 0.25, 'pop', 0.8, 1], [tO + 2.2, 'pop', 0.8, 1.1]])
     .map(([t, nom, g, vit]) => [Number(t.toFixed(3)), nom, g, vit]);
   return `<!doctype html>
 <html lang="fr">
@@ -155,7 +156,7 @@ sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
 @keyframes bad{to{opacity:.3;transform:scale(.94)}}
 </style>
 </head>
-<body data-duration="${total}" data-cover="3.2" data-audio="${VOIX}" data-audio-start="${VOIX_DEBUT}" data-sfx='${JSON.stringify(sfx)}' data-musique="${MUSIQUE}">
+<body data-duration="${total}" data-cover="3.2" data-voix='${JSON.stringify([[VOIX, VOIX_DEBUT], [VOIX_FIN, Number((tO + 0.3).toFixed(2))]])}' data-sfx='${JSON.stringify(sfx)}' data-musique="${MUSIQUE}">
 <script>
 // Ajuste la taille de chaque calcul pour que la réponse tienne avant x = 940 (zone sûre).
 addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
@@ -173,16 +174,15 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
 </script>
 <div class="grid"></div>
 <img class="logo" src="../../../brand/logo-stud-plus-sur-jaune.svg" alt="Stud+">
-<p class="band"><b>Spécial ${v.niveau}</b> · combien tu en as juste&nbsp;?</p>
+<p class="band"><b>Spécial ${v.niveau}</b> · ${n} défis sans calculatrice</p>
 <section class="intro" style="animation:show .01s 0s both, hide .25s ${f(INTRO - 0.25)}s forwards">
-  <span class="stk" style="top:470px;animation:popr .4s .05s both">${v.q.length} calculs · sans calculatrice</span>
   <p class="big" style="top:640px"><span style="animation:up .3s .1s both, out .15s 1.65s forwards">Vérifions si</span><span style="animation:up .3s .35s both, out .15s 1.65s forwards">tu es <em>au niveau.</em></span></p>
   <p class="big" style="top:640px"><span style="animation:up .3s 1.75s both">Réponds en</span><span style="animation:up .3s 1.95s both"><em>5&nbsp;secondes.</em></span></p>
   <div class="timer" style="top:1000px;opacity:0;animation:up .3s 1.85s both"><i style="animation:bar ${f(INTRO - 2.0)}s 1.9s linear forwards"></i></div>
 </section>
 ${segs}
 <section class="outro" style="animation:show .01s ${f(tO)}s both">
-  <p class="big" style="top:560px"><span style="animation:up .4s ${f(tO + 0.1)}s both">Ton score</span><span style="animation:up .4s ${f(tO + 0.35)}s both">sur ${n}&nbsp;?</span><span style="animation:up .4s ${f(tO + 0.6)}s both;font-size:72px;letter-spacing:-.02em;margin-top:40px"><em>Dis-le en commentaire.</em></span></p>
+  <p class="big" style="top:520px"><span style="animation:up .35s ${f(tO + 0.25)}s both">Combien de</span><span style="animation:up .35s ${f(tO + 0.95)}s both">bonnes</span><span style="animation:up .35s ${f(tO + 1.2)}s both">réponses&nbsp;?</span><span style="animation:up .4s ${f(tO + 2.2)}s both;font-size:76px;letter-spacing:-.02em;margin-top:44px"><em>Dites-le-nous en commentaire.</em></span></p>
 </section>
 </body>
 </html>

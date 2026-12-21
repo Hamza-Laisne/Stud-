@@ -1,7 +1,7 @@
 """Mixe la bande son d'une vidéo : voix off, bruitages calés sur l'image, musique de fond.
 
 Usage : python3 -I marketing/outils/mixer-son.py repères.json sortie.wav durée [musique.mp3]
-repères.json : {"voix": [chemin, début], "sfx": [[t, nom, gain, vitesse], ...]}
+repères.json : {"voix": [[chemin, début], ...], "sfx": [[t, nom, gain, vitesse], ...]}
 La musique est baissée automatiquement pendant la voix, puis fondue à la fin.
 """
 import json
@@ -62,11 +62,11 @@ def main():
         poser(piste, vitesse(cache[nom], v), t, gain * base)
 
     fin_voix = 0
-    if reperes.get('voix'):
-        chemin, debut = reperes['voix']
+    for k, (chemin, debut) in enumerate(reperes.get('voix') or []):
         voix = lire(chemin)
         poser(piste, voix, debut, 1.0)
-        fin_voix = debut + len(voix) / SR
+        if k == 0:
+            fin_voix = debut + len(voix) / SR  # la musique (si présente) est baissée sous la voix d'intro
 
     if musique:
         # La musique varie beaucoup en volume : on la rend régulière pour qu'elle ne couvre jamais le tic-tac.
