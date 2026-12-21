@@ -93,7 +93,8 @@ sup{font-size:.6em;line-height:0}
 .nav-in{display:flex;align-items:center;gap:22px;height:72px}
 .nav .logo img{height:38px;width:auto}
 .nav ul{display:flex;gap:24px;list-style:none;margin:0 0 0 auto;padding:0}
-.nav ul a{font-weight:700;font-size:15px;text-decoration:none}
+.nav ul a{font-weight:700;font-size:15px;text-decoration:none;white-space:nowrap}
+.nav .btn{white-space:nowrap}
 .nav ul a:hover{color:var(--blue-700)}
 .nav ul a[aria-current]{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:7px;text-decoration-color:var(--coral)}
 .menu{display:none;width:48px;height:44px;border:3px solid var(--ink);border-radius:12px;background:#fff;cursor:pointer;place-items:center;box-shadow:3px 3px 0 var(--ink)}
@@ -101,7 +102,7 @@ sup{font-size:.6em;line-height:0}
 .menu i::before,.menu i::after{content:"";position:absolute;left:0}.menu i::before{top:-7px}.menu i::after{top:7px}
 .nav.open .menu i{background:transparent}.nav.open .menu i::before{transform:translateY(7px) rotate(45deg)}.nav.open .menu i::after{transform:translateY(-7px) rotate(-45deg)}
 .nav .btn{min-height:44px;padding:0 18px;font-size:15px;box-shadow:4px 4px 0 var(--ink)}
-@media(max-width:900px){
+@media(max-width:1080px){
   .menu{display:grid}.nav .btn{margin-left:auto}
   .nav ul{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:#fff;border-bottom:3px solid var(--ink);padding:6px max(var(--gut),env(safe-area-inset-left,0px)) 14px}
   .nav.open ul{display:flex}
@@ -179,6 +180,23 @@ sup{font-size:.6em;line-height:0}
 .bridge .eq{font:800 44px var(--d);color:var(--yellow)}
 @media(max-width:900px){.bento{grid-template-columns:minmax(0,1fr)}.bento .big{grid-column:auto}}
 @media(max-width:560px){.bridge{grid-template-columns:minmax(0,1fr)}.bridge .eq{text-align:center;line-height:.6}}
+
+/* Le prof */
+.prof{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(32px,6vw,80px);align-items:center}
+.pic{position:relative;max-width:360px;justify-self:center;width:100%}
+.pic .slab{padding:0;overflow:hidden;transform:rotate(-2.5deg);background:var(--blue-soft)}
+.pic img{width:100%;height:auto;aspect-ratio:279/334;object-fit:cover}
+.pic .sticker{position:absolute;bottom:-18px;right:-10px;--r:4deg}
+.prof h2{font-size:clamp(34px,5vw,52px)}
+.prof .lead{margin-top:18px;font-size:18px;color:var(--muted);max-width:600px}
+.creds{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.creds li{border:3px solid var(--ink);border-radius:16px;padding:14px 16px;background:#fff;box-shadow:4px 4px 0 var(--ink)}
+.creds b{display:block;font:800 19px/1.15 var(--d)}
+.creds span{display:block;margin-top:4px;font-size:14px;color:var(--muted)}
+.creds li:first-child{background:var(--yellow)}.creds li:first-child span{color:var(--ink)}
+.prof .cta{margin-top:28px}
+@media(max-width:900px){.prof{grid-template-columns:minmax(0,1fr)}.pic{max-width:280px}}
+@media(max-width:520px){.creds{grid-template-columns:minmax(0,1fr)}}
 
 /* Étapes */
 .steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px;list-style:none;padding:0;margin:0;counter-reset:s}
@@ -386,6 +404,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
     <a class="logo" href="#top" aria-label="Stud+, retour en haut"><img src="../brand/logo-stud-plus.svg" alt="Stud+" width="94" height="38"></a>
     <ul id="nav-links">
       <li><a href="#suivi">Le suivi</a></li>
+      <li><a href="#prof">Le prof</a></li>
       <li><a href="#programme">Programme</a></li>
       <li><a href="#tarifs">Tarifs</a></li>
       <li><a href="#stages">Stages</a></li>
@@ -519,6 +538,27 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
         <h3>Des objectifs clairs</h3>
         <p>Chaque trimestre, des objectifs précis et l’évolution des notes en classe. On sait où on va.</p>
       </article>
+    </div>
+  </div>
+</section>
+
+<section class="band white" id="prof">
+  <div class="wrap prof">
+    <div class="pic rv">
+      <div class="slab"><img src="img/hamza.jpg" alt="Hamza, le professeur de Stud+" width="279" height="334" loading="lazy" decoding="async"></div>
+      <span class="sticker y">Hamza</span>
+    </div>
+    <div class="rv">
+      <span class="kicker">Votre prof</span>
+      <h2>Ingénieur, passé par la prépa. <span class="hl">Et patient.</span></h2>
+      <p class="lead">Les maths et la physique, je les ai travaillées au niveau le plus exigeant. Mon métier aujourd’hui, c’est de les rendre claires pour votre enfant, de la 6<sup>e</sup> à la terminale, en partant toujours d’un exemple concret avant la formule.</p>
+      <ul class="creds">
+        <li><b>Ingénieur ECE Paris</b><span>Master Data et IA, diplômé en 2026</span></li>
+        <li><b>2 ans de prépa scientifique</b><span>PCSI au lycée Turgot, PSI au lycée Condorcet</span></li>
+        <li><b>Bac mention Bien</b><span>Spécialités maths et physique-chimie, option maths expertes</span></li>
+        <li><b>Des cours depuis 2022</b><span>Maths et physique, collège et lycée, à domicile</span></li>
+      </ul>
+      <div class="cta"><a class="btn btn-ink" href="https://wa.me/33782923889?text=Bonjour%20Hamza%2C%20je%20souhaite%20r%C3%A9server%20un%20premier%20%C3%A9change%20pour%20mon%20enfant." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Échanger avec Hamza</a></div>
     </div>
   </div>
 </section>
@@ -817,7 +857,7 @@ const spy = new IntersectionObserver(es => es.forEach(en => {
   if (!en.isIntersecting) return;
   links.forEach(a => a.getAttribute('href') === '#' + en.target.id ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
 }), { rootMargin: '-45% 0px -50% 0px' });
-document.querySelectorAll('main section[id]').forEach(s => spy.observe(s));
+document.querySelectorAll('main section').forEach(s => spy.observe(s));
 
 /* Barre d'appel mobile : cachée sur l'accueil et sur le contact, où les boutons sont déjà visibles */
 const mbar = document.querySelector('.mbar');
@@ -831,7 +871,7 @@ mo.observe(document.querySelector('.hero')); mo.observe(document.getElementById(
 document.querySelectorAll('.bento .slab, .steps .slab, .plan, .facts .slab, .stack .slab, .offer').forEach(el => el.classList.add('lift'));
 
 /* Apparition en cascade : chaque carte d'un même groupe arrive un peu après la précédente */
-document.querySelectorAll('.bento, .steps, .facts, .plans, .vids, .stack').forEach(g => [...g.children].forEach((c, i) => { c.style.transitionDelay = (i * 90) + 'ms'; }));
+document.querySelectorAll('.bento, .steps, .facts, .plans, .vids, .stack, .creds').forEach(g => [...g.children].forEach((c, i) => { c.style.transitionDelay = (i * 90) + 'ms'; }));
 
 const PROG = {
   college: {
