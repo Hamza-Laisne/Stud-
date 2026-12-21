@@ -22,6 +22,7 @@ const filtre = process.argv[2] || '';
     await page.goto('file://' + path.join(SRC, f), { waitUntil: 'networkidle' });
     await page.evaluate(() => document.fonts.ready);
     const duree = Number(await page.evaluate(() => document.body.dataset.duration || 10));
+    const couv = Number(await page.evaluate(() => document.body.dataset.cover || 4));
     await page.evaluate(() => document.getAnimations().forEach((a) => a.pause()));
     const n = Math.round(duree * FPS);
     for (let i = 0; i < n; i++) {
@@ -33,8 +34,8 @@ const filtre = process.argv[2] || '';
     execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(tmp, '%05d.png'),
       '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest',
       '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', '-preset', 'medium', '-c:a', 'aac', '-movflags', '+faststart', sortie]);
-    // Couverture (image fixe pour la grille du profil) : l'instant où la question est posée.
-    fs.copyFileSync(path.join(tmp, String(Math.min(n - 1, Math.round(4 * FPS))).padStart(5, '0') + '.png'), path.join(RACINE, nom + '-couverture.png'));
+    // Couverture (image fixe pour la grille du profil) : l'instant donné par data-cover.
+    fs.copyFileSync(path.join(tmp, String(Math.min(n - 1, Math.round(couv * FPS))).padStart(5, '0') + '.png'), path.join(RACINE, nom + '-couverture.png'));
     fs.rmSync(tmp, { recursive: true, force: true });
     console.log('MP4 : ' + path.relative(process.cwd(), sortie) + ' (' + duree + ' s)');
   }

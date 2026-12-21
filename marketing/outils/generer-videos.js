@@ -1,0 +1,133 @@
+// Génère les vidéos « défis enchaînés » (TikTok / Reels, 1080×1920) dans marketing/videos/src/.
+// Puis : node marketing/outils/exporter-videos.js
+// Zone sûre : rien d'important sous y = 1500 (légende) ni à droite de x = 940 (boutons).
+const fs = require('fs');
+const path = require('path');
+const SRC = path.resolve(__dirname, '../videos/src');
+fs.mkdirSync(SRC, { recursive: true });
+
+const INTRO = 2.6;   // écran d'accroche
+const SEG = 11;      // durée d'un défi
+const OUTRO = 3;     // question finale (score), sans publicité
+
+// q : [niveau, calcul (HTML), [A, B, C], index bonne réponse, explication (HTML), piège]
+const VIDEOS = [
+  {
+    nom: 'video-01-defis-calcul',
+    titre: '4 calculs piège',
+    accroche: ['4 calculs.', 'Combien tu en as', '<em>juste&nbsp;?</em>'],
+    fond: 'yellow',
+    q: [
+      ['5<sup>e</sup>', '8&nbsp;+&nbsp;2&nbsp;×&nbsp;5', ['50', '18', '60'], 1,
+        '<b>La multiplication passe avant l’addition.</b><br>2 × 5 = 10, puis 8 + 10 = 18.', 'Ceux qui font 8 + 2 d’abord trouvent 50.'],
+      ['5<sup>e</sup>', '0,1&nbsp;×&nbsp;0,1', ['0,01', '0,1', '0,2'], 0,
+        '<b>Un dixième d’un dixième, c’est un centième.</b><br>0,1 × 0,1 = 0,01.', 'On compte les chiffres après la virgule : 1 + 1 = 2.'],
+      ['4<sup>e</sup>', '(−3)²', ['−9', '9', '−6'], 1,
+        '<b>Moins par moins donne plus.</b><br>(−3)² = (−3) × (−3) = 9.', 'Sans parenthèses, −3² vaut −9.'],
+      ['4<sup>e</sup>', '√16&nbsp;+&nbsp;√9', ['5', '25', '7'], 2,
+        '<b>On calcule chaque racine d’abord.</b><br>√16 + √9 = 4 + 3 = 7.', '√16 + √9 n’est pas √25.'],
+    ],
+  },
+];
+
+const L = 'ABC';
+const f = (x) => x.toFixed(2);
+
+function segment(q, i, n, t0) {
+  const [niv, calc, ch, ok, why, piege] = q;
+  const tEnd = t0 + SEG;
+  const tQ = t0 + 0.3, tC = t0 + 1.3, tT = t0 + 2.3, tR = t0 + 7.3;
+  const choix = ch.map((c, k) => {
+    const d = tC + k * 0.22;
+    const fin = k === ok ? `good .4s ${f(tR)}s forwards` : `bad .4s ${f(tR)}s forwards`;
+    return `<span class="st" style="animation:up .35s ${f(d)}s both, ${fin}"><b>${L[k]}</b>${c}</span>`;
+  }).join('');
+  const ticks = [3, 2, 1].map((v, k) => `<span style="animation:tick 1.5s ${f(tT + 0.2 + k * 1.6)}s both">${v}</span>`).join('');
+  return `
+<section class="seg" style="animation:show .01s ${f(t0)}s both, hide .25s ${f(tEnd - 0.25)}s forwards">
+  <span class="lvl" style="animation:up .35s ${f(t0)}s both">Niveau ${niv}</span>
+  <span class="num" style="animation:up .35s ${f(t0)}s both">Défi ${i + 1} / ${n}</span>
+  <p class="calc" style="animation:pop .5s ${f(tQ)}s both"><span>${calc}&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s ${f(tR)}s forwards">?</span><span class="ans" style="animation:pop .5s ${f(tR + 0.1)}s both">${ch[ok]}</span></span></p>
+  <div class="ch">${choix}</div>
+  <span class="tlab" style="animation:up .3s ${f(tT)}s both, out .2s ${f(tR - 0.2)}s forwards">Réponds avant la fin&nbsp;!</span>
+  <div class="timer" style="animation:up .3s ${f(tT)}s both, out .2s ${f(tR - 0.2)}s forwards"><i style="animation:bar 4.8s ${f(tT + 0.2)}s linear forwards"></i></div>
+  <div class="count">${ticks}</div>
+  <div class="why" style="animation:up .5s ${f(tR + 0.4)}s both">${why}<small>${piege}</small></div>
+</section>`;
+}
+
+function page(v) {
+  const n = v.q.length;
+  const total = INTRO + n * SEG + OUTRO;
+  const segs = v.q.map((q, i) => segment(q, i, n, INTRO + i * SEG)).join('');
+  const tO = INTRO + n * SEG;
+  return `<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>${v.titre} (TikTok / Reels)</title>
+<!-- Généré par marketing/outils/generer-videos.js : modifier le générateur, pas ce fichier. -->
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../brand/tokens.css">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{background:var(--${v.fond});color:var(--ink);font-family:var(--font-body);-webkit-font-smoothing:antialiased;position:relative}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(10,15,31,.06) 2px,transparent 2px),linear-gradient(90deg,rgba(10,15,31,.06) 2px,transparent 2px);background-size:72px 72px}
+.logo{position:absolute;left:80px;top:150px;height:92px;z-index:5}
+.seg{position:absolute;inset:0;opacity:0}
+.lvl,.num{position:absolute;top:290px;font:800 30px var(--font-body);letter-spacing:.08em;text-transform:uppercase;padding:12px 22px;border-radius:12px}
+.lvl{left:80px;background:var(--ink);color:var(--yellow)}
+.num{left:330px;background:#fff;border:4px solid var(--ink);padding:8px 20px}
+.st{display:inline-flex;align-items:center;font:800 84px/1 var(--font-display);letter-spacing:-.01em;padding:24px 48px;min-width:480px;border:5px solid var(--ink);border-radius:22px;background:#fff;box-shadow:8px 8px 0 var(--ink)}
+.st b{margin-right:28px;color:var(--blue-700)}
+.calc{position:absolute;left:80px;top:440px;font:800 190px/1.1 var(--font-display);letter-spacing:-.045em;white-space:nowrap;display:flex;gap:30px;align-items:baseline}
+.slot{position:relative;display:inline-block}
+.q{color:var(--blue-700)}
+.ans{position:absolute;left:0;top:0;color:var(--mint-700);opacity:0}
+.ch{position:absolute;left:80px;top:800px;display:flex;flex-direction:column;gap:30px}
+.tlab{position:absolute;left:80px;top:1340px;font:800 48px var(--font-display)}
+.timer{position:absolute;left:80px;right:140px;top:1410px;height:34px;border:5px solid var(--ink);border-radius:20px;background:#fff;overflow:hidden}
+.timer i{position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(0)}
+.count{position:absolute;right:170px;top:840px;font:800 260px/1 var(--font-display);color:var(--coral-700)}
+.count span{position:absolute;right:0;opacity:0}
+.why{position:absolute;left:80px;top:1300px;width:860px;background:#fff;border:5px solid var(--ink);border-radius:28px;box-shadow:12px 12px 0 var(--ink);padding:30px 36px;font:700 52px/1.22 var(--font-display);opacity:0}
+.why b{color:var(--blue-700)}
+.why small{display:block;font:600 38px/1.3 var(--font-body);color:var(--muted);margin-top:12px}
+.big{position:absolute;left:80px;right:140px;top:520px;font:800 150px/1 var(--font-display);letter-spacing:-.045em}
+.big em{font-style:normal;color:var(--blue-700)}
+.big span{display:block;opacity:0}
+.stk{position:absolute;left:80px;top:400px;font:800 54px/1 var(--font-display);padding:22px 34px;border:5px solid var(--ink);border-radius:22px;background:var(--coral);color:#fff;box-shadow:8px 8px 0 var(--ink);transform:rotate(-3deg);opacity:0}
+.intro,.outro{position:absolute;inset:0;opacity:0}
+@keyframes pop{0%{opacity:0;transform:scale(.4)}70%{opacity:1;transform:scale(1.08)}100%{opacity:1;transform:scale(1)}}
+@keyframes popr{0%{opacity:0;transform:scale(.4) rotate(-3deg)}70%{opacity:1;transform:scale(1.08) rotate(-3deg)}100%{opacity:1;transform:rotate(-3deg)}}
+@keyframes up{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes out{to{opacity:0}}
+@keyframes show{to{opacity:1}}
+@keyframes hide{to{opacity:0}}
+@keyframes bar{to{transform:scaleX(1)}}
+@keyframes tick{0%{opacity:0;transform:scale(1.6)}15%{opacity:1;transform:scale(1)}85%{opacity:1}100%{opacity:0}}
+@keyframes good{to{background:var(--mint);transform:scale(1.06)}}
+@keyframes bad{to{opacity:.3;transform:scale(.94)}}
+</style>
+</head>
+<body data-duration="${total}" data-cover="1.6">
+<div class="grid"></div>
+<img class="logo" src="../../../brand/logo-stud-plus-sur-jaune.svg" alt="Stud+">
+<section class="intro" style="animation:show .01s 0s both, hide .25s ${f(INTRO - 0.25)}s forwards">
+  <span class="stk" style="animation:popr .5s .1s both">Sans calculatrice&nbsp;!</span>
+  <p class="big">${v.accroche.map((l, k) => `<span style="animation:up .4s ${f(0.4 + k * 0.3)}s both">${l}</span>`).join('')}</p>
+</section>
+${segs}
+<section class="outro" style="animation:show .01s ${f(tO)}s both">
+  <p class="big" style="top:560px"><span style="animation:up .4s ${f(tO + 0.1)}s both">Ton score</span><span style="animation:up .4s ${f(tO + 0.35)}s both">sur ${n}&nbsp;?</span><span style="animation:up .4s ${f(tO + 0.6)}s both;font-size:72px;letter-spacing:-.02em;margin-top:40px"><em>Dis-le en commentaire.</em></span></p>
+</section>
+</body>
+</html>
+`;
+}
+
+for (const v of VIDEOS) {
+  fs.writeFileSync(path.join(SRC, v.nom + '.html'), page(v));
+  console.log('HTML : marketing/videos/src/' + v.nom + '.html');
+}
