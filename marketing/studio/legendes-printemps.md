@@ -113,7 +113,7 @@
 ## Post 28 · Le premier cours
 > Le premier cours avec Stud+, comment ça se passe ? 👇
 >
-> Avant : un échange de 10 minutes pour parler de votre enfant.
+> Avant : dès votre appel, on parle de votre enfant (sa classe, ses notes, ce qui bloque).
 > Pendant : 2 heures chez vous, sur ce qui coince vraiment.
 > Après : un compte rendu en ligne de chaque séance.
 >
@@ -131,4 +131,4 @@
 - **Formules de physique (3e)** : programme du cycle 4 (v = d/t, P = m × g, U = R × I, P = U × I, E = P × t, Ec = ½ m v²). 90 km/h ÷ 3,6 = 25 m/s. Le post de l'éclair a été retiré à la demande de Hamza.
 - **Dérivées** : programme de 1re spécialité (fonctions usuelles, exponentielle, produit et quotient).
 - **Conversions** : 1 m² = 100 cm × 100 cm = 10 000 cm² ; 1 m³ = 1 000 dm³ = 1 000 L.
-- **Premier cours** : ce post décrit le fonctionnement du site (compte rendu en ligne, pas d'acompte). **À vérifier par Hamza** : l'échange de 10 minutes avant le premier cours correspond-il à ce qu'il fait ?
+- **Premier cours** : ce post décrit le fonctionnement du site (compte rendu en ligne, pas d'acompte). Confirmé par Hamza : quand les parents appellent, il parle de l'enfant avec eux (pas de durée annoncée).

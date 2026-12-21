@@ -324,7 +324,7 @@ out.push(page({
   <div class="tl"><span class="on">Avant</span><span>Pendant</span><span>Après</span></div>`,
 }));
 const tl = [
-  ['Avant', 'Un échange de 10 minutes.', [['Par téléphone ou WhatsApp,', ' on parle de votre enfant&nbsp;: sa classe, ses notes, ce qui bloque.'], ['On fixe le jour et l’heure', ' qui vous arrangent, chez vous.'], ['Vous savez à quoi vous attendre&nbsp;:', ' pas de surprise, pas d’acompte.']], 'Pendant'],
+  ['Avant', 'Un premier appel.', [['Dès votre appel ou votre message,', ' on parle de votre enfant&nbsp;: sa classe, ses notes, ce qui bloque.'], ['On fixe le jour et l’heure', ' qui vous arrangent, chez vous.'], ['Vous savez à quoi vous attendre&nbsp;:', ' pas de surprise, pas d’acompte.']], 'Pendant'],
   ['Pendant', '2 heures, chez vous.', [['On fait le point', '&nbsp;: où en est-il vraiment sur le chapitre en cours&nbsp;?'], ['On reprend ce qui coince,', ' avec des exercices faits ensemble.'], ['Il repart avec une méthode', ', pas seulement avec la correction.']], 'Après'],
   ['Après', 'Vous savez tout, en ligne.', [['Un compte rendu', ' de chaque séance&nbsp;: ce qui a été vu, ce qui est acquis.'], ['Les exercices à faire', ' avant la séance suivante.'], ['Les objectifs', ' pour le prochain contrôle.']], 'CTA'],
 ];
