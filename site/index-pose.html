@@ -680,7 +680,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
 
       <aside class="slab sim rv" aria-labelledby="sim-title">
         <h3 id="sim-title">Calculez votre mois</h3>
-        <p class="hint">Sur la base de 4 semaines de cours.</p>
+        <p class="hint" id="r-hint">1 séance de 2&nbsp;h par semaine, soit 8&nbsp;h de cours par mois.</p>
         <div class="field">
           <span class="lab" id="lab-f">Formule</span>
           <div class="seg" role="radiogroup" aria-labelledby="lab-f">
@@ -982,6 +982,7 @@ function sim() {
   const step = now => { const k = reduce ? 1 : Math.min(1, (now - t0) / 350); rp.textContent = fmt(Math.round(from + (pay - from) * k)); if (k < 1) requestAnimationFrame(step); };
   requestAnimationFrame(step);
   rp.classList.remove('bump'); void rp.offsetWidth; rp.classList.add('bump');
+  document.getElementById('r-hint').textContent = n + (n > 1 ? ' séances' : ' séance') + ' de 2\u00a0h par semaine, soit ' + (8 * n) + '\u00a0h de cours par mois.';
   document.getElementById('r-detail').textContent = 'par mois, soit ' + fmt(rate) + ' de l’heure' + (rate === 35 ? ' pour les deux' : '');
   document.getElementById('r-say').textContent = n + (n > 1 ? ' séances' : ' séance') + ' par semaine : vous payez ' + fmt(pay) + ' par mois.';
   document.getElementById('n-minus').disabled = n <= 1;
