@@ -14,6 +14,9 @@ const THINK = 5;     // temps pour répondre (compte à rebours 5 → 1)
 const SEG = 13;      // durée d'un défi : question, 5 s de réflexion, puis 5 s pour lire la correction
 const OUTRO = 4.4;   // question finale parlée : « Combien avez-vous eu de bonnes réponses ? Dites-le-nous en commentaire ! »
 const VOIX_FIN = '../audio/voix-fin-a.mp3';
+// « La bonne réponse, c'est la A / B / C ! » : 3 prises réutilisées dans toutes les vidéos.
+const VOIX_REPONSE = (k) => `../audio/voix-reponse-${'abc'[k]}.mp3`;
+const VOIX_REPONSE_DELAI = 0.35; // après le passage au vert, pour laisser sonner le « ding »
 
 // Une vidéo = un seul niveau, pour viser les bons élèves et les bons parents.
 // q : [calcul (HTML), [A, B, C], index bonne réponse, explication (HTML), piège]
@@ -156,7 +159,7 @@ sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
 @keyframes bad{to{opacity:.3;transform:scale(.94)}}
 </style>
 </head>
-<body data-duration="${total}" data-cover="3.2" data-voix='${JSON.stringify([[VOIX, VOIX_DEBUT], [VOIX_FIN, Number((tO + 0.3).toFixed(2))]])}' data-sfx='${JSON.stringify(sfx)}' data-musique="${MUSIQUE}">
+<body data-duration="${total}" data-cover="3.2" data-voix='${JSON.stringify([[VOIX, VOIX_DEBUT], ...v.q.map((q, i) => [VOIX_REPONSE(q[2]), Number((INTRO + i * SEG + 1.8 + THINK + VOIX_REPONSE_DELAI).toFixed(2))]), [VOIX_FIN, Number((tO + 0.3).toFixed(2))]])}' data-sfx='${JSON.stringify(sfx)}' data-musique="${MUSIQUE}">
 <script>
 // Ajuste la taille de chaque calcul pour que la réponse tienne avant x = 940 (zone sûre).
 addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
