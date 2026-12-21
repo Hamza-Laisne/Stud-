@@ -32,8 +32,14 @@ const filtre = process.argv[2] || '';
       await page.screenshot({ path: path.join(tmp, String(i).padStart(5, '0') + '.png') });
     }
     const sortie = path.join(RACINE, nom + '.mp4');
+    // Son : voix off facultative (<body data-audio="…" data-audio-start="…">), sinon piste muette.
+    const audio = await page.evaluate(() => document.body.dataset.audio || '');
+    const debut = Number(await page.evaluate(() => document.body.dataset.audioStart || 0));
+    const son = audio
+      ? ['-i', path.resolve(SRC, audio), '-af', `adelay=${Math.round(debut * 1000)}:all=1,apad,aformat=channel_layouts=stereo`, '-t', String(duree)]
+      : ['-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest'];
     execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(tmp, '%05d.png'),
-      '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest',
+      ...son,
       '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', '-preset', 'medium', '-c:a', 'aac', '-movflags', '+faststart', sortie]);
     // Couverture (image fixe pour la grille du profil) : l'instant donné par data-cover.
     fs.copyFileSync(path.join(tmp, String(Math.min(n - 1, Math.round(couv * FPS))).padStart(5, '0') + '.png'), path.join(RACINE, nom + '-couverture.png'));

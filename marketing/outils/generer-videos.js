@@ -6,7 +6,9 @@ const path = require('path');
 const SRC = path.resolve(__dirname, '../videos/src');
 fs.mkdirSync(SRC, { recursive: true });
 
-const INTRO = 1.8;   // accroche « Réponds en 5 secondes » : un défi dès la 1re seconde, pas un écran titre
+const INTRO = 3.7;   // accroche parlée, calée sur la voix : « Vérifions si tu es au niveau. Réponds en cinq secondes ! »
+const VOIX = '../audio/voix-intro-b.mp3';  // prise ElevenLabs (voix Raphael), mots à 0,15–1,5 s puis 1,8–3,4 s
+const VOIX_DEBUT = 0.15;
 const THINK = 5;     // temps pour répondre (compte à rebours 5 → 1)
 const SEG = 13;      // durée d'un défi : question, 5 s de réflexion, puis 5 s pour lire la correction
 const OUTRO = 3;     // question finale (score), sans publicité
@@ -135,7 +137,7 @@ sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
 @keyframes bad{to{opacity:.3;transform:scale(.94)}}
 </style>
 </head>
-<body data-duration="${total}" data-cover="0.9">
+<body data-duration="${total}" data-cover="3.2" data-audio="${VOIX}" data-audio-start="${VOIX_DEBUT}">
 <script>
 // Ajuste la taille de chaque calcul pour que la réponse tienne avant x = 940 (zone sûre).
 addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
@@ -156,8 +158,9 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
 <p class="band"><b>Spécial ${v.niveau}</b> · combien tu en as juste&nbsp;?</p>
 <section class="intro" style="animation:show .01s 0s both, hide .25s ${f(INTRO - 0.25)}s forwards">
   <span class="stk" style="top:470px;animation:popr .4s .05s both">${v.q.length} calculs · sans calculatrice</span>
-  <p class="big" style="top:640px"><span style="opacity:1">Réponds en</span><span style="opacity:1"><em>5&nbsp;secondes.</em></span></p>
-  <div class="timer" style="top:1000px;opacity:1"><i style="animation:bar ${f(INTRO - 0.3)}s .1s linear forwards"></i></div>
+  <p class="big" style="top:640px"><span style="animation:up .3s .1s both, out .15s 1.65s forwards">Vérifions si</span><span style="animation:up .3s .35s both, out .15s 1.65s forwards">tu es <em>au niveau.</em></span></p>
+  <p class="big" style="top:640px"><span style="animation:up .3s 1.75s both">Réponds en</span><span style="animation:up .3s 1.95s both"><em>5&nbsp;secondes.</em></span></p>
+  <div class="timer" style="top:1000px;opacity:0;animation:up .3s 1.85s both"><i style="animation:bar ${f(INTRO - 2.0)}s 1.9s linear forwards"></i></div>
 </section>
 ${segs}
 <section class="outro" style="animation:show .01s ${f(tO)}s both">
