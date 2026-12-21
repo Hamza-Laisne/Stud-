@@ -240,11 +240,11 @@ const VIDEOS = [
 // Fonds en rotation, repris des posts pop : jaune, bleu, blanc, rouge (pas de fond sombre : choix de Hamza).
 const LOGOS = { dark: 'logo-stud-plus-fond-sombre.svg', blue: 'logo-stud-plus-blanc.svg', paper: 'logo-stud-plus.svg', yellow: 'logo-stud-plus-sur-jaune.svg', coral: 'logo-stud-plus-sur-corail.svg' };
 const THEME = {
-  yellow: '',
-  paper: `body{background:var(--paper)}.grid{background-image:linear-gradient(rgba(47,91,255,.08) 2px,transparent 2px),linear-gradient(90deg,rgba(47,91,255,.08) 2px,transparent 2px)}.plus{color:var(--blue)}`,
+  yellow: `.lv{--lv-bg:#fff;--lv-c:var(--ink)}`,
+  paper: `.lv{--lv-bg:var(--yellow);--lv-c:var(--ink)}body{background:var(--paper)}.grid{background-image:linear-gradient(rgba(47,91,255,.08) 2px,transparent 2px),linear-gradient(90deg,rgba(47,91,255,.08) 2px,transparent 2px)}.plus{color:var(--blue)}`,
   dark: `body{background:var(--ink);color:#fff}.halo{background:radial-gradient(45% 30% at 90% 8%,rgba(47,91,255,.6),transparent 70%),radial-gradient(45% 30% at 5% 95%,rgba(123,92,255,.45),transparent 70%),radial-gradient(40% 25% at 10% 45%,rgba(47,91,255,.25),transparent 70%)}.grid{background-image:linear-gradient(rgba(255,255,255,.05) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.05) 2px,transparent 2px)}.big em,.q{color:var(--yellow)}.ans{color:var(--mint)}.band{background:#fff;color:var(--ink)}.band b{color:var(--blue-700)}.prog span.done{background:var(--yellow);color:var(--ink)}.st,.why{box-shadow:8px 8px 0 var(--blue)}.why{box-shadow:12px 12px 0 var(--blue)}.count{color:var(--yellow)}.plus{color:var(--yellow)}`,
-  blue: `body{background:var(--blue);color:#fff}.halo{background:radial-gradient(50% 30% at 95% 5%,rgba(123,92,255,.55),transparent 70%),radial-gradient(50% 30% at 0% 100%,rgba(10,15,31,.35),transparent 70%)}.grid{background-image:linear-gradient(rgba(255,255,255,.08) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.08) 2px,transparent 2px)}.big em,.q,.ans{color:var(--yellow)}.prog span.on{background:var(--yellow);color:var(--ink)}.count{color:var(--yellow)}.plus{color:var(--yellow)}`,
-  coral: `body{background:var(--coral)}.grid{background-image:linear-gradient(rgba(10,15,31,.07) 2px,transparent 2px),linear-gradient(90deg,rgba(10,15,31,.07) 2px,transparent 2px)}.big em,.q,.ans{color:#fff}.count{color:var(--ink)}.prog span.dur{background:var(--ink)}.plus{color:var(--yellow)}`,
+  blue: `.lv{--lv-bg:var(--yellow);--lv-c:var(--ink)}body{background:var(--blue);color:#fff}.halo{background:radial-gradient(50% 30% at 95% 5%,rgba(123,92,255,.55),transparent 70%),radial-gradient(50% 30% at 0% 100%,rgba(10,15,31,.35),transparent 70%)}.grid{background-image:linear-gradient(rgba(255,255,255,.08) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.08) 2px,transparent 2px)}.big em,.q,.ans{color:var(--yellow)}.prog span.on{background:var(--yellow);color:var(--ink)}.count{color:var(--yellow)}.plus{color:var(--yellow)}`,
+  coral: `.lv{--lv-bg:#fff;--lv-c:var(--ink)}body{background:var(--coral)}.grid{background-image:linear-gradient(rgba(10,15,31,.07) 2px,transparent 2px),linear-gradient(90deg,rgba(10,15,31,.07) 2px,transparent 2px)}.big em,.q,.ans{color:#fff}.count{color:var(--ink)}.prog span.dur{background:var(--ink)}.plus{color:var(--yellow)}`,
 };
 
 const L = 'ABC';
@@ -291,7 +291,7 @@ function page(v) {
   const total = INTRO + n * SEG + OUTRO;
   const segs = v.q.map((q, i) => segment(q, i, n, INTRO + i * SEG, v.niveau)).join('');
   const tO = INTRO + n * SEG;
-  const sfx = [[0.05, 'pop', 0.8, 1], [3.35, 'whoosh', 0.8, 1.2]]
+  const sfx = [[0.05, 'pop', 0.8, 1], [1.25, 'pop', 1, 0.85], [3.35, 'whoosh', 0.8, 1.2]]
     .concat(...v.q.map((q, i) => sonsSegment(i, INTRO + i * SEG, q[1].length)))
     .concat([[tO - 0.12, 'whoosh', 1, 1], [tO + 0.25, 'pop', 0.8, 1], [tO + 2.2, 'pop', 0.8, 1.1]])
     .map(([t, nom, g, vit]) => [Number(t.toFixed(3)), nom, g, vit]);
@@ -342,6 +342,9 @@ sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
 .big span{display:block;opacity:0}
 .stk{position:absolute;left:80px;top:400px;font:800 54px/1 var(--font-display);padding:22px 34px;border:5px solid var(--ink);border-radius:22px;background:var(--coral);color:#fff;box-shadow:8px 8px 0 var(--ink);transform:rotate(-3deg);opacity:0}
 .intro,.outro{position:absolute;inset:0;opacity:0}
+.lvw{margin-top:34px;transform-origin:left center}
+.lv{display:inline-block;font-style:normal;font-size:190px;padding:10px 46px 26px;background:var(--lv-bg,var(--blue));color:var(--lv-c,#fff);border:7px solid var(--ink);border-radius:36px;box-shadow:16px 16px 0 var(--ink);transform:rotate(-4deg);white-space:nowrap}
+.lv.long{font-size:150px}
 @keyframes pop{0%{opacity:0;transform:scale(.4)}70%{opacity:1;transform:scale(1.08)}100%{opacity:1;transform:scale(1)}}
 @keyframes popr{0%{opacity:0;transform:scale(.4) rotate(-3deg)}70%{opacity:1;transform:scale(1.08) rotate(-3deg)}100%{opacity:1;transform:rotate(-3deg)}}
 @keyframes up{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
@@ -377,7 +380,7 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
 <img class="logo" src="../../../brand/${LOGOS[v.fond]}" alt="Stud+">
 <p class="band">${v.bande || `<b>Spécial ${v.niveau}</b> · ${n} défis sans calculatrice`}</p>
 <section class="intro" style="animation:show .01s 0s both, hide .25s ${f(INTRO - 0.25)}s forwards">
-  <p class="big" style="top:640px"><span style="animation:up .3s .1s both, out .15s 3.3s forwards">As-tu vraiment</span><span style="animation:up .3s .95s both, out .15s 3.3s forwards"><em>le niveau ${v.niveau}&nbsp;?</em></span></p>
+  <p class="big" style="top:560px"><span style="animation:up .3s .1s both, out .15s 3.3s forwards">As-tu vraiment</span><span style="animation:up .3s .95s both, out .15s 3.3s forwards"><em>le niveau</em></span><span class="lvw" style="animation:pop .4s 1.25s both, out .15s 3.3s forwards"><b class="lv${v.niveau === 'terminale' ? ' long' : ''}">${v.niveau}&nbsp;?</b></span></p>
   <p class="big" style="top:640px"><span style="animation:up .3s 3.45s both">Réponds en</span><span style="animation:up .3s 3.65s both"><em>5&nbsp;secondes.</em></span></p>
   <div class="timer" style="top:1000px;opacity:0;animation:up .3s 3.55s both"><i style="animation:bar ${f(INTRO - 3.7)}s 3.6s linear forwards"></i></div>
 </section>
