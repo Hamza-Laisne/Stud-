@@ -3,7 +3,7 @@
 // Puis : node marketing/outils/exporter-visuels.js post-29 (ou post-3 pour 30 à 38).
 // Les faits sont vérifiés dans marketing/studio/legendes-brevet-blanc.md (section Sources).
 
-const { page: base, formule, PRIX, X, OK } = require('./gabarit-pop');
+const { page: base, formule, reponse, PRIX, X, OK } = require('./gabarit-pop');
 
 const TROIS = '3<sup>e</sup>';
 // Plus de fond encre : Hamza le trouve dur à lire. Fonds pop uniquement (jaune, blanc, bleu, rouge).
@@ -125,16 +125,15 @@ out.push(page({
   <p class="rule">Un classique du brevet.<br><b>A, B ou C&nbsp;? Répondez en commentaire.</b></p>`,
 }));
 out.push(page({
-  nom: 'post-31-defi-pythagore-2', titre: 'Post 31 · Défi Pythagore (2/2)', bg: 'blue', pill: 'La réponse', count: '2 / 2', next: 'CTA',
-  deco: '',
-  css: `.duo{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}.duo .slab{padding:34px 34px}.duo .big{font-size:92px;margin-top:8px;white-space:nowrap}.duo p{font-size:31px;line-height:1.3;margin-top:12px}.calc{margin-top:48px;font-family:var(--font-display);font-weight:800;font-size:62px;letter-spacing:-.02em;line-height:1.25}.calc .m{color:#DCE4FF;font-weight:700}`,
-  body: `  <p class="kicker">La bonne réponse</p>
-  <h2 class="mega" style="font-size:220px;margin-top:6px"><span class="y">10&nbsp;cm</span></h2>
-  <div class="duo">
-    <div class="slab c"><span class="label c7">Le piège</span><p class="big c7"><span class="strike">14</span></p><p>6 + 8&nbsp;: on a additionné les côtés. Pythagore travaille avec les carrés.</p></div>
-    <div class="slab m"><span class="label m7">La règle</span><p class="big m7">a² + b²</p><p>Dans un triangle rectangle, le carré du grand côté est la somme des deux autres carrés.</p></div>
-  </div>
-  <p class="calc">6² + 8² = 36 + 64 = 100<br><span class="m">et</span> √100 = <span class="y">10</span></p>`,
+  nom: 'post-31-defi-pythagore-2', titre: 'Post 31 · Défi Pythagore (2/2)', bg: 'paper', pill: 'La réponse', count: '2 / 2', next: 'CTA',
+  ...reponse({
+    rep: '<span class="ok">10&nbsp;cm</span>',
+    repSize: 150,
+    fig: `<g font-family="Bricolage Grotesque" font-weight="800"><path d="M90 300 L90 70 L390 300 Z" fill="#E8EDFF" stroke="#0A0F1F" stroke-width="6" stroke-linejoin="round"/><line x1="90" y1="70" x2="390" y2="300" stroke="#FF5B4A" stroke-width="12" stroke-linecap="round"/><path d="M90 268 L122 268 L122 300" fill="none" stroke="#0A0F1F" stroke-width="5"/><text x="58" y="196" font-size="44" fill="#0A0F1F" text-anchor="middle">6</text><text x="240" y="346" font-size="44" fill="#0A0F1F" text-anchor="middle">8</text><text x="300" y="166" font-size="40" fill="#D93A2B" text-anchor="middle">? = 10</text></g>`,
+    quand: '<b>Triangle rectangle&nbsp;:</b> le carré du grand côté est la somme des carrés des deux autres.',
+    ex: '6² + 8² = 36 + 64 = 100 → √100 = 10',
+    piege: 'Additionner les côtés&nbsp;: 6 + 8 = 14. Pythagore travaille avec les carrés.',
+  }),
 }));
 
 /* ---------- Post 32 · Pythagore ou Thalès ? (2 slides) ---------- */
@@ -268,16 +267,15 @@ out.push(page({
   <p class="rule">Il y a un piège.<br><b>A, B ou C&nbsp;? Répondez en commentaire.</b></p>`,
 }));
 out.push(page({
-  nom: 'post-37-defi-de-2', titre: 'Post 37 · Défi probabilités (2/2)', bg: 'blue', pill: 'La réponse', count: '2 / 2', next: 'CTA',
-  deco: '',
-  css: `.duo{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}.duo .slab{padding:34px 34px}.duo .big{font-size:92px;margin-top:8px;white-space:nowrap}.duo p{font-size:31px;line-height:1.3;margin-top:12px}.calc{margin-top:48px;font-family:var(--font-display);font-weight:800;font-size:58px;letter-spacing:-.02em;line-height:1.25}.calc .m{color:#DCE4FF;font-weight:700}`,
-  body: `  <p class="kicker">La bonne réponse</p>
-  <h2 class="mega" style="font-size:240px;margin-top:6px"><span class="y">1/2</span></h2>
-  <div class="duo">
-    <div class="slab c"><span class="label c7">Le piège</span><p class="big c7"><span class="strike">2/3</span></p><p>On a compté 1 comme nombre premier. Il ne l’est pas&nbsp;: il n’a qu’un seul diviseur.</p></div>
-    <div class="slab m"><span class="label m7">La règle</span><p class="big m7">2, 3, 5</p><p>Un nombre premier a exactement deux diviseurs&nbsp;: 1 et lui-même.</p></div>
-  </div>
-  <p class="calc">3 cas favorables sur 6 possibles<br><span class="m">soit</span> 3/6 = <span class="y">1/2</span></p>`,
+  nom: 'post-37-defi-de-2', titre: 'Post 37 · Défi probabilités (2/2)', bg: 'paper', pill: 'La réponse', count: '2 / 2', next: 'CTA',
+  ...reponse({
+    rep: '<span class="ok">1/2</span>',
+    repSize: 150,
+    fig: `<g font-family="Bricolage Grotesque" font-weight="800"><rect x="30" y="40" width="120" height="120" rx="22" fill="#FFFFFF" stroke="#0A0F1F" stroke-width="6"/><text x="90" y="124" font-size="64" fill="#0A0F1F" text-anchor="middle">1</text><line x1="44" y1="146" x2="136" y2="54" stroke="#D93A2B" stroke-width="9" stroke-linecap="round"/><rect x="170" y="40" width="120" height="120" rx="22" fill="#FFC531" stroke="#0A0F1F" stroke-width="6"/><text x="230" y="124" font-size="64" fill="#0A0F1F" text-anchor="middle">2</text><rect x="310" y="40" width="120" height="120" rx="22" fill="#FFC531" stroke="#0A0F1F" stroke-width="6"/><text x="370" y="124" font-size="64" fill="#0A0F1F" text-anchor="middle">3</text><rect x="30" y="190" width="120" height="120" rx="22" fill="#FFFFFF" stroke="#0A0F1F" stroke-width="6"/><text x="90" y="274" font-size="64" fill="#0A0F1F" text-anchor="middle">4</text><rect x="170" y="190" width="120" height="120" rx="22" fill="#FFC531" stroke="#0A0F1F" stroke-width="6"/><text x="230" y="274" font-size="64" fill="#0A0F1F" text-anchor="middle">5</text><rect x="310" y="190" width="120" height="120" rx="22" fill="#FFFFFF" stroke="#0A0F1F" stroke-width="6"/><text x="370" y="274" font-size="64" fill="#0A0F1F" text-anchor="middle">6</text></g>`,
+    quand: '<b>Un nombre premier</b> a exactement deux diviseurs&nbsp;: 1 et lui-même. Sur un dé&nbsp;: 2, 3 et 5.',
+    ex: '3 cas favorables sur 6 → 3/6 = 1/2',
+    piege: 'Compter 1 comme premier&nbsp;: 4/6 = 2/3. Or 1 n’a qu’un seul diviseur.',
+  }),
 }));
 
 /* ---------- Post 38 · Fiche pH (2 slides) ---------- */

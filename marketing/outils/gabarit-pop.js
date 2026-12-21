@@ -72,4 +72,21 @@ function formule({ i, chap, f, fxSize, quand, ex, piege, fig, yellow, exSize }) 
   };
 }
 
-module.exports = { page, formule, PRIX, ARROW, BOOKMARK, X, OK, WA };
+/* Slide « la réponse », même mise en page que les fiches formules : réponse en grand,
+   schéma + explication, exemple, piège. fig : SVG en viewBox 440 × 360. */
+function reponse({ kicker = 'La bonne réponse', rep, repSize = 150, fig, quand, ex, exSize, piege, yellow, avant = '' }) {
+  const { css } = formule({ i: 0, chap: '', f: '', fxSize: repSize, quand, ex, piege, fig, yellow, exSize });
+  return {
+    css: css + `.fx{margin-top:14px}.fx .ok{color:${yellow ? 'var(--blue-700)' : 'var(--blue)'}}`,
+    body: `  ${avant}<p class="kicker">${kicker}</p>
+  <p class="mega fx">${rep}</p>
+  <div class="duo">
+    <div class="slab fig"><svg viewBox="0 0 440 360" aria-hidden="true">${fig}</svg></div>
+    <div class="side"><p class="q">${quand}</p></div>
+  </div>
+  <div class="slab ex${yellow ? '' : ' b'}"><span class="label">Exemple</span><p>${ex}</p></div>
+  <div class="pg"><b>Le piège</b>${piege}</div>`,
+  };
+}
+
+module.exports = { page, formule, reponse, PRIX, ARROW, BOOKMARK, X, OK, WA };

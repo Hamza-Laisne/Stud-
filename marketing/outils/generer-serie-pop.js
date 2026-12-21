@@ -3,7 +3,7 @@
 // Puis : node marketing/outils/exporter-visuels.js (ou un nom de gabarit précis).
 // Les faits scientifiques sont vérifiés dans marketing/studio/legendes-printemps.md (section Sources).
 
-const { page: pageBase, formule, PRIX, X, OK } = require('./gabarit-pop');
+const { page: pageBase, formule, reponse, PRIX, X, OK } = require('./gabarit-pop');
 const INK_Y = 'pill-ghost" style="background:var(--ink);color:var(--yellow);border:0';
 
 const NIVEAUX = {
@@ -25,16 +25,15 @@ out.push(page({
   <p class="rule">Beaucoup d’adultes se trompent.<br><b>A, B ou C&nbsp;? Répondez en commentaire.</b></p>`,
 }));
 out.push(page({
-  nom: 'post-21-calcul-piege-2', titre: 'Post 21 · Le calcul piège (2/2)', bg: 'blue', pill: 'La réponse', count: '2 / 2', next: 'CTA',
-  deco: '',
-  css: `.duo{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}.duo .slab{padding:30px 32px}.duo .big{font-size:96px;margin-top:6px}.duo p{font-size:28px;line-height:1.3;margin-top:10px}.rgl{margin-top:40px;font-size:36px;line-height:1.38;color:#DCE4FF}.rgl b{color:var(--white)}`,
-  body: `  <p class="kicker">La bonne réponse</p>
-  <h2 class="mega" style="font-size:240px;margin-top:6px"><span class="y">18</span></h2>
-  <div class="duo">
-    <div class="slab c"><span class="label c7">Le piège</span><p class="big c7"><span class="strike">50</span></p><p>8 + 2 = 10, puis 10 × 5. On a calculé de gauche à droite.</p></div>
-    <div class="slab m"><span class="label m7">La règle</span><p class="big m7">18</p><p>2 × 5 = 10 d’abord, puis 8 + 10. La multiplication passe avant.</p></div>
-  </div>
-  <p class="rgl"><b>Les priorités de calcul</b>&nbsp;: parenthèses, puis × et ÷, puis + et −. Vue en 5<sup>e</sup>, elle coûte des points jusqu’en terminale.</p>`,
+  nom: 'post-21-calcul-piege-2', titre: 'Post 21 · Le calcul piège (2/2)', bg: 'paper', pill: 'La réponse', count: '2 / 2', next: 'CTA',
+  ...reponse({
+    rep: '8 + 2 × 5 = <span class="ok">18</span>',
+    repSize: 100,
+    fig: `<g font-family="Bricolage Grotesque" font-weight="800"><rect x="30" y="30" width="380" height="110" rx="18" fill="#2F5BFF" stroke="#0A0F1F" stroke-width="6"/><text x="70" y="104" font-size="44" fill="#FFC531" text-anchor="middle">1</text><text x="240" y="104" font-size="50" fill="#FFFFFF" text-anchor="middle">2 × 5 = 10</text><path d="M220 150 L220 196" stroke="#0A0F1F" stroke-width="8" stroke-linecap="round"/><path d="M204 182 L220 204 L236 182" fill="none" stroke="#0A0F1F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><rect x="30" y="214" width="380" height="110" rx="18" fill="#FFC531" stroke="#0A0F1F" stroke-width="6"/><text x="70" y="288" font-size="44" fill="#0A0F1F" text-anchor="middle">2</text><text x="240" y="288" font-size="50" fill="#0A0F1F" text-anchor="middle">8 + 10 = 18</text></g>`,
+    quand: '<b>D’abord × et ÷, ensuite + et −.</b> Vue en 5<sup>e</sup>, cette règle coûte des points jusqu’en terminale.',
+    ex: '3 + 4 × 2 = 3 + 8 = 11',
+    piege: '8 + 2 = 10, puis 10 × 5 = 50&nbsp;: on a calculé de gauche à droite.',
+  }),
 }));
 
 /* ---------- Post 22 · La plume et la boule de bowling (3 slides) ---------- */
@@ -51,12 +50,18 @@ out.push(page({
   <p class="q2"><b>Vrai ou faux&nbsp;?</b> Votre avis en commentaire, avant de glisser.</p>`,
 }));
 out.push(page({
-  nom: 'post-22-plume-bowling-2', titre: 'Post 22 · Vrai ou faux : la chute (2/3)', bg: 'blue', pill: 'Le verdict', count: '2 / 3', next: 'Pourquoi',
-  deco: '',
-  css: `.v{margin-top:20px}.t{margin-top:56px}.t2{margin-top:30px;font-size:38px;line-height:1.38;color:#DCE4FF}.t2 b{color:var(--white)}`,
-  body: `  <span class="verdict no v">FAUX</span>
-  <h2 class="t-l t">Dans le vide, elles touchent le sol <span class="hl">en même temps.</span></h2>
-  <p class="t2">L’expérience a été filmée en 2014 dans la plus grande chambre à vide du monde, à la NASA. <b>La plume et la boule tombent côte à côte, jusqu’au sol.</b></p>`,
+  nom: 'post-22-plume-bowling-2', titre: 'Post 22 · Vrai ou faux : la chute (2/3)', bg: 'paper', pill: 'Le verdict', count: '2 / 3', next: 'Pourquoi',
+  ...reponse({
+    avant: '<span class="verdict no" style="position:absolute;right:80px;top:300px;font-size:76px;padding:4px 26px 10px;border-width:7px;z-index:3">FAUX</span>',
+    kicker: 'Dans le vide',
+    rep: 'En <span class="ok">même temps.</span>',
+    repSize: 96,
+    fig: `<g font-family="Bricolage Grotesque" font-weight="800"><rect x="20" y="20" width="400" height="320" rx="20" fill="#E8EDFF"/><text x="220" y="62" font-size="30" fill="#2449D8" text-anchor="middle">Dans le vide</text><circle cx="130" cy="170" r="54" fill="#2F5BFF" stroke="#0A0F1F" stroke-width="6"/><circle cx="114" cy="152" r="8" fill="#0A0F1F"/><circle cx="140" cy="146" r="8" fill="#0A0F1F"/><circle cx="130" cy="172" r="8" fill="#0A0F1F"/><path d="M345 120C330 160 310 190 270 220C262 186 290 150 345 120Z" fill="#FFFFFF" stroke="#0A0F1F" stroke-width="5" stroke-linejoin="round"/><line x1="40" y1="300" x2="400" y2="300" stroke="#0A0F1F" stroke-width="6" stroke-linecap="round"/><path d="M130 236 L130 284 M116 270 L130 288 L144 270" fill="none" stroke="#D93A2B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M305 236 L305 284 M291 270 L305 288 L319 270" fill="none" stroke="#D93A2B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><text x="220" y="334" font-size="28" fill="#D93A2B" text-anchor="middle">même vitesse</text></g>`,
+    quand: '<b>Sans air, rien ne freine la plume.</b> Tous les objets tombent avec la même accélération.',
+    ex: 'Filmé en 2014 dans une chambre à vide de la NASA',
+    exSize: 34,
+    piege: 'Dans l’air, la plume tombe lentement&nbsp;: c’est l’air qui la freine, pas sa masse.',
+  }),
 }));
 out.push(page({
   nom: 'post-22-plume-bowling-3', titre: 'Post 22 · Vrai ou faux : la chute (3/3)', bg: 'paper', pill: 'Pourquoi&nbsp;?', pillCls: 'pill-blue', count: '3 / 3', next: 'CTA',
@@ -103,12 +108,16 @@ out.push(page({
 }));
 out.push(page({
   nom: 'post-23-carre-somme-3', titre: 'Post 23 · (a + b)² (3/3)', bg: 'yellow', pill: 'À retenir', count: '3 / 3', next: 'SAVE',
-  deco: '',
-  css: `.form{margin-top:30px;font-size:118px;white-space:nowrap}.ex{margin-top:46px}.ex .label{color:var(--muted)}.ex p{font-family:var(--font-display);font-weight:800;font-size:62px;letter-spacing:-.02em;margin-top:10px;white-space:nowrap}.ex p .c{color:var(--coral-700)}.tip{margin-top:40px;font-size:34px;line-height:1.38;color:var(--muted)}.tip b{color:var(--ink)}.form .y{color:var(--blue-700)}`,
-  body: `  <p class="kicker">L’identité remarquable</p>
-  <p class="mega form">(a + b)² =<br>a² + <span class="y">2ab</span> + b²</p>
-  <div class="slab ex"><span class="label">Exemple</span><p>(x + 3)² = x² + <span class="c">6x</span> + 9</p></div>
-  <p class="tip"><b>Le réflexe&nbsp;:</b> en cas de doute, testez avec a = 1 et b = 1. (1 + 1)² = 4, et 1² + 1² = 2. La fausse formule tombe tout de suite.</p>`,
+  ...reponse({
+    kicker: 'À retenir · L’identité remarquable',
+    rep: '(a + b)² = a² + <span class="ok">2ab</span> + b²',
+    repSize: 80,
+    fig: `<g font-family="Bricolage Grotesque" font-weight="800"><rect x="80" y="20" width="200" height="200" fill="#2F5BFF" stroke="#0A0F1F" stroke-width="6"/><text x="180" y="138" font-size="56" fill="#FFFFFF" text-anchor="middle">a²</text><rect x="280" y="20" width="100" height="200" fill="#FFC531" stroke="#0A0F1F" stroke-width="6"/><text x="330" y="134" font-size="40" fill="#0A0F1F" text-anchor="middle">ab</text><rect x="80" y="220" width="200" height="100" fill="#FFC531" stroke="#0A0F1F" stroke-width="6"/><text x="180" y="284" font-size="40" fill="#0A0F1F" text-anchor="middle">ab</text><rect x="280" y="220" width="100" height="100" fill="#16C79A" stroke="#0A0F1F" stroke-width="6"/><text x="330" y="284" font-size="40" fill="#0A0F1F" text-anchor="middle">b²</text><text x="180" y="352" font-size="30" fill="#4A5270" text-anchor="middle">a</text><text x="330" y="352" font-size="30" fill="#4A5270" text-anchor="middle">b</text><text x="56" y="128" font-size="30" fill="#4A5270" text-anchor="middle">a</text><text x="56" y="278" font-size="30" fill="#4A5270" text-anchor="middle">b</text></g>`,
+    yellow: true,
+    quand: '<b>L’aire du grand carré</b>, ce sont les 4 morceaux&nbsp;: a², deux fois ab, et b².',
+    ex: '(x + 3)² = x² + 6x + 9',
+    piege: 'Écrire a² + b²&nbsp;: il manque 2ab. Test&nbsp;: (1 + 1)² = 4, pas 2.',
+  }),
 }));
 
 /* ---------- Post 24 · Les 6 formules de physique du brevet (9 slides : couverture, une formule par slide, unités, récap) ---------- */

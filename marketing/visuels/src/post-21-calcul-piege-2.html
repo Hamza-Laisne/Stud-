@@ -11,21 +11,22 @@
 <link rel="stylesheet" href="commun.css">
 <link rel="stylesheet" href="serie-2027.css">
 <link rel="stylesheet" href="serie-pop.css">
-<style>.duo{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}.duo .slab{padding:30px 32px}.duo .big{font-size:96px;margin-top:6px}.duo p{font-size:28px;line-height:1.3;margin-top:10px}.rgl{margin-top:40px;font-size:36px;line-height:1.38;color:#DCE4FF}.rgl b{color:var(--white)}</style>
+<style>.num{display:flex;align-items:center;gap:22px;margin-top:20px}.num .mega{font-size:104px;color:var(--blue)}.num p{font-size:34px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;line-height:1.2}.fx{margin-top:20px;font-size:100px;white-space:nowrap;line-height:1;display:flex;align-items:center;gap:.25em}.frac{display:inline-flex;flex-direction:column;align-items:center;font-size:.62em;line-height:1.15}.frac span+span{border-top:7px solid currentColor;padding-top:.08em}.duo{margin-top:30px;display:grid;grid-template-columns:470px 1fr;gap:30px;align-items:stretch}.fig{padding:14px 14px;display:flex;align-items:center}.fig svg{width:100%;height:auto;display:block}.side{display:flex;align-items:center}.q{font-size:36px;line-height:1.34;font-weight:500}.q b{font-weight:800}.ex{padding:20px 30px;margin-top:30px}.ex .label{color:var(--muted)}.ex p{font-family:var(--font-display);font-weight:800;font-size:46px;white-space:nowrap;letter-spacing:-.015em;margin-top:8px;line-height:1.22}.pg{margin-top:26px;background:#FFE3DF;color:#5C1A12;border:4px solid var(--coral-700);border-radius:24px;padding:22px 30px;font-size:32px;line-height:1.32;font-weight:600}.pg b{display:block;font-size:23px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--coral-700);margin-bottom:6px}.fx{margin-top:14px}.fx .ok{color:var(--blue)}</style>
 </head>
 <body>
-<div class="canvas post bg-blue">
+<div class="canvas post bg-paper">
 
 <div class="inner">
-  <div class="head"><img src="../../../brand/logo-stud-plus-blanc.svg" alt="Stud+"><span class="hr"><span class="lvl">Niveau 5<sup>e</sup></span><span class="pill pill-yellow">La réponse</span></span></div>
+  <div class="head"><img src="../../../brand/logo-stud-plus.svg" alt="Stud+"><span class="hr"><span class="lvl">Niveau 5<sup>e</sup></span><span class="pill pill-yellow">La réponse</span></span></div>
   <div class="grow">
   <p class="kicker">La bonne réponse</p>
-  <h2 class="mega" style="font-size:240px;margin-top:6px"><span class="y">18</span></h2>
+  <p class="mega fx">8 + 2 × 5 = <span class="ok">18</span></p>
   <div class="duo">
-    <div class="slab c"><span class="label c7">Le piège</span><p class="big c7"><span class="strike">50</span></p><p>8 + 2 = 10, puis 10 × 5. On a calculé de gauche à droite.</p></div>
-    <div class="slab m"><span class="label m7">La règle</span><p class="big m7">18</p><p>2 × 5 = 10 d’abord, puis 8 + 10. La multiplication passe avant.</p></div>
+    <div class="slab fig"><svg viewBox="0 0 440 360" aria-hidden="true"><g font-family="Bricolage Grotesque" font-weight="800"><rect x="30" y="30" width="380" height="110" rx="18" fill="#2F5BFF" stroke="#0A0F1F" stroke-width="6"/><text x="70" y="104" font-size="44" fill="#FFC531" text-anchor="middle">1</text><text x="240" y="104" font-size="50" fill="#FFFFFF" text-anchor="middle">2 × 5 = 10</text><path d="M220 150 L220 196" stroke="#0A0F1F" stroke-width="8" stroke-linecap="round"/><path d="M204 182 L220 204 L236 182" fill="none" stroke="#0A0F1F" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/><rect x="30" y="214" width="380" height="110" rx="18" fill="#FFC531" stroke="#0A0F1F" stroke-width="6"/><text x="70" y="288" font-size="44" fill="#0A0F1F" text-anchor="middle">2</text><text x="240" y="288" font-size="50" fill="#0A0F1F" text-anchor="middle">8 + 10 = 18</text></g></svg></div>
+    <div class="side"><p class="q"><b>D’abord × et ÷, ensuite + et −.</b> Vue en 5<sup>e</sup>, cette règle coûte des points jusqu’en terminale.</p></div>
   </div>
-  <p class="rgl"><b>Les priorités de calcul</b>&nbsp;: parenthèses, puis × et ÷, puis + et −. Vue en 5<sup>e</sup>, elle coûte des points jusqu’en terminale.</p>
+  <div class="slab ex b"><span class="label">Exemple</span><p>3 + 4 × 2 = 3 + 8 = 11</p></div>
+  <div class="pg"><b>Le piège</b>8 + 2 = 10, puis 10 × 5 = 50&nbsp;: on a calculé de gauche à droite.</div>
   </div>
   <div class="foot"><span class="count muted">2 / 2</span><span class="swipe"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3z"/></svg>07 82 92 38 89</span></div>
 </div>
