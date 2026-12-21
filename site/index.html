@@ -184,13 +184,13 @@ sup{font-size:.6em;line-height:0}
 /* Le prof */
 .prof h2{font-size:clamp(34px,5vw,52px)}
 .prof .lead{margin-top:18px;font-size:18px;color:var(--muted);max-width:600px}
-.creds{list-style:none;padding:0;margin:clamp(28px,4vw,40px) 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.creds{list-style:none;padding:0;margin:clamp(28px,4vw,40px) 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .creds li{border:3px solid var(--ink);border-radius:18px;padding:18px 20px;background:#fff;box-shadow:6px 6px 0 var(--ink)}
 .creds b{display:block;font:800 19px/1.15 var(--d)}
 .creds span{display:block;margin-top:4px;font-size:14px;color:var(--muted)}
 .creds li:first-child{background:var(--yellow)}.creds li:first-child span{color:var(--ink)}
 .prof .cta{margin-top:28px}
-@media(max-width:900px){.creds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.creds{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:520px){.creds{grid-template-columns:minmax(0,1fr)}}
 
 /* Étapes */
@@ -546,7 +546,6 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
       <ul class="creds">
         <li><b>Ingénieur ECE Paris</b><span>Master Data et IA, diplômé en 2026</span></li>
         <li><b>2 ans de prépa scientifique</b><span>PCSI au lycée Turgot, PSI au lycée Condorcet</span></li>
-        <li><b>Bac mention Bien</b><span>Spécialités maths et physique-chimie, option maths expertes</span></li>
         <li><b>Des cours depuis 2022</b><span>Maths et physique, collège et lycée, à domicile</span></li>
       </ul>
       <div class="cta"><a class="btn btn-ink" href="https://wa.me/33782923889?text=Bonjour%20Hamza%2C%20je%20souhaite%20r%C3%A9server%20un%20premier%20%C3%A9change%20pour%20mon%20enfant." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Échanger avec Hamza</a></div>
