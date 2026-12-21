@@ -19,7 +19,8 @@
    - la plaque de votre rue ou un repère du quartier, pour situer l’activité ;
    - votre ordinateur ouvert sur l’espace de suivi d’un élève (prénom masqué) ;
    - vos supports de cours, annales de brevet et de bac ;
-   - votre attestation de déclaration de services à la personne ou un justificatif URSSAF à l’écran.
+   - l’arrêté de déclaration SAP (n° SAP102809845) ou l’avis de situation INSEE à l’écran ;
+   - le site studplus.fr ouvert sur votre téléphone.
    Comptez de quelques jours à deux semaines pour la réponse. **Ne modifiez pas le nom ni la catégorie pendant la validation** : cela la relance.
 9. **Une fois validée** : remplissez dans l’ordre la description (§ 3), les services (§ 4), les horaires, les photos (§ 6), puis publiez le premier post (§ 8).
 10. **Lien d’avis** : dans le tableau de bord, cliquez sur **Demander des avis** et copiez le lien court. C’est ce lien que vous collerez derrière le 🔗 dans tous les messages de `messages-familles.md`.
@@ -44,98 +45,80 @@ Les matières (maths, physique-chimie) et les niveaux ne se déclarent **pas** e
 
 ## 3. Description (à coller telle quelle)
 
-**662 caractères sur 750** (compté par script, espaces comprises). Les 250 premiers caractères s’affichent avant « Plus » : ils contiennent les matières, les niveaux, le domicile et la zone.
+**581 caractères sur 750.** Les 250 premiers s’affichent avant « Plus » : matières, niveaux, domicile et zone.
 
-> Stud+, ce sont des cours particuliers de maths et de physique-chimie à domicile, du collège au lycée, à Paris et en proche banlieue. Hamza vient chez vous pour des séances de 2 h : reprendre le cours, corriger les erreurs une par une, s’entraîner sur des sujets type contrôle, brevet ou bac. Pour les parents, tout est visible dans un espace de suivi en ligne : les devoirs, le compte rendu de chaque séance, les compétences validées, les objectifs et les notes du trimestre. Stud+ est déclaré service à la personne : avec l’Avance Immédiate de l’URSSAF, le crédit d’impôt de 50 % est déduit tout de suite de la facture mensuelle, et vous ne payez que la moitié.
+> Stud+, ce sont des cours particuliers de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et en Seine-Saint-Denis. Hamza, ingénieur passé par la prépa scientifique, vient chez vous pour des séances de 2 h : reprendre le cours, corriger les erreurs une par une, s’entraîner sur des sujets type contrôle, brevet ou bac. Les parents suivent tout dans un espace en ligne : devoirs, compte rendu de chaque séance, compétences validées et notes. Stud+ est déclaré service à la personne : le crédit d’impôt de 50 % est déduit tout de suite de la facture mensuelle.
 
-Règles respectées : pas de lien, pas de numéro de téléphone, pas de promotion, pas de majuscules d’insistance, pas de liste de villes (elles vont dans la zone desservie).
+Règles respectées : pas de lien, pas de numéro, pas de promotion, pas de liste de villes (elles vont dans la zone desservie).
 
----
+## 4. Services (menu « Services » de la fiche)
 
-## 4. Services (menu « Services » de la fiche)
+**Champ « Prix » : laissez-le vide.** Google n’affiche qu’un montant brut, sans la mention du crédit d’impôt. Le tarif est donné dans la description de chaque service, toujours sous la forme « 25 € de l’heure après crédit d’impôt immédiat ».
 
-Google permet un nom, un prix et une description d’environ 300 caractères par service. Indiquez le prix **« 100 € la séance de 2 h »** et rappelez le reste à charge dans la description.
+**Cours de maths au collège (6e à 3e)**
+> Calcul, fractions, équations, géométrie, fonctions : on reprend le chapitre du moment, on comble les trous des années précédentes et on s’entraîne sur des exercices type contrôle. Compte rendu en ligne après chaque séance. 25 € de l’heure après crédit d’impôt immédiat.
 
-**Cours de maths au collège (6e à 3e)** – 100 € la séance de 2 h
-> Calcul, fractions, équations, géométrie, fonctions : on reprend le chapitre du moment, on comble les trous des années précédentes et on s’entraîne sur des exercices type contrôle. Compte rendu en ligne après chaque séance. 50 € payés après Avance Immédiate.
+**Cours de maths au lycée (seconde, première, terminale)**
+> Seconde, spécialité maths en première et en terminale : second degré, suites, dérivation, probabilités, exponentielle, intégrales. Méthode de rédaction, sujets de bac et épreuve anticipée de maths de première. 25 € de l’heure après crédit d’impôt immédiat.
 
-**Cours de maths au lycée (seconde, première, terminale)** – 100 € la séance de 2 h
-> Seconde, spécialité maths en première et en terminale : second degré, suites, dérivation, probabilités, exponentielle, intégrales. Méthode de rédaction, sujets de bac et préparation de l’épreuve anticipée de maths de première. 50 € payés après Avance Immédiate.
+**Cours de physique-chimie au collège**
+> Matière, électricité, mouvements, réactions chimiques : on comprend le phénomène avant d’apprendre la formule, puis on s’entraîne sur les exercices du brevet. 25 € de l’heure après crédit d’impôt immédiat.
 
-**Cours de physique-chimie au collège** – 100 € la séance de 2 h
-> États de la matière, électricité, mouvements, réactions chimiques : on comprend le phénomène avant d’apprendre la formule, puis on s’entraîne sur les exercices du brevet. 50 € payés après Avance Immédiate.
+**Cours de physique-chimie au lycée**
+> Spécialité physique-chimie en première et en terminale : mécanique, ondes, dosages, cinétique, acides et bases. Unités, chiffres significatifs, expression littérale : la rigueur qui fait gagner des points au bac. 25 € de l’heure après crédit d’impôt immédiat.
 
-**Cours de physique-chimie au lycée** – 100 € la séance de 2 h
-> Spécialité physique-chimie en première et en terminale : mécanique, ondes, électricité, dosages, cinétique, acides et bases. Unités, chiffres significatifs, expression littérale : la rigueur qui fait gagner des points au bac. 50 € payés après Avance Immédiate.
+**Préparation au brevet et au bac**
+> Sujets des années précédentes en conditions réelles, correction ligne à ligne, plan de révision dans l’espace de suivi. Idéal avant les brevets blancs et les bacs blancs. 25 € de l’heure après crédit d’impôt immédiat.
 
-**Préparation au brevet et au bac** – 100 € la séance de 2 h
-> Sujets des années précédentes en conditions réelles, correction ligne à ligne, plan de révision daté dans l’espace de suivi. Idéal avant les brevets blancs et les bacs blancs. 50 € payés après Avance Immédiate.
+**Stages de révision pendant les vacances**
+> Plusieurs séances de 2 h à domicile dans la même semaine, pour rattraper le retard ou préparer une épreuve. Sans acompte, facturé en fin de mois. 25 € de l’heure après crédit d’impôt immédiat.
 
-**Formule fratrie (2 enfants)** – 140 € la séance de 2 h
-> Deux enfants du même foyer suivis pendant la même séance de 2 h, chacun sur son programme, avec son propre espace de suivi. 70 € payés après Avance Immédiate.
+**Formule fratrie (2 enfants)**
+> Deux enfants du même foyer pendant la même séance de 2 h, chacun sur son programme, avec son propre espace de suivi. 35 € de l’heure pour les deux, après crédit d’impôt immédiat.
 
-**Pack Noël – 3 séances avant les épreuves blanches** – 300 €
-> 3 séances de 2 h à domicile pendant les vacances de Noël (du 19 décembre 2026 au 4 janvier 2027) pour arriver prêt aux brevets blancs et bacs blancs de janvier. 150 € payés après Avance Immédiate. Réservation avant le 14 décembre 2026. *(Supprimer ce service le 4 janvier 2027.)*
-
-**Espace de suivi en ligne pour les parents** – inclus
-> Chaque élève a son espace, partagé avec ses parents : devoirs, compte rendu après chaque séance, compétences cochées, objectifs et notes du trimestre. Inclus dans toutes les séances.
-
----
+**Espace de suivi en ligne pour les parents**
+> Chaque élève a son espace, partagé avec ses parents : devoirs, compte rendu après chaque séance, compétences cochées, objectifs et notes. Inclus dans tous les cours.
 
 ## 5. Zone desservie
 
-Google accepte **jusqu’à 20 zones**. La bonne stratégie pour Stud+ : **« Paris »** en une seule zone (elle couvre les 20 arrondissements), puis **les communes limitrophes que vous rejoignez en moins de 40 minutes**. Ne déclarez pas toute l’Île-de-France : une zone trop large attire des demandes que vous ne pourrez pas honorer, et chaque refus est une famille déçue.
+Google accepte **jusqu’à 20 zones**. Point de départ : La Courneuve, en voiture. Une zone par jour de cours (mercredi, samedi, dimanche), au plus 4 séances par jour : on déclare les villes où l’on peut enchaîner les séances sans perdre une heure dans les bouchons.
 
-**Saisie recommandée (à ajuster selon votre domicile et vos élèves actuels)**
+**Saisie recommandée**
 
 1. Paris
-2. Boulogne-Billancourt
-3. Issy-les-Moulineaux
-4. Vanves
-5. Malakoff
-6. Montrouge
-7. Saint-Mandé
-8. Vincennes
-9. Montreuil
-10. Charenton-le-Pont
-11. Ivry-sur-Seine
-12. Levallois-Perret
-13. Neuilly-sur-Seine
-14. Clichy
-15. Saint-Ouen-sur-Seine
-16. Le Pré-Saint-Gervais
-17. Les Lilas
-18. Pantin
-19. Gentilly
-20. Le Kremlin-Bicêtre
+2. La Courneuve
+3. Saint-Denis
+4. Aubervilliers
+5. Saint-Ouen-sur-Seine
+6. Pantin
+7. Bobigny
+8. Drancy
+9. Le Bourget
+10. Le Blanc-Mesnil
+11. Dugny
+12. Stains
+13. Pierrefitte-sur-Seine
+14. Épinay-sur-Seine
+15. Bondy
+16. Noisy-le-Sec
+17. Romainville
+18. Montreuil
+19. Rosny-sous-Bois
+20. Aulnay-sous-Bois
 
-**Variante si vous ne couvrez qu’une partie de Paris** : remplacez « Paris » par les arrondissements réellement desservis, saisis un par un (« Paris 15e Arrondissement », etc.), puis complétez avec les communes voisines jusqu’à 20 zones. Exemples de regroupements cohérents :
-
-| Secteur | Arrondissements | Communes limitrophes |
-|---|---|---|
-| Sud-ouest | 6e, 7e, 14e, 15e, 16e | Boulogne-Billancourt, Issy-les-Moulineaux, Vanves, Malakoff, Montrouge |
-| Sud-est | 5e, 12e, 13e | Ivry-sur-Seine, Le Kremlin-Bicêtre, Gentilly, Charenton-le-Pont, Saint-Mandé |
-| Est | 11e, 19e, 20e | Vincennes, Montreuil, Les Lilas, Le Pré-Saint-Gervais, Pantin |
-| Nord-ouest | 8e, 9e, 17e, 18e | Levallois-Perret, Neuilly-sur-Seine, Clichy, Saint-Ouen-sur-Seine |
-| Centre | 1er, 2e, 3e, 4e, 10e | (à combiner avec le secteur le plus proche de votre domicile) |
-
-**Comment ajuster en 10 minutes** : ouvrez Google Maps, placez votre domicile, et pour chaque commune vérifiez le temps de trajet en transports un mardi à 17 h. Au-delà de 40 minutes, retirez-la. Remplacez-la par une commune où habite déjà un élève : un secteur où vous êtes présent vaut mieux qu’une commune théorique.
-
-**Les arrondissements à citer dans les posts et les réponses aux avis** (Google lit ces mots) : notez les 3 à 5 arrondissements où vous avez déjà des élèves, et répétez-les naturellement (« cette semaine, séances dans le 14e et le 15e… »).
-
----
+**À ajuster** : retirez une ville où vous ne voulez pas aller, et remplacez-la par une ville où vous avez déjà un élève. Un secteur où vous êtes présent vaut mieux qu’une ville théorique.
 
 ## 6. Les autres champs
 
 | Champ | Ce qu’il faut mettre |
 |---|---|
-| Horaires | Vos **vrais** créneaux de cours et de réponse (exemple : lun.-ven. 16 h 30 – 21 h, mer. 13 h – 21 h, sam. 9 h – 19 h). Une fiche « ouverte » quand vous ne répondez pas fait perdre des appels. |
-| Horaires exceptionnels | Du 19 décembre 2026 au 3 janvier 2027 : vos créneaux du Pack Noël. Fermé le 25 décembre et le 1er janvier, si c’est votre choix. |
+| Horaires | Vos **vrais** créneaux : mercredi, samedi et dimanche, 10 h – 19 h 30. Les autres jours : « Fermé ». Une fiche « ouverte » quand vous ne répondez pas fait perdre des appels. |
+| Horaires exceptionnels | Pendant les vacances scolaires, si vous faites des stages : ajoutez les jours de stage. Fermé le 25 décembre et le 1er janvier, si c’est votre choix. |
 | Lien de discussion | Si Google le propose : `https://wa.me/33782923889` (ouvre WhatsApp directement). |
-| Date d’ouverture | La date de création de votre micro-entreprise. |
+| Date d’ouverture | 23 mars 2026 (création de la micro-entreprise). |
 | Logo | `marketing/visuels/google-business-logo.png` (ou `marketing/assets/logo-stud-plus.png`) |
 | Photo de couverture | `marketing/visuels/google-business-couverture.png`, puis, dès que possible, une vraie photo de table de travail (cahier, calculatrice, ordinateur ouvert sur l’espace de suivi). Pas de photo d’élève. |
-| Photos (5 au départ, puis 1 par semaine) | 1. Une photo de vous, souriant, en lumière du jour (les parents veulent voir qui entre chez eux). 2. Une capture du compte rendu de séance (élève fictif « Élève démo »). 3. Une capture des compétences cochées. 4. Une capture des objectifs et des notes du trimestre. 5. Le visuel `post-3-avance-immediate.png`. |
+| Photos (5 au départ, puis 1 par semaine) | Pas de photo de vous (votre choix). 1. Une table de travail (cahier, calculatrice, annales). 2. Une capture du compte rendu de séance (élève fictif « Élève démo »). 3. Une capture des compétences cochées. 4. Une capture des notes du trimestre. 5. Une couverture de vidéo « As-tu le niveau ? ». |
 
 **Jamais** de nom, de photo ou de note d’un vrai élève sans l’accord écrit des parents ; même avec l’accord, masquez le nom.
 
@@ -152,7 +135,7 @@ Une séance de 2 h coûte 100 €. Avec l’Avance Immédiate de l’URSSAF, l
 En fin de mois, je facture les séances du mois. Vous recevez un e-mail de l’URSSAF et vous avez 48 h pour valider (sans réponse, la validation est automatique). Vous ne payez alors que 50 % : l’État verse le reste. Plus besoin d’avancer l’argent jusqu’à la déclaration d’impôts.
 
 **Vous intervenez dans quelles villes ?**  
-À Paris et dans les communes limitrophes. Envoyez votre adresse sur WhatsApp : je vous réponds dans la journée si votre secteur est couvert et quels créneaux sont libres.
+À Paris et en Seine-Saint-Denis, et plus loin en Île-de-France selon les créneaux. Envoyez votre ville sur WhatsApp : je vous réponds dans la journée si votre secteur est couvert et quels créneaux sont libres.
 
 **Pour quels niveaux ?**  
 Du collège à la terminale, en maths et en physique-chimie : de la 6e jusqu’aux spécialités maths et physique-chimie, brevet et bac compris.
@@ -173,33 +156,31 @@ Par téléphone ou WhatsApp au 07 82 92 38 89. Dites-moi la classe, la mati�
 
 ## 8. Huit posts prêts à publier
 
-Format : type « Nouveauté » ou « Offre », 1 image (fichiers dans `marketing/visuels/`), bouton **Appeler** ou **En savoir plus** (vers le site). **N’écrivez jamais le numéro de téléphone dans le texte d’un post** : Google refuse les posts qui en contiennent. Le bouton s’en charge. Rythme : 1 post par semaine, le lundi.
+Format : type « Nouveauté », 1 image (fichiers dans `marketing/visuels/`), bouton **Appeler** ou **En savoir plus** (vers studplus.fr). **Jamais de numéro de téléphone dans le texte** : Google refuse ces posts, le bouton s’en charge. Rythme : 1 post par semaine, le lundi.
 
-**Post 1 – Lancement (semaine du 16 novembre)** · Visuel : `post-1-presentation.png` · Bouton : Appeler
-> Maths et physique-chimie, du collège au lycée, à domicile à Paris et en proche banlieue. Je m’appelle Hamza et je viens chez vous pour des séances de 2 h : on reprend le cours, on corrige les erreurs une par une, on s’entraîne sur des sujets type contrôle. Après chaque séance, les parents reçoivent un compte rendu dans l’espace de suivi en ligne de leur enfant. Appelez-moi pour en parler.
+**Post 1 – Lancement** · Visuel : `post-1-presentation.png` · Bouton : Appeler
+> Maths et physique-chimie, de la 6e à la terminale, à domicile à Paris et en Seine-Saint-Denis. Je m’appelle Hamza, ingénieur passé par la prépa scientifique, et je viens chez vous pour des séances de 2 h : on reprend le cours, on corrige les erreurs une par une, on s’entraîne sur des sujets type contrôle. Après chaque séance, les parents reçoivent un compte rendu en ligne.
 
-**Post 2 – L’espace de suivi (semaine du 23 novembre)** · Visuel : `post-2-suivi-en-ligne.png` · Bouton : En savoir plus
-> « Alors, ce cours ? » « Bien. » Fini les comptes rendus en un mot. Chez Stud+, chaque élève a un espace en ligne partagé avec ses parents : les devoirs à faire, ce qu’on a travaillé à chaque séance, les compétences cochées une à une, les objectifs et les notes du trimestre. Vous voyez la progression au lieu de la deviner.
+**Post 2 – L’espace de suivi** · Visuel : capture du compte rendu (Élève démo) · Bouton : En savoir plus
+> « Alors, ce cours ? » « Bien. » Fini les comptes rendus en un mot. Chez Stud+, chaque élève a un espace en ligne partagé avec ses parents : les devoirs, ce qu’on a travaillé à chaque séance, les compétences cochées une à une, les notes du trimestre. Vous voyez la progression au lieu de la deviner.
 
-**Post 3 – Avance Immédiate (semaine du 30 novembre)** · Visuel : `post-3-avance-immediate.png` · Bouton : Appeler
-> 100 € la séance de 2 h, 50 € à payer. Stud+ est déclaré service à la personne : avec l’Avance Immédiate de l’URSSAF, le crédit d’impôt de 50 % est déduit tout de suite. En fin de mois, vous recevez un e-mail de l’URSSAF, vous validez en 48 h (sinon c’est automatique) et vous payez la moitié. Rien à avancer jusqu’à la déclaration d’impôts.
+**Post 3 – Le crédit d’impôt immédiat** · Visuel : `post-19-vingt-cinq-euros-4.png` · Bouton : Appeler
+> 25 € de l’heure après crédit d’impôt immédiat. Stud+ est déclaré service à la personne : avec l’avance immédiate de l’URSSAF, la moitié est déduite tout de suite. En fin de mois, vous recevez un e-mail de l’URSSAF, vous validez en 48 h (sinon c’est automatique) et vous payez la moitié. Rien à avancer jusqu’à la déclaration d’impôts.
 
-**Post 4 – Pack Noël (type Offre, du 1er au 13 décembre)** · Visuel : `post-4-pack-noel.png` · Bouton : Appeler
-> Brevet blanc ou bac blanc en janvier ? Le Pack Noël, ce sont 3 séances de 2 h à domicile pendant les vacances (du 19 décembre au 4 janvier) pour revoir les chapitres au programme de l’épreuve et s’entraîner sur de vrais sujets. 300 €, soit 150 € payés après Avance Immédiate. Je suis seul à assurer les séances : le nombre de places est limité. Réservation avant le 14 décembre.
+**Post 4 – Épreuves blanches de janvier** · Visuel : `post-9-sprint-janvier.png` · Bouton : Appeler
+> Brevet blanc ou bac blanc en janvier ? On reprend les chapitres au programme de l’épreuve et on s’entraîne sur de vrais sujets, à domicile, en séances de 2 h. Un seul prof, un seul agenda : les créneaux du mercredi, du samedi et du dimanche partent vite.
 
-**Post 5 – Conseil physique-chimie (semaine du 7 décembre)** · Visuel : `post-6-erreurs-physique-chimie.png` · Bouton : En savoir plus
-> 3 erreurs qui coûtent des points en physique-chimie au lycée : 1. oublier de convertir les unités (des km/h et des secondes dans le même calcul) ; 2. confondre masse et poids (« son poids est de 60 kg » : non, c’est sa masse ; le poids est une force, en newtons) ; 3. recopier tous les chiffres de la calculatrice au lieu de respecter les chiffres significatifs des données. Corrigez ces trois réflexes et les copies changent.
+**Post 5 – Conseil physique-chimie** · Visuel : `post-14-enigme-physique-1.png` · Bouton : En savoir plus
+> 3 erreurs qui coûtent des points en physique-chimie au lycée : 1. oublier de convertir les unités ; 2. confondre masse et poids (le poids est une force, en newtons) ; 3. recopier tous les chiffres de la calculatrice au lieu de respecter les chiffres significatifs. Corrigez ces trois réflexes et les copies changent.
 
-**Post 6 – Dernier rappel Pack Noël (le 10 décembre)** · Visuel : `post-4-pack-noel.png` · Bouton : Appeler
-> Plus que quelques jours pour réserver le Pack Noël : 3 séances de 2 h à domicile pendant les vacances, 150 € payés après Avance Immédiate. On fixe ensemble les dates entre le 19 décembre et le 3 janvier, et le programme est déjà dans l’espace de suivi de votre enfant le jour de la première séance. Réservation avant le 14 décembre.
+**Post 6 – Le défi de la semaine** · Visuel : une couverture « As-tu le niveau ? » · Bouton : En savoir plus
+> Chaque semaine, 4 défis sans calculatrice, 5 secondes chacun, de la 6e à la terminale. Votre enfant a-t-il le niveau ? Les vidéos sont sur TikTok et Instagram, et les réponses en commentaire.
 
-**Post 7 – Parrainage (semaine du 14 décembre)** · Visuel : `post-5-parrainage.png` · Bouton : En savoir plus
-> Vous connaissez une famille qui cherche un prof de maths ou de physique-chimie ? Recommandez Stud+ : la famille que vous parrainez a sa 1re heure de cours offerte, et vous recevez une séance de 2 h offerte quand elle a fait sa 4e séance. Il suffit qu’elle donne votre nom lors de son premier message.
+**Post 7 – Maths et physique, même combat** · Visuel : `post-1-presentation.png` · Bouton : En savoir plus
+> En physique, beaucoup d’élèves bloquent sur l’outil mathématique, pas sur la physique. Avoir le même prof pour les deux matières, c’est un seul fil conducteur : la dérivée vue en maths devient la vitesse en physique, et tout s’éclaire.
 
-**Post 8 – Rentrée de janvier (semaine du 4 janvier 2027)** · Visuel : `post-1-presentation.png` · Bouton : Appeler
-> Le 2e trimestre se joue en janvier : épreuves blanches, chapitres plus lourds, premiers choix d’orientation. Stud+ ouvre de nouveaux créneaux à domicile en maths et physique-chimie, du collège au lycée. 50 € la séance de 2 h après Avance Immédiate, compte rendu en ligne après chaque séance. Appelez pour réserver le vôtre.
-
----
+**Post 8 – Stages des vacances d’hiver** · Visuel : `post-9-sprint-janvier.png` · Bouton : Appeler
+> Pendant les vacances d’hiver, Stud+ propose des stages de révision à domicile : plusieurs séances de 2 h dans la même semaine pour rattraper le retard ou préparer le brevet et le bac. 25 € de l’heure après crédit d’impôt immédiat, sans acompte. Places limitées.
 
 ## 9. Obtenir les 10 premiers avis en 3 semaines
 
