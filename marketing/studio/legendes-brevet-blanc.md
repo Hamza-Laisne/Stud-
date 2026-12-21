@@ -15,7 +15,7 @@
 | Date | Heure | Post | Format | Objectif |
 |---|---|---|---|---|
 | Dim. 27 déc. | 18 h | 29 · Brevet blanc : le plan en 3 semaines | Carrousel 4 | Enregistrements, partages |
-| Mar. 29 déc. | 18 h | 30 · Fiche : les 6 formules de maths du brevet | Carrousel 2 | Enregistrements |
+| Mar. 29 déc. | 18 h | 30 · Les 6 formules de maths du brevet (une par slide) | Carrousel 8 | Enregistrements |
 | Mer. 30 déc. | 18 h | 31 · Défi Pythagore (14, 10 ou 48 cm ?) | Carrousel 2 | Commentaires |
 | Dim. 3 janv. | 18 h | 32 · Pythagore ou Thalès ? | Carrousel 2 | Enregistrements |
 | Mar. 5 janv. | 18 h | 33 · Vrai ou faux : + 20 % puis − 20 % | Carrousel 2 | Commentaires |
@@ -46,7 +46,7 @@ Le 31 décembre est évité (réveillon : peu de monde en ligne). La série s'ar
 ## Post 30 · Fiche : les 6 formules de maths du brevet
 > Les 6 formules de maths à connaître avant le brevet blanc. Enregistrez la fiche 📌
 >
-> Calcul littéral, Pythagore, Thalès, fonction affine, pourcentages, probabilités. Et slide 2 : les 3 erreurs qui coûtent des points, même quand on connaît la formule.
+> Une formule par slide, avec un exemple et le piège qui coûte des points : calcul littéral, Pythagore, Thalès, fonction affine, pourcentages, probabilités. Le récap complet est sur la dernière slide.
 >
 > Cours particuliers de maths et de physique-chimie à domicile, à Paris et dans toute l'Île-de-France. 25 € de l'heure, après crédit d'impôt immédiat.
 > 📲 07 82 92 38 89
@@ -140,6 +140,7 @@ Le 31 décembre est évité (réveillon : peu de monde en ligne). La série s'ar
 - **Thalès** : AM/AB = AN/AC = MN/BC quand (MN) // (BC) ; réciproques de Pythagore et de Thalès pour prouver un angle droit ou un parallélisme (programme de cycle 4).
 - **Pourcentages** : 100 × 1,2 = 120 ; 120 × 0,8 = 96 ; 1,2 × 0,8 = 0,96, soit − 4 %.
 - **Masse et poids** : P = m × g ; g ≈ 9,8 N/kg sur Terre et ≈ 1,6 N/kg sur la Lune. 50 × 9,8 = 490 N ; 50 × 1,6 = 80 N. La masse ne dépend pas du lieu.
+- **Post 30, exemples** : 3(x + 4) = 3x + 12 ; 3² + 4² = 25, √25 = 5 ; MN = 9 × 2 ÷ 6 = 3 ; f(3) = 2 × 3 + 1 = 7 ; 80 × 1,15 = 92 ; 3 rouges sur 8 boules : 3/8.
 - **Probabilités** : nombres premiers de 1 à 6 : 2, 3, 5 (1 n'est pas premier : il n'a qu'un diviseur). 3/6 = 1/2.
 - **pH** : acide < 7, neutre = 7, basique > 7 ; la dilution rapproche le pH de 7. Valeurs d'exemple données en « ≈ » (jus de citron ≈ 2, vinaigre ≈ 3, eau de mer ≈ 8, savon ≈ 10, eau de Javel ≈ 12), elles varient selon les produits.
 - **Jour J** : les sujets de maths du brevet précisent que toute trace de recherche, même incomplète, est prise en compte dans la notation. **À vérifier par Hamza** : l'ordre libre des exercices (« les exercices sont indépendants ») sur le sujet de son collège.

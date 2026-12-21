@@ -52,11 +52,40 @@ semaines.forEach(([when, h, items, next], i) => {
   }));
 });
 
-/* ---------- Post 30 · Fiche : les 6 formules de maths du brevet (2 slides) ---------- */
+/* ---------- Post 30 · Les 6 formules de maths du brevet (8 slides : couverture, une formule par slide, récap) ---------- */
+const FORMULES = [
+  ['Calcul littéral', 'k(a + b) = ka + kb', 'Pour développer&nbsp;: le nombre devant la parenthèse multiplie <b>chaque</b> terme.', '3(x + 4) = 3x + 12', '3(x + 4) = 3x + 4&nbsp;: le 4 n’a pas été multiplié.'],
+  ['Pythagore', 'BC² = AB² + AC²', 'Dans un triangle rectangle en A. BC est le grand côté, l’hypoténuse.', 'AB = 3, AC = 4 → BC² = 9 + 16 = 25 → BC = 5', 'S’arrêter à BC² = 25. Il manque la racine carrée&nbsp;: <span class="nowrap">BC = 5.</span>'],
+  ['Thalès', 'AM/AB = AN/AC = MN/BC', 'Quand (MN) et (BC) sont parallèles. Le petit triangle en haut, le grand en bas.', 'AM = 2, AB = 6, BC = 9 → MN = 9 × 2 ÷ 6 = 3', 'Mélanger les côtés des deux triangles dans une même fraction.'],
+  ['Fonction affine', 'f(x) = ax + b', 'a est le coefficient directeur, b l’ordonnée à l’origine.', 'f(x) = 2x + 1 → l’image de 3 est f(3) = 7', 'Confondre image et antécédent&nbsp;: 7 est l’image de 3, et 3 un antécédent de 7.'],
+  ['Pourcentages', 'prix × (1 + t/100)', 'Pour une hausse de t&nbsp;%. Pour une baisse&nbsp;: <span class="nowrap">prix × (1 − t/100).</span>', '80 € + 15 % → 80 × 1,15 = 92 €', 'Croire que + 20 % puis − 20 % s’annulent. On finit à <span class="nowrap">− 4 %.</span>'],
+  ['Probabilité', 'P = <span class="frac"><span>cas favorables</span><span>cas possibles</span></span>', 'Une probabilité est toujours comprise entre 0 et 1.', '3 boules rouges et 5 bleues → P(rouge) = 3/8', 'Diviser par le nombre de boules bleues (3/5) au lieu du total (8).'],
+];
 out.push(page({
-  nom: 'post-30-fiche-maths-brevet-1', titre: 'Post 30 · Fiche maths du brevet (1/2)', bg: 'blue', pill: 'Fiche à enregistrer', count: '1 / 2', next: 'Les pièges',
+  nom: 'post-30-fiche-maths-brevet-1', titre: 'Post 30 · Les 6 formules du brevet (1/8)', bg: 'blue', pill: 'Fiche à enregistrer', count: '1 / 8', next: 'Formule 1',
+  deco: '<span class="plus" style="--s:130px; right:90px; top:860px"></span>',
+  css: `.chips{margin-top:50px;display:flex;flex-wrap:wrap;gap:18px}.chips .sticker{font-size:38px}.sub{margin-top:50px;font-size:38px;line-height:1.35;color:#DCE4FF;font-weight:500}.sub b{color:var(--white)}`,
+  body: `  <p class="kicker">Maths · Brevet blanc</p>
+  <h1 class="t-xxl">Les 6 formules de maths <span class="hl">du brevet.</span></h1>
+  <div class="chips">${FORMULES.map(([c], i) => `<span class="sticker${i % 3 === 0 ? ' y' : ''}" style="--r:${[-3, 2, -1, 3, -2, 1][i]}deg">${c}</span>`).join('')}</div>
+  <p class="sub">Une formule par slide, avec un exemple et <b>le piège qui coûte des points.</b></p>`,
+}));
+FORMULES.forEach(([chap, f, quand, ex, piege], i) => {
+  const yellow = i % 2 === 1;
+  out.push(page({
+    nom: `post-30-fiche-maths-brevet-${i + 2}`, titre: `Post 30 · Les 6 formules du brevet (${i + 2}/8)`, bg: yellow ? 'yellow' : 'paper', pill: `Formule ${i + 1} / 6`, pillCls: yellow ? INK_Y : 'pill-blue', count: `${i + 2} / 8`, next: i === 5 ? 'Le récap' : `Formule ${i + 2}`,
+    css: `.num{display:flex;align-items:center;gap:24px;margin-top:56px}.num .mega{font-size:170px;color:${yellow ? 'var(--ink)' : 'var(--blue)'}}.num p{font-size:38px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;line-height:1.2}.fx{margin-top:34px;font-size:${[104, 112, 86, 128, 104, 96][i]}px;white-space:nowrap;line-height:1;display:flex;align-items:center;gap:.25em}.frac{display:inline-flex;flex-direction:column;align-items:center;font-size:.62em;line-height:1.15}.frac span+span{border-top:7px solid currentColor;padding-top:.08em}.q{margin-top:36px;font-size:37px;line-height:1.35;font-weight:500}.q b{font-weight:800}.ex{margin-top:44px}.ex .label{color:var(--muted)}.ex p{font-family:var(--font-display);font-weight:800;font-size:${ex.length > 34 ? 44 : 56}px;letter-spacing:-.015em;margin-top:10px;line-height:1.2}.pg{margin-top:34px;display:flex;gap:20px;align-items:flex-start;background:#FFE3DF;color:#5C1A12;border:4px solid var(--coral-700);border-radius:24px;padding:28px 32px;font-size:34px;line-height:1.32;font-weight:600}.pg b{display:block;font-size:24px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--coral-700);margin-bottom:6px}`,
+    body: `  <div class="num"><span class="mega">${i + 1}</span><p>${chap}</p></div>
+  <p class="mega fx">${f}</p>
+  <p class="q">${quand}</p>
+  <div class="slab ex${yellow ? '' : ' b'}"><span class="label">Exemple</span><p>${ex}</p></div>
+  <div class="pg"><span><b>Le piège</b>${piege}</span></div>`,
+  }));
+});
+out.push(page({
+  nom: 'post-30-fiche-maths-brevet-8', titre: 'Post 30 · Les 6 formules du brevet (8/8)', bg: 'blue', pill: 'Le récap', count: '8 / 8', next: 'SAVE',
   css: `.fiche{margin-top:34px}.fiche td{height:104px;font-size:42px;padding:0 26px}.fiche th{padding:18px 26px}.fiche td.g{font-family:var(--font-body);font-size:28px;font-weight:700;white-space:normal;line-height:1.2;width:31%}.fiche small{font-family:var(--font-body);font-size:22px;font-weight:600;color:var(--muted)}`,
-  body: `  <h2 class="t-l">Les 6 formules de maths <span class="hl">du brevet.</span></h2>
+  body: `  <h2 class="t-l">Le récap <span class="hl">à enregistrer.</span></h2>
   <table class="fiche">
     <tr><th>Chapitre</th><th>La formule</th></tr>
     <tr><td class="g">Calcul littéral</td><td>k(a + b) = ka + kb</td></tr>
@@ -66,17 +95,6 @@ out.push(page({
     <tr class="hi"><td class="g">Hausse de t&nbsp;%</td><td>prix × (1 + t/100)</td></tr>
     <tr><td class="g">Probabilité</td><td>cas favorables / cas possibles</td></tr>
   </table>`,
-}));
-out.push(page({
-  nom: 'post-30-fiche-maths-brevet-2', titre: 'Post 30 · Fiche maths du brevet (2/2)', bg: 'paper', pill: 'Les pièges', pillCls: 'pill-blue', count: '2 / 2', next: 'SAVE',
-  css: NUM + `.tp{margin-top:34px;font-size:32px;line-height:1.38}`,
-  body: `  <p class="kicker">Connaître la formule ne suffit pas</p>
-  <h2 class="t-l">3 erreurs qui coûtent <span class="c7">des points.</span></h2>
-  <ol class="nl">
-    <li><span class="n">1</span><span><b>Le résultat sans le calcul.</b><span class="t">Au brevet, la démarche compte&nbsp;: une réponse juste sans calcul rapporte peu.</span></span></li>
-    <li><span class="n">2</span><span><b>Arrondir trop tôt.</b><span class="t">Gardez la valeur exacte jusqu’au bout, et n’arrondissez qu’à la dernière ligne.</span></span></li>
-    <li><span class="n">3</span><span><b>Oublier l’unité.</b><span class="t">« 10 » ne veut rien dire. « 10 cm », si. Finissez par une phrase de réponse.</span></span></li>
-  </ol>`,
 }));
 
 /* ---------- Post 31 · Défi Pythagore (2 slides) ---------- */
