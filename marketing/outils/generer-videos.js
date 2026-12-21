@@ -12,7 +12,7 @@ const VOIX_INTRO = (code) => `../audio/voix-intro-${code}.mp3`;
 const VOIX_DEBUT = 0.15;
 const MUSIQUE = ''; // pas de musique (choix de Hamza). Une musique reste dispo : '../audio/musique-quiz.mp3'
 const THINK = 5;     // temps pour répondre (compte à rebours 5 → 1)
-const SEG = 13;      // durée d'un défi : question, 5 s de réflexion, puis 5 s pour lire la correction
+const SEG = 11;      // durée d'un défi : question, 5 s de réflexion, puis ~4 s de correction (voix + explication)
 const OUTRO = 4.4;   // question finale parlée : « Combien avez-vous eu de bonnes réponses ? Dites-le-nous en commentaire ! »
 const VOIX_FIN = '../audio/voix-fin-a.mp3';
 // « La bonne réponse, c'est la A / B / C ! » : 3 prises réutilisées dans toutes les vidéos.
