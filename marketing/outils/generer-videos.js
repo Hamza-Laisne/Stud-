@@ -6,8 +6,9 @@ const path = require('path');
 const SRC = path.resolve(__dirname, '../videos/src');
 fs.mkdirSync(SRC, { recursive: true });
 
-const INTRO = 3.7;   // accroche parlée, calée sur la voix : « Vérifions si tu es au niveau. Réponds en cinq secondes ! »
-const VOIX = '../audio/voix-intro-b.mp3';  // prise ElevenLabs (voix Raphael), mots à 0,15–1,5 s puis 1,8–3,4 s
+const INTRO = 3.9;   // accroche parlée, calée sur la voix : « Vérifions si tu as le niveau cinquième. Réponds en cinq secondes ! »
+// Une prise par classe (voix Raphael) : « niveau » vers 1,1 s, « Réponds » vers 2,3 s, fin vers 3,6 s.
+const VOIX_INTRO = (code) => `../audio/voix-intro-${code}.mp3`;
 const VOIX_DEBUT = 0.15;
 const MUSIQUE = ''; // pas de musique (choix de Hamza). Une musique reste dispo : '../audio/musique-quiz.mp3'
 const THINK = 5;     // temps pour répondre (compte à rebours 5 → 1)
@@ -25,6 +26,7 @@ const VIDEOS = [
     nom: 'video-01-defis-5e',
     titre: '4 calculs piège, spécial 5e',
     niveau: '5<sup>e</sup>',
+    code: '5e',
     accroche: ['4 calculs.', 'Combien tu en as', '<em>juste&nbsp;?</em>'],
     fond: 'yellow',
     q: [
@@ -42,6 +44,7 @@ const VIDEOS = [
     nom: 'video-02-defis-4e',
     titre: '4 calculs piège, spécial 4e',
     niveau: '4<sup>e</sup>',
+    code: '4e',
     accroche: ['4 calculs.', 'Combien tu en as', '<em>juste&nbsp;?</em>'],
     fond: 'yellow',
     q: [
@@ -100,7 +103,7 @@ function page(v) {
   const total = INTRO + n * SEG + OUTRO;
   const segs = v.q.map((q, i) => segment(q, i, n, INTRO + i * SEG, v.niveau)).join('');
   const tO = INTRO + n * SEG;
-  const sfx = [[0.05, 'pop', 0.8, 1], [1.75, 'whoosh', 0.8, 1.2]]
+  const sfx = [[0.05, 'pop', 0.8, 1], [2.2, 'whoosh', 0.8, 1.2]]
     .concat(...v.q.map((q, i) => sonsSegment(i, INTRO + i * SEG, q[1].length)))
     .concat([[tO - 0.12, 'whoosh', 1, 1], [tO + 0.25, 'pop', 0.8, 1], [tO + 2.2, 'pop', 0.8, 1.1]])
     .map(([t, nom, g, vit]) => [Number(t.toFixed(3)), nom, g, vit]);
@@ -159,7 +162,7 @@ sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
 @keyframes bad{to{opacity:.3;transform:scale(.94)}}
 </style>
 </head>
-<body data-duration="${total}" data-cover="3.2" data-voix='${JSON.stringify([[VOIX, VOIX_DEBUT], ...v.q.map((q, i) => [VOIX_REPONSE(q[2]), Number((INTRO + i * SEG + 1.8 + THINK + VOIX_REPONSE_DELAI).toFixed(2))]), [VOIX_FIN, Number((tO + 0.3).toFixed(2))]])}' data-sfx='${JSON.stringify(sfx)}' data-musique="${MUSIQUE}">
+<body data-duration="${total}" data-cover="3.2" data-voix='${JSON.stringify([[VOIX_INTRO(v.code), VOIX_DEBUT], ...v.q.map((q, i) => [VOIX_REPONSE(q[2]), Number((INTRO + i * SEG + 1.8 + THINK + VOIX_REPONSE_DELAI).toFixed(2))]), [VOIX_FIN, Number((tO + 0.3).toFixed(2))]])}' data-sfx='${JSON.stringify(sfx)}' data-musique="${MUSIQUE}">
 <script>
 // Ajuste la taille de chaque calcul pour que la réponse tienne avant x = 940 (zone sûre).
 addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
@@ -179,9 +182,9 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
 <img class="logo" src="../../../brand/logo-stud-plus-sur-jaune.svg" alt="Stud+">
 <p class="band"><b>Spécial ${v.niveau}</b> · ${n} défis sans calculatrice</p>
 <section class="intro" style="animation:show .01s 0s both, hide .25s ${f(INTRO - 0.25)}s forwards">
-  <p class="big" style="top:640px"><span style="animation:up .3s .1s both, out .15s 1.65s forwards">Vérifions si</span><span style="animation:up .3s .35s both, out .15s 1.65s forwards">tu es <em>au niveau.</em></span></p>
-  <p class="big" style="top:640px"><span style="animation:up .3s 1.75s both">Réponds en</span><span style="animation:up .3s 1.95s both"><em>5&nbsp;secondes.</em></span></p>
-  <div class="timer" style="top:1000px;opacity:0;animation:up .3s 1.85s both"><i style="animation:bar ${f(INTRO - 2.0)}s 1.9s linear forwards"></i></div>
+  <p class="big" style="top:600px"><span style="animation:up .3s .1s both, out .15s 2.15s forwards">Vérifions si</span><span style="animation:up .3s .55s both, out .15s 2.15s forwards">tu as le</span><span style="animation:up .3s 1.05s both, out .15s 2.15s forwards"><em>niveau ${v.niveau}</em></span></p>
+  <p class="big" style="top:640px"><span style="animation:up .3s 2.25s both">Réponds en</span><span style="animation:up .3s 2.45s both"><em>5&nbsp;secondes.</em></span></p>
+  <div class="timer" style="top:1000px;opacity:0;animation:up .3s 2.35s both"><i style="animation:bar ${f(INTRO - 2.5)}s 2.4s linear forwards"></i></div>
 </section>
 ${segs}
 <section class="outro" style="animation:show .01s ${f(tO)}s both">
