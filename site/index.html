@@ -16,7 +16,7 @@
 <meta property="og:image" content="https://studplus.fr/img/og-stud-plus.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Stud+ : cours de maths et physique-chimie à domicile, 25 € de l’heure après crédit d’impôt immédiat">
+<meta property="og:image:alt" content="Stud+ : cours de maths et physique-chimie à domicile, 25 € de l’heure après crédit d’impôt immédiat">
 <meta name="theme-color" content="#FFC531">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../favicon.png">
@@ -43,7 +43,7 @@
 <style>
 @font-face {font-family: 'Bricolage Grotesque';font-style: normal;font-weight: 600 800;font-stretch: 100%;font-display: swap;src: url(fonts/bricolage-latin-ext.woff2) format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}@font-face {font-family: 'Bricolage Grotesque';font-style: normal;font-weight: 600 800;font-stretch: 100%;font-display: swap;src: url(fonts/bricolage-latin.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}@font-face {font-family: 'Inter';font-style: normal;font-weight: 400 800;font-display: swap;src: url(fonts/inter-latin-ext.woff2) format('woff2');unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;}@font-face {font-family: 'Inter';font-style: normal;font-weight: 400 800;font-display: swap;src: url(fonts/inter-latin.woff2) format('woff2');unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;}
 /* Style « pop » des posts Stud+ : aplats jaune, bleu, blanc, rouge ; cartes blanches bordées d’encre, ombre dure ; étiquettes inclinées. Palette fixe, claire, dans les deux thèmes. */
-:root{color-scheme:light;--ink:#0A0F1F;--blue:#2F5BFF;--blue-700:#2449D8;--blue-soft:#E8EDFF;--yellow:#FFC531;--coral:#FF5B4A;--coral-700:#D93A2B;--mint:#16C79A;--mint-700:#0B7A5C;--paper:#F7F8FC;--white:#FFF;--muted:#4A5270;--d:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;--b:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--gut:max(5vw,16px);--sh:8px 8px 0 var(--ink)}
+:root{color-scheme:light;--ink:#0A0F1F;--blue:#2F5BFF;--blue-700:#2449D8;--blue-soft:#E8EDFF;--yellow:#FFC531;--coral:#FF5B4A;--coral-700:#D93A2B;--mint:#16C79A;--mint-700:#0B7A5C;--paper:#F7F8FC;--white:#FFF;--muted:#4A5270;--d:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;--b:"Inter",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;--gut:max(16px,min(5vw,40px));--sh:8px 8px 0 var(--ink)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.55 var(--b);overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -86,7 +86,7 @@ sup{font-size:.6em;line-height:0}
 .ico{width:20px;height:20px;flex:none}
 
 /* Boutons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border:3px solid var(--ink);border-radius:16px;font:800 17px/1 var(--b);text-decoration:none;cursor:pointer;box-shadow:5px 5px 0 var(--ink);transition:transform .12s,box-shadow .12s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:8px 24px;text-align:center;border:3px solid var(--ink);border-radius:16px;font:800 17px/1.15 var(--b);text-decoration:none;cursor:pointer;box-shadow:5px 5px 0 var(--ink);transition:transform .12s,box-shadow .12s}
 .btn:hover{transform:translate(-2px,-2px);box-shadow:7px 7px 0 var(--ink)}
 .btn:active{transform:translate(3px,3px);box-shadow:2px 2px 0 var(--ink)}
 .btn:focus-visible,.lv:focus-visible,.tab:focus-visible,summary:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,.stepper button:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
@@ -94,7 +94,7 @@ sup{font-size:.6em;line-height:0}
 .btn-wa{background:#25D366;color:var(--ink)}
 .btn-w{background:#fff;color:var(--ink)}
 .btn-y{background:var(--yellow);color:var(--ink)}
-.btn svg{width:22px;height:22px}
+.btn svg{width:22px;height:22px;flex:none}
 
 /* Navigation */
 .nav{position:sticky;top:0;z-index:50;background:#fff;border-bottom:3px solid var(--ink);padding-top:env(safe-area-inset-top,0px)}
@@ -121,7 +121,7 @@ sup{font-size:.6em;line-height:0}
 /* Accueil */
 .hero{padding-block:clamp(40px,7vw,88px) clamp(64px,8vw,104px)}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,.82fr);gap:clamp(32px,4vw,48px);align-items:center}
-.hero h1{font-size:clamp(46px,7.4vw,92px);line-height:.98;margin-top:22px}
+.hero h1{font-size:clamp(40px,7.4vw,92px);line-height:.98;margin-top:22px}
 .hero .sub{margin-top:24px;font-size:clamp(17px,1.8vw,20px);font-weight:500;max-width:560px}
 .hero .sub b{font-weight:800}
 .cta{display:flex;flex-wrap:wrap;gap:16px;margin-top:30px}
@@ -153,7 +153,7 @@ sup{font-size:.6em;line-height:0}
 .cr{display:grid;gap:10px;margin-top:14px}
 .cr div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;align-items:start;border:2px solid var(--ink);border-radius:14px;padding:10px 12px;font-size:14px;line-height:1.4}
 .cr b{font-size:11px;letter-spacing:.07em;text-transform:uppercase;padding-top:2px}
-.cr .vu b{color:var(--blue-700)}.cr .pf{background:#D6F7EC}.cr .pf b{color:var(--mint-700)}.cr .rv2{background:#FFE3DF}.cr .rv2 b{color:#A8261A}
+@media(max-width:400px){.cr div{grid-template-columns:minmax(0,1fr);gap:4px}}.cr .vu b{color:var(--blue-700)}.cr .pf{background:#D6F7EC}.cr .pf b{color:var(--mint-700)}.cr .rv2{background:#FFE3DF}.cr .rv2 b{color:#A8261A}
 .math{font-family:ui-monospace,Menlo,monospace;font-size:.95em;white-space:nowrap}
 .hw{display:grid;gap:10px;margin-top:14px;font-size:14px;line-height:1.4}
 .hw div{display:flex;gap:12px;border:2px solid var(--ink);border-radius:14px;padding:10px 12px}
@@ -222,7 +222,7 @@ sup{font-size:.6em;line-height:0}
 .prog h3 i{width:14px;height:14px;border-radius:50%;border:2px solid var(--ink)}
 .prog ul{margin:16px 0 0;padding-left:20px;display:grid;gap:8px;font-size:16px}
 .prog .goal{background:var(--yellow);display:flex;flex-direction:column}
-.prog .goal .btn{margin-top:auto;align-self:flex-start;font-size:15px;min-height:46px;padding-inline:16px}
+.prog .goal .btn{margin-top:auto;align-self:flex-start;font-size:15px;min-height:46px;padding-inline:16px;white-space:nowrap}
 .prog .goal p{margin-bottom:22px}
 .prog .goal .exam{font:800 34px/1.05 var(--d);margin-top:10px}
 .prog .goal p{margin-top:12px;font-size:16px}
@@ -270,7 +270,9 @@ sup{font-size:.6em;line-height:0}
 .res .tot span{font-weight:800}
 .res .tot small{display:block;font-size:13px;font-weight:600}
 .res .tot strong{font:800 34px var(--d);white-space:nowrap;font-variant-numeric:tabular-nums}
-.res b{font-variant-numeric:tabular-nums}
+.res b{font-variant-numeric:tabular-nums;white-space:nowrap}
+.res b,.res .tot strong{flex:none}
+@media(max-width:360px){.sim{padding-inline:18px}.res .tot{padding:12px}.res .tot strong{font-size:28px}}
 .sim .btn{width:100%;margin-top:22px}
 @media(max-width:440px){.sim .btn,.plan .btn{font-size:15px;padding-inline:12px;gap:8px}}.plan .btn{width:100%}
 .note{margin-top:14px;font-size:13px;color:var(--muted)}
@@ -348,6 +350,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
 .foot a{font-weight:700;color:var(--ink);text-underline-offset:3px;overflow-wrap:anywhere}
 .f-low{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px;border-top:2px solid var(--ink);padding-top:18px;font-size:13px;font-weight:600}
 @media(max-width:800px){.foot{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.f-brand{grid-column:1/-1}}
+@media(max-width:420px){.foot{grid-template-columns:minmax(0,1fr)}}
 .cta-c{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:clamp(32px,5vw,48px)}
 .cta-c p{font-weight:600;color:var(--muted)}
 .mbar{display:none}
@@ -461,7 +464,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
       </div>
       <div class="panel" role="tabpanel" id="p-cr" aria-labelledby="t-cr">
         <p class="ph">Séance du mardi 3 novembre</p>
-        <p class="meta">2&nbsp;h · Chapitre 3 : dérivation</p>
+        <p class="meta">2&nbsp;h · Chapitre 3 : dérivation</p>
         <div class="cr">
           <div class="vu"><b>Vu</b><span>Dérivée d’un produit <span class="math">(uv)′ = u′v + uv′</span>, nombre dérivé et tangente.</span></div>
           <div class="pf"><b>Point fort</b><span>Calcul de <span class="math">f′(x)</span> propre, sans erreur de signe.</span></div>
@@ -472,8 +475,8 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
         <p class="ph">À faire avant la prochaine séance</p>
         <p class="meta">Mis à jour après chaque cours</p>
         <div class="hw">
-          <div><i>jeu.<strong>5</strong></i><span><b>Exercices 32 et 35</b><br>Tangentes : refaire la méthode vue en séance.</span></div>
-          <div><i>sam.<strong>7</strong></i><span><b>Fiche « dériver un produit »</b><br>La relire et l’appliquer sur 3 fonctions.</span></div>
+          <div><i>jeu.<strong>5</strong></i><span><b>Exercices 32 et 35</b><br>Tangentes : refaire la méthode vue en séance.</span></div>
+          <div><i>sam.<strong>7</strong></i><span><b>Fiche « dériver un produit »</b><br>La relire et l’appliquer sur 3 fonctions.</span></div>
           <div><i>mar.<strong>10</strong></i><span><b>Contrôle en classe</b><br>Chapitre 3 en entier.</span></div>
         </div>
       </div>
@@ -492,7 +495,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
         <p class="ph">Notes en classe</p>
         <p class="meta">Maths · moyenne sur 20 · exemple</p>
         <div class="chart">
-          <svg viewBox="0 0 360 180" role="img" aria-label="Exemple : évolution des notes de 9,5 en septembre à 14 en janvier">
+          <svg viewBox="0 0 360 180" role="img" aria-label="Exemple : évolution des notes de 9,5 en septembre à 14 en janvier">
             <g font-family="Inter, sans-serif" font-size="11" fill="#4A5270">
               <line x1="34" y1="20" x2="350" y2="20" stroke="#E3E6F0" stroke-width="2"/><text x="26" y="24" text-anchor="end">20</text>
               <line x1="34" y1="60" x2="350" y2="60" stroke="#E3E6F0" stroke-width="2"/><text x="26" y="64" text-anchor="end">15</text>
@@ -580,7 +583,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
       <h2>Quatre étapes, <span class="hl">et votre enfant est lancé.</span></h2>
     </div>
     <ol class="steps">
-      <li class="slab rv"><h3>Premier échange</h3><p>Par téléphone ou WhatsApp : la classe, les difficultés, les prochaines échéances, vos disponibilités.</p></li>
+      <li class="slab rv"><h3>Premier échange</h3><p>Par téléphone ou WhatsApp : la classe, les difficultés, les prochaines échéances, vos disponibilités.</p></li>
       <li class="slab rv"><h3>Première séance</h3><p>On fait le point sur les bases et sur le programme en cours, puis on fixe les objectifs du trimestre.</p></li>
       <li class="slab rv"><h3>Espace de suivi ouvert</h3><p>Vous recevez le lien de l’espace en ligne de votre enfant. Il se remplit après chaque cours.</p></li>
       <li class="slab rv"><h3>Facture en fin de mois</h3><p>Uniquement les séances effectuées. Vous validez la demande de l’URSSAF et ne payez que la moitié.</p></li>
@@ -619,7 +622,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
     <div class="head rv">
       <span class="kicker">Tarifs</span>
       <h2>La moitié est payée par l’État. <span class="hl">Tout de suite.</span></h2>
-      <p>Les cours à domicile ouvrent droit au crédit d’impôt de 50&nbsp;% pour les services à la personne. Avec l’avance immédiate de l’URSSAF, il est déduit dès la facture : vous n’avancez rien.</p>
+      <p>Les cours à domicile ouvrent droit au crédit d’impôt de 50&nbsp;% pour les services à la personne. Avec l’avance immédiate de l’URSSAF, il est déduit dès la facture : vous n’avancez rien.</p>
     </div>
     <div class="pricing">
       <div>
@@ -708,7 +711,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
           <li><svg><use href="#i-check"/></svg>Un sujet en conditions réelles, corrigé dans l’espace de suivi</li>
         </ul>
         <div class="pr"><b>25&nbsp;€ <small>de l’heure</small></b><span>après crédit d’impôt immédiat, comme toute l’année</span></div>
-        <p style="font-size:15px">Places limitées : un seul prof, un seul agenda. Sans acompte, facturé en fin de mois.</p>
+        <p style="font-size:15px">Places limitées : un seul prof, un seul agenda. Sans acompte, facturé en fin de mois.</p>
         <a class="btn btn-ink" href="https://wa.me/33782923889?text=Bonjour%20Hamza%2C%20je%20souhaite%20des%20informations%20sur%20les%20stages%20de%20vacances." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Demander les dates</a>
       </article>
       <div class="stack">
@@ -719,7 +722,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
         </article>
         <article class="slab rv">
           <span class="kicker" style="margin:0">Avant les examens</span>
-          <h3>Brevet, bac, Grand oral : on accélère.</h3>
+          <h3>Brevet, bac, Grand oral : on accélère.</h3>
           <p>À l’approche des épreuves, on peut ajouter des séances pour réviser le programme et s’entraîner sur des sujets d’annales.</p>
         </article>
       </div>
@@ -735,10 +738,10 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
       <p>Chaque semaine, des défis sans calculatrice en vidéo, de la 6<sup>e</sup> à la terminale, à retrouver sur TikTok et Instagram.</p>
     </div>
     <div class="vids">
-      <figure class="rv" style="--r:-2deg"><video src="img/video-01-defis-5e.mp4" poster="img/video-01-defis-5e.jpg" muted loop playsinline autoplay preload="metadata"></video><figcaption class="sr">Défi vidéo : as-tu vraiment le niveau 5e ?</figcaption></figure>
-      <figure class="rv" style="--r:2deg"><img src="img/video-02-defis-4e.jpg" alt="Défi vidéo : as-tu vraiment le niveau 4e ?" loading="lazy" decoding="async" width="540" height="960"></figure>
-      <figure class="rv" style="--r:-1deg"><img src="img/video-07-defis-tle.jpg" alt="Défi vidéo : as-tu vraiment le niveau terminale ?" loading="lazy" decoding="async" width="540" height="960"></figure>
-      <figure class="rv" style="--r:3deg"><img src="img/video-12-pc-tle.jpg" alt="Défi vidéo de physique-chimie : as-tu vraiment le niveau terminale ?" loading="lazy" decoding="async" width="540" height="960"></figure>
+      <figure class="rv" style="--r:-2deg"><video src="img/video-01-defis-5e.mp4" poster="img/video-01-defis-5e.jpg" muted loop playsinline autoplay preload="metadata"></video><figcaption class="sr">Défi vidéo : as-tu vraiment le niveau 5e ?</figcaption></figure>
+      <figure class="rv" style="--r:2deg"><img src="img/video-02-defis-4e.jpg" alt="Défi vidéo : as-tu vraiment le niveau 4e ?" loading="lazy" decoding="async" width="540" height="960"></figure>
+      <figure class="rv" style="--r:-1deg"><img src="img/video-07-defis-tle.jpg" alt="Défi vidéo : as-tu vraiment le niveau terminale ?" loading="lazy" decoding="async" width="540" height="960"></figure>
+      <figure class="rv" style="--r:3deg"><img src="img/video-12-pc-tle.jpg" alt="Défi vidéo de physique-chimie : as-tu vraiment le niveau terminale ?" loading="lazy" decoding="async" width="540" height="960"></figure>
     </div>
   </div>
 </section>
@@ -751,11 +754,11 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
       <p>Une autre question&nbsp;? Écrivez sur WhatsApp, la réponse arrive vite.</p>
     </div>
     <div class="faq">
-      <details name="faq"><summary>Comment fonctionne le crédit d’impôt immédiat&nbsp;?</summary><div class="ans"><p>C’est l’avance immédiate de l’URSSAF : elle déduit tout de suite le crédit d’impôt de 50&nbsp;% lié aux services à la personne. À chaque facture, vous recevez une demande de validation par e-mail, vous avez 48&nbsp;h pour l’accepter (sans réponse, elle est validée automatiquement), et vous ne payez que la moitié.</p></div></details>
+      <details name="faq"><summary>Comment fonctionne le crédit d’impôt immédiat&nbsp;?</summary><div class="ans"><p>C’est l’avance immédiate de l’URSSAF : elle déduit tout de suite le crédit d’impôt de 50&nbsp;% lié aux services à la personne. À chaque facture, vous recevez une demande de validation par e-mail, vous avez 48&nbsp;h pour l’accepter (sans réponse, elle est validée automatiquement), et vous ne payez que la moitié.</p></div></details>
       <details name="faq"><summary>Qui peut en bénéficier&nbsp;?</summary><div class="ans"><p>Le crédit d’impôt pour les services à la personne concerne aussi bien les foyers imposables que non imposables, dans la limite des plafonds légaux. Pour l’avance immédiate, il suffit d’avoir déjà fait une déclaration de revenus. On vous guide pour l’activer lors du premier échange.</p></div></details>
       <details name="faq"><summary>Pourquoi des séances de 2&nbsp;h&nbsp;?</summary><div class="ans"><p>En 1&nbsp;h, on doit choisir entre corriger les devoirs, expliquer une nouvelle notion et s’entraîner. En 2&nbsp;h, on fait les trois, et l’élève repart en sachant refaire seul ce qu’il a appris.</p></div></details>
       <details name="faq"><summary>Quels niveaux et quelles matières&nbsp;?</summary><div class="ans"><p>Les mathématiques et la physique-chimie, de la 6<sup>e</sup> à la terminale, y compris les spécialités au lycée, la préparation du brevet, du bac et du Grand oral.</p></div></details>
-      <details name="faq"><summary>Que voient les parents dans l’espace de suivi&nbsp;?</summary><div class="ans"><p>Les devoirs à faire avec leur date, un compte rendu après chaque séance (ce qui a été vu, les points forts, ce qu’il reste à travailler), les compétences acquises, les objectifs du trimestre et l’évolution des notes. L’espace est privé : seuls l’élève et sa famille y ont accès.</p></div></details>
+      <details name="faq"><summary>Que voient les parents dans l’espace de suivi&nbsp;?</summary><div class="ans"><p>Les devoirs à faire avec leur date, un compte rendu après chaque séance (ce qui a été vu, les points forts, ce qu’il reste à travailler), les compétences acquises, les objectifs du trimestre et l’évolution des notes. L’espace est privé : seuls l’élève et sa famille y ont accès.</p></div></details>
       <details name="faq"><summary>Où se déroulent les cours&nbsp;?</summary><div class="ans"><p>À votre domicile, à Paris et dans toute l’Île-de-France. Indiquez votre arrondissement ou votre ville lors du premier contact.</p></div></details>
       <details name="faq"><summary>Y a-t-il un engagement ou un forfait&nbsp;?</summary><div class="ans"><p>Non. Vous recevez une facture en fin de mois pour les séances effectuées, rien de plus. Pas d’acompte.</p></div></details>
       <details name="faq"><summary>Et si mon enfant ne peut pas venir à une séance&nbsp;?</summary><div class="ans"><p>Prévenez au moins 24&nbsp;h à l’avance et la séance est simplement reportée.</p></div></details>
@@ -797,7 +800,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
       <label>Besoins et disponibilités<textarea id="c-msg" name="msg" placeholder="Ex. Difficultés sur les fonctions, contrôle le 20 janvier. Disponible le mercredi après-midi."></textarea></label>
       <p class="err" id="c-err" role="alert" hidden>Merci de remplir votre prénom, votre ville, la classe et la matière.</p>
       <button class="btn btn-ink" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg>Envoyer sur WhatsApp</button>
-      <p class="ok" id="c-ok" role="status" hidden>WhatsApp s’est ouvert avec votre message. Il ne reste plus qu’à appuyer sur « Envoyer ».</p>
+      <p class="ok" id="c-ok" role="status" hidden>WhatsApp s’est ouvert avec votre message. Il ne reste plus qu’à appuyer sur « Envoyer ».</p>
       <p class="fine">Le bouton ouvre WhatsApp avec votre message prérempli. Rien n’est envoyé sans votre validation.</p>
     </form>
   </div>
@@ -892,7 +895,7 @@ const spy = new IntersectionObserver(es => es.forEach(en => {
 }), { rootMargin: '-45% 0px -50% 0px' });
 document.querySelectorAll('main section').forEach(s => spy.observe(s));
 
-/* Barre d'appel mobile : cachée sur l'accueil et sur le contact, où les boutons sont déjà visibles */
+/* Barre d'appel mobile : cachée sur l'accueil et sur le contact, où les boutons sont déjà visibles */
 const mbar = document.querySelector('.mbar');
 const seen = new Set();
 const mo = new IntersectionObserver(es => {
@@ -909,23 +912,23 @@ document.querySelectorAll('.bento, .steps, .facts, .plans, .vids, .stack, .creds
 const PROG = {
   college: {
     m: ['Calcul littéral, développer et factoriser', 'Équations et inéquations', 'Théorèmes de Pythagore et de Thalès', 'Trigonométrie dans le triangle rectangle', 'Fonctions linéaires et affines', 'Statistiques et probabilités'],
-    p: ['Atomes, ions et transformations chimiques', 'pH et solutions acides ou basiques', 'Mouvement, vitesse et interactions', 'Énergie et conversions', 'Circuits électriques : loi d’Ohm, P = U × I', 'Signaux lumineux et sonores'],
-    e: 'Brevet', d: 'Épreuves de maths et de sciences du brevet des collèges : méthode, rédaction, sujets d’annales.'
+    p: ['Atomes, ions et transformations chimiques', 'pH et solutions acides ou basiques', 'Mouvement, vitesse et interactions', 'Énergie et conversions', 'Circuits électriques : loi d’Ohm, P = U × I', 'Signaux lumineux et sonores'],
+    e: 'Brevet', d: 'Épreuves de maths et de sciences du brevet des collèges : méthode, rédaction, sujets d’annales.'
   },
   seconde: {
     m: ['Nombres, calculs et intervalles', 'Vecteurs et repérage', 'Équations de droites et systèmes', 'Fonctions de référence et variations', 'Statistiques et probabilités', 'Algorithmique en Python'],
-    p: ['La matière : corps purs, mélanges, la mole', 'Transformations physiques, chimiques et nucléaires', 'Mouvement et forces, principe d’inertie', 'Ondes et signaux : son, lumière, réfraction', 'Signaux électriques et capteurs'],
+    p: ['La matière : corps purs, mélanges, la mole', 'Transformations physiques, chimiques et nucléaires', 'Mouvement et forces, principe d’inertie', 'Ondes et signaux : son, lumière, réfraction', 'Signaux électriques et capteurs'],
     e: 'Le choix des spés', d: 'Consolider les bases pour aborder sereinement les spécialités maths et physique-chimie en première.'
   },
   premiere: {
     m: ['Second degré', 'Suites arithmétiques et géométriques', 'Dérivation et variations', 'Fonction exponentielle', 'Produit scalaire et géométrie repérée', 'Probabilités conditionnelles'],
-    p: ['Quantité de matière et titrages', 'Oxydoréduction', 'Structure des entités et cohésion', 'Énergie : travail, énergie cinétique et potentielle', 'Ondes mécaniques', 'Lentilles et images'],
+    p: ['Quantité de matière et titrages', 'Oxydoréduction', 'Structure des entités et cohésion', 'Énergie : travail, énergie cinétique et potentielle', 'Ondes mécaniques', 'Lentilles et images'],
     e: 'Le cap terminale', d: 'Ne pas perdre pied en spé, et préparer l’épreuve anticipée de mathématiques.'
   },
   terminale: {
     m: ['Suites, récurrence et limites', 'Continuité, dérivation et convexité', 'Fonction logarithme', 'Calcul intégral', 'Géométrie dans l’espace', 'Loi binomiale et variables aléatoires'],
-    p: ['Mouvement et deuxième loi de Newton', 'Mouvement dans un champ uniforme', 'Cinétique chimique', 'Acides et bases, équilibres', 'Ondes : diffraction, interférences, effet Doppler', 'Thermodynamique et transferts thermiques'],
-    e: 'Bac & Grand oral', d: 'Épreuves de spécialité, Grand oral et dossiers Parcoursup : une année où chaque point compte.'
+    p: ['Mouvement et deuxième loi de Newton', 'Mouvement dans un champ uniforme', 'Cinétique chimique', 'Acides et bases, équilibres', 'Ondes : diffraction, interférences, effet Doppler', 'Thermodynamique et transferts thermiques'],
+    e: 'Bac & Grand oral', d: 'Épreuves de spécialité, Grand oral et dossiers Parcoursup : une année où chaque point compte.'
   }
 };
 const lvBtns = [...document.querySelectorAll('.lv')];
@@ -937,7 +940,7 @@ function showLevel(b) {
   document.getElementById('pp').replaceChildren(...li(d.p));
   document.getElementById('pe').textContent = d.e;
   document.getElementById('pd').textContent = d.d;
-  document.getElementById('pgo').href = 'https://wa.me/33782923889?text=' + encodeURIComponent('Bonjour Hamza, je souhaite des informations sur les cours Stud+ (' + b.textContent + ', objectif : ' + d.e + ').');
+  document.getElementById('pgo').href = 'https://wa.me/33782923889?text=' + encodeURIComponent('Bonjour Hamza, je souhaite des informations sur les cours Stud+ (' + b.textContent + ', objectif : ' + d.e + ').');
   const pr = document.getElementById('prog');
   pr.setAttribute('aria-labelledby', b.id);
   pr.classList.remove('sw'); void pr.offsetWidth; pr.classList.add('sw');
@@ -963,7 +966,7 @@ function sim() {
   requestAnimationFrame(step);
   rp.classList.remove('bump'); void rp.offsetWidth; rp.classList.add('bump');
   document.getElementById('r-detail').textContent = 'par mois, soit ' + fmt(rate) + ' de l’heure' + (rate === 35 ? ' pour les deux' : '');
-  document.getElementById('r-say').textContent = n + (n > 1 ? ' séances' : ' séance') + ' par semaine : vous payez ' + fmt(pay) + ' par mois.';
+  document.getElementById('r-say').textContent = n + (n > 1 ? ' séances' : ' séance') + ' par semaine : vous payez ' + fmt(pay) + ' par mois.';
   document.getElementById('n-minus').disabled = n <= 1;
   document.getElementById('n-plus').disabled = n >= 4;
 }
