@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="commun.css">
 <link rel="stylesheet" href="serie-2027.css">
 <link rel="stylesheet" href="serie-pop.css">
-<style>.num{display:flex;align-items:center;gap:24px;margin-top:56px}.num .mega{font-size:170px;color:var(--blue)}.num p{font-size:38px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;line-height:1.2}.fx{margin-top:34px;font-size:86px;white-space:nowrap;line-height:1;display:flex;align-items:center;gap:.25em}.frac{display:inline-flex;flex-direction:column;align-items:center;font-size:.62em;line-height:1.15}.frac span+span{border-top:7px solid currentColor;padding-top:.08em}.q{margin-top:36px;font-size:37px;line-height:1.35;font-weight:500}.q b{font-weight:800}.ex{margin-top:44px}.ex .label{color:var(--muted)}.ex p{font-family:var(--font-display);font-weight:800;font-size:44px;letter-spacing:-.015em;margin-top:10px;line-height:1.2}.pg{margin-top:34px;display:flex;gap:20px;align-items:flex-start;background:#FFE3DF;color:#5C1A12;border:4px solid var(--coral-700);border-radius:24px;padding:28px 32px;font-size:34px;line-height:1.32;font-weight:600}.pg b{display:block;font-size:24px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--coral-700);margin-bottom:6px}</style>
+<style>.num{display:flex;align-items:center;gap:22px;margin-top:20px}.num .mega{font-size:104px;color:var(--blue)}.num p{font-size:34px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;line-height:1.2}.fx{margin-top:20px;font-size:78px;white-space:nowrap;line-height:1;display:flex;align-items:center;gap:.25em}.frac{display:inline-flex;flex-direction:column;align-items:center;font-size:.62em;line-height:1.15}.frac span+span{border-top:7px solid currentColor;padding-top:.08em}.duo{margin-top:30px;display:grid;grid-template-columns:470px 1fr;gap:30px;align-items:stretch}.fig{padding:14px 14px;display:flex;align-items:center}.fig svg{width:100%;height:auto;display:block}.side{display:flex;align-items:center}.q{font-size:36px;line-height:1.34;font-weight:500}.q b{font-weight:800}.ex{padding:20px 30px;margin-top:30px}.ex .label{color:var(--muted)}.ex p{font-family:var(--font-display);font-weight:800;font-size:38px;white-space:nowrap;letter-spacing:-.015em;margin-top:8px;line-height:1.22}.pg{margin-top:26px;background:#FFE3DF;color:#5C1A12;border:4px solid var(--coral-700);border-radius:24px;padding:22px 30px;font-size:32px;line-height:1.32;font-weight:600}.pg b{display:block;font-size:23px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--coral-700);margin-bottom:6px}</style>
 </head>
 <body>
 <div class="canvas post bg-paper">
@@ -21,9 +21,12 @@
   <div class="grow">
   <div class="num"><span class="mega">3</span><p>Thalès</p></div>
   <p class="mega fx">AM/AB = AN/AC = MN/BC</p>
-  <p class="q">Quand (MN) et (BC) sont parallèles. Le petit triangle en haut, le grand en bas.</p>
+  <div class="duo">
+    <div class="slab fig"><svg viewBox="0 0 440 360" aria-hidden="true"><g font-family="Bricolage Grotesque" font-weight="800"><path d="M220 40 L50 310 L390 310 Z" fill="#FFFFFF" stroke="#0A0F1F" stroke-width="6" stroke-linejoin="round"/><path d="M220 40 L163 130 L277 130 Z" fill="#FFC531" stroke="#0A0F1F" stroke-width="6" stroke-linejoin="round"/><line x1="163" y1="130" x2="277" y2="130" stroke="#2F5BFF" stroke-width="10" stroke-linecap="round"/><line x1="50" y1="310" x2="390" y2="310" stroke="#2F5BFF" stroke-width="10" stroke-linecap="round"/><text x="220" y="28" font-size="30" fill="#4A5270" text-anchor="middle">A</text><text x="140" y="132" font-size="30" fill="#4A5270" text-anchor="end">M</text><text x="290" y="132" font-size="30" fill="#4A5270">N</text><text x="30" y="340" font-size="30" fill="#4A5270">B</text><text x="396" y="340" font-size="30" fill="#4A5270">C</text><text x="220" y="210" font-size="30" fill="#2449D8" text-anchor="middle">(MN) // (BC)</text></g></svg></div>
+    <div class="side"><p class="q">Quand (MN) et (BC) sont parallèles. Le petit triangle en haut, le grand en bas.</p></div>
+  </div>
   <div class="slab ex b"><span class="label">Exemple</span><p>AM = 2, AB = 6, BC = 9 → MN = 9 × 2 ÷ 6 = 3</p></div>
-  <div class="pg"><span><b>Le piège</b>Mélanger les côtés des deux triangles dans une même fraction.</span></div>
+  <div class="pg"><b>Le piège</b>Mélanger les côtés des deux triangles dans une même fraction.</div>
   </div>
   <div class="foot"><span class="count muted">4 / 8</span><span class="swipe">Formule 4<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
 </div>

@@ -11,7 +11,7 @@
 <link rel="stylesheet" href="commun.css">
 <link rel="stylesheet" href="serie-2027.css">
 <link rel="stylesheet" href="serie-pop.css">
-<style>.num{display:flex;align-items:center;gap:24px;margin-top:56px}.num .mega{font-size:170px;color:var(--blue)}.num p{font-size:38px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;line-height:1.2}.fx{margin-top:34px;font-size:104px;white-space:nowrap;line-height:1;display:flex;align-items:center;gap:.25em}.frac{display:inline-flex;flex-direction:column;align-items:center;font-size:.62em;line-height:1.15}.frac span+span{border-top:7px solid currentColor;padding-top:.08em}.q{margin-top:36px;font-size:37px;line-height:1.35;font-weight:500}.q b{font-weight:800}.ex{margin-top:44px}.ex .label{color:var(--muted)}.ex p{font-family:var(--font-display);font-weight:800;font-size:56px;letter-spacing:-.015em;margin-top:10px;line-height:1.2}.pg{margin-top:34px;display:flex;gap:20px;align-items:flex-start;background:#FFE3DF;color:#5C1A12;border:4px solid var(--coral-700);border-radius:24px;padding:28px 32px;font-size:34px;line-height:1.32;font-weight:600}.pg b{display:block;font-size:24px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--coral-700);margin-bottom:6px}</style>
+<style>.num{display:flex;align-items:center;gap:22px;margin-top:20px}.num .mega{font-size:104px;color:var(--blue)}.num p{font-size:34px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;line-height:1.2}.fx{margin-top:20px;font-size:90px;white-space:nowrap;line-height:1;display:flex;align-items:center;gap:.25em}.frac{display:inline-flex;flex-direction:column;align-items:center;font-size:.62em;line-height:1.15}.frac span+span{border-top:7px solid currentColor;padding-top:.08em}.duo{margin-top:30px;display:grid;grid-template-columns:470px 1fr;gap:30px;align-items:stretch}.fig{padding:14px 14px;display:flex;align-items:center}.fig svg{width:100%;height:auto;display:block}.side{display:flex;align-items:center}.q{font-size:36px;line-height:1.34;font-weight:500}.q b{font-weight:800}.ex{padding:20px 30px;margin-top:30px}.ex .label{color:var(--muted)}.ex p{font-family:var(--font-display);font-weight:800;font-size:46px;white-space:nowrap;letter-spacing:-.015em;margin-top:8px;line-height:1.22}.pg{margin-top:26px;background:#FFE3DF;color:#5C1A12;border:4px solid var(--coral-700);border-radius:24px;padding:22px 30px;font-size:32px;line-height:1.32;font-weight:600}.pg b{display:block;font-size:23px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--coral-700);margin-bottom:6px}</style>
 </head>
 <body>
 <div class="canvas post bg-paper">
@@ -21,9 +21,12 @@
   <div class="grow">
   <div class="num"><span class="mega">5</span><p>Pourcentages</p></div>
   <p class="mega fx">prix × (1 + t/100)</p>
-  <p class="q">Pour une hausse de t&nbsp;%. Pour une baisse&nbsp;: <span class="nowrap">prix × (1 − t/100).</span></p>
+  <div class="duo">
+    <div class="slab fig"><svg viewBox="0 0 440 360" aria-hidden="true"><g font-family="Bricolage Grotesque" font-weight="800"><rect x="30" y="70" width="280" height="80" rx="14" fill="#2F5BFF"/><text x="48" y="124" font-size="38" fill="#FFFFFF">80 €</text><rect x="30" y="220" width="280" height="80" rx="14" fill="#2F5BFF"/><rect x="304" y="220" width="48" height="80" rx="10" fill="#FFC531" stroke="#0A0F1F" stroke-width="4"/><text x="48" y="274" font-size="38" fill="#FFFFFF">80 €</text><text x="328" y="206" font-size="28" fill="#0A0F1F" text-anchor="middle">+ 12 €</text><text x="362" y="272" font-size="36" fill="#0A0F1F">92 €</text><text x="30" y="50" font-size="26" fill="#4A5270">Avant</text><text x="30" y="340" font-size="26" fill="#4A5270">Après + 15 % : × 1,15</text></g></svg></div>
+    <div class="side"><p class="q">Pour une hausse de t&nbsp;%. Pour une baisse&nbsp;: <span class="nowrap">prix × (1 − t/100).</span></p></div>
+  </div>
   <div class="slab ex b"><span class="label">Exemple</span><p>80 € + 15 % → 80 × 1,15 = 92 €</p></div>
-  <div class="pg"><span><b>Le piège</b>Croire que + 20 % puis − 20 % s’annulent. On finit à <span class="nowrap">− 4 %.</span></span></div>
+  <div class="pg"><b>Le piège</b>Croire que + 20 % puis − 20 % s’annulent. On finit à <span class="nowrap">− 4 %.</span></div>
   </div>
   <div class="foot"><span class="count muted">6 / 8</span><span class="swipe">Formule 6<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></div>
 </div>
