@@ -6,26 +6,46 @@ const path = require('path');
 const SRC = path.resolve(__dirname, '../videos/src');
 fs.mkdirSync(SRC, { recursive: true });
 
-const INTRO = 2.6;   // écran d'accroche
-const SEG = 11;      // durée d'un défi
+const INTRO = 2.6;   // accroche courte : les 2 premières secondes décident si on reste
+const THINK = 5;     // temps pour répondre (compte à rebours 5 → 1)
+const SEG = 10;      // durée totale d'un défi (question, 5 s de réflexion, réponse et explication)
 const OUTRO = 3;     // question finale (score), sans publicité
 
-// q : [niveau, calcul (HTML), [A, B, C], index bonne réponse, explication (HTML), piège]
+// Une vidéo = un seul niveau, pour viser les bons élèves et les bons parents.
+// q : [calcul (HTML), [A, B, C], index bonne réponse, explication (HTML), piège]
 const VIDEOS = [
   {
-    nom: 'video-01-defis-calcul',
-    titre: '4 calculs piège',
+    nom: 'video-01-defis-5e',
+    titre: '4 calculs piège, spécial 5e',
+    niveau: '5<sup>e</sup>',
     accroche: ['4 calculs.', 'Combien tu en as', '<em>juste&nbsp;?</em>'],
     fond: 'yellow',
     q: [
-      ['5<sup>e</sup>', '8&nbsp;+&nbsp;2&nbsp;×&nbsp;5', ['50', '18', '60'], 1,
+      ['8&nbsp;+&nbsp;2&nbsp;×&nbsp;5', ['50', '18', '60'], 1,
         '<b>La multiplication passe avant l’addition.</b><br>2 × 5 = 10, puis 8 + 10 = 18.', 'Ceux qui font 8 + 2 d’abord trouvent 50.'],
-      ['5<sup>e</sup>', '0,1&nbsp;×&nbsp;0,1', ['0,01', '0,1', '0,2'], 0,
+      ['0,1&nbsp;×&nbsp;0,1', ['0,01', '0,1', '0,2'], 0,
         '<b>Un dixième d’un dixième, c’est un centième.</b><br>0,1 × 0,1 = 0,01.', 'On compte les chiffres après la virgule : 1 + 1 = 2.'],
-      ['4<sup>e</sup>', '(−3)²', ['−9', '9', '−6'], 1,
+      ['1/2&nbsp;+&nbsp;1/4', ['2/6', '3/4', '1/8'], 1,
+        '<b>On met au même dénominateur.</b><br>1/2 = 2/4, donc 2/4 + 1/4 = 3/4.', 'On n’additionne jamais les dénominateurs : 2/6 est faux.'],
+      ['6&nbsp;−&nbsp;(−2)', ['4', '−8', '8'], 2,
+        '<b>Soustraire un négatif, c’est ajouter.</b><br>6 − (−2) = 6 + 2 = 8.', 'Ceux qui trouvent 4 ont oublié le signe.'],
+    ],
+  },
+  {
+    nom: 'video-02-defis-4e',
+    titre: '4 calculs piège, spécial 4e',
+    niveau: '4<sup>e</sup>',
+    accroche: ['4 calculs.', 'Combien tu en as', '<em>juste&nbsp;?</em>'],
+    fond: 'yellow',
+    q: [
+      ['(−3)²', ['−9', '9', '−6'], 1,
         '<b>Moins par moins donne plus.</b><br>(−3)² = (−3) × (−3) = 9.', 'Sans parenthèses, −3² vaut −9.'],
-      ['4<sup>e</sup>', '√16&nbsp;+&nbsp;√9', ['5', '25', '7'], 2,
+      ['2³&nbsp;×&nbsp;2²', ['2<sup>5</sup>', '2<sup>6</sup>', '4<sup>5</sup>'], 0,
+        '<b>Même base : on additionne les exposants.</b><br>2³ × 2² = 2³⁺² = 2⁵ = 32.', 'On ne multiplie pas les exposants : 2⁶ est faux.'],
+      ['√16&nbsp;+&nbsp;√9', ['5', '25', '7'], 2,
         '<b>On calcule chaque racine d’abord.</b><br>√16 + √9 = 4 + 3 = 7.', '√16 + √9 n’est pas √25.'],
+      ['10<sup>−2</sup>', ['−100', '0,01', '−20'], 1,
+        '<b>Un exposant négatif donne un inverse.</b><br>10⁻² = 1 / 10² = 1 / 100 = 0,01.', 'Ce n’est jamais un nombre négatif.'],
     ],
   },
 ];
@@ -33,16 +53,16 @@ const VIDEOS = [
 const L = 'ABC';
 const f = (x) => x.toFixed(2);
 
-function segment(q, i, n, t0) {
-  const [niv, calc, ch, ok, why, piege] = q;
+function segment(q, i, n, t0, niv) {
+  const [calc, ch, ok, why, piege] = q;
   const tEnd = t0 + SEG;
-  const tQ = t0 + 0.3, tC = t0 + 1.3, tT = t0 + 2.3, tR = t0 + 7.3;
+  const tQ = t0 + 0.3, tC = t0 + 1.1, tT = t0 + 1.8, tR = tT + THINK;
   const choix = ch.map((c, k) => {
     const d = tC + k * 0.22;
     const fin = k === ok ? `good .4s ${f(tR)}s forwards` : `bad .4s ${f(tR)}s forwards`;
-    return `<span class="st" style="animation:up .35s ${f(d)}s both, ${fin}"><b>${L[k]}</b>${c}</span>`;
+    return `<span class="st" style="animation:up .35s ${f(d)}s both, ${fin}"><b>${L[k]}</b><span>${c}</span></span>`;
   }).join('');
-  const ticks = [3, 2, 1].map((v, k) => `<span style="animation:tick 1.5s ${f(tT + 0.2 + k * 1.6)}s both">${v}</span>`).join('');
+  const ticks = [5, 4, 3, 2, 1].map((v, k) => `<span style="animation:tick 1s ${f(tT + k)}s both">${v}</span>`).join('');
   return `
 <section class="seg" style="animation:show .01s ${f(t0)}s both, hide .25s ${f(tEnd - 0.25)}s forwards">
   <span class="lvl" style="animation:up .35s ${f(t0)}s both">Niveau ${niv}</span>
@@ -50,7 +70,7 @@ function segment(q, i, n, t0) {
   <p class="calc" style="animation:pop .5s ${f(tQ)}s both"><span>${calc}&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s ${f(tR)}s forwards">?</span><span class="ans" style="animation:pop .5s ${f(tR + 0.1)}s both">${ch[ok]}</span></span></p>
   <div class="ch">${choix}</div>
   <span class="tlab" style="animation:up .3s ${f(tT)}s both, out .2s ${f(tR - 0.2)}s forwards">Réponds avant la fin&nbsp;!</span>
-  <div class="timer" style="animation:up .3s ${f(tT)}s both, out .2s ${f(tR - 0.2)}s forwards"><i style="animation:bar 4.8s ${f(tT + 0.2)}s linear forwards"></i></div>
+  <div class="timer" style="animation:up .3s ${f(tT)}s both, out .2s ${f(tR - 0.2)}s forwards"><i style="animation:bar ${THINK}s ${f(tT)}s linear forwards"></i></div>
   <div class="count">${ticks}</div>
   <div class="why" style="animation:up .5s ${f(tR + 0.4)}s both">${why}<small>${piege}</small></div>
 </section>`;
@@ -59,7 +79,7 @@ function segment(q, i, n, t0) {
 function page(v) {
   const n = v.q.length;
   const total = INTRO + n * SEG + OUTRO;
-  const segs = v.q.map((q, i) => segment(q, i, n, INTRO + i * SEG)).join('');
+  const segs = v.q.map((q, i) => segment(q, i, n, INTRO + i * SEG, v.niveau)).join('');
   const tO = INTRO + n * SEG;
   return `<!doctype html>
 <html lang="fr">
@@ -84,6 +104,7 @@ body{background:var(--${v.fond});color:var(--ink);font-family:var(--font-body);-
 .calc{position:absolute;left:80px;top:440px;font:800 190px/1.1 var(--font-display);letter-spacing:-.045em;white-space:nowrap;display:flex;gap:30px;align-items:baseline}
 .slot{position:relative;display:inline-block}
 .q{color:var(--blue-700)}
+sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
 .ans{position:absolute;left:0;top:0;color:var(--mint-700);opacity:0}
 .ch{position:absolute;left:80px;top:800px;display:flex;flex-direction:column;gap:30px}
 .tlab{position:absolute;left:80px;top:1340px;font:800 48px var(--font-display)}
@@ -94,7 +115,7 @@ body{background:var(--${v.fond});color:var(--ink);font-family:var(--font-body);-
 .why{position:absolute;left:80px;top:1300px;width:860px;background:#fff;border:5px solid var(--ink);border-radius:28px;box-shadow:12px 12px 0 var(--ink);padding:30px 36px;font:700 52px/1.22 var(--font-display);opacity:0}
 .why b{color:var(--blue-700)}
 .why small{display:block;font:600 38px/1.3 var(--font-body);color:var(--muted);margin-top:12px}
-.big{position:absolute;left:80px;right:140px;top:520px;font:800 150px/1 var(--font-display);letter-spacing:-.045em}
+.big{position:absolute;left:80px;right:140px;top:590px;font:800 150px/1 var(--font-display);letter-spacing:-.045em}
 .big em{font-style:normal;color:var(--blue-700)}
 .big span{display:block;opacity:0}
 .stk{position:absolute;left:80px;top:400px;font:800 54px/1 var(--font-display);padding:22px 34px;border:5px solid var(--ink);border-radius:22px;background:var(--coral);color:#fff;box-shadow:8px 8px 0 var(--ink);transform:rotate(-3deg);opacity:0}
@@ -112,10 +133,25 @@ body{background:var(--${v.fond});color:var(--ink);font-family:var(--font-body);-
 </style>
 </head>
 <body data-duration="${total}" data-cover="1.6">
+<script>
+// Ajuste la taille de chaque calcul pour que la réponse tienne avant x = 940 (zone sûre).
+addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
+  for (const c of document.querySelectorAll('.calc')) {
+    const ans = c.querySelector('.ans');
+    let px = 190;
+    while (px > 110) {
+      c.style.fontSize = px + 'px';
+      const fin = c.offsetLeft + c.firstElementChild.offsetWidth + 30 + ans.offsetWidth; // offset* ignore les transformations
+      if (fin <= 930) break;
+      px -= 6;
+    }
+  }
+}));
+</script>
 <div class="grid"></div>
 <img class="logo" src="../../../brand/logo-stud-plus-sur-jaune.svg" alt="Stud+">
 <section class="intro" style="animation:show .01s 0s both, hide .25s ${f(INTRO - 0.25)}s forwards">
-  <span class="stk" style="animation:popr .5s .1s both">Sans calculatrice&nbsp;!</span>
+  <span class="stk" style="animation:popr .5s .1s both">Spécial ${v.niveau} · sans calculatrice</span>
   <p class="big">${v.accroche.map((l, k) => `<span style="animation:up .4s ${f(0.4 + k * 0.3)}s both">${l}</span>`).join('')}</p>
 </section>
 ${segs}

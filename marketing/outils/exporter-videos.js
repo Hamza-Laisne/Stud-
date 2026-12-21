@@ -21,6 +21,7 @@ const filtre = process.argv[2] || '';
     const tmp = fs.mkdtempSync(path.join(require('os').tmpdir(), 'video-'));
     await page.goto('file://' + path.join(SRC, f), { waitUntil: 'networkidle' });
     await page.evaluate(() => document.fonts.ready);
+    await page.waitForTimeout(400); // laisse les scripts d'ajustement finir
     const duree = Number(await page.evaluate(() => document.body.dataset.duration || 10));
     const couv = Number(await page.evaluate(() => document.body.dataset.cover || 4));
     await page.evaluate(() => document.getAnimations().forEach((a) => a.pause()));
