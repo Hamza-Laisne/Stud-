@@ -9,6 +9,7 @@ fs.mkdirSync(SRC, { recursive: true });
 const INTRO = 3.7;   // accroche parlée, calée sur la voix : « Vérifions si tu es au niveau. Réponds en cinq secondes ! »
 const VOIX = '../audio/voix-intro-b.mp3';  // prise ElevenLabs (voix Raphael), mots à 0,15–1,5 s puis 1,8–3,4 s
 const VOIX_DEBUT = 0.15;
+const MUSIQUE = '../audio/musique-quiz.mp3'; // ElevenLabs Music, 60 s, instrumentale
 const THINK = 5;     // temps pour répondre (compte à rebours 5 → 1)
 const SEG = 13;      // durée d'un défi : question, 5 s de réflexion, puis 5 s pour lire la correction
 const OUTRO = 3;     // question finale (score), sans publicité
@@ -55,6 +56,19 @@ const VIDEOS = [
 const L = 'ABC';
 const f = (x) => x.toFixed(2);
 
+// Bruitages : [instant (s), son, gain, vitesse]. Le mixeur (mixer-son.py) les pose sur la bande son.
+function sonsSegment(i, t0, nChoix) {
+  const tQ = t0 + 0.3, tC = t0 + 1.1, tT = t0 + 1.8, tR = tT + THINK;
+  const s = [];
+  if (i > 0) s.push([t0 - 0.12, 'whoosh', 1, 1]);
+  s.push([tQ, 'pop', 1, 1]);
+  for (let k = 0; k < nChoix; k++) s.push([tC + k * 0.22, 'pop', 0.7, 1 + k * 0.12]);
+  for (let k = 0; k < THINK; k++) s.push([tT + k, 'tick', k === THINK - 1 ? 1.3 : 1, k === THINK - 1 ? 1.35 : 1]);
+  s.push([tR + 0.1, 'ding', 1, 1]);
+  s.push([tR + 0.4, 'pop', 0.5, 0.85]);
+  return s;
+}
+
 function segment(q, i, n, t0, niv) {
   const [calc, ch, ok, why, piege] = q;
   const tEnd = t0 + SEG;
@@ -82,6 +96,10 @@ function page(v) {
   const total = INTRO + n * SEG + OUTRO;
   const segs = v.q.map((q, i) => segment(q, i, n, INTRO + i * SEG, v.niveau)).join('');
   const tO = INTRO + n * SEG;
+  const sfx = [[0.05, 'pop', 0.8, 1], [1.75, 'whoosh', 0.8, 1.2]]
+    .concat(...v.q.map((q, i) => sonsSegment(i, INTRO + i * SEG, q[1].length)))
+    .concat([[tO - 0.12, 'whoosh', 1, 1], [tO + 0.1, 'pop', 1, 1], [tO + 0.35, 'pop', 1, 1.1], [tO + 0.6, 'ding', 0.8, 1.1]])
+    .map(([t, nom, g, vit]) => [Number(t.toFixed(3)), nom, g, vit]);
   return `<!doctype html>
 <html lang="fr">
 <head>
@@ -137,7 +155,7 @@ sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
 @keyframes bad{to{opacity:.3;transform:scale(.94)}}
 </style>
 </head>
-<body data-duration="${total}" data-cover="3.2" data-audio="${VOIX}" data-audio-start="${VOIX_DEBUT}">
+<body data-duration="${total}" data-cover="3.2" data-audio="${VOIX}" data-audio-start="${VOIX_DEBUT}" data-sfx='${JSON.stringify(sfx)}' data-musique="${MUSIQUE}">
 <script>
 // Ajuste la taille de chaque calcul pour que la réponse tienne avant x = 940 (zone sûre).
 addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {

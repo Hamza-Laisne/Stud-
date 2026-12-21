@@ -31,20 +31,24 @@ const filtre = process.argv[2] || '';
       await page.evaluate((ms) => document.getAnimations().forEach((a) => { a.currentTime = ms; }), t);
       await page.screenshot({ path: path.join(tmp, String(i).padStart(5, '0') + '.png') });
     }
-    const sortie = path.join(RACINE, nom + '.mp4');
-    // Son : voix off facultative (<body data-audio="…" data-audio-start="…">), sinon piste muette.
-    const audio = await page.evaluate(() => document.body.dataset.audio || '');
-    const debut = Number(await page.evaluate(() => document.body.dataset.audioStart || 0));
-    const son = audio
-      ? ['-i', path.resolve(SRC, audio), '-af', `adelay=${Math.round(debut * 1000)}:all=1,apad,aformat=channel_layouts=stereo`, '-t', String(duree)]
-      : ['-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest'];
-    execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(tmp, '%05d.png'),
-      ...son,
-      '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', '-preset', 'medium', '-c:a', 'aac', '-movflags', '+faststart', sortie]);
+    // Son : voix off, bruitages et musique, mixés par mixer-son.py.
+    // Deux fichiers : <nom>.mp4 (avec musique, pour les Reels) et <nom>-tiktok.mp4 (sans musique : on ajoute un son tendance dans l'appli).
+    const d = await page.evaluate(() => ({ ...document.body.dataset }));
+    const reperes = { sfx: d.sfx ? JSON.parse(d.sfx) : [], voix: d.audio ? [path.resolve(SRC, d.audio), Number(d.audioStart || 0)] : null };
+    fs.writeFileSync(path.join(tmp, 'reperes.json'), JSON.stringify(reperes));
+    const versions = [['', d.musique ? path.resolve(SRC, d.musique) : null]];
+    if (d.musique) versions.push(['-tiktok', null]);
+    for (const [suffixe, musique] of versions) {
+      const wav = path.join(tmp, 'son' + suffixe + '.wav');
+      execFileSync('python3', ['-I', path.join(__dirname, 'mixer-son.py'), path.join(tmp, 'reperes.json'), wav, String(duree), ...(musique ? [musique] : [])]);
+      const sortie = path.join(RACINE, nom + suffixe + '.mp4');
+      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(tmp, '%05d.png'), '-i', wav, '-t', String(duree), '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '44100',
+        '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', '-preset', 'medium', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', sortie]);
+      console.log('MP4 : ' + path.relative(process.cwd(), sortie) + ' (' + duree + ' s)');
+    }
     // Couverture (image fixe pour la grille du profil) : l'instant donné par data-cover.
     fs.copyFileSync(path.join(tmp, String(Math.min(n - 1, Math.round(couv * FPS))).padStart(5, '0') + '.png'), path.join(RACINE, nom + '-couverture.png'));
     fs.rmSync(tmp, { recursive: true, force: true });
-    console.log('MP4 : ' + path.relative(process.cwd(), sortie) + ' (' + duree + ' s)');
   }
   await browser.close();
 })();
