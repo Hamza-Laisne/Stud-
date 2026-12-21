@@ -9,7 +9,7 @@ fs.mkdirSync(SRC, { recursive: true });
 const INTRO = 3.7;   // accroche parlée, calée sur la voix : « Vérifions si tu es au niveau. Réponds en cinq secondes ! »
 const VOIX = '../audio/voix-intro-b.mp3';  // prise ElevenLabs (voix Raphael), mots à 0,15–1,5 s puis 1,8–3,4 s
 const VOIX_DEBUT = 0.15;
-const MUSIQUE = '../audio/musique-quiz.mp3'; // ElevenLabs Music, 60 s, instrumentale
+const MUSIQUE = ''; // pas de musique (choix de Hamza). Une musique reste dispo : '../audio/musique-quiz.mp3'
 const THINK = 5;     // temps pour répondre (compte à rebours 5 → 1)
 const SEG = 13;      // durée d'un défi : question, 5 s de réflexion, puis 5 s pour lire la correction
 const OUTRO = 3;     // question finale (score), sans publicité
