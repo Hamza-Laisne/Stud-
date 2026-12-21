@@ -103,7 +103,7 @@ function page(v) {
   const total = INTRO + n * SEG + OUTRO;
   const segs = v.q.map((q, i) => segment(q, i, n, INTRO + i * SEG, v.niveau)).join('');
   const tO = INTRO + n * SEG;
-  const sfx = [[0.05, 'pop', 0.8, 1], [2.0, 'whoosh', 0.6, 1.2], [3.35, 'whoosh', 0.8, 1.2]]
+  const sfx = [[0.05, 'pop', 0.8, 1], [3.35, 'whoosh', 0.8, 1.2]]
     .concat(...v.q.map((q, i) => sonsSegment(i, INTRO + i * SEG, q[1].length)))
     .concat([[tO - 0.12, 'whoosh', 1, 1], [tO + 0.25, 'pop', 0.8, 1], [tO + 2.2, 'pop', 0.8, 1.1]])
     .map(([t, nom, g, vit]) => [Number(t.toFixed(3)), nom, g, vit]);
@@ -182,8 +182,7 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
 <img class="logo" src="../../../brand/logo-stud-plus-sur-jaune.svg" alt="Stud+">
 <p class="band"><b>Spécial ${v.niveau}</b> · ${n} défis sans calculatrice</p>
 <section class="intro" style="animation:show .01s 0s both, hide .25s ${f(INTRO - 0.25)}s forwards">
-  <p class="big" style="top:640px"><span style="animation:up .3s .1s both, out .15s 2.0s forwards">As-tu vraiment</span><span style="animation:up .3s .95s both, out .15s 2.0s forwards"><em>le niveau ${v.niveau}&nbsp;?</em></span></p>
-  <p class="big" style="top:640px"><span style="animation:up .3s 2.1s both, out .15s 3.3s forwards">Vérifions ça</span><span style="animation:up .3s 2.6s both, out .15s 3.3s forwards"><em>ensemble.</em></span></p>
+  <p class="big" style="top:640px"><span style="animation:up .3s .1s both, out .15s 3.3s forwards">As-tu vraiment</span><span style="animation:up .3s .95s both, out .15s 3.3s forwards"><em>le niveau ${v.niveau}&nbsp;?</em></span></p>
   <p class="big" style="top:640px"><span style="animation:up .3s 3.45s both">Réponds en</span><span style="animation:up .3s 3.65s both"><em>5&nbsp;secondes.</em></span></p>
   <div class="timer" style="top:1000px;opacity:0;animation:up .3s 3.55s both"><i style="animation:bar ${f(INTRO - 3.7)}s 3.6s linear forwards"></i></div>
 </section>
