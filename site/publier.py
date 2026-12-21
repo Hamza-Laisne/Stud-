@@ -20,6 +20,16 @@ IMAGES = ["video-01-defis-5e.jpg", "video-01-defis-5e.mp4", "video-02-defis-4e.j
           "video-07-defis-tle.jpg", "video-12-pc-tle.jpg", "og-stud-plus.png"]
 LOGOS = ["logo-stud-plus.svg", "logo-stud-plus-sur-jaune.svg"]
 ICONES = ["favicon.png", "apple-touch-icon.png", "icon-512.png"]
+POLICES = ["bricolage-latin.woff2", "bricolage-latin-ext.woff2", "inter-latin.woff2", "inter-latin-ext.woff2"]
+
+# Mesure d'audience Cloudflare Web Analytics (gratuite, sans cookie).
+# Coller ici le jeton du site (tableau de bord Cloudflare > Web Analytics). Vide = pas de mesure.
+JETON_CLOUDFLARE = ""
+MESURE = ('<script defer src="https://static.cloudflareinsights.com/beacon.min.js" '
+          'data-cf-beacon=\'{{"token": "{}"}}\'></script>')
+MENTION = ("Ce site mesure sa fréquentation avec Cloudflare Web Analytics, sans cookie et sans "
+           "identifier les visiteurs : seuls des chiffres globaux sont conservés (pages vues, "
+           "provenance, type d’appareil). Il ne collecte aucune autre donnée. ")
 
 REMPLACEMENTS = [
     ("../brand/", "img/"),
@@ -42,6 +52,12 @@ def main(sortie: pathlib.Path) -> None:
         texte = (SITE / page).read_text(encoding="utf-8")
         for avant, apres in REMPLACEMENTS:
             texte = texte.replace(avant, apres)
+        if JETON_CLOUDFLARE:
+            texte = texte.replace("<!--MESURE-AUDIENCE-->", MESURE.format(JETON_CLOUDFLARE))
+            texte = texte.replace("<!--MENTION-AUDIENCE-->", MENTION)
+        else:
+            texte = texte.replace("<!--MESURE-AUDIENCE-->\n", "").replace("<!--MESURE-AUDIENCE-->", "")
+            texte = texte.replace("<!--MENTION-AUDIENCE-->", "Il ne collecte aucune donnée. ")
         reste = [m for m in ("../", "hamza-laisne.github.io") if m in texte]
         if reste:
             sys.exit(f"{page} : liens non convertis ({', '.join(reste)})")
@@ -51,6 +67,9 @@ def main(sortie: pathlib.Path) -> None:
         shutil.copy2(SITE / "img" / nom, sortie / "img" / nom)
     for nom in LOGOS:
         shutil.copy2(RACINE / "brand" / nom, sortie / "img" / nom)
+    (sortie / "fonts").mkdir(exist_ok=True)
+    for nom in POLICES:
+        shutil.copy2(SITE / "fonts" / nom, sortie / "fonts" / nom)
     for nom in ICONES:
         shutil.copy2(RACINE / nom, sortie / nom)
 
