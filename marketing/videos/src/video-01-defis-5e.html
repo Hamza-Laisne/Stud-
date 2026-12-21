@@ -10,6 +10,8 @@
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1920px;overflow:hidden}
 body{background:var(--yellow);color:var(--ink);font-family:var(--font-body);-webkit-font-smoothing:antialiased;position:relative}
+.halo{position:absolute;inset:0}
+.plus{position:absolute;right:70px;top:80px;font:800 190px/1 var(--font-display);color:var(--blue);transform:rotate(12deg);z-index:1}
 .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(10,15,31,.06) 2px,transparent 2px),linear-gradient(90deg,rgba(10,15,31,.06) 2px,transparent 2px);background-size:72px 72px}
 .logo{position:absolute;left:80px;top:150px;height:92px;z-index:5}
 .seg{position:absolute;inset:0;opacity:0}
@@ -20,9 +22,11 @@ body{background:var(--yellow);color:var(--ink);font-family:var(--font-body);-web
 .prog span.done{background:var(--ink);color:var(--yellow)}
 .prog span.on{background:var(--blue);color:#fff;transform:scale(1.15)}
 .prog span.dur{width:auto;height:auto;border-radius:16px;padding:12px 22px;background:var(--coral);color:#fff;margin-left:16px;font-size:36px;opacity:0;transform:rotate(-3deg)}
-.st{display:inline-flex;align-items:center;font:800 78px/1 var(--font-display);letter-spacing:-.01em;padding:18px 44px;min-width:460px;border:5px solid var(--ink);border-radius:22px;background:#fff;box-shadow:8px 8px 0 var(--ink)}
+.st{color:var(--ink);display:inline-flex;align-items:center;font:800 78px/1 var(--font-display);letter-spacing:-.01em;padding:18px 44px;min-width:460px;border:5px solid var(--ink);border-radius:22px;background:#fff;box-shadow:8px 8px 0 var(--ink)}
 .st b{margin-right:28px;color:var(--blue-700)}
 .calc{position:absolute;left:80px;top:510px;font:800 190px/1.1 var(--font-display);letter-spacing:-.045em;white-space:nowrap;display:flex;gap:30px;align-items:baseline}
+.calc.wl{top:640px}
+.lab{position:absolute;left:80px;width:860px;top:495px;font:700 56px/1.15 var(--font-display);letter-spacing:-.02em}
 .slot{position:relative;display:inline-block}
 .q{color:var(--blue-700)}
 sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
@@ -33,7 +37,7 @@ sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
 .timer i{position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(0)}
 .count{position:absolute;right:170px;top:880px;font:800 260px/1 var(--font-display);color:var(--coral-700)}
 .count span{position:absolute;right:0;opacity:0}
-.why{position:absolute;left:80px;top:1300px;width:860px;background:#fff;border:5px solid var(--ink);border-radius:28px;box-shadow:12px 12px 0 var(--ink);padding:30px 36px;font:700 52px/1.22 var(--font-display);opacity:0}
+.why{color:var(--ink);position:absolute;left:80px;top:1300px;width:860px;background:#fff;border:5px solid var(--ink);border-radius:28px;box-shadow:12px 12px 0 var(--ink);padding:30px 36px;font:700 52px/1.22 var(--font-display);opacity:0}
 .why b{color:var(--blue-700)}
 .why small{display:block;font:600 38px/1.3 var(--font-body);color:var(--muted);margin-top:12px}
 .big{position:absolute;left:80px;right:140px;top:590px;font:800 150px/1 var(--font-display);letter-spacing:-.045em}
@@ -51,6 +55,7 @@ sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
 @keyframes tick{0%{opacity:0;transform:scale(1.6)}15%{opacity:1;transform:scale(1)}85%{opacity:1}100%{opacity:0}}
 @keyframes good{to{background:var(--mint);transform:scale(1.06)}}
 @keyframes bad{to{opacity:.3;transform:scale(.94)}}
+
 </style>
 </head>
 <body data-duration="55.9" data-cover="1.8" data-voix='[["../audio/voix-intro-5e.mp3",0.15],["../audio/voix-reponse-b.mp3",12.25],["../audio/voix-reponse-a.mp3",23.85],["../audio/voix-reponse-c.mp3",35.45],["../audio/voix-reponse-b.mp3",47.05],["../audio/voix-fin-a.mp3",51.8]]' data-sfx='[[0.05,"pop",0.8,1],[3.35,"whoosh",0.8,1.2],[5.4,"pop",1,1],[6.2,"pop",0.7,1],[6.42,"pop",0.7,1.12],[6.64,"pop",0.7,1.24],[6.9,"tick",1,1],[7.9,"tick",1,1],[8.9,"tick",1,1],[9.9,"tick",1,1],[10.9,"tick",1.3,1.35],[12,"ding",1,1],[12.3,"pop",0.5,0.85],[16.58,"whoosh",1,1],[17,"pop",1,1],[17.8,"pop",0.7,1],[18.02,"pop",0.7,1.12],[18.24,"pop",0.7,1.24],[18.5,"tick",1,1],[19.5,"tick",1,1],[20.5,"tick",1,1],[21.5,"tick",1,1],[22.5,"tick",1.3,1.35],[23.6,"ding",1,1],[23.9,"pop",0.5,0.85],[28.18,"whoosh",1,1],[28.6,"pop",1,1],[29.4,"pop",0.7,1],[29.62,"pop",0.7,1.12],[29.84,"pop",0.7,1.24],[30.1,"tick",1,1],[31.1,"tick",1,1],[32.1,"tick",1,1],[33.1,"tick",1,1],[34.1,"tick",1.3,1.35],[35.2,"ding",1,1],[35.5,"pop",0.5,0.85],[39.78,"whoosh",1,1],[40.2,"pop",1,1],[41,"pop",0.7,1],[41.22,"pop",0.7,1.12],[41.44,"pop",0.7,1.24],[41.7,"tick",1,1],[42.7,"tick",1,1],[43.7,"tick",1,1],[44.7,"tick",1,1],[45.7,"tick",1.3,1.35],[46.8,"ding",1,1],[47.1,"pop",0.5,0.85],[51.38,"whoosh",1,1],[51.75,"pop",0.8,1],[53.7,"pop",0.8,1.1]]' data-musique="">
@@ -59,8 +64,8 @@ sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
 addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
   for (const c of document.querySelectorAll('.calc')) {
     const ans = c.querySelector('.ans');
-    let px = 190;
-    while (px > 110) {
+    let px = c.classList.contains('wl') ? 150 : 190;
+    while (px > 92) {
       c.style.fontSize = px + 'px';
       const fin = c.offsetLeft + c.firstElementChild.offsetWidth + 30 + ans.offsetWidth; // offset* ignore les transformations
       if (fin <= 930) break;
@@ -69,7 +74,9 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
   }
 }));
 </script>
+<div class="halo"></div>
 <div class="grid"></div>
+<span class="plus">+</span>
 <img class="logo" src="../../../brand/logo-stud-plus-sur-jaune.svg" alt="Stud+">
 <p class="band"><b>Spécial 5<sup>e</sup></b> · 4 défis sans calculatrice</p>
 <section class="intro" style="animation:show .01s 0s both, hide .25s 4.85s forwards">
@@ -80,6 +87,7 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
 
 <section class="seg" style="animation:show .01s 5.10s both, hide .25s 16.45s forwards">
   <div class="prog"><span class="on">1</span><span class="">2</span><span class="">3</span><span class="">4</span></div>
+  
   <p class="calc" style="animation:pop .5s 5.40s both"><span>8&nbsp;+&nbsp;2&nbsp;×&nbsp;5&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 11.90s forwards">?</span><span class="ans" style="animation:pop .5s 12.00s both">18</span></span></p>
   <div class="ch"><span class="st" style="animation:up .35s 6.20s both, bad .4s 11.90s forwards"><b>A</b><span>50</span></span><span class="st" style="animation:up .35s 6.42s both, good .4s 11.90s forwards"><b>B</b><span>18</span></span><span class="st" style="animation:up .35s 6.64s both, bad .4s 11.90s forwards"><b>C</b><span>60</span></span></div>
   <span class="tlab" style="animation:up .3s 6.90s both, out .2s 11.70s forwards">Réponds en 5 secondes&nbsp;!</span>
@@ -89,6 +97,7 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
 </section>
 <section class="seg" style="animation:show .01s 16.70s both, hide .25s 28.05s forwards">
   <div class="prog"><span class="done">1</span><span class="on">2</span><span class="">3</span><span class="">4</span></div>
+  
   <p class="calc" style="animation:pop .5s 17.00s both"><span>0,1&nbsp;×&nbsp;0,1&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 23.50s forwards">?</span><span class="ans" style="animation:pop .5s 23.60s both">0,01</span></span></p>
   <div class="ch"><span class="st" style="animation:up .35s 17.80s both, good .4s 23.50s forwards"><b>A</b><span>0,01</span></span><span class="st" style="animation:up .35s 18.02s both, bad .4s 23.50s forwards"><b>B</b><span>0,1</span></span><span class="st" style="animation:up .35s 18.24s both, bad .4s 23.50s forwards"><b>C</b><span>0,2</span></span></div>
   <span class="tlab" style="animation:up .3s 18.50s both, out .2s 23.30s forwards">Réponds en 5 secondes&nbsp;!</span>
@@ -98,6 +107,7 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
 </section>
 <section class="seg" style="animation:show .01s 28.30s both, hide .25s 39.65s forwards">
   <div class="prog"><span class="done">1</span><span class="done">2</span><span class="on">3</span><span class="">4</span></div>
+  
   <p class="calc" style="animation:pop .5s 28.60s both"><span>6&nbsp;−&nbsp;(−2)&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 35.10s forwards">?</span><span class="ans" style="animation:pop .5s 35.20s both">8</span></span></p>
   <div class="ch"><span class="st" style="animation:up .35s 29.40s both, bad .4s 35.10s forwards"><b>A</b><span>4</span></span><span class="st" style="animation:up .35s 29.62s both, bad .4s 35.10s forwards"><b>B</b><span>−8</span></span><span class="st" style="animation:up .35s 29.84s both, good .4s 35.10s forwards"><b>C</b><span>8</span></span></div>
   <span class="tlab" style="animation:up .3s 30.10s both, out .2s 34.90s forwards">Réponds en 5 secondes&nbsp;!</span>
@@ -107,6 +117,7 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
 </section>
 <section class="seg" style="animation:show .01s 39.90s both, hide .25s 51.25s forwards">
   <div class="prog"><span class="done">1</span><span class="done">2</span><span class="done">3</span><span class="on">4</span><span class="dur" style="animation:popr .5s 40.10s both">Le plus dur</span></div>
+  
   <p class="calc" style="animation:pop .5s 40.20s both"><span>1/2&nbsp;+&nbsp;1/4&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 46.70s forwards">?</span><span class="ans" style="animation:pop .5s 46.80s both">3/4</span></span></p>
   <div class="ch"><span class="st" style="animation:up .35s 41.00s both, bad .4s 46.70s forwards"><b>A</b><span>2/6</span></span><span class="st" style="animation:up .35s 41.22s both, good .4s 46.70s forwards"><b>B</b><span>3/4</span></span><span class="st" style="animation:up .35s 41.44s both, bad .4s 46.70s forwards"><b>C</b><span>1/8</span></span></div>
   <span class="tlab" style="animation:up .3s 41.70s both, out .2s 46.50s forwards">Réponds en 5 secondes&nbsp;!</span>
