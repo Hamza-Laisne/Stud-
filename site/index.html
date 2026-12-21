@@ -117,11 +117,11 @@ sup{font-size:.6em;line-height:0}
 .hero .sub{margin-top:24px;font-size:clamp(17px,1.8vw,20px);font-weight:500;max-width:560px}
 .hero .sub b{font-weight:800}
 .cta{display:flex;flex-wrap:wrap;gap:16px;margin-top:30px}
-.price{display:inline-flex;align-items:center;gap:18px;margin-top:34px;transform:rotate(-2deg);padding:16px 24px}
+.price{display:inline-flex;flex-direction:column;align-items:flex-start;gap:6px;margin-top:34px;transform:rotate(-2deg);padding:16px 24px}
 .price b{font:800 clamp(44px,5vw,58px)/1 var(--d);letter-spacing:-.03em;white-space:nowrap}
 .price b small{font-size:.42em;letter-spacing:0}
-.price span{font-size:15px;font-weight:700;line-height:1.35}
-@media(max-width:520px){.price{flex-direction:column;align-items:flex-start;gap:6px}.plus-d{display:none}}
+.price span{font-size:14px;font-weight:600;line-height:1.3;color:var(--muted)}
+@media(max-width:520px){.plus-d{display:none}}
 @media(max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
 
 /* Exemple d'espace de suivi */
@@ -423,7 +423,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
         <a class="btn btn-ink" href="https://wa.me/33782923889?text=Bonjour%20Hamza%2C%20je%20souhaite%20r%C3%A9server%20un%20premier%20%C3%A9change%20pour%20mon%20enfant." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Réserver un premier échange</a>
         <a class="btn btn-w" href="#suivi">Comment ça marche</a>
       </div>
-      <div class="slab price in d4"><b>25&nbsp;€ <small>de l’heure</small></b><span>après crédit d’impôt<br>immédiat, à domicile</span></div>
+      <div class="slab price in d4"><b>25&nbsp;€ <small>de l’heure</small></b><span>après crédit d’impôt immédiat</span></div>
     </div>
 
     <div class="float in d5"><div class="slab app auto" role="region" aria-label="Exemple d’espace de suivi élève">
