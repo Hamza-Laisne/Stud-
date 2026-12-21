@@ -6,7 +6,17 @@
 const { page: base, PRIX, X, OK } = require('./gabarit-pop');
 
 const TROIS = '3<sup>e</sup>';
-const page = (o) => base({ niveau: TROIS, gen: 'generer-serie-brevet.js', ...o });
+// Quelques couvertures (posts 29, 33 et 38) sur le fond encre, avec la lumière bleue recentrée derrière le titre.
+// Les autres gardent leur couleur : le fil doit varier.
+const GLOW = '<div class="glow" style="width:780px;height:780px;background:#2F5BFF;left:140px;top:20px"></div>';
+const COVER_CSS = `.bg-dark .u-mark{background:none;color:var(--yellow)}.bg-dark .c7{color:var(--coral)}.bg-dark .copy p{color:var(--muted-dark)}.bg-dark .copy p b{color:var(--white)}.bg-dark .rule{color:var(--muted-dark)}.bg-dark .rule b{color:var(--white)}`;
+const page = (o) => {
+  if (/^post-(29|33|38)-.*-1$/.test(o.nom)) {
+    const plus = (o.deco || '').match(/<span class="plus"[^>]*><\/span>/g) || [];
+    o = { ...o, bg: 'dark', pillCls: 'pill-yellow', deco: GLOW + plus.join(''), css: (o.css || '') + COVER_CSS };
+  }
+  return base({ niveau: TROIS, gen: 'generer-serie-brevet.js', ...o });
+};
 const INK_Y = 'pill-ghost" style="background:var(--ink);color:var(--yellow);border:0';
 const INK_W = 'pill-ghost" style="background:var(--ink);color:var(--white);border:0';
 const out = [];
