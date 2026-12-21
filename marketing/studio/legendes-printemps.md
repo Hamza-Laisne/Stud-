@@ -18,12 +18,12 @@
 |---|---|---|---|---|
 | Mar. 23 févr. | 19 h 30 | 25 · Mauvaise note : 4 phrases à éviter | Carrousel 6 | Partages entre parents |
 | Jeu. 25 févr. | 18 h | 21 · Le calcul piège 8 + 2 × 5 | Carrousel 2 | Commentaires (A, B ou C) |
-| Dim. 28 févr. | 18 h | 26 · Fiche dérivées | Carrousel 2 | Enregistrements, lycéens |
+| Dim. 28 févr. | 18 h | 26 · Fiche dérivées | Carrousel 8 | Enregistrements, lycéens |
 | Mar. 2 mars | 19 h 30 | 28 · Le premier cours, comment ça se passe | Carrousel 4 | Demandes de contact |
 | Jeu. 4 mars | 18 h | 22 · La plume et la boule de bowling | Carrousel 3 | Commentaires (vrai ou faux) |
 | Dim. 7 mars | 18 h | 27 · L'escalier des unités | Carrousel 2 | Enregistrements, collégiens |
 | Mer. 10 mars | 18 h | 23 · (a + b)² ≠ a² + b² | Carrousel 3 | Enregistrements |
-| Ven. 12 mars | 18 h | 24 · Fiche : les 6 formules de physique du brevet (niveau 3e) | Carrousel 2 | Enregistrements, collégiens |
+| Ven. 12 mars | 18 h | 24 · Fiche : les 6 formules de physique du brevet (niveau 3e) | Carrousel 9 | Enregistrements, collégiens |
 
 **Le soir de chaque défi** (posts 21 et 22), répondez aux commentaires sans donner la réponse : « Glissez jusqu'à la slide 2 😉 ».
 
@@ -67,7 +67,7 @@
 ## Post 24 · Fiche : les 6 formules de physique du brevet (niveau 3e)
 > 📌 Les 6 formules de physique à connaître pour le brevet (niveau 3e).
 >
-> Vitesse, poids, loi d'Ohm, puissance, énergie, énergie cinétique : tout tient sur une slide. Et sur la slide 2, le piège qui fait perdre des points même avec la bonne formule.
+> Vitesse, poids, loi d'Ohm, puissance, énergie, énergie cinétique : une formule par slide, avec un schéma, un exemple chiffré et le piège à éviter. Slide 8 : les conversions d'unités qui font perdre des points même avec la bonne formule. Slide 9 : le récap à garder.
 >
 > Enregistrez-la et envoyez-la à un camarade de 3e qui révise le brevet.
 >
@@ -91,7 +91,7 @@
 ## Post 26 · Fiche dérivées
 > 📌 LA fiche dérivées à enregistrer (1re et terminale).
 >
-> Les fonctions usuelles + les 4 règles de calcul. Le piège n°1 est sur la slide 2.
+> Une fonction par slide, avec sa courbe, sa tangente, un exemple et le piège à éviter. Slide 7 : les 4 règles de calcul (et pourquoi (uv)′ ≠ u′v′). Slide 8 : le récap à garder.
 >
 > Enregistrez-la, envoyez-la à un camarade de classe qui révise, et relisez-la avant chaque contrôle.
 >

@@ -3,7 +3,7 @@
 // Puis : node marketing/outils/exporter-visuels.js post-29 (ou post-3 pour 30 à 38).
 // Les faits sont vérifiés dans marketing/studio/legendes-brevet-blanc.md (section Sources).
 
-const { page: base, PRIX, X, OK } = require('./gabarit-pop');
+const { page: base, formule, PRIX, X, OK } = require('./gabarit-pop');
 
 const TROIS = '3<sup>e</sup>';
 // Quelques couvertures (posts 29, 33 et 38) sur le fond encre, avec la lumière bleue recentrée derrière le titre.
@@ -40,15 +40,20 @@ const semaines = [
   ['2 semaines avant', 'On s’entraîne comme au brevet.', [['Un exercice par jour, 30 minutes,', ' sans regarder la correction.'], ['Puis on corrige,', ' et on note chaque erreur dans un carnet.'], ['Les annales du brevet', ' (les sujets des années passées) sont en accès libre en ligne.']], 'La dernière semaine'],
   ['La dernière semaine', 'On se met en conditions.', [['Un sujet complet, chronométré,', ' sans téléphone, à un bureau.'], ['Une fiche par chapitre&nbsp;:', ' formules, méthodes, erreurs du carnet.'], ['La veille&nbsp;:', ' on relit les fiches, on prépare la trousse, et on dort.']], 'CTA'],
 ];
+const JOURS = ['L', 'M', 'M', 'J', 'V', 'S', 'D'];
+const VISU29 = [
+  `<div class="vis"><span class="sticker m" style="--r:-2deg">Je sais</span><span class="sticker y" style="--r:1deg">À revoir</span><span class="sticker c" style="--r:-1deg">Je ne sais pas</span></div>`,
+  `<div class="vis wk">${JOURS.map((j) => `<span><b>${j}</b>30 min</span>`).join('')}</div>`,
+];
 semaines.forEach(([when, h, items, next], i) => {
   const last = next === 'CTA';
   out.push(page({
     nom: `post-29-plan-brevet-blanc-${i + 2}`, titre: `Post 29 · Brevet blanc : le plan (${i + 2}/4)`, bg: last ? 'yellow' : 'paper', pill: `Étape ${i + 1} / 3`, pillCls: last ? INK_Y : 'pill-blue', count: `${i + 2} / 4`, next,
-    css: `.bullets{margin-top:44px;gap:28px}.bullets li{background:var(--white);border:3px solid var(--ink);border-radius:26px;padding:32px 30px;box-shadow:8px 8px 0 var(--ink);font-size:39px}.price{margin-top:36px;background:var(--ink);color:var(--white)}${last ? '.bullets{margin-top:34px;gap:22px}.bullets li{padding:22px 26px;font-size:35px}.price{margin-top:30px}' : ''}`,
+    css: `.bullets{margin-top:44px;gap:28px}.bullets li{background:var(--white);border:3px solid var(--ink);border-radius:26px;padding:32px 30px;box-shadow:8px 8px 0 var(--ink);font-size:39px}.price{margin-top:36px;background:var(--ink);color:var(--white)}.bullets{gap:24px}.bullets li{padding:24px 28px;font-size:36px}.vis{margin-top:36px;display:flex;gap:18px;flex-wrap:wrap}.vis .sticker{font-size:40px}.wk{gap:12px;flex-wrap:nowrap}.wk span{flex:1;background:var(--ink);color:var(--white);border-radius:20px;padding:16px 0;text-align:center;font-size:22px;font-weight:700;box-shadow:6px 6px 0 var(--blue)}.wk b{display:block;font-family:var(--font-display);font-size:44px;color:var(--yellow);line-height:1.1}${last ? '.bullets{margin-top:34px;gap:22px}.bullets li{padding:22px 26px;font-size:35px}.price{margin-top:30px}' : ''}`,
     body: `  <span class="when">${when}</span>
   <h2 class="t-l" style="margin-top:22px">${h}</h2>
   <ul class="bullets">${items.map(([b, t]) => `<li><span class="check"></span><span><b>${b}</b>${t}</span></li>`).join('')}</ul>
-  ${last ? PRIX : ''}`,
+  ${last ? PRIX : VISU29[i]}`,
   }));
 });
 
@@ -91,15 +96,7 @@ FORMULES.forEach(([chap, f, quand, ex, piege], i) => {
   const yellow = i % 2 === 1;
   out.push(page({
     nom: `post-30-fiche-maths-brevet-${i + 2}`, titre: `Post 30 · Les 6 formules du brevet (${i + 2}/8)`, bg: yellow ? 'yellow' : 'paper', pill: `Formule ${i + 1} / 6`, pillCls: yellow ? INK_Y : 'pill-blue', count: `${i + 2} / 8`, next: i === 5 ? 'Le récap' : `Formule ${i + 2}`,
-    css: `.num{display:flex;align-items:center;gap:22px;margin-top:20px}.num .mega{font-size:104px;color:${yellow ? 'var(--ink)' : 'var(--blue)'}}.num p{font-size:34px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;line-height:1.2}.fx{margin-top:20px;font-size:${[90, 96, 78, 110, 90, 84][i]}px;white-space:nowrap;line-height:1;display:flex;align-items:center;gap:.25em}.frac{display:inline-flex;flex-direction:column;align-items:center;font-size:.62em;line-height:1.15}.frac span+span{border-top:7px solid currentColor;padding-top:.08em}.duo{margin-top:30px;display:grid;grid-template-columns:470px 1fr;gap:30px;align-items:stretch}.fig{padding:14px 14px;display:flex;align-items:center}.fig svg{width:100%;height:auto;display:block}.side{display:flex;align-items:center}.q{font-size:36px;line-height:1.34;font-weight:500}.q b{font-weight:800}.ex{padding:20px 30px;margin-top:30px}.ex .label{color:var(--muted)}.ex p{font-family:var(--font-display);font-weight:800;font-size:${ex.length > 40 ? 38 : 46}px;white-space:nowrap;letter-spacing:-.015em;margin-top:8px;line-height:1.22}.pg{margin-top:26px;background:#FFE3DF;color:#5C1A12;border:4px solid var(--coral-700);border-radius:24px;padding:22px 30px;font-size:32px;line-height:1.32;font-weight:600}.pg b{display:block;font-size:23px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--coral-700);margin-bottom:6px}`,
-    body: `  <div class="num"><span class="mega">${i + 1}</span><p>${chap}</p></div>
-  <p class="mega fx">${f}</p>
-  <div class="duo">
-    <div class="slab fig"><svg viewBox="0 0 440 360" aria-hidden="true">${FIGS[i]}</svg></div>
-    <div class="side"><p class="q">${quand}</p></div>
-  </div>
-  <div class="slab ex${yellow ? '' : ' b'}"><span class="label">Exemple</span><p>${ex}</p></div>
-  <div class="pg"><b>Le piège</b>${piege}</div>`,
+    ...formule({ i, chap, f, fxSize: [90, 96, 78, 110, 90, 84][i], quand, ex, piege, fig: FIGS[i], yellow }),
   }));
 });
 out.push(page({

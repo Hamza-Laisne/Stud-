@@ -54,4 +54,22 @@ ${body}
 
 const PRIX = `<div class="price"><b>25&nbsp;€<small> de l’heure</small></b><em>après crédit d’impôt immédiat · cours à domicile</em></div>`;
 
-module.exports = { page, PRIX, ARROW, BOOKMARK, X, OK, WA };
+
+/* Slide « une formule » : numéro, formule en grand, schéma + explication, exemple, piège.
+   Utilisée par les fiches (posts 24, 26, 30). fig : contenu SVG en viewBox 440 × 360. */
+function formule({ i, chap, f, fxSize, quand, ex, piege, fig, yellow, exSize }) {
+  exSize = exSize || (ex.length > 40 ? 38 : 46);
+  return {
+    css: `.num{display:flex;align-items:center;gap:22px;margin-top:20px}.num .mega{font-size:104px;color:${yellow ? 'var(--ink)' : 'var(--blue)'}}.num p{font-size:34px;font-weight:800;text-transform:uppercase;letter-spacing:.07em;line-height:1.2}.fx{margin-top:20px;font-size:${fxSize}px;white-space:nowrap;line-height:1;display:flex;align-items:center;gap:.25em}.frac{display:inline-flex;flex-direction:column;align-items:center;font-size:.62em;line-height:1.15}.frac span+span{border-top:7px solid currentColor;padding-top:.08em}.duo{margin-top:30px;display:grid;grid-template-columns:470px 1fr;gap:30px;align-items:stretch}.fig{padding:14px 14px;display:flex;align-items:center}.fig svg{width:100%;height:auto;display:block}.side{display:flex;align-items:center}.q{font-size:36px;line-height:1.34;font-weight:500}.q b{font-weight:800}.ex{padding:20px 30px;margin-top:30px}.ex .label{color:var(--muted)}.ex p{font-family:var(--font-display);font-weight:800;font-size:${exSize}px;white-space:nowrap;letter-spacing:-.015em;margin-top:8px;line-height:1.22}.pg{margin-top:26px;background:#FFE3DF;color:#5C1A12;border:4px solid var(--coral-700);border-radius:24px;padding:22px 30px;font-size:32px;line-height:1.32;font-weight:600}.pg b{display:block;font-size:23px;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--coral-700);margin-bottom:6px}`,
+    body: `  <div class="num"><span class="mega">${i + 1}</span><p>${chap}</p></div>
+  <p class="mega fx">${f}</p>
+  <div class="duo">
+    <div class="slab fig"><svg viewBox="0 0 440 360" aria-hidden="true">${fig}</svg></div>
+    <div class="side"><p class="q">${quand}</p></div>
+  </div>
+  <div class="slab ex${yellow ? '' : ' b'}"><span class="label">Exemple</span><p>${ex}</p></div>
+  <div class="pg"><b>Le piège</b>${piege}</div>`,
+  };
+}
+
+module.exports = { page, formule, PRIX, ARROW, BOOKMARK, X, OK, WA };
