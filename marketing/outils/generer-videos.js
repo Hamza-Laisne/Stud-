@@ -6,7 +6,7 @@ const path = require('path');
 const SRC = path.resolve(__dirname, '../videos/src');
 fs.mkdirSync(SRC, { recursive: true });
 
-const INTRO = 0;     // pas d'écran titre : la 1re question est là dès la 1re seconde, le titre reste en bandeau
+const INTRO = 1.8;   // accroche « Réponds en 5 secondes » : un défi dès la 1re seconde, pas un écran titre
 const THINK = 5;     // temps pour répondre (compte à rebours 5 → 1)
 const SEG = 13;      // durée d'un défi : question, 5 s de réflexion, puis 5 s pour lire la correction
 const OUTRO = 3;     // question finale (score), sans publicité
@@ -68,7 +68,7 @@ function segment(q, i, n, t0, niv) {
   <div class="prog">${Array.from({ length: n }, (_, k) => `<span class="${k === i ? 'on' : k < i ? 'done' : ''}">${k + 1}</span>`).join('')}${i === n - 1 ? `<span class="dur" style="animation:popr .5s ${f(t0 + 0.2)}s both">Le plus dur</span>` : ''}</div>
   <p class="calc" style="animation:pop .5s ${f(tQ)}s both"><span>${calc}&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s ${f(tR)}s forwards">?</span><span class="ans" style="animation:pop .5s ${f(tR + 0.1)}s both">${ch[ok]}</span></span></p>
   <div class="ch">${choix}</div>
-  <span class="tlab" style="animation:up .3s ${f(tT)}s both, out .2s ${f(tR - 0.2)}s forwards">Réponds avant la fin&nbsp;!</span>
+  <span class="tlab" style="animation:up .3s ${f(tT)}s both, out .2s ${f(tR - 0.2)}s forwards">Réponds en 5 secondes&nbsp;!</span>
   <div class="timer" style="animation:up .3s ${f(tT)}s both, out .2s ${f(tR - 0.2)}s forwards"><i style="animation:bar ${THINK}s ${f(tT)}s linear forwards"></i></div>
   <div class="count">${ticks}</div>
   <div class="why" style="animation:up .5s ${f(tR + 0.4)}s both">${why}<small>${piege}</small></div>
@@ -135,7 +135,7 @@ sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
 @keyframes bad{to{opacity:.3;transform:scale(.94)}}
 </style>
 </head>
-<body data-duration="${total}" data-cover="2.4">
+<body data-duration="${total}" data-cover="0.9">
 <script>
 // Ajuste la taille de chaque calcul pour que la réponse tienne avant x = 940 (zone sûre).
 addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
@@ -154,6 +154,11 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
 <div class="grid"></div>
 <img class="logo" src="../../../brand/logo-stud-plus-sur-jaune.svg" alt="Stud+">
 <p class="band"><b>Spécial ${v.niveau}</b> · combien tu en as juste&nbsp;?</p>
+<section class="intro" style="animation:show .01s 0s both, hide .25s ${f(INTRO - 0.25)}s forwards">
+  <span class="stk" style="top:470px;animation:popr .4s .05s both">${v.q.length} calculs · sans calculatrice</span>
+  <p class="big" style="top:640px"><span style="opacity:1">Réponds en</span><span style="opacity:1"><em>5&nbsp;secondes.</em></span></p>
+  <div class="timer" style="top:1000px;opacity:1"><i style="animation:bar ${f(INTRO - 0.3)}s .1s linear forwards"></i></div>
+</section>
 ${segs}
 <section class="outro" style="animation:show .01s ${f(tO)}s both">
   <p class="big" style="top:560px"><span style="animation:up .4s ${f(tO + 0.1)}s both">Ton score</span><span style="animation:up .4s ${f(tO + 0.35)}s both">sur ${n}&nbsp;?</span><span style="animation:up .4s ${f(tO + 0.6)}s both;font-size:72px;letter-spacing:-.02em;margin-top:40px"><em>Dis-le en commentaire.</em></span></p>

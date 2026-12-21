@@ -53,7 +53,7 @@ sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
 @keyframes bad{to{opacity:.3;transform:scale(.94)}}
 </style>
 </head>
-<body data-duration="55" data-cover="2.4">
+<body data-duration="56.8" data-cover="0.9">
 <script>
 // Ajuste la taille de chaque calcul pour que la réponse tienne avant x = 940 (zone sûre).
 addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
@@ -72,45 +72,50 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
 <div class="grid"></div>
 <img class="logo" src="../../../brand/logo-stud-plus-sur-jaune.svg" alt="Stud+">
 <p class="band"><b>Spécial 5<sup>e</sup></b> · combien tu en as juste&nbsp;?</p>
+<section class="intro" style="animation:show .01s 0s both, hide .25s 1.55s forwards">
+  <span class="stk" style="top:470px;animation:popr .4s .05s both">4 calculs · sans calculatrice</span>
+  <p class="big" style="top:640px"><span style="opacity:1">Réponds en</span><span style="opacity:1"><em>5&nbsp;secondes.</em></span></p>
+  <div class="timer" style="top:1000px;opacity:1"><i style="animation:bar 1.50s .1s linear forwards"></i></div>
+</section>
 
-<section class="seg" style="animation:show .01s 0.00s both, hide .25s 12.75s forwards">
+<section class="seg" style="animation:show .01s 1.80s both, hide .25s 14.55s forwards">
   <div class="prog"><span class="on">1</span><span class="">2</span><span class="">3</span><span class="">4</span></div>
-  <p class="calc" style="animation:pop .5s 0.30s both"><span>8&nbsp;+&nbsp;2&nbsp;×&nbsp;5&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 6.80s forwards">?</span><span class="ans" style="animation:pop .5s 6.90s both">18</span></span></p>
-  <div class="ch"><span class="st" style="animation:up .35s 1.10s both, bad .4s 6.80s forwards"><b>A</b><span>50</span></span><span class="st" style="animation:up .35s 1.32s both, good .4s 6.80s forwards"><b>B</b><span>18</span></span><span class="st" style="animation:up .35s 1.54s both, bad .4s 6.80s forwards"><b>C</b><span>60</span></span></div>
-  <span class="tlab" style="animation:up .3s 1.80s both, out .2s 6.60s forwards">Réponds avant la fin&nbsp;!</span>
-  <div class="timer" style="animation:up .3s 1.80s both, out .2s 6.60s forwards"><i style="animation:bar 5s 1.80s linear forwards"></i></div>
-  <div class="count"><span style="animation:tick 1s 1.80s both">5</span><span style="animation:tick 1s 2.80s both">4</span><span style="animation:tick 1s 3.80s both">3</span><span style="animation:tick 1s 4.80s both">2</span><span style="animation:tick 1s 5.80s both">1</span></div>
-  <div class="why" style="animation:up .5s 7.20s both"><b>La multiplication passe avant l’addition.</b><br>2 × 5 = 10, puis 8 + 10 = 18.<small>Ceux qui font 8 + 2 d’abord trouvent 50.</small></div>
+  <p class="calc" style="animation:pop .5s 2.10s both"><span>8&nbsp;+&nbsp;2&nbsp;×&nbsp;5&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 8.60s forwards">?</span><span class="ans" style="animation:pop .5s 8.70s both">18</span></span></p>
+  <div class="ch"><span class="st" style="animation:up .35s 2.90s both, bad .4s 8.60s forwards"><b>A</b><span>50</span></span><span class="st" style="animation:up .35s 3.12s both, good .4s 8.60s forwards"><b>B</b><span>18</span></span><span class="st" style="animation:up .35s 3.34s both, bad .4s 8.60s forwards"><b>C</b><span>60</span></span></div>
+  <span class="tlab" style="animation:up .3s 3.60s both, out .2s 8.40s forwards">Réponds en 5 secondes&nbsp;!</span>
+  <div class="timer" style="animation:up .3s 3.60s both, out .2s 8.40s forwards"><i style="animation:bar 5s 3.60s linear forwards"></i></div>
+  <div class="count"><span style="animation:tick 1s 3.60s both">5</span><span style="animation:tick 1s 4.60s both">4</span><span style="animation:tick 1s 5.60s both">3</span><span style="animation:tick 1s 6.60s both">2</span><span style="animation:tick 1s 7.60s both">1</span></div>
+  <div class="why" style="animation:up .5s 9.00s both"><b>La multiplication passe avant l’addition.</b><br>2 × 5 = 10, puis 8 + 10 = 18.<small>Ceux qui font 8 + 2 d’abord trouvent 50.</small></div>
 </section>
-<section class="seg" style="animation:show .01s 13.00s both, hide .25s 25.75s forwards">
+<section class="seg" style="animation:show .01s 14.80s both, hide .25s 27.55s forwards">
   <div class="prog"><span class="done">1</span><span class="on">2</span><span class="">3</span><span class="">4</span></div>
-  <p class="calc" style="animation:pop .5s 13.30s both"><span>0,1&nbsp;×&nbsp;0,1&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 19.80s forwards">?</span><span class="ans" style="animation:pop .5s 19.90s both">0,01</span></span></p>
-  <div class="ch"><span class="st" style="animation:up .35s 14.10s both, good .4s 19.80s forwards"><b>A</b><span>0,01</span></span><span class="st" style="animation:up .35s 14.32s both, bad .4s 19.80s forwards"><b>B</b><span>0,1</span></span><span class="st" style="animation:up .35s 14.54s both, bad .4s 19.80s forwards"><b>C</b><span>0,2</span></span></div>
-  <span class="tlab" style="animation:up .3s 14.80s both, out .2s 19.60s forwards">Réponds avant la fin&nbsp;!</span>
-  <div class="timer" style="animation:up .3s 14.80s both, out .2s 19.60s forwards"><i style="animation:bar 5s 14.80s linear forwards"></i></div>
-  <div class="count"><span style="animation:tick 1s 14.80s both">5</span><span style="animation:tick 1s 15.80s both">4</span><span style="animation:tick 1s 16.80s both">3</span><span style="animation:tick 1s 17.80s both">2</span><span style="animation:tick 1s 18.80s both">1</span></div>
-  <div class="why" style="animation:up .5s 20.20s both"><b>Un dixième d’un dixième, c’est un centième.</b><br>0,1 × 0,1 = 0,01.<small>On compte les chiffres après la virgule : 1 + 1 = 2.</small></div>
+  <p class="calc" style="animation:pop .5s 15.10s both"><span>0,1&nbsp;×&nbsp;0,1&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 21.60s forwards">?</span><span class="ans" style="animation:pop .5s 21.70s both">0,01</span></span></p>
+  <div class="ch"><span class="st" style="animation:up .35s 15.90s both, good .4s 21.60s forwards"><b>A</b><span>0,01</span></span><span class="st" style="animation:up .35s 16.12s both, bad .4s 21.60s forwards"><b>B</b><span>0,1</span></span><span class="st" style="animation:up .35s 16.34s both, bad .4s 21.60s forwards"><b>C</b><span>0,2</span></span></div>
+  <span class="tlab" style="animation:up .3s 16.60s both, out .2s 21.40s forwards">Réponds en 5 secondes&nbsp;!</span>
+  <div class="timer" style="animation:up .3s 16.60s both, out .2s 21.40s forwards"><i style="animation:bar 5s 16.60s linear forwards"></i></div>
+  <div class="count"><span style="animation:tick 1s 16.60s both">5</span><span style="animation:tick 1s 17.60s both">4</span><span style="animation:tick 1s 18.60s both">3</span><span style="animation:tick 1s 19.60s both">2</span><span style="animation:tick 1s 20.60s both">1</span></div>
+  <div class="why" style="animation:up .5s 22.00s both"><b>Un dixième d’un dixième, c’est un centième.</b><br>0,1 × 0,1 = 0,01.<small>On compte les chiffres après la virgule : 1 + 1 = 2.</small></div>
 </section>
-<section class="seg" style="animation:show .01s 26.00s both, hide .25s 38.75s forwards">
+<section class="seg" style="animation:show .01s 27.80s both, hide .25s 40.55s forwards">
   <div class="prog"><span class="done">1</span><span class="done">2</span><span class="on">3</span><span class="">4</span></div>
-  <p class="calc" style="animation:pop .5s 26.30s both"><span>6&nbsp;−&nbsp;(−2)&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 32.80s forwards">?</span><span class="ans" style="animation:pop .5s 32.90s both">8</span></span></p>
-  <div class="ch"><span class="st" style="animation:up .35s 27.10s both, bad .4s 32.80s forwards"><b>A</b><span>4</span></span><span class="st" style="animation:up .35s 27.32s both, bad .4s 32.80s forwards"><b>B</b><span>−8</span></span><span class="st" style="animation:up .35s 27.54s both, good .4s 32.80s forwards"><b>C</b><span>8</span></span></div>
-  <span class="tlab" style="animation:up .3s 27.80s both, out .2s 32.60s forwards">Réponds avant la fin&nbsp;!</span>
-  <div class="timer" style="animation:up .3s 27.80s both, out .2s 32.60s forwards"><i style="animation:bar 5s 27.80s linear forwards"></i></div>
-  <div class="count"><span style="animation:tick 1s 27.80s both">5</span><span style="animation:tick 1s 28.80s both">4</span><span style="animation:tick 1s 29.80s both">3</span><span style="animation:tick 1s 30.80s both">2</span><span style="animation:tick 1s 31.80s both">1</span></div>
-  <div class="why" style="animation:up .5s 33.20s both"><b>Soustraire un négatif, c’est ajouter.</b><br>6 − (−2) = 6 + 2 = 8.<small>Ceux qui trouvent 4 ont oublié le signe.</small></div>
+  <p class="calc" style="animation:pop .5s 28.10s both"><span>6&nbsp;−&nbsp;(−2)&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 34.60s forwards">?</span><span class="ans" style="animation:pop .5s 34.70s both">8</span></span></p>
+  <div class="ch"><span class="st" style="animation:up .35s 28.90s both, bad .4s 34.60s forwards"><b>A</b><span>4</span></span><span class="st" style="animation:up .35s 29.12s both, bad .4s 34.60s forwards"><b>B</b><span>−8</span></span><span class="st" style="animation:up .35s 29.34s both, good .4s 34.60s forwards"><b>C</b><span>8</span></span></div>
+  <span class="tlab" style="animation:up .3s 29.60s both, out .2s 34.40s forwards">Réponds en 5 secondes&nbsp;!</span>
+  <div class="timer" style="animation:up .3s 29.60s both, out .2s 34.40s forwards"><i style="animation:bar 5s 29.60s linear forwards"></i></div>
+  <div class="count"><span style="animation:tick 1s 29.60s both">5</span><span style="animation:tick 1s 30.60s both">4</span><span style="animation:tick 1s 31.60s both">3</span><span style="animation:tick 1s 32.60s both">2</span><span style="animation:tick 1s 33.60s both">1</span></div>
+  <div class="why" style="animation:up .5s 35.00s both"><b>Soustraire un négatif, c’est ajouter.</b><br>6 − (−2) = 6 + 2 = 8.<small>Ceux qui trouvent 4 ont oublié le signe.</small></div>
 </section>
-<section class="seg" style="animation:show .01s 39.00s both, hide .25s 51.75s forwards">
-  <div class="prog"><span class="done">1</span><span class="done">2</span><span class="done">3</span><span class="on">4</span><span class="dur" style="animation:popr .5s 39.20s both">Le plus dur</span></div>
-  <p class="calc" style="animation:pop .5s 39.30s both"><span>1/2&nbsp;+&nbsp;1/4&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 45.80s forwards">?</span><span class="ans" style="animation:pop .5s 45.90s both">3/4</span></span></p>
-  <div class="ch"><span class="st" style="animation:up .35s 40.10s both, bad .4s 45.80s forwards"><b>A</b><span>2/6</span></span><span class="st" style="animation:up .35s 40.32s both, good .4s 45.80s forwards"><b>B</b><span>3/4</span></span><span class="st" style="animation:up .35s 40.54s both, bad .4s 45.80s forwards"><b>C</b><span>1/8</span></span></div>
-  <span class="tlab" style="animation:up .3s 40.80s both, out .2s 45.60s forwards">Réponds avant la fin&nbsp;!</span>
-  <div class="timer" style="animation:up .3s 40.80s both, out .2s 45.60s forwards"><i style="animation:bar 5s 40.80s linear forwards"></i></div>
-  <div class="count"><span style="animation:tick 1s 40.80s both">5</span><span style="animation:tick 1s 41.80s both">4</span><span style="animation:tick 1s 42.80s both">3</span><span style="animation:tick 1s 43.80s both">2</span><span style="animation:tick 1s 44.80s both">1</span></div>
-  <div class="why" style="animation:up .5s 46.20s both"><b>On met au même dénominateur.</b><br>1/2 = 2/4, donc 2/4 + 1/4 = 3/4.<small>On n’additionne jamais les dénominateurs : 2/6 est faux.</small></div>
+<section class="seg" style="animation:show .01s 40.80s both, hide .25s 53.55s forwards">
+  <div class="prog"><span class="done">1</span><span class="done">2</span><span class="done">3</span><span class="on">4</span><span class="dur" style="animation:popr .5s 41.00s both">Le plus dur</span></div>
+  <p class="calc" style="animation:pop .5s 41.10s both"><span>1/2&nbsp;+&nbsp;1/4&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 47.60s forwards">?</span><span class="ans" style="animation:pop .5s 47.70s both">3/4</span></span></p>
+  <div class="ch"><span class="st" style="animation:up .35s 41.90s both, bad .4s 47.60s forwards"><b>A</b><span>2/6</span></span><span class="st" style="animation:up .35s 42.12s both, good .4s 47.60s forwards"><b>B</b><span>3/4</span></span><span class="st" style="animation:up .35s 42.34s both, bad .4s 47.60s forwards"><b>C</b><span>1/8</span></span></div>
+  <span class="tlab" style="animation:up .3s 42.60s both, out .2s 47.40s forwards">Réponds en 5 secondes&nbsp;!</span>
+  <div class="timer" style="animation:up .3s 42.60s both, out .2s 47.40s forwards"><i style="animation:bar 5s 42.60s linear forwards"></i></div>
+  <div class="count"><span style="animation:tick 1s 42.60s both">5</span><span style="animation:tick 1s 43.60s both">4</span><span style="animation:tick 1s 44.60s both">3</span><span style="animation:tick 1s 45.60s both">2</span><span style="animation:tick 1s 46.60s both">1</span></div>
+  <div class="why" style="animation:up .5s 48.00s both"><b>On met au même dénominateur.</b><br>1/2 = 2/4, donc 2/4 + 1/4 = 3/4.<small>On n’additionne jamais les dénominateurs : 2/6 est faux.</small></div>
 </section>
-<section class="outro" style="animation:show .01s 52.00s both">
-  <p class="big" style="top:560px"><span style="animation:up .4s 52.10s both">Ton score</span><span style="animation:up .4s 52.35s both">sur 4&nbsp;?</span><span style="animation:up .4s 52.60s both;font-size:72px;letter-spacing:-.02em;margin-top:40px"><em>Dis-le en commentaire.</em></span></p>
+<section class="outro" style="animation:show .01s 53.80s both">
+  <p class="big" style="top:560px"><span style="animation:up .4s 53.90s both">Ton score</span><span style="animation:up .4s 54.15s both">sur 4&nbsp;?</span><span style="animation:up .4s 54.40s both;font-size:72px;letter-spacing:-.02em;margin-top:40px"><em>Dis-le en commentaire.</em></span></p>
 </section>
 </body>
 </html>
