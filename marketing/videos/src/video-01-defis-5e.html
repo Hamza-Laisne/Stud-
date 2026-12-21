@@ -13,21 +13,25 @@ body{background:var(--yellow);color:var(--ink);font-family:var(--font-body);-web
 .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(10,15,31,.06) 2px,transparent 2px),linear-gradient(90deg,rgba(10,15,31,.06) 2px,transparent 2px);background-size:72px 72px}
 .logo{position:absolute;left:80px;top:150px;height:92px;z-index:5}
 .seg{position:absolute;inset:0;opacity:0}
-.lvl,.num{position:absolute;top:290px;font:800 30px var(--font-body);letter-spacing:.08em;text-transform:uppercase;padding:12px 22px;border-radius:12px}
-.lvl{left:80px;background:var(--ink);color:var(--yellow)}
-.num{left:330px;background:#fff;border:4px solid var(--ink);padding:8px 20px}
-.st{display:inline-flex;align-items:center;font:800 84px/1 var(--font-display);letter-spacing:-.01em;padding:24px 48px;min-width:480px;border:5px solid var(--ink);border-radius:22px;background:#fff;box-shadow:8px 8px 0 var(--ink)}
+.band{position:absolute;left:80px;right:140px;top:276px;background:var(--ink);color:#fff;border-radius:22px;padding:22px 30px;font:800 50px/1.05 var(--font-display);letter-spacing:-.02em;z-index:5}
+.band b{color:var(--yellow)}
+.prog{position:absolute;left:80px;top:410px;display:flex;gap:14px;align-items:center}
+.prog span{width:64px;height:64px;display:grid;place-items:center;border:4px solid var(--ink);border-radius:50%;background:#fff;font:800 32px var(--font-display)}
+.prog span.done{background:var(--ink);color:var(--yellow)}
+.prog span.on{background:var(--blue);color:#fff;transform:scale(1.15)}
+.prog span.dur{width:auto;height:auto;border-radius:16px;padding:12px 22px;background:var(--coral);color:#fff;margin-left:16px;font-size:36px;opacity:0;transform:rotate(-3deg)}
+.st{display:inline-flex;align-items:center;font:800 78px/1 var(--font-display);letter-spacing:-.01em;padding:18px 44px;min-width:460px;border:5px solid var(--ink);border-radius:22px;background:#fff;box-shadow:8px 8px 0 var(--ink)}
 .st b{margin-right:28px;color:var(--blue-700)}
-.calc{position:absolute;left:80px;top:440px;font:800 190px/1.1 var(--font-display);letter-spacing:-.045em;white-space:nowrap;display:flex;gap:30px;align-items:baseline}
+.calc{position:absolute;left:80px;top:510px;font:800 190px/1.1 var(--font-display);letter-spacing:-.045em;white-space:nowrap;display:flex;gap:30px;align-items:baseline}
 .slot{position:relative;display:inline-block}
 .q{color:var(--blue-700)}
 sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
 .ans{position:absolute;left:0;top:0;color:var(--mint-700);opacity:0}
-.ch{position:absolute;left:80px;top:800px;display:flex;flex-direction:column;gap:30px}
+.ch{position:absolute;left:80px;top:850px;display:flex;flex-direction:column;gap:30px}
 .tlab{position:absolute;left:80px;top:1340px;font:800 48px var(--font-display)}
 .timer{position:absolute;left:80px;right:140px;top:1410px;height:34px;border:5px solid var(--ink);border-radius:20px;background:#fff;overflow:hidden}
 .timer i{position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(0)}
-.count{position:absolute;right:170px;top:840px;font:800 260px/1 var(--font-display);color:var(--coral-700)}
+.count{position:absolute;right:170px;top:880px;font:800 260px/1 var(--font-display);color:var(--coral-700)}
 .count span{position:absolute;right:0;opacity:0}
 .why{position:absolute;left:80px;top:1300px;width:860px;background:#fff;border:5px solid var(--ink);border-radius:28px;box-shadow:12px 12px 0 var(--ink);padding:30px 36px;font:700 52px/1.22 var(--font-display);opacity:0}
 .why b{color:var(--blue-700)}
@@ -49,7 +53,7 @@ sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
 @keyframes bad{to{opacity:.3;transform:scale(.94)}}
 </style>
 </head>
-<body data-duration="45.6" data-cover="1.6">
+<body data-duration="55" data-cover="2.4">
 <script>
 // Ajuste la taille de chaque calcul pour que la réponse tienne avant x = 940 (zone sûre).
 addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
@@ -67,53 +71,46 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
 </script>
 <div class="grid"></div>
 <img class="logo" src="../../../brand/logo-stud-plus-sur-jaune.svg" alt="Stud+">
-<section class="intro" style="animation:show .01s 0s both, hide .25s 2.35s forwards">
-  <span class="stk" style="animation:popr .5s .1s both">Spécial 5<sup>e</sup> · sans calculatrice</span>
-  <p class="big"><span style="animation:up .4s 0.40s both">4 calculs.</span><span style="animation:up .4s 0.70s both">Combien tu en as</span><span style="animation:up .4s 1.00s both"><em>juste&nbsp;?</em></span></p>
-</section>
+<p class="band"><b>Spécial 5<sup>e</sup></b> · combien tu en as juste&nbsp;?</p>
 
-<section class="seg" style="animation:show .01s 2.60s both, hide .25s 12.35s forwards">
-  <span class="lvl" style="animation:up .35s 2.60s both">Niveau 5<sup>e</sup></span>
-  <span class="num" style="animation:up .35s 2.60s both">Défi 1 / 4</span>
-  <p class="calc" style="animation:pop .5s 2.90s both"><span>8&nbsp;+&nbsp;2&nbsp;×&nbsp;5&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 9.40s forwards">?</span><span class="ans" style="animation:pop .5s 9.50s both">18</span></span></p>
-  <div class="ch"><span class="st" style="animation:up .35s 3.70s both, bad .4s 9.40s forwards"><b>A</b><span>50</span></span><span class="st" style="animation:up .35s 3.92s both, good .4s 9.40s forwards"><b>B</b><span>18</span></span><span class="st" style="animation:up .35s 4.14s both, bad .4s 9.40s forwards"><b>C</b><span>60</span></span></div>
-  <span class="tlab" style="animation:up .3s 4.40s both, out .2s 9.20s forwards">Réponds avant la fin&nbsp;!</span>
-  <div class="timer" style="animation:up .3s 4.40s both, out .2s 9.20s forwards"><i style="animation:bar 5s 4.40s linear forwards"></i></div>
-  <div class="count"><span style="animation:tick 1s 4.40s both">5</span><span style="animation:tick 1s 5.40s both">4</span><span style="animation:tick 1s 6.40s both">3</span><span style="animation:tick 1s 7.40s both">2</span><span style="animation:tick 1s 8.40s both">1</span></div>
-  <div class="why" style="animation:up .5s 9.80s both"><b>La multiplication passe avant l’addition.</b><br>2 × 5 = 10, puis 8 + 10 = 18.<small>Ceux qui font 8 + 2 d’abord trouvent 50.</small></div>
+<section class="seg" style="animation:show .01s 0.00s both, hide .25s 12.75s forwards">
+  <div class="prog"><span class="on">1</span><span class="">2</span><span class="">3</span><span class="">4</span></div>
+  <p class="calc" style="animation:pop .5s 0.30s both"><span>8&nbsp;+&nbsp;2&nbsp;×&nbsp;5&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 6.80s forwards">?</span><span class="ans" style="animation:pop .5s 6.90s both">18</span></span></p>
+  <div class="ch"><span class="st" style="animation:up .35s 1.10s both, bad .4s 6.80s forwards"><b>A</b><span>50</span></span><span class="st" style="animation:up .35s 1.32s both, good .4s 6.80s forwards"><b>B</b><span>18</span></span><span class="st" style="animation:up .35s 1.54s both, bad .4s 6.80s forwards"><b>C</b><span>60</span></span></div>
+  <span class="tlab" style="animation:up .3s 1.80s both, out .2s 6.60s forwards">Réponds avant la fin&nbsp;!</span>
+  <div class="timer" style="animation:up .3s 1.80s both, out .2s 6.60s forwards"><i style="animation:bar 5s 1.80s linear forwards"></i></div>
+  <div class="count"><span style="animation:tick 1s 1.80s both">5</span><span style="animation:tick 1s 2.80s both">4</span><span style="animation:tick 1s 3.80s both">3</span><span style="animation:tick 1s 4.80s both">2</span><span style="animation:tick 1s 5.80s both">1</span></div>
+  <div class="why" style="animation:up .5s 7.20s both"><b>La multiplication passe avant l’addition.</b><br>2 × 5 = 10, puis 8 + 10 = 18.<small>Ceux qui font 8 + 2 d’abord trouvent 50.</small></div>
 </section>
-<section class="seg" style="animation:show .01s 12.60s both, hide .25s 22.35s forwards">
-  <span class="lvl" style="animation:up .35s 12.60s both">Niveau 5<sup>e</sup></span>
-  <span class="num" style="animation:up .35s 12.60s both">Défi 2 / 4</span>
-  <p class="calc" style="animation:pop .5s 12.90s both"><span>0,1&nbsp;×&nbsp;0,1&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 19.40s forwards">?</span><span class="ans" style="animation:pop .5s 19.50s both">0,01</span></span></p>
-  <div class="ch"><span class="st" style="animation:up .35s 13.70s both, good .4s 19.40s forwards"><b>A</b><span>0,01</span></span><span class="st" style="animation:up .35s 13.92s both, bad .4s 19.40s forwards"><b>B</b><span>0,1</span></span><span class="st" style="animation:up .35s 14.14s both, bad .4s 19.40s forwards"><b>C</b><span>0,2</span></span></div>
-  <span class="tlab" style="animation:up .3s 14.40s both, out .2s 19.20s forwards">Réponds avant la fin&nbsp;!</span>
-  <div class="timer" style="animation:up .3s 14.40s both, out .2s 19.20s forwards"><i style="animation:bar 5s 14.40s linear forwards"></i></div>
-  <div class="count"><span style="animation:tick 1s 14.40s both">5</span><span style="animation:tick 1s 15.40s both">4</span><span style="animation:tick 1s 16.40s both">3</span><span style="animation:tick 1s 17.40s both">2</span><span style="animation:tick 1s 18.40s both">1</span></div>
-  <div class="why" style="animation:up .5s 19.80s both"><b>Un dixième d’un dixième, c’est un centième.</b><br>0,1 × 0,1 = 0,01.<small>On compte les chiffres après la virgule : 1 + 1 = 2.</small></div>
+<section class="seg" style="animation:show .01s 13.00s both, hide .25s 25.75s forwards">
+  <div class="prog"><span class="done">1</span><span class="on">2</span><span class="">3</span><span class="">4</span></div>
+  <p class="calc" style="animation:pop .5s 13.30s both"><span>0,1&nbsp;×&nbsp;0,1&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 19.80s forwards">?</span><span class="ans" style="animation:pop .5s 19.90s both">0,01</span></span></p>
+  <div class="ch"><span class="st" style="animation:up .35s 14.10s both, good .4s 19.80s forwards"><b>A</b><span>0,01</span></span><span class="st" style="animation:up .35s 14.32s both, bad .4s 19.80s forwards"><b>B</b><span>0,1</span></span><span class="st" style="animation:up .35s 14.54s both, bad .4s 19.80s forwards"><b>C</b><span>0,2</span></span></div>
+  <span class="tlab" style="animation:up .3s 14.80s both, out .2s 19.60s forwards">Réponds avant la fin&nbsp;!</span>
+  <div class="timer" style="animation:up .3s 14.80s both, out .2s 19.60s forwards"><i style="animation:bar 5s 14.80s linear forwards"></i></div>
+  <div class="count"><span style="animation:tick 1s 14.80s both">5</span><span style="animation:tick 1s 15.80s both">4</span><span style="animation:tick 1s 16.80s both">3</span><span style="animation:tick 1s 17.80s both">2</span><span style="animation:tick 1s 18.80s both">1</span></div>
+  <div class="why" style="animation:up .5s 20.20s both"><b>Un dixième d’un dixième, c’est un centième.</b><br>0,1 × 0,1 = 0,01.<small>On compte les chiffres après la virgule : 1 + 1 = 2.</small></div>
 </section>
-<section class="seg" style="animation:show .01s 22.60s both, hide .25s 32.35s forwards">
-  <span class="lvl" style="animation:up .35s 22.60s both">Niveau 5<sup>e</sup></span>
-  <span class="num" style="animation:up .35s 22.60s both">Défi 3 / 4</span>
-  <p class="calc" style="animation:pop .5s 22.90s both"><span>1/2&nbsp;+&nbsp;1/4&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 29.40s forwards">?</span><span class="ans" style="animation:pop .5s 29.50s both">3/4</span></span></p>
-  <div class="ch"><span class="st" style="animation:up .35s 23.70s both, bad .4s 29.40s forwards"><b>A</b><span>2/6</span></span><span class="st" style="animation:up .35s 23.92s both, good .4s 29.40s forwards"><b>B</b><span>3/4</span></span><span class="st" style="animation:up .35s 24.14s both, bad .4s 29.40s forwards"><b>C</b><span>1/8</span></span></div>
-  <span class="tlab" style="animation:up .3s 24.40s both, out .2s 29.20s forwards">Réponds avant la fin&nbsp;!</span>
-  <div class="timer" style="animation:up .3s 24.40s both, out .2s 29.20s forwards"><i style="animation:bar 5s 24.40s linear forwards"></i></div>
-  <div class="count"><span style="animation:tick 1s 24.40s both">5</span><span style="animation:tick 1s 25.40s both">4</span><span style="animation:tick 1s 26.40s both">3</span><span style="animation:tick 1s 27.40s both">2</span><span style="animation:tick 1s 28.40s both">1</span></div>
-  <div class="why" style="animation:up .5s 29.80s both"><b>On met au même dénominateur.</b><br>1/2 = 2/4, donc 2/4 + 1/4 = 3/4.<small>On n’additionne jamais les dénominateurs : 2/6 est faux.</small></div>
+<section class="seg" style="animation:show .01s 26.00s both, hide .25s 38.75s forwards">
+  <div class="prog"><span class="done">1</span><span class="done">2</span><span class="on">3</span><span class="">4</span></div>
+  <p class="calc" style="animation:pop .5s 26.30s both"><span>6&nbsp;−&nbsp;(−2)&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 32.80s forwards">?</span><span class="ans" style="animation:pop .5s 32.90s both">8</span></span></p>
+  <div class="ch"><span class="st" style="animation:up .35s 27.10s both, bad .4s 32.80s forwards"><b>A</b><span>4</span></span><span class="st" style="animation:up .35s 27.32s both, bad .4s 32.80s forwards"><b>B</b><span>−8</span></span><span class="st" style="animation:up .35s 27.54s both, good .4s 32.80s forwards"><b>C</b><span>8</span></span></div>
+  <span class="tlab" style="animation:up .3s 27.80s both, out .2s 32.60s forwards">Réponds avant la fin&nbsp;!</span>
+  <div class="timer" style="animation:up .3s 27.80s both, out .2s 32.60s forwards"><i style="animation:bar 5s 27.80s linear forwards"></i></div>
+  <div class="count"><span style="animation:tick 1s 27.80s both">5</span><span style="animation:tick 1s 28.80s both">4</span><span style="animation:tick 1s 29.80s both">3</span><span style="animation:tick 1s 30.80s both">2</span><span style="animation:tick 1s 31.80s both">1</span></div>
+  <div class="why" style="animation:up .5s 33.20s both"><b>Soustraire un négatif, c’est ajouter.</b><br>6 − (−2) = 6 + 2 = 8.<small>Ceux qui trouvent 4 ont oublié le signe.</small></div>
 </section>
-<section class="seg" style="animation:show .01s 32.60s both, hide .25s 42.35s forwards">
-  <span class="lvl" style="animation:up .35s 32.60s both">Niveau 5<sup>e</sup></span>
-  <span class="num" style="animation:up .35s 32.60s both">Défi 4 / 4</span>
-  <p class="calc" style="animation:pop .5s 32.90s both"><span>6&nbsp;−&nbsp;(−2)&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 39.40s forwards">?</span><span class="ans" style="animation:pop .5s 39.50s both">8</span></span></p>
-  <div class="ch"><span class="st" style="animation:up .35s 33.70s both, bad .4s 39.40s forwards"><b>A</b><span>4</span></span><span class="st" style="animation:up .35s 33.92s both, bad .4s 39.40s forwards"><b>B</b><span>−8</span></span><span class="st" style="animation:up .35s 34.14s both, good .4s 39.40s forwards"><b>C</b><span>8</span></span></div>
-  <span class="tlab" style="animation:up .3s 34.40s both, out .2s 39.20s forwards">Réponds avant la fin&nbsp;!</span>
-  <div class="timer" style="animation:up .3s 34.40s both, out .2s 39.20s forwards"><i style="animation:bar 5s 34.40s linear forwards"></i></div>
-  <div class="count"><span style="animation:tick 1s 34.40s both">5</span><span style="animation:tick 1s 35.40s both">4</span><span style="animation:tick 1s 36.40s both">3</span><span style="animation:tick 1s 37.40s both">2</span><span style="animation:tick 1s 38.40s both">1</span></div>
-  <div class="why" style="animation:up .5s 39.80s both"><b>Soustraire un négatif, c’est ajouter.</b><br>6 − (−2) = 6 + 2 = 8.<small>Ceux qui trouvent 4 ont oublié le signe.</small></div>
+<section class="seg" style="animation:show .01s 39.00s both, hide .25s 51.75s forwards">
+  <div class="prog"><span class="done">1</span><span class="done">2</span><span class="done">3</span><span class="on">4</span><span class="dur" style="animation:popr .5s 39.20s both">Le plus dur</span></div>
+  <p class="calc" style="animation:pop .5s 39.30s both"><span>1/2&nbsp;+&nbsp;1/4&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 45.80s forwards">?</span><span class="ans" style="animation:pop .5s 45.90s both">3/4</span></span></p>
+  <div class="ch"><span class="st" style="animation:up .35s 40.10s both, bad .4s 45.80s forwards"><b>A</b><span>2/6</span></span><span class="st" style="animation:up .35s 40.32s both, good .4s 45.80s forwards"><b>B</b><span>3/4</span></span><span class="st" style="animation:up .35s 40.54s both, bad .4s 45.80s forwards"><b>C</b><span>1/8</span></span></div>
+  <span class="tlab" style="animation:up .3s 40.80s both, out .2s 45.60s forwards">Réponds avant la fin&nbsp;!</span>
+  <div class="timer" style="animation:up .3s 40.80s both, out .2s 45.60s forwards"><i style="animation:bar 5s 40.80s linear forwards"></i></div>
+  <div class="count"><span style="animation:tick 1s 40.80s both">5</span><span style="animation:tick 1s 41.80s both">4</span><span style="animation:tick 1s 42.80s both">3</span><span style="animation:tick 1s 43.80s both">2</span><span style="animation:tick 1s 44.80s both">1</span></div>
+  <div class="why" style="animation:up .5s 46.20s both"><b>On met au même dénominateur.</b><br>1/2 = 2/4, donc 2/4 + 1/4 = 3/4.<small>On n’additionne jamais les dénominateurs : 2/6 est faux.</small></div>
 </section>
-<section class="outro" style="animation:show .01s 42.60s both">
-  <p class="big" style="top:560px"><span style="animation:up .4s 42.70s both">Ton score</span><span style="animation:up .4s 42.95s both">sur 4&nbsp;?</span><span style="animation:up .4s 43.20s both;font-size:72px;letter-spacing:-.02em;margin-top:40px"><em>Dis-le en commentaire.</em></span></p>
+<section class="outro" style="animation:show .01s 52.00s both">
+  <p class="big" style="top:560px"><span style="animation:up .4s 52.10s both">Ton score</span><span style="animation:up .4s 52.35s both">sur 4&nbsp;?</span><span style="animation:up .4s 52.60s both;font-size:72px;letter-spacing:-.02em;margin-top:40px"><em>Dis-le en commentaire.</em></span></p>
 </section>
 </body>
 </html>
