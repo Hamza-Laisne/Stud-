@@ -6,15 +6,8 @@
 const { page: base, formule, PRIX, X, OK } = require('./gabarit-pop');
 
 const TROIS = '3<sup>e</sup>';
-// Quelques couvertures (posts 29, 33 et 38) sur le fond encre, avec la lumière bleue recentrée derrière le titre.
-// Les autres gardent leur couleur : le fil doit varier.
-const GLOW = '<div class="glow" style="width:780px;height:780px;background:#2F5BFF;left:140px;top:20px"></div>';
-const COVER_CSS = `.bg-dark .u-mark{background:none;color:var(--yellow)}.bg-dark .c7{color:var(--coral)}.bg-dark .copy p{color:var(--muted-dark)}.bg-dark .copy p b{color:var(--white)}.bg-dark .rule{color:var(--muted-dark)}.bg-dark .rule b{color:var(--white)}`;
+// Plus de fond encre : Hamza le trouve dur à lire. Fonds pop uniquement (jaune, blanc, bleu, rouge).
 const page = (o) => {
-  if (/^post-(29|33|38)-.*-1$/.test(o.nom)) {
-    const plus = (o.deco || '').match(/<span class="plus"[^>]*><\/span>/g) || [];
-    o = { ...o, bg: 'dark', pillCls: 'pill-yellow', deco: GLOW + plus.join(''), css: (o.css || '') + COVER_CSS };
-  }
   return base({ niveau: TROIS, gen: 'generer-serie-brevet.js', ...o });
 };
 const INK_Y = 'pill-ghost" style="background:var(--ink);color:var(--yellow);border:0';
@@ -27,9 +20,9 @@ const Q2 = `.q2{margin-top:44px;font-size:40px;line-height:1.3;font-weight:600;c
 
 /* ---------- Post 29 · Le plan des 3 semaines (4 slides) ---------- */
 out.push(page({
-  nom: 'post-29-plan-brevet-blanc-1', titre: 'Post 29 · Brevet blanc : le plan (1/4)', bg: 'dark', pill: 'Brevet blanc', count: '1 / 4', next: '3 semaines avant',
-  deco: '<div class="glow" style="width:640px;height:640px;background:#2F5BFF;right:-180px;top:320px"></div><span class="plus" style="--s:150px; right:90px; top:640px"></span>',
-  css: `.tl{margin-top:60px;display:flex;gap:18px}.tl span{font-family:var(--font-display);font-weight:800;font-size:40px;padding:20px 28px;border-radius:20px;background:var(--ink-2);border:2px solid rgba(255,255,255,.14)}.tl span.on{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}.sub{margin-top:44px;font-size:38px;line-height:1.35;color:var(--muted-dark);font-weight:500}.sub b{color:var(--white)}`,
+  nom: 'post-29-plan-brevet-blanc-1', titre: 'Post 29 · Brevet blanc : le plan (1/4)', bg: 'blue', pill: 'Brevet blanc', count: '1 / 4', next: '3 semaines avant',
+  deco: '<span class="plus" style="--s:150px; right:90px; top:640px"></span>',
+  css: `.tl{margin-top:60px;display:flex;gap:18px}.tl span{font-family:var(--font-display);font-weight:800;font-size:40px;padding:20px 28px;border-radius:20px;background:var(--ink-2);border:2px solid rgba(255,255,255,.14)}.tl span.on{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}.sub{margin-top:44px;font-size:38px;line-height:1.35;color:#DCE4FF;font-weight:500}.sub b{color:var(--white)}`,
   body: `  <p class="kicker">Maths · Physique-chimie</p>
   <h1 class="t-xxl">Le brevet blanc approche.<br><span class="hl">Le plan en 3 semaines.</span></h1>
   <div class="tl"><span class="on">J − 21</span><span>J − 14</span><span>J − 7</span></div>
@@ -132,9 +125,9 @@ out.push(page({
   <p class="rule">Un classique du brevet.<br><b>A, B ou C&nbsp;? Répondez en commentaire.</b></p>`,
 }));
 out.push(page({
-  nom: 'post-31-defi-pythagore-2', titre: 'Post 31 · Défi Pythagore (2/2)', bg: 'dark', pill: 'La réponse', count: '2 / 2', next: 'CTA',
-  deco: '<div class="glow" style="width:620px;height:620px;background:#16C79A;right:-160px;top:120px"></div>',
-  css: `.duo{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}.duo .slab{padding:34px 34px}.duo .big{font-size:92px;margin-top:8px;white-space:nowrap}.duo p{font-size:31px;line-height:1.3;margin-top:12px}.calc{margin-top:48px;font-family:var(--font-display);font-weight:800;font-size:62px;letter-spacing:-.02em;line-height:1.25}.calc .m{color:var(--muted-dark);font-weight:700}`,
+  nom: 'post-31-defi-pythagore-2', titre: 'Post 31 · Défi Pythagore (2/2)', bg: 'blue', pill: 'La réponse', count: '2 / 2', next: 'CTA',
+  deco: '',
+  css: `.duo{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}.duo .slab{padding:34px 34px}.duo .big{font-size:92px;margin-top:8px;white-space:nowrap}.duo p{font-size:31px;line-height:1.3;margin-top:12px}.calc{margin-top:48px;font-family:var(--font-display);font-weight:800;font-size:62px;letter-spacing:-.02em;line-height:1.25}.calc .m{color:#DCE4FF;font-weight:700}`,
   body: `  <p class="kicker">La bonne réponse</p>
   <h2 class="mega" style="font-size:220px;margin-top:6px"><span class="y">10&nbsp;cm</span></h2>
   <div class="duo">
@@ -166,9 +159,9 @@ out.push(page({
 
 /* ---------- Post 33 · Vrai ou faux : +20 % puis −20 % (2 slides) ---------- */
 out.push(page({
-  nom: 'post-33-pourcentages-1', titre: 'Post 33 · Vrai ou faux : les pourcentages (1/2)', bg: 'dark', pill: 'Vrai ou faux&nbsp;?', count: '1 / 2', next: 'Le verdict',
-  deco: '<div class="glow" style="width:560px;height:560px;background:#FFC531;right:-160px;top:420px;opacity:.35"></div><span class="plus" style="--s:90px; right:90px; top:230px"></span>',
-  css: Q2 + `.tags{margin-top:48px;display:flex;gap:22px;flex-wrap:wrap}.tags .sticker{font-size:56px}`,
+  nom: 'post-33-pourcentages-1', titre: 'Post 33 · Vrai ou faux : les pourcentages (1/2)', bg: 'yellow', pill: 'Vrai ou faux&nbsp;?', count: '1 / 2', next: 'Le verdict',
+  deco: '<span class="plus" style="--s:90px; right:90px; top:230px"></span>',
+  css: Q2 + `.tags{margin-top:48px;display:flex;gap:22px;flex-wrap:wrap}.tags .sticker{font-size:56px}.q2{color:var(--muted)}.q2 b{color:var(--ink)}`,
   body: `  <p class="kicker">Pourcentages</p>
   <h1 class="t-xxl" style="font-size:108px">Un prix augmente de 20&nbsp;%, puis baisse de 20&nbsp;%. <span class="hl">Il revient au prix de départ.</span></h1>
   <div class="tags"><span class="sticker m" style="--r:-3deg">+ 20&nbsp;%</span><span class="sticker c" style="--r:3deg">− 20&nbsp;%</span></div>
@@ -275,9 +268,9 @@ out.push(page({
   <p class="rule">Il y a un piège.<br><b>A, B ou C&nbsp;? Répondez en commentaire.</b></p>`,
 }));
 out.push(page({
-  nom: 'post-37-defi-de-2', titre: 'Post 37 · Défi probabilités (2/2)', bg: 'dark', pill: 'La réponse', count: '2 / 2', next: 'CTA',
-  deco: '<div class="glow" style="width:620px;height:620px;background:#16C79A;right:-160px;top:120px"></div>',
-  css: `.duo{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}.duo .slab{padding:34px 34px}.duo .big{font-size:92px;margin-top:8px;white-space:nowrap}.duo p{font-size:31px;line-height:1.3;margin-top:12px}.calc{margin-top:48px;font-family:var(--font-display);font-weight:800;font-size:58px;letter-spacing:-.02em;line-height:1.25}.calc .m{color:var(--muted-dark);font-weight:700}`,
+  nom: 'post-37-defi-de-2', titre: 'Post 37 · Défi probabilités (2/2)', bg: 'blue', pill: 'La réponse', count: '2 / 2', next: 'CTA',
+  deco: '',
+  css: `.duo{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}.duo .slab{padding:34px 34px}.duo .big{font-size:92px;margin-top:8px;white-space:nowrap}.duo p{font-size:31px;line-height:1.3;margin-top:12px}.calc{margin-top:48px;font-family:var(--font-display);font-weight:800;font-size:58px;letter-spacing:-.02em;line-height:1.25}.calc .m{color:#DCE4FF;font-weight:700}`,
   body: `  <p class="kicker">La bonne réponse</p>
   <h2 class="mega" style="font-size:240px;margin-top:6px"><span class="y">1/2</span></h2>
   <div class="duo">
@@ -290,9 +283,9 @@ out.push(page({
 /* ---------- Post 38 · Fiche pH (2 slides) ---------- */
 const ph = [['≈ 2', 'Jus de citron', '#FF5B4A'], ['≈ 3', 'Vinaigre', '#FF8A4A'], ['7', 'Eau pure', '#16C79A'], ['≈ 8', 'Eau de mer', '#4F8BFF'], ['≈ 10', 'Savon', '#2F5BFF'], ['≈ 12', 'Eau de Javel', '#2449D8']];
 out.push(page({
-  nom: 'post-38-fiche-ph-1', titre: 'Post 38 · Fiche pH (1/2)', bg: 'dark', pill: 'Fiche à enregistrer', count: '1 / 2', next: 'Les pièges',
-  deco: '<div class="glow" style="width:560px;height:560px;background:#2F5BFF;left:-200px;top:520px;opacity:.4"></div>',
-  css: `.scale{margin-top:52px;height:80px;border-radius:20px;border:4px solid var(--ink);background:linear-gradient(90deg,#FF5B4A,#FFC531 35%,#16C79A 50%,#4F8BFF 70%,#2449D8);position:relative}.ticks{display:flex;justify-content:space-between;margin-top:12px;font-family:var(--font-display);font-weight:800;font-size:30px;color:var(--muted-dark)}.zones{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;margin-top:26px;font-size:28px;font-weight:800;text-transform:uppercase;letter-spacing:.07em}.zones span:nth-child(2){color:var(--mint)}.zones span:last-child{text-align:right;color:#8FB0FF}.zones span:first-child{color:var(--coral)}.ex{margin-top:48px;display:grid;grid-template-columns:1fr 1fr;gap:24px}.ex div{display:flex;align-items:center;gap:22px;background:var(--ink-2);border:2px solid rgba(255,255,255,.14);border-radius:24px;padding:26px 24px}.ex b{flex:none;min-width:124px;text-align:center;font-family:var(--font-display);font-weight:800;font-size:46px;color:var(--ink);border-radius:14px;padding:6px 10px}.ex span{font-size:34px;font-weight:700}`,
+  nom: 'post-38-fiche-ph-1', titre: 'Post 38 · Fiche pH (1/2)', bg: 'yellow', pill: 'Fiche à enregistrer', count: '1 / 2', next: 'Les pièges',
+  deco: '',
+  css: `.scale{margin-top:52px;height:80px;border-radius:20px;border:4px solid var(--ink);background:linear-gradient(90deg,#FF5B4A,#FFC531 35%,#16C79A 50%,#4F8BFF 70%,#2449D8);position:relative}.ticks{display:flex;justify-content:space-between;margin-top:12px;font-family:var(--font-display);font-weight:800;font-size:30px;color:var(--ink)}.zones{display:grid;grid-template-columns:1fr auto 1fr;gap:20px;margin-top:26px;font-size:28px;font-weight:800;text-transform:uppercase;letter-spacing:.07em}.zones span:nth-child(2){color:var(--mint-700)}.zones span:last-child{text-align:right;color:var(--blue-700)}.zones span:first-child{color:var(--coral-700)}.ex{margin-top:48px;display:grid;grid-template-columns:1fr 1fr;gap:24px}.ex div{display:flex;align-items:center;gap:22px;background:#fff;color:var(--ink);border:4px solid var(--ink);box-shadow:6px 6px 0 var(--ink);border-radius:24px;padding:24px 22px}.ex b{border:3px solid var(--ink)}.ex b{flex:none;min-width:124px;text-align:center;font-family:var(--font-display);font-weight:800;font-size:46px;color:var(--ink);border-radius:14px;padding:6px 10px}.ex span{font-size:34px;font-weight:700}`,
   body: `  <p class="kicker">Chimie · Acides et bases</p>
   <h2 class="t-l">Le pH en <span class="hl">une image.</span></h2>
   <div class="scale"></div>

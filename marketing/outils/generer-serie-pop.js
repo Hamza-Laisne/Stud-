@@ -25,9 +25,9 @@ out.push(page({
   <p class="rule">Beaucoup d’adultes se trompent.<br><b>A, B ou C&nbsp;? Répondez en commentaire.</b></p>`,
 }));
 out.push(page({
-  nom: 'post-21-calcul-piege-2', titre: 'Post 21 · Le calcul piège (2/2)', bg: 'dark', pill: 'La réponse', count: '2 / 2', next: 'CTA',
-  deco: '<div class="glow" style="width:620px;height:620px;background:#16C79A;right:-160px;top:120px"></div>',
-  css: `.duo{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}.duo .slab{padding:30px 32px}.duo .big{font-size:96px;margin-top:6px}.duo p{font-size:28px;line-height:1.3;margin-top:10px}.rgl{margin-top:40px;font-size:36px;line-height:1.38;color:var(--muted-dark)}.rgl b{color:var(--white)}`,
+  nom: 'post-21-calcul-piege-2', titre: 'Post 21 · Le calcul piège (2/2)', bg: 'blue', pill: 'La réponse', count: '2 / 2', next: 'CTA',
+  deco: '',
+  css: `.duo{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:40px}.duo .slab{padding:30px 32px}.duo .big{font-size:96px;margin-top:6px}.duo p{font-size:28px;line-height:1.3;margin-top:10px}.rgl{margin-top:40px;font-size:36px;line-height:1.38;color:#DCE4FF}.rgl b{color:var(--white)}`,
   body: `  <p class="kicker">La bonne réponse</p>
   <h2 class="mega" style="font-size:240px;margin-top:6px"><span class="y">18</span></h2>
   <div class="duo">
@@ -39,9 +39,9 @@ out.push(page({
 
 /* ---------- Post 22 · La plume et la boule de bowling (3 slides) ---------- */
 out.push(page({
-  nom: 'post-22-plume-bowling-1', titre: 'Post 22 · Vrai ou faux : la chute (1/3)', bg: 'dark', pill: 'Vrai ou faux&nbsp;?', count: '1 / 3', next: 'Le verdict',
-  deco: '<div class="glow" style="width:560px;height:560px;background:#2F5BFF;right:-120px;top:360px"></div><span class="plus" style="--s:90px; right:90px; top:220px"></span>',
-  css: `.scene{margin-top:36px;display:flex;align-items:flex-end;gap:60px}.scene svg{display:block}.q2{margin-top:44px;font-size:40px;line-height:1.3;font-weight:600;color:var(--muted-dark)}.q2 b{color:var(--white)}`,
+  nom: 'post-22-plume-bowling-1', titre: 'Post 22 · Vrai ou faux : la chute (1/3)', bg: 'yellow', pill: 'Vrai ou faux&nbsp;?', count: '1 / 3', next: 'Le verdict',
+  deco: '<span class="plus" style="--s:90px; right:90px; top:220px"></span>',
+  css: `.scene{margin-top:36px;display:flex;align-items:flex-end;gap:60px}.scene svg{display:block}.q2{margin-top:44px;font-size:40px;line-height:1.3;font-weight:600;color:var(--muted)}.q2 b{color:var(--ink)}`,
   body: `  <p class="kicker">Dans le vide, sans air</p>
   <h1 class="t-xxl" style="font-size:112px">La boule de bowling tombe <span class="hl">plus vite</span> que la plume.</h1>
   <div class="scene">
@@ -51,9 +51,9 @@ out.push(page({
   <p class="q2"><b>Vrai ou faux&nbsp;?</b> Votre avis en commentaire, avant de glisser.</p>`,
 }));
 out.push(page({
-  nom: 'post-22-plume-bowling-2', titre: 'Post 22 · Vrai ou faux : la chute (2/3)', bg: 'dark', pill: 'Le verdict', count: '2 / 3', next: 'Pourquoi',
-  deco: '<div class="glow" style="width:640px;height:640px;background:#FF5B4A;left:-200px;top:180px;opacity:.35"></div>',
-  css: `.v{margin-top:20px}.t{margin-top:56px}.t2{margin-top:30px;font-size:38px;line-height:1.38;color:var(--muted-dark)}.t2 b{color:var(--white)}`,
+  nom: 'post-22-plume-bowling-2', titre: 'Post 22 · Vrai ou faux : la chute (2/3)', bg: 'blue', pill: 'Le verdict', count: '2 / 3', next: 'Pourquoi',
+  deco: '',
+  css: `.v{margin-top:20px}.t{margin-top:56px}.t2{margin-top:30px;font-size:38px;line-height:1.38;color:#DCE4FF}.t2 b{color:var(--white)}`,
   body: `  <span class="verdict no v">FAUX</span>
   <h2 class="t-l t">Dans le vide, elles touchent le sol <span class="hl">en même temps.</span></h2>
   <p class="t2">L’expérience a été filmée en 2014 dans la plus grande chambre à vide du monde, à la NASA. <b>La plume et la boule tombent côte à côte, jusqu’au sol.</b></p>`,
@@ -102,9 +102,9 @@ out.push(page({
   </div>`,
 }));
 out.push(page({
-  nom: 'post-23-carre-somme-3', titre: 'Post 23 · (a + b)² (3/3)', bg: 'dark', pill: 'À retenir', count: '3 / 3', next: 'SAVE',
-  deco: '<div class="glow" style="width:600px;height:600px;background:#2F5BFF;right:-160px;top:80px"></div>',
-  css: `.form{margin-top:30px;font-size:118px;white-space:nowrap}.ex{margin-top:46px}.ex .label{color:var(--muted)}.ex p{font-family:var(--font-display);font-weight:800;font-size:62px;letter-spacing:-.02em;margin-top:10px;white-space:nowrap}.ex p .c{color:var(--coral-700)}.tip{margin-top:40px;font-size:34px;line-height:1.38;color:var(--muted-dark)}.tip b{color:var(--white)}`,
+  nom: 'post-23-carre-somme-3', titre: 'Post 23 · (a + b)² (3/3)', bg: 'yellow', pill: 'À retenir', count: '3 / 3', next: 'SAVE',
+  deco: '',
+  css: `.form{margin-top:30px;font-size:118px;white-space:nowrap}.ex{margin-top:46px}.ex .label{color:var(--muted)}.ex p{font-family:var(--font-display);font-weight:800;font-size:62px;letter-spacing:-.02em;margin-top:10px;white-space:nowrap}.ex p .c{color:var(--coral-700)}.tip{margin-top:40px;font-size:34px;line-height:1.38;color:var(--muted)}.tip b{color:var(--ink)}.form .y{color:var(--blue-700)}`,
   body: `  <p class="kicker">L’identité remarquable</p>
   <p class="mega form">(a + b)² =<br>a² + <span class="y">2ab</span> + b²</p>
   <div class="slab ex"><span class="label">Exemple</span><p>(x + 3)² = x² + <span class="c">6x</span> + 9</p></div>
@@ -316,9 +316,9 @@ out.push(page({
 
 /* ---------- Post 28 · Le premier cours (4 slides) ---------- */
 out.push(page({
-  nom: 'post-28-premier-cours-1', titre: 'Post 28 · Le premier cours (1/4)', bg: 'dark', pill: 'Comment ça marche', count: '1 / 4', next: 'Avant',
-  deco: '<div class="glow" style="width:640px;height:640px;background:#2F5BFF;right:-180px;top:300px"></div><span class="plus" style="--s:160px; right:80px; top:880px"></span>',
-  css: `.tl{margin-top:56px;display:flex;gap:18px}.tl span{font-family:var(--font-display);font-weight:800;font-size:36px;padding:18px 26px;border-radius:20px;background:var(--ink-2);border:2px solid rgba(255,255,255,.14)}.tl span.on{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}`,
+  nom: 'post-28-premier-cours-1', titre: 'Post 28 · Le premier cours (1/4)', bg: 'yellow', pill: 'Comment ça marche', count: '1 / 4', next: 'Avant',
+  deco: '<span class="plus" style="--s:160px; right:80px; top:880px"></span>',
+  css: `.tl{margin-top:56px;display:flex;gap:18px}.tl span{font-family:var(--font-display);font-weight:800;font-size:36px;padding:18px 26px;border-radius:20px;background:#fff;color:var(--ink);border:4px solid var(--ink);box-shadow:6px 6px 0 var(--ink)}.tl span.on{background:var(--ink);color:var(--yellow)}`,
   body: `  <p class="kicker">Maths · Physique-chimie · 6<sup>e</sup> → Terminale</p>
   <h1 class="t-xxl">Le premier cours,<br><span class="hl">comment ça se passe&nbsp;?</span></h1>
   <div class="tl"><span class="on">Avant</span><span>Pendant</span><span>Après</span></div>`,
