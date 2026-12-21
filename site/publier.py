@@ -17,7 +17,7 @@ URL = f"https://{DOMAINE}/"
 
 PAGES = ["index.html", "mentions-legales.html"]
 IMAGES = ["video-01-defis-5e.jpg", "video-01-defis-5e.mp4", "video-02-defis-4e.jpg",
-          "video-07-defis-tle.jpg", "video-12-pc-tle.jpg"]
+          "video-07-defis-tle.jpg", "video-12-pc-tle.jpg", "og-stud-plus.png"]
 LOGOS = ["logo-stud-plus.svg", "logo-stud-plus-sur-jaune.svg"]
 ICONES = ["favicon.png", "apple-touch-icon.png", "icon-512.png"]
 

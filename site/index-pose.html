@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
@@ -7,14 +7,18 @@
 <meta name="claude:search" content="Site vitrine de Stud+, cours particuliers de maths et de physique-chimie à domicile en Île-de-France, de la 6e à la terminale. Style pop jaune, bleu, blanc et rouge avec des cartes à ombre dure. On y lit la méthode, le programme par niveau, les tarifs avec un calculateur, les stages de vacances, une FAQ, et on écrit au prof sur WhatsApp.">
 <meta name="claude:viewport-fit-sides" content="cover">
 <meta name="description" content="Cours particuliers de maths et physique-chimie à domicile, à Paris et en Île-de-France, de la 6e à la terminale. 25 € de l’heure après crédit d’impôt immédiat, et un suivi en ligne pour les parents.">
-<link rel="canonical" href="https://hamza-laisne.github.io/Stud-/site/">
+<link rel="canonical" href="https://studplus.fr/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Stud+ · Les maths et la physique, enfin sous contrôle">
 <meta property="og:description" content="Cours particuliers à domicile à Paris et en Île-de-France. 25 € de l’heure après crédit d’impôt immédiat, et un suivi en ligne pour les parents.">
-<meta property="og:url" content="https://hamza-laisne.github.io/Stud-/site/">
-<meta property="og:image" content="https://hamza-laisne.github.io/Stud-/icon-512.png">
+<meta property="og:url" content="https://studplus.fr/">
+<meta property="og:image" content="https://studplus.fr/img/og-stud-plus.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Stud+ : cours de maths et physique-chimie à domicile, 25 € de l’heure après crédit d’impôt immédiat">
 <meta name="theme-color" content="#FFC531">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="../favicon.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <script>document.documentElement.classList.add('js')</script>
@@ -27,9 +31,12 @@
   "@type": "EducationalOrganization",
   "name": "Stud+",
   "description": "Cours particuliers de mathématiques et de physique-chimie à domicile, du collège au lycée, avec un suivi en ligne pour les parents.",
-  "url": "https://hamza-laisne.github.io/Stud-/site/",
+  "url": "https://studplus.fr/",
   "telephone": "+33782923889",
-  "areaServed": [{"@type": "City", "name": "Paris"}, {"@type": "AdministrativeArea", "name": "Île-de-France"}],
+  "logo": "https://studplus.fr/icon-512.png",
+  "image": "https://studplus.fr/img/og-stud-plus.png",
+  "priceRange": "25 € de l’heure après crédit d’impôt",
+  "areaServed": [{"@type": "City", "name": "Paris"}, {"@type": "AdministrativeArea", "name": "Seine-Saint-Denis"}, {"@type": "AdministrativeArea", "name": "Île-de-France"}],
   "knowsAbout": ["Mathématiques", "Physique-chimie", "Brevet des collèges", "Baccalauréat"]
 }
 </script>
@@ -72,7 +79,7 @@ sup{font-size:.6em;line-height:0}
 .head{max-width:760px;margin-bottom:clamp(32px,5vw,52px)}
 .head h2{font-size:clamp(34px,5.4vw,56px)}
 .head p{margin-top:18px;font-size:18px;color:var(--muted);max-width:640px}
-.grid-b .head p{color:#DCE4FF}
+.grid-b .head p{color:#fff}
 .grid-c .head p,.grid-y .head p{color:var(--ink);opacity:.85}
 .plus-d{position:absolute;width:var(--s,90px);height:var(--s,90px);color:var(--c,var(--yellow));transform:rotate(12deg);pointer-events:none}
 .ico{width:20px;height:20px;flex:none}
@@ -131,18 +138,18 @@ sup{font-size:.6em;line-height:0}
 .app{padding:0;overflow:hidden;transform:rotate(1.5deg)}
 .app-bar{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:3px solid var(--ink);background:var(--blue);color:#fff}
 .app-bar b{font:800 18px/1.1 var(--d)}
-.app-bar span{display:block;font-size:13px;opacity:.85;font-weight:600}
+.app-bar span{display:block;font-size:13px;font-weight:600;color:#fff}
 .app-bar .tag{margin-left:auto;background:var(--yellow);color:var(--ink);font-size:11px}
 .tabs{display:flex;gap:5px;padding:12px 12px 0;overflow-x:auto;scrollbar-width:none}
 .tab{flex:none;border:2px solid var(--ink);background:#fff;border-radius:999px;padding:7px 11px;font:700 13px var(--b);cursor:pointer;color:var(--ink)}
 .tab[aria-selected="true"]{background:var(--ink);color:var(--yellow)}
 .panel{padding:16px 20px 22px}
-.panel h3{font-size:20px}
+.panel .ph{font:800 20px/1.04 var(--d);letter-spacing:-.025em;margin:0;text-wrap:balance}
 .meta{font-size:13px;color:var(--muted);margin-top:4px;font-weight:600}
 .cr{display:grid;gap:10px;margin-top:14px}
 .cr div{display:grid;grid-template-columns:92px minmax(0,1fr);gap:12px;align-items:start;border:2px solid var(--ink);border-radius:14px;padding:10px 12px;font-size:14px;line-height:1.4}
 .cr b{font-size:11px;letter-spacing:.07em;text-transform:uppercase;padding-top:2px}
-.cr .vu b{color:var(--blue-700)}.cr .pf{background:#D6F7EC}.cr .pf b{color:var(--mint-700)}.cr .rv2{background:#FFE3DF}.cr .rv2 b{color:var(--coral-700)}
+.cr .vu b{color:var(--blue-700)}.cr .pf{background:#D6F7EC}.cr .pf b{color:var(--mint-700)}.cr .rv2{background:#FFE3DF}.cr .rv2 b{color:#A8261A}
 .math{font-family:ui-monospace,Menlo,monospace;font-size:.95em;white-space:nowrap}
 .hw{display:grid;gap:10px;margin-top:14px;font-size:14px;line-height:1.4}
 .hw div{display:flex;gap:12px;border:2px solid var(--ink);border-radius:14px;padding:10px 12px}
@@ -171,7 +178,7 @@ sup{font-size:.6em;line-height:0}
 .bento .slab h3{font-size:24px;margin-top:16px}
 .bento .slab p{margin-top:10px;color:var(--muted);font-size:16px}
 .bento .big{grid-column:span 2;background:var(--blue);color:#fff}
-.bento .big p{color:#DCE4FF}
+.bento .big p{color:#fff}
 .it{width:52px;height:52px;border:3px solid var(--ink);border-radius:14px;display:grid;place-items:center;background:var(--yellow);color:var(--ink)}
 .it svg{width:26px;height:26px}
 .it.m{background:var(--mint)}.it.c{background:var(--coral);color:#fff}.it.b{background:var(--blue);color:#fff}
@@ -213,7 +220,9 @@ sup{font-size:.6em;line-height:0}
 .prog h3{font-size:22px;display:flex;align-items:center;gap:10px}
 .prog h3 i{width:14px;height:14px;border-radius:50%;border:2px solid var(--ink)}
 .prog ul{margin:16px 0 0;padding-left:20px;display:grid;gap:8px;font-size:16px}
-.prog .goal{background:var(--yellow)}
+.prog .goal{background:var(--yellow);display:flex;flex-direction:column}
+.prog .goal .btn{margin-top:auto;align-self:flex-start;font-size:15px;min-height:46px;padding-inline:16px}
+.prog .goal p{margin-bottom:22px}
 .prog .goal .exam{font:800 34px/1.05 var(--d);margin-top:10px}
 .prog .goal p{margin-top:12px;font-size:16px}
 @media(max-width:900px){.prog{grid-template-columns:minmax(0,1fr)}}
@@ -261,7 +270,8 @@ sup{font-size:.6em;line-height:0}
 .res .tot small{display:block;font-size:13px;font-weight:600}
 .res .tot strong{font:800 34px var(--d);white-space:nowrap;font-variant-numeric:tabular-nums}
 .res b{font-variant-numeric:tabular-nums}
-.sim .btn{width:100%;margin-top:22px}.plan .btn{width:100%}
+.sim .btn{width:100%;margin-top:22px}
+@media(max-width:440px){.sim .btn,.plan .btn{font-size:15px;padding-inline:12px;gap:8px}}.plan .btn{width:100%}
 .note{margin-top:14px;font-size:13px;color:var(--muted)}
 @media(max-width:980px){.pricing{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:620px){.plans,.ai ol{grid-template-columns:minmax(0,1fr)}}
@@ -291,6 +301,7 @@ sup{font-size:.6em;line-height:0}
 
 /* FAQ */
 .faq-grid{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px;align-items:start}
+@media(min-width:901px){.faq-grid>:first-child{position:sticky;top:110px}}
 .faq{display:grid;gap:14px}
 .faq details{background:#fff;border:3px solid var(--ink);border-radius:16px;box-shadow:5px 5px 0 var(--ink)}
 .faq summary{list-style:none;cursor:pointer;padding:18px 56px 18px 20px;font:800 18px/1.3 var(--d);position:relative}
@@ -303,7 +314,7 @@ sup{font-size:.6em;line-height:0}
 /* Contact */
 .contact-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
 .contact h2{font-size:clamp(38px,5.6vw,64px)}
-.contact .lead{margin-top:18px;font-size:18px;color:#DCE4FF;max-width:520px}
+.contact .lead{margin-top:18px;font-size:18px;color:#fff;max-width:520px}
 .phone{margin-top:28px;display:inline-block}
 .phone a.num{display:block;font:800 clamp(34px,4.4vw,48px)/1 var(--d);text-decoration:none;letter-spacing:-.02em;white-space:nowrap}
 .phone .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
@@ -314,6 +325,8 @@ form h3{font-size:26px}
 form label{display:grid;gap:6px;font-size:14px;font-weight:800;margin-top:16px}
 form input,form select,form textarea{width:100%;font:500 16px var(--b);padding:12px 14px;border:2px solid var(--ink);border-radius:12px;background:#fff;color:var(--ink)}
 form textarea{min-height:110px;resize:vertical}
+form select{appearance:none;-webkit-appearance:none;padding-right:42px;cursor:pointer;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1.5 1.5 7 7l5.5-5.5' fill='none' stroke='%230A0F1F' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 16px center}
+form input::placeholder,form textarea::placeholder{color:#6B7290}
 .row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
 form [aria-invalid="true"]{border-color:var(--coral-700);background:#FFF3F1}
 .err{margin-top:12px;color:var(--coral-700);font-weight:700;font-size:14px}
@@ -327,6 +340,7 @@ form .btn{width:100%;margin-top:20px}
 footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28px calc(28px + env(safe-area-inset-bottom,0px))}
 .foot{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center;font-size:14px;font-weight:600}
 .foot img{height:34px;width:auto}
+.foot small{display:block;margin-top:4px;font-size:13px;font-weight:500}
 .foot nav{display:flex;flex-wrap:wrap;gap:18px;margin-left:auto}
 .foot a{font-weight:700}
 .cta-c{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin-top:clamp(32px,5vw,48px)}
@@ -453,13 +467,13 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
     <div class="float in d5"><div class="slab app auto" role="region" aria-label="Exemple d’espace de suivi élève">
       <div class="app-bar"><div><b>Espace élève</b><span>1<sup>re</sup> · spécialité maths</span></div><span class="tag">Exemple</span></div>
       <div class="tabs" role="tablist" aria-label="Rubriques de l’espace de suivi">
-        <button class="tab" role="tab" id="t-cr" aria-controls="p-cr" aria-selected="true">Compte rendu</button>
-        <button class="tab" role="tab" id="t-hw" aria-controls="p-hw" aria-selected="false" tabindex="-1">Devoirs</button>
-        <button class="tab" role="tab" id="t-sk" aria-controls="p-sk" aria-selected="false" tabindex="-1">Compétences</button>
-        <button class="tab" role="tab" id="t-nt" aria-controls="p-nt" aria-selected="false" tabindex="-1">Notes</button>
+        <button type="button" class="tab" role="tab" id="t-cr" aria-controls="p-cr" aria-selected="true">Compte rendu</button>
+        <button type="button" class="tab" role="tab" id="t-hw" aria-controls="p-hw" aria-selected="false" tabindex="-1">Devoirs</button>
+        <button type="button" class="tab" role="tab" id="t-sk" aria-controls="p-sk" aria-selected="false" tabindex="-1">Compétences</button>
+        <button type="button" class="tab" role="tab" id="t-nt" aria-controls="p-nt" aria-selected="false" tabindex="-1">Notes</button>
       </div>
       <div class="panel" role="tabpanel" id="p-cr" aria-labelledby="t-cr">
-        <h3>Séance du mardi 3 novembre</h3>
+        <p class="ph">Séance du mardi 3 novembre</p>
         <p class="meta">2&nbsp;h · Chapitre 3 : dérivation</p>
         <div class="cr">
           <div class="vu"><b>Vu</b><span>Dérivée d’un produit <span class="math">(uv)′ = u′v + uv′</span>, nombre dérivé et tangente.</span></div>
@@ -468,7 +482,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
         </div>
       </div>
       <div class="panel" role="tabpanel" id="p-hw" aria-labelledby="t-hw" hidden>
-        <h3>À faire avant la prochaine séance</h3>
+        <p class="ph">À faire avant la prochaine séance</p>
         <p class="meta">Mis à jour après chaque cours</p>
         <div class="hw">
           <div><i>jeu.<strong>5</strong></i><span><b>Exercices 32 et 35</b><br>Tangentes : refaire la méthode vue en séance.</span></div>
@@ -477,7 +491,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
         </div>
       </div>
       <div class="panel" role="tabpanel" id="p-sk" aria-labelledby="t-sk" hidden>
-        <h3>Compétences du chapitre</h3>
+        <p class="ph">Compétences du chapitre</p>
         <p class="meta">Cochées au fil des séances</p>
         <ul class="skills">
           <li><span class="s ok"></span>Calculer un nombre dérivé<em>Acquis</em></li>
@@ -488,7 +502,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
       </div>
       <div class="panel" role="tabpanel" id="p-nt" aria-labelledby="t-nt" hidden>
         <div class="delta">+4,5 pts<small>depuis septembre</small></div>
-        <h3>Notes en classe</h3>
+        <p class="ph">Notes en classe</p>
         <p class="meta">Maths · moyenne sur 20 · exemple</p>
         <div class="chart">
           <svg viewBox="0 0 360 180" role="img" aria-label="Exemple : évolution des notes de 9,5 en septembre à 14 en janvier">
@@ -605,15 +619,15 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
       <p>Les cours suivent le programme officiel de l’Éducation nationale et le rythme de la classe. Choisissez un niveau.</p>
     </div>
     <div class="levels" role="tablist" aria-label="Niveau scolaire">
-      <button class="lv" role="tab" aria-selected="true" data-lv="college" id="lv-college">Collège</button>
-      <button class="lv" role="tab" aria-selected="false" data-lv="seconde" id="lv-seconde" tabindex="-1">Seconde</button>
-      <button class="lv" role="tab" aria-selected="false" data-lv="premiere" id="lv-premiere" tabindex="-1">Première spé</button>
-      <button class="lv" role="tab" aria-selected="false" data-lv="terminale" id="lv-terminale" tabindex="-1">Terminale spé</button>
+      <button type="button" class="lv" role="tab" aria-selected="true" data-lv="college" id="lv-college">Collège</button>
+      <button type="button" class="lv" role="tab" aria-selected="false" data-lv="seconde" id="lv-seconde" tabindex="-1">Seconde</button>
+      <button type="button" class="lv" role="tab" aria-selected="false" data-lv="premiere" id="lv-premiere" tabindex="-1">Première spé</button>
+      <button type="button" class="lv" role="tab" aria-selected="false" data-lv="terminale" id="lv-terminale" tabindex="-1">Terminale spé</button>
     </div>
     <div class="prog" id="prog" role="tabpanel" aria-labelledby="lv-college">
       <div class="slab"><h3><i style="background:var(--blue)"></i>Mathématiques</h3><ul id="pm"></ul></div>
       <div class="slab"><h3><i style="background:var(--coral)"></i>Physique-chimie</h3><ul id="pp"></ul></div>
-      <div class="slab goal"><span class="kicker" style="margin:0">Objectif</span><div class="exam" id="pe"></div><p id="pd"></p></div>
+      <div class="slab goal"><span class="kicker" style="margin:0">Objectif</span><div class="exam" id="pe"></div><p id="pd"></p><a class="btn btn-ink" id="pgo" href="https://wa.me/33782923889" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>En parler avec Hamza</a></div>
     </div>
   </div>
 </section>
@@ -739,7 +753,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
       <p>Chaque semaine, des défis sans calculatrice en vidéo, de la 6<sup>e</sup> à la terminale, à retrouver sur TikTok et Instagram.</p>
     </div>
     <div class="vids">
-      <figure class="rv" style="--r:-2deg"><video src="img/video-01-defis-5e.mp4" poster="img/video-01-defis-5e.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Défi vidéo : as-tu vraiment le niveau 5e ?"></video></figure>
+      <figure class="rv" style="--r:-2deg"><video src="img/video-01-defis-5e.mp4" poster="img/video-01-defis-5e.jpg" muted loop playsinline autoplay preload="metadata"></video><figcaption class="sr">Défi vidéo : as-tu vraiment le niveau 5e ?</figcaption></figure>
       <figure class="rv" style="--r:2deg"><img src="img/video-02-defis-4e.jpg" alt="Défi vidéo : as-tu vraiment le niveau 4e ?" loading="lazy" decoding="async" width="540" height="960"></figure>
       <figure class="rv" style="--r:-1deg"><img src="img/video-07-defis-tle.jpg" alt="Défi vidéo : as-tu vraiment le niveau terminale ?" loading="lazy" decoding="async" width="540" height="960"></figure>
       <figure class="rv" style="--r:3deg"><img src="img/video-12-pc-tle.jpg" alt="Défi vidéo de physique-chimie : as-tu vraiment le niveau terminale ?" loading="lazy" decoding="async" width="540" height="960"></figure>
@@ -775,7 +789,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
       <h2>Parlons de votre enfant. <span class="hl">Sans engagement.</span></h2>
       <p class="lead">Un premier échange de quelques minutes suffit pour comprendre la situation et voir comment l’aider.</p>
       <div class="slab y phone">
-        <a class="num" href="tel:+33782923889">07 82 92 38 89</a>
+        <a class="num" href="tel:+33782923889">07&nbsp;82&nbsp;92&nbsp;38&nbsp;89</a>
         <div class="row">
           <a class="btn btn-wa" href="https://wa.me/33782923889?text=Bonjour%20Hamza%2C%20je%20souhaite%20des%20informations%20sur%20les%20cours%20Stud%2B." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Écrire sur WhatsApp</a>
           <button class="copy" type="button" id="copy-num">Copier le numéro</button>
@@ -786,18 +800,18 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
     <form class="slab rv" id="lead" novalidate>
       <h3>Décrivez-nous la situation</h3>
       <div class="row2">
-        <label for="c-name">Votre prénom<input id="c-name" name="name" autocomplete="given-name" required placeholder="Ex. Claire"></label>
-        <label for="c-city">Arrondissement ou ville<input id="c-city" name="city" autocomplete="address-level2" required placeholder="Ex. Paris 15e"></label>
+        <label>Votre prénom<input type="text" id="c-name" name="name" autocomplete="given-name" required placeholder="Ex. Claire"></label>
+        <label>Ville ou arrondissement<input type="text" id="c-city" name="city" autocomplete="address-level2" required placeholder="Ex. Saint-Denis"></label>
       </div>
       <div class="row2">
-        <label for="c-level">Classe<select id="c-level" name="level" required>
+        <label>Classe<select id="c-level" name="level" required>
           <option value="">Choisir…</option><option>6e</option><option>5e</option><option>4e</option><option>3e</option><option>Seconde</option><option>Première</option><option>Terminale</option>
         </select></label>
-        <label for="c-subject">Matière<select id="c-subject" name="subject" required>
+        <label>Matière<select id="c-subject" name="subject" required>
           <option value="">Choisir…</option><option>Maths</option><option>Physique-chimie</option><option>Maths et physique-chimie</option>
         </select></label>
       </div>
-      <label for="c-msg">Besoins et disponibilités<textarea id="c-msg" name="msg" placeholder="Ex. Difficultés sur les fonctions, contrôle le 20 janvier. Disponible le mercredi après-midi."></textarea></label>
+      <label>Besoins et disponibilités<textarea id="c-msg" name="msg" placeholder="Ex. Difficultés sur les fonctions, contrôle le 20 janvier. Disponible le mercredi après-midi."></textarea></label>
       <p class="err" id="c-err" role="alert" hidden>Merci de remplir votre prénom, votre ville, la classe et la matière.</p>
       <button class="btn btn-ink" type="submit"><svg aria-hidden="true"><use href="#i-wa"/></svg>Envoyer sur WhatsApp</button>
       <p class="ok" id="c-ok" role="status" hidden>WhatsApp s’est ouvert avec votre message. Il ne reste plus qu’à appuyer sur « Envoyer ».</p>
@@ -810,8 +824,8 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
 <footer>
   <div class="wrap foot">
     <img src="../brand/logo-stud-plus-sur-jaune.svg" alt="Stud+" width="80" height="34">
-    <span>Cours particuliers de maths et physique-chimie · Paris et Île-de-France</span>
-    <a href="tel:+33782923889">07 82 92 38 89</a>
+    <span>Cours particuliers de maths et physique-chimie · Paris et Île-de-France<small>Organisme de services à la personne déclaré · N°&nbsp;SAP102809845</small></span>
+    <a href="tel:+33782923889">07&nbsp;82&nbsp;92&nbsp;38&nbsp;89</a>
     <nav aria-label="Liens de bas de page"><a href="#tarifs">Tarifs</a><a href="#faq">FAQ</a><a href="mentions-legales.html">Mentions légales</a></nav>
   </div>
 </footer>
@@ -891,7 +905,7 @@ document.querySelectorAll('.bento, .steps, .facts, .plans, .vids, .stack, .creds
 const PROG = {
   college: {
     m: ['Calcul littéral, développer et factoriser', 'Équations et inéquations', 'Théorèmes de Pythagore et de Thalès', 'Trigonométrie dans le triangle rectangle', 'Fonctions linéaires et affines', 'Statistiques et probabilités'],
-    p: ['Atomes, ions et transformations chimiques', 'pH et solutions acides ou basiques', 'Mouvement, vitesse et interactions', 'Énergie et conversions', 'Circuits électriques : loi d’Ohm, P = U × I', 'Signaux lumineux et sonores'],
+    p: ['Atomes, ions et transformations chimiques', 'pH et solutions acides ou basiques', 'Mouvement, vitesse et interactions', 'Énergie et conversions', 'Circuits électriques : loi d’Ohm, P = U × I', 'Signaux lumineux et sonores'],
     e: 'Brevet', d: 'Épreuves de maths et de sciences du brevet des collèges : méthode, rédaction, sujets d’annales.'
   },
   seconde: {
@@ -919,6 +933,7 @@ function showLevel(b) {
   document.getElementById('pp').replaceChildren(...li(d.p));
   document.getElementById('pe').textContent = d.e;
   document.getElementById('pd').textContent = d.d;
+  document.getElementById('pgo').href = 'https://wa.me/33782923889?text=' + encodeURIComponent('Bonjour Hamza, je souhaite des informations sur les cours Stud+ (' + b.textContent + ', objectif : ' + d.e + ').');
   const pr = document.getElementById('prog');
   pr.setAttribute('aria-labelledby', b.id);
   pr.classList.remove('sw'); void pr.offsetWidth; pr.classList.add('sw');

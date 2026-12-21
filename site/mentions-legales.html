@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
@@ -22,7 +22,7 @@ a:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .hero{background-color:var(--yellow);background-image:linear-gradient(rgba(10,15,31,.06) 2px,transparent 2px),linear-gradient(90deg,rgba(10,15,31,.06) 2px,transparent 2px);background-size:48px 48px;border-bottom:3px solid var(--ink);padding-block:clamp(40px,7vw,72px)}
 h1{font:800 clamp(38px,6vw,64px)/1 var(--d);letter-spacing:-.03em;margin:0;text-wrap:balance}
 .hero p{margin:14px 0 0;font-weight:600}
-main{padding-block:clamp(36px,6vw,64px) 80px}
+main>.wrap{padding-block:clamp(36px,6vw,64px) 80px}
 section{background:#fff;border:3px solid var(--ink);border-radius:20px;box-shadow:6px 6px 0 var(--ink);padding:22px 24px;margin-bottom:24px}
 h2{font:800 22px/1.2 var(--d);letter-spacing:-.02em;margin:0 0 12px}
 p{margin:0 0 10px;color:var(--muted);text-wrap:pretty}p:last-child{margin:0}
@@ -36,8 +36,9 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:22
 </head>
 <body>
 <header class="nav"><div class="wrap"><a href="./" aria-label="Stud+, accueil"><img src="../brand/logo-stud-plus.svg" alt="Stud+" width="89" height="36"></a><a class="back" href="./">Retour au site</a></div></header>
+<main>
 <div class="hero"><div class="wrap"><h1>Mentions légales</h1><p>Qui édite ce site, et ce qu’il fait de vos données.</p></div></div>
-<main class="wrap">
+<div class="wrap">
   <section>
     <h2>Éditeur du site</h2>
     <dl>
@@ -48,7 +49,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:22
       <dt>Code APE</dt><dd>8559B, autres enseignements</dd>
       <dt>Déclaration SAP</dt><dd>N° SAP102809845, arrêté préfectoral n° 2026-1541 du 10 avril 2026 (Seine-Saint-Denis), soutien scolaire ou cours à domicile, mode prestataire</dd>
       <dt>Siège</dt><dd>La Courneuve (93). Adresse complète communiquée sur simple demande.</dd>
-      <dt>Téléphone</dt><dd><a href="tel:+33782923889">07 82 92 38 89</a></dd>
+      <dt>Téléphone</dt><dd><a href="tel:+33782923889">07&nbsp;82&nbsp;92&nbsp;38&nbsp;89</a></dd>
       <dt>TVA</dt><dd>TVA non applicable, article 293 B du Code général des impôts</dd>
       <dt>Directeur de la publication</dt><dd>Hamza Laisne</dd>
     </dl>
@@ -72,6 +73,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:22
     <p>Les textes, les visuels et le logo Stud+ appartiennent à leur auteur. Toute reproduction sans autorisation est interdite.</p>
   </section>
   <p class="upd">Dernière mise à jour : décembre 2026</p>
+</div>
 </main>
 <footer><div class="wrap">Stud+ · Cours particuliers de maths et physique-chimie · Paris et Île-de-France</div></footer>
 </body>
