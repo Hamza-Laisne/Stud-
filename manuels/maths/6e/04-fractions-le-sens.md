@@ -11,11 +11,13 @@ objectifs: Lire et représenter une fraction | Comprendre la fraction comme un q
 ### 1. La fraction comme partage
 
 ::: def Fraction
-Une **fraction** s’écrit avec deux nombres entiers séparés par une barre, par exemple $\dfrac{3}{5}$.
-- Le nombre du **bas** ($5$) est le **dénominateur** : il dit en combien de parts égales on partage l’unité.
-- Le nombre du **haut** ($3$) est le **numérateur** : il dit combien de ces parts on prend.
+Quand on partage une unité en parts égales et qu’on en prend plusieurs, on obtient une **fraction** de l’unité.
 
-Le dénominateur ne peut jamais être $0$ : on ne peut pas partager en $0$ part !
+Dans la fraction $\dfrac{3}{5}$ (« trois cinquièmes ») :
+- $5$ est le **dénominateur** : l’unité est partagée en $5$ parts égales ;
+- $3$ est le **numérateur** : on prend $3$ de ces parts.
+
+Le dénominateur est un nombre entier non nul.
 :::
 
 <figure class="fig"><svg viewBox="0 0 260 60" width="260" height="60"><g stroke="#0A0F1F" stroke-width="2"><rect x="2" y="2" width="50" height="50" fill="#FFC531"/><rect x="52" y="2" width="50" height="50" fill="#FFC531"/><rect x="102" y="2" width="50" height="50" fill="#FFC531"/><rect x="152" y="2" width="50" height="50" fill="#fff"/><rect x="202" y="2" width="50" height="50" fill="#fff"/></g></svg><figcaption>L’unité est partagée en $5$ parts égales ; on en colorie $3$ : c’est $\frac{3}{5}$.</figcaption></figure>

@@ -13,7 +13,6 @@ objectifs: Trouver des fractions égales | Comparer et ranger des fractions | Ad
 ::: prop
 On ne change pas une fraction en **multipliant** (ou en **divisant**) le nombre du haut et le nombre du bas par un **même** nombre (pas par $0$) :
 $$\frac{2}{3} = \frac{2 \times 4}{3 \times 4} = \frac{8}{12}.$$
-Couper chaque part en $4$ donne $4$ fois plus de parts, $4$ fois plus petites : on a toujours la même quantité.
 :::
 
 ::: exemple
@@ -50,7 +49,8 @@ Une fraction plus petite que $1$ est toujours plus petite qu’une fraction plus
 ### 3. Additionner et soustraire
 
 ::: prop Même dénominateur
-Pour additionner (ou soustraire) deux fractions de **même dénominateur**, on additionne (ou on soustrait) les numérateurs et on **garde** le dénominateur. $2$ septièmes $+ 3$ septièmes $= 5$ septièmes, comme $2$ pommes $+ 3$ pommes $= 5$ pommes.
+Pour additionner (ou soustraire) deux fractions de **même dénominateur**, on additionne (ou on soustrait) les numérateurs et on **garde** le dénominateur.
+$$\frac{2}{7} + \frac{3}{7} = \frac{2 + 3}{7} = \frac{5}{7}.$$
 :::
 
 ::: exemple
@@ -69,7 +69,8 @@ On n’additionne **jamais** les dénominateurs : $\dfrac{1}{2} + \dfrac{1}{2} =
 ### 4. Multiplier une fraction par un entier
 
 ::: prop
-Pour multiplier une fraction par un nombre entier, on multiplie **seulement le numérateur** par cet entier, et on garde le dénominateur.
+Pour multiplier une fraction par un nombre entier, on multiplie le **numérateur** par cet entier et on garde le dénominateur :
+$$3 \times \frac{2}{5} = \frac{3 \times 2}{5} = \frac{6}{5}.$$
 :::
 
 ::: exemple
