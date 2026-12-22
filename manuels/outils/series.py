@@ -238,6 +238,15 @@ def _(r):
     desc = f'{pl(nb[0], "boule " + cols[0]) if nb[0] == 1 else str(nb[0]) + " boules " + cols[0] + "s"}, {pl(nb[1], cols[1])}, {pl(nb[2], cols[2])}'
     return f'§Sac : {desc}. Probabilité de tirer une boule {cols[i]} ?', f'\\dfrac{{{nb[i]}}}{{{tot}}}' + (f' = {fr(p)}' if p.denominator != tot else '')
 
+@gen('progcalc')
+def _(r):
+    ops = r.sample([('ajouter', 2, 9), ('multiplier par', 2, 5), ('soustraire', 1, 3)], 3)
+    x = r.randint(2, 12); v = D(x); etapes = []
+    for o, a, b in ops:
+        k = r.randint(a, b); etapes.append(f'{o} {k}')
+        v = v + k if o == 'ajouter' else v * k if o.startswith('mult') else v - k
+    return f'§Choisir {x} ; ' + ' ; '.join(etapes) + '.', f'§{tf(v)}'
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):
