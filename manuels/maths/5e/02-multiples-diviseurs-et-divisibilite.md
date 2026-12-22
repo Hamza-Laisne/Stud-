@@ -521,14 +521,14 @@ Calculer le quotient et le reste :
 8. $4\,025 \div 20$
 
 ::: corrige
-1. $\text{quotient } 8,\ \text{reste } 25\quad (273 = 31 \times 8 + 25)$
-2. $\text{quotient } 61,\ \text{reste } 14\quad (4\,650 = 76 \times 61 + 14)$
-3. $\text{quotient } 87,\ \text{reste } 57\quad (5\,712 = 65 \times 87 + 57)$
-4. $\text{quotient } 390,\ \text{reste } 3\quad (5\,073 = 13 \times 390 + 3)$
-5. $\text{quotient } 83,\ \text{reste } 25\quad (2\,764 = 33 \times 83 + 25)$
-6. $\text{quotient } 675,\ \text{reste } 1\quad (9\,451 = 14 \times 675 + 1)$
-7. $\text{quotient } 16,\ \text{reste } 62\quad (1\,454 = 87 \times 16 + 62)$
-8. $\text{quotient } 201,\ \text{reste } 5\quad (4\,025 = 20 \times 201 + 5)$
+1. <span class="une-colonne"></span>$273 = 31 \times 8 + 25$ : quotient $8$, reste $25$
+2. $4\,650 = 76 \times 61 + 14$ : quotient $61$, reste $14$
+3. $5\,712 = 65 \times 87 + 57$ : quotient $87$, reste $57$
+4. $5\,073 = 13 \times 390 + 3$ : quotient $390$, reste $3$
+5. $2\,764 = 33 \times 83 + 25$ : quotient $83$, reste $25$
+6. $9\,451 = 14 \times 675 + 1$ : quotient $675$, reste $1$
+7. $1\,454 = 87 \times 16 + 62$ : quotient $16$, reste $62$
+8. $4\,025 = 20 \times 201 + 5$ : quotient $201$, reste $5$
 :::
 
 #### Exercice Divisions euclidiennes 2
@@ -543,12 +543,12 @@ Calculer le quotient et le reste :
 8. $5\,896 \div 25$
 
 ::: corrige
-1. $\text{quotient } 219,\ \text{reste } 39\quad (9\,456 = 43 \times 219 + 39)$
-2. $\text{quotient } 2870,\ \text{reste } 1\quad (8\,611 = 3 \times 2870 + 1)$
-3. $\text{quotient } 113,\ \text{reste } 14\quad (4\,534 = 40 \times 113 + 14)$
-4. $\text{quotient } 42,\ \text{reste } 19\quad (2\,329 = 55 \times 42 + 19)$
-5. $\text{quotient } 79,\ \text{reste } 25\quad (7\,214 = 91 \times 79 + 25)$
-6. $\text{quotient } 131,\ \text{reste } 14\quad (8\,529 = 65 \times 131 + 14)$
-7. $\text{quotient } 104,\ \text{reste } 1\quad (9\,569 = 92 \times 104 + 1)$
-8. $\text{quotient } 235,\ \text{reste } 21\quad (5\,896 = 25 \times 235 + 21)$
+1. <span class="une-colonne"></span>$9\,456 = 43 \times 219 + 39$ : quotient $219$, reste $39$
+2. $8\,611 = 3 \times 2\,870 + 1$ : quotient $2\,870$, reste $1$
+3. $4\,534 = 40 \times 113 + 14$ : quotient $113$, reste $14$
+4. $2\,329 = 55 \times 42 + 19$ : quotient $42$, reste $19$
+5. $7\,214 = 91 \times 79 + 25$ : quotient $79$, reste $25$
+6. $8\,529 = 65 \times 131 + 14$ : quotient $131$, reste $14$
+7. $9\,569 = 92 \times 104 + 1$ : quotient $104$, reste $1$
+8. $5\,896 = 25 \times 235 + 21$ : quotient $235$, reste $21$
 :::

@@ -11,8 +11,8 @@ objectifs: Comprendre ce que signifie un pourcentage | Calculer une proportion e
 ### 1. Ce que veut dire « pour cent »
 
 ::: def Pourcentage
-Un **pourcentage** exprime une proportion sur $100$. « $30\,\%$ » se lit « $30$ pour cent » et signifie « $30$ sur $100$ » :
-$$30\,\% = \frac{30}{100}.$$
+Un **pourcentage** exprime une proportion sur $100$. « $30\,\%$ » se lit « $30$ pour cent » et signifie :
+$$30\,\% = 30 \text{ sur } 100 = \frac{30}{100}.$$
 :::
 
 ::: exemple
@@ -343,9 +343,9 @@ Calculer :
 3. $30\,\% \text{ de } 80$
 4. $20\,\% \text{ de } 500$
 5. $35\,\% \text{ de } 120$
-6. $40\,\% \text{ de } 120$
+6. $45\,\% \text{ de } 80$
 7. $60\,\% \text{ de } 120$
-8. $12\,\% \text{ de } 45$
+8. $12\,\% \text{ de } 75$
 
 ::: corrige
 1. $6$
@@ -353,9 +353,9 @@ Calculer :
 3. $24$
 4. $100$
 5. $42$
-6. $48$
+6. $36$
 7. $72$
-8. $5{,}4$
+8. $9$
 :::
 
 #### Exercice Appliquer un pourcentage 4
@@ -382,66 +382,66 @@ Calculer :
 
 #### Exercice Exprimer en pourcentage 1
 Exprimer en pourcentage :
-1. $6 \text{ sur } 20$
-2. $1 \text{ sur } 2$
-3. $5 \text{ sur } 10$
-4. $12 \text{ sur } 25$
-5. $2 \text{ sur } 4$
-6. $1 \text{ sur } 4$
-7. $2 \text{ sur } 5$
-8. $8 \text{ sur } 50$
+1. $21 \text{ sur } 25$
+2. $540 \text{ sur } 1\,000$
+3. $5 \text{ sur } 50$
+4. $105 \text{ sur } 500$
+5. $850 \text{ sur } 1\,000$
+6. $150 \text{ sur } 200$
+7. $17 \text{ sur } 20$
+8. $11 \text{ sur } 25$
 
 ::: corrige
-1. $30\,\%$
-2. $50\,\%$
-3. $50\,\%$
-4. $48\,\%$
-5. $50\,\%$
-6. $25\,\%$
-7. $40\,\%$
-8. $16\,\%$
+1. $84\,\%$
+2. $54\,\%$
+3. $10\,\%$
+4. $21\,\%$
+5. $85\,\%$
+6. $75\,\%$
+7. $85\,\%$
+8. $44\,\%$
 :::
 
 #### Exercice Exprimer en pourcentage 2
 Exprimer en pourcentage :
-1. $2 \text{ sur } 2$
-2. $9 \text{ sur } 10$
-3. $2 \text{ sur } 2$
-4. $6 \text{ sur } 20$
-5. $7 \text{ sur } 25$
-6. $3 \text{ sur } 25$
-7. $5 \text{ sur } 5$
-8. $10 \text{ sur } 10$
+1. $395 \text{ sur } 500$
+2. $620 \text{ sur } 1\,000$
+3. $17 \text{ sur } 25$
+4. $240 \text{ sur } 1\,000$
+5. $10 \text{ sur } 20$
+6. $18 \text{ sur } 50$
+7. $7 \text{ sur } 25$
+8. $20 \text{ sur } 50$
 
 ::: corrige
-1. $100\,\%$
-2. $90\,\%$
-3. $100\,\%$
-4. $30\,\%$
-5. $28\,\%$
-6. $12\,\%$
-7. $100\,\%$
-8. $100\,\%$
+1. $79\,\%$
+2. $62\,\%$
+3. $68\,\%$
+4. $24\,\%$
+5. $50\,\%$
+6. $36\,\%$
+7. $28\,\%$
+8. $40\,\%$
 :::
 
 #### Exercice Exprimer en pourcentage 3
 Exprimer en pourcentage :
-1. $2 \text{ sur } 2$
-2. $3 \text{ sur } 5$
-3. $4 \text{ sur } 5$
-4. $2 \text{ sur } 2$
+1. $2 \text{ sur } 20$
+2. $4 \text{ sur } 5$
+3. $11 \text{ sur } 50$
+4. $610 \text{ sur } 1\,000$
 5. $19 \text{ sur } 50$
-6. $14 \text{ sur } 20$
-7. $3 \text{ sur } 4$
-8. $2 \text{ sur } 4$
+6. $400 \text{ sur } 500$
+7. $19 \text{ sur } 20$
+8. $12 \text{ sur } 20$
 
 ::: corrige
-1. $100\,\%$
-2. $60\,\%$
-3. $80\,\%$
-4. $100\,\%$
+1. $10\,\%$
+2. $80\,\%$
+3. $22\,\%$
+4. $61\,\%$
 5. $38\,\%$
-6. $70\,\%$
-7. $75\,\%$
-8. $50\,\%$
+6. $80\,\%$
+7. $95\,\%$
+8. $60\,\%$
 :::

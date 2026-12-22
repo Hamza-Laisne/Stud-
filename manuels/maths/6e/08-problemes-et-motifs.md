@@ -123,7 +123,7 @@ Ajouter des parenthèses pour que l’égalité soit vraie :
 3. On partage $3$ paquets de $24$ bonbons entre $8$ enfants. Combien chacun en reçoit-il ?
 
 ::: corrige
-1. $4 \times 1{,}2 + 1{,}1 = 4{,}8 + 1{,}1 = 5{,}9$ €.
+1. $4 \times 1{,}20 + 1{,}10 = 4{,}80 + 1{,}10 = 5{,}90$ €.
 2. $12 \times 15 - 37 = 180 - 37 = 143$ places.
 3. $3 \times 24 \div 8 = 72 \div 8 = 9$ bonbons.
 :::

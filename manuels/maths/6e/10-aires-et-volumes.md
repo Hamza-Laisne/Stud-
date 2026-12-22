@@ -322,7 +322,7 @@ Calculer l’aire :
 1. Carré de côté 18 cm
 2. Rectangle de 20 cm sur 5 cm
 3. Carré de côté 11 cm
-4. Rectangle de 3 cm sur 10,8 cm
+4. Rectangle de 10,8 cm sur 3 cm
 5. Rectangle de 16 cm sur 4 cm
 6. Rectangle de 11,8 cm sur 2 cm
 
@@ -330,7 +330,7 @@ Calculer l’aire :
 1. 18 × 18 = 324 cm²
 2. 20 × 5 = 100 cm²
 3. 11 × 11 = 121 cm²
-4. 3 × 10,8 = 32,4 cm²
+4. 10,8 × 3 = 32,4 cm²
 5. 16 × 4 = 64 cm²
 6. 11,8 × 2 = 23,6 cm²
 :::
@@ -342,7 +342,7 @@ Calculer l’aire :
 3. Rectangle de 14 cm sur 7 cm
 4. Rectangle de 1,1 cm sur 3,7 cm
 5. Rectangle de 1,5 cm sur 10 cm
-6. Rectangle de 15,4 cm sur 1 cm
+6. Rectangle de 15,4 cm sur 5 cm
 
 ::: corrige
 1. 6,4 × 11 = 70,4 cm²
@@ -350,7 +350,7 @@ Calculer l’aire :
 3. 14 × 7 = 98 cm²
 4. 1,1 × 3,7 = 4,07 cm²
 5. 1,5 × 10 = 15 cm²
-6. 15,4 × 1 = 15,4 cm²
+6. 15,4 × 5 = 77 cm²
 :::
 
 #### Exercice Aires 3
@@ -360,7 +360,7 @@ Calculer l’aire :
 3. Carré de côté 5,6 cm
 4. Rectangle de 14,6 cm sur 11,7 cm
 5. Carré de côté 17,3 cm
-6. Carré de côté 18 cm
+6. Carré de côté 25 cm
 
 ::: corrige
 1. 2,6 × 7 = 18,2 cm²
@@ -368,7 +368,7 @@ Calculer l’aire :
 3. 5,6 × 5,6 = 31,36 cm²
 4. 14,6 × 11,7 = 170,82 cm²
 5. 17,3 × 17,3 = 299,29 cm²
-6. 18 × 18 = 324 cm²
+6. 25 × 25 = 625 cm²
 :::
 
 #### Exercice Conversions d’aires 1

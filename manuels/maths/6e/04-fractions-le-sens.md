@@ -430,45 +430,45 @@ On partage les billes en $6$ parts égales, car $6$ se partage à la fois en moi
 #### Exercice Écriture décimale 1
 Donner l’écriture décimale :
 1. $\dfrac{11}{8}$
-2. $\dfrac{3}{4}$
+2. $\dfrac{7}{20}$
 3. $\dfrac{19}{8}$
 4. $\dfrac{19}{20}$
 5. $\dfrac{9}{10}$
-6. $\dfrac{24}{8}$
+6. $\dfrac{33}{8}$
 7. $\dfrac{74}{25}$
-8. $\dfrac{2}{2}$
+8. $\dfrac{9}{2}$
 
 ::: corrige
 1. $1{,}375$
-2. $0{,}75$
+2. $0{,}35$
 3. $2{,}375$
 4. $0{,}95$
 5. $0{,}9$
-6. $3$
+6. $4{,}125$
 7. $2{,}96$
-8. $1$
+8. $4{,}5$
 :::
 
 #### Exercice Écriture décimale 2
 Donner l’écriture décimale :
 1. $\dfrac{54}{20}$
-2. $\dfrac{4}{2}$
-3. $\dfrac{3}{4}$
+2. $\dfrac{3}{25}$
+3. $\dfrac{7}{8}$
 4. $\dfrac{21}{20}$
 5. $\dfrac{5}{4}$
 6. $\dfrac{45}{20}$
 7. $\dfrac{19}{10}$
-8. $\dfrac{1}{2}$
+8. $\dfrac{13}{5}$
 
 ::: corrige
 1. $2{,}7$
-2. $2$
-3. $0{,}75$
+2. $0{,}12$
+3. $0{,}875$
 4. $1{,}05$
 5. $1{,}25$
 6. $2{,}25$
 7. $1{,}9$
-8. $0{,}5$
+8. $2{,}6$
 :::
 
 #### Exercice Écriture décimale 3
@@ -476,21 +476,21 @@ Donner l’écriture décimale :
 1. $\dfrac{5}{25}$
 2. $\dfrac{10}{8}$
 3. $\dfrac{28}{25}$
-4. $\dfrac{6}{2}$
+4. $\dfrac{17}{20}$
 5. $\dfrac{12}{5}$
 6. $\dfrac{5}{8}$
 7. $\dfrac{22}{10}$
-8. $\dfrac{1}{2}$
+8. $\dfrac{7}{2}$
 
 ::: corrige
 1. $0{,}2$
 2. $1{,}25$
 3. $1{,}12$
-4. $3$
+4. $0{,}85$
 5. $2{,}4$
 6. $0{,}625$
 7. $2{,}2$
-8. $0{,}5$
+8. $3{,}5$
 :::
 
 #### Exercice Fraction d’un nombre 1
@@ -546,7 +546,7 @@ Calculer :
 5. $\dfrac{1}{2} \text{ de } 30$
 6. $\dfrac{5}{8} \text{ de } 120$
 7. $\dfrac{3}{4} \text{ de } 20$
-8. $\dfrac{1}{8} \text{ de } 16$
+8. $\dfrac{1}{8} \text{ de } 56$
 
 ::: corrige
 1. $7$
@@ -556,7 +556,7 @@ Calculer :
 5. $15$
 6. $75$
 7. $15$
-8. $2$
+8. $7$
 :::
 
 #### Exercice Fraction d’un nombre 4

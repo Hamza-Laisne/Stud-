@@ -40,8 +40,11 @@ $\dfrac{1}{4}$ h $= 15$ min ; $\quad \dfrac{1}{2}$ h $= 30$ min ; $\quad \dfrac{
 
 ::: methode Par étapes (la frise)
 Pour aller de $8$ h $45$ à $11$ h $20$ :
-$8$ h $45 \xrightarrow{+15 \text{ min}} 9$ h $\xrightarrow{+2 \text{ h}} 11$ h $\xrightarrow{+20 \text{ min}} 11$ h $20$.
-Durée : $2$ h $+ 15$ min $+ 20$ min $= 2$ h $35$ min.
+
+<figure class="fig"><svg viewBox="0 0 560 96" width="560" height="96" font-family="Inter"><line x1="12.0" y1="62.0" x2="550.0" y2="62.0" stroke="#0A0F1F" stroke-width="1.6"/><path d="M544 57L553 62L544 67" fill="none" stroke="#0A0F1F" stroke-width="1.6"/><line x1="40.0" y1="56.0" x2="40.0" y2="68.0" stroke="#0A0F1F" stroke-width="2"/><text x="40.0" y="86.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">8 h 45</text><line x1="160.0" y1="56.0" x2="160.0" y2="68.0" stroke="#0A0F1F" stroke-width="2"/><text x="160.0" y="86.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">9 h</text><line x1="380.0" y1="56.0" x2="380.0" y2="68.0" stroke="#0A0F1F" stroke-width="2"/><text x="380.0" y="86.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">11 h</text><line x1="510.0" y1="56.0" x2="510.0" y2="68.0" stroke="#0A0F1F" stroke-width="2"/><text x="510.0" y="86.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">11 h 20</text><path d="M43 53Q100.0 14 156 52" fill="none" stroke="#2F5BFF" stroke-width="1.8"/><path d="M147 49L157 53L154 43" fill="none" stroke="#2F5BFF" stroke-width="1.8"/><text x="100.0" y="25.0" fill="#2F5BFF" font-size="13" text-anchor="middle" font-weight="700">+ 15 min</text><path d="M163 53Q270.0 14 376 52" fill="none" stroke="#2F5BFF" stroke-width="1.8"/><path d="M367 49L377 53L374 43" fill="none" stroke="#2F5BFF" stroke-width="1.8"/><text x="270.0" y="25.0" fill="#2F5BFF" font-size="13" text-anchor="middle" font-weight="700">+ 2 h</text><path d="M383 53Q445.0 14 506 52" fill="none" stroke="#2F5BFF" stroke-width="1.8"/><path d="M497 49L507 53L504 43" fill="none" stroke="#2F5BFF" stroke-width="1.8"/><text x="445.0" y="25.0" fill="#2F5BFF" font-size="13" text-anchor="middle" font-weight="700">+ 20 min</text></svg></figure>
+
+
+Durée : $15$ min $+ 2$ h $+ 20$ min $= 2$ h $35$ min.
 :::
 
 ::: methode Par soustraction posée
@@ -313,7 +316,7 @@ Calculer la durée :
 
 ::: corrige
 1. 3 h 03 min
-2. 2 h 00 min
+2. 2 h
 3. 2 h 11 min
 4. 18 min
 5. 21 min
@@ -387,7 +390,7 @@ Calculer l’horaire demandé :
 1. 13 h 31
 2. 14 h 58
 3. 7 h 41
-4. 10 h 00
+4. 10 h
 5. 17 h 01
 6. 9 h 58
 :::

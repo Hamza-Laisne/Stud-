@@ -29,9 +29,15 @@ const BLOCS = {
 };
 
 /* ---------- Mathématiques : rendu KaTeX avant Markdown ---------- */
+const CHIFFRES = '₀₁₂₃₄₅₆₇₈₉';
 function protegerMaths(src) {
+  // Dans les figures, l’indice de (d₁) est écrit assez grand pour être lu.
+  src = src.replace(/(<text[^>]*>)([^<]*?)([₀-₉]+)([^<]*)(<\/text>)/g, (m, o, a, i, r, f) => `${o}${a}<tspan dy="3" font-size="78%">${[...i].map(c => CHIFFRES.indexOf(c)).join('')}</tspan>${r ? `<tspan dy="-3">${r}</tspan>` : ''}${f}`);
   const maths = [];
-  const garde = (tex, display) => { maths.push(katex.renderToString(tex.trim(), { displayMode: display, throwOnError: true, strict: 'ignore', output: 'html' })); return `⟦M${maths.length - 1}⟧`; };
+  // « 16 h $- 2$ h » : le signe suivi d’une espace est une opération, il garde son espace des deux côtés.
+  // Une formule courte (« AB = 4 ») ne se coupe pas en fin de ligne.
+  const court = (html, tex, display) => !display && tex.length <= 24 ? html.replace('class="katex"', 'class="katex court"') : html;
+  const garde = (tex, display) => { maths.push(court(katex.renderToString(tex.trim().replace(/^([+-]) /, '{$1}\\: '), { displayMode: display, throwOnError: true, strict: 'ignore', output: 'html' }), tex, display)); return `⟦M${maths.length - 1}⟧`; };
   src = src.replace(/\$\$([\s\S]+?)\$\$/g, (_, t) => garde(t, true));
   src = src.replace(/(^|[^\\$])\$([^\n$]+?)\$/g, (_, a, t) => a + garde(t, false));
   return { src, maths };
@@ -54,8 +60,11 @@ const coller = html => html.replace(/(⟦M\d+⟧)([.,;:!?)\u202F]*[.,;:!?)]+)/g,
 // L'unité (ou le « e » de 14e) reste sur la même ligne que le nombre : on la place dans le dernier morceau insécable de la formule.
 const UNITE = /⟦M(\d+)⟧(e|[ \u00a0](?:[kcdm]?m[²³]?(?:\/[hs])?|[km]?g(?:\/\S*?[a-zL³])?|[mcd]?L(?:\/\S*?[a-z³])?|h|min|s|€|°C|kWh?|t))(?![\p{L}\p{N}’'\/])([\u202F]?[.,;:!?)]*)/gu;
 const FIN = '</span></span></span>';
+// Une parenthèse ou un guillemet ouvrant ne reste pas seul en fin de ligne devant une formule courte.
+const ouvrir = (html, maths) => html.replace(/(\(|«[\u202F\u00A0]?)((?:<span class="nw">)?)⟦M(\d+)⟧/g, (tout, o, nw, i) =>
+  !maths[+i].includes('katex court') ? tout : nw ? `${nw}${o}⟦M${i}⟧` : `<span class="nw">${o}⟦M${i}⟧</span>`);
 const collerUnite = (html, maths) => html.replace(UNITE, (tout, i, u, p) => {
-  if (!maths[+i].startsWith('<span class="katex">') || !maths[+i].endsWith(FIN)) return tout;
+  if (!maths[+i].match(/^<span class="katex( court)?">/) || !maths[+i].endsWith(FIN)) return tout;
   maths.push(maths[+i].slice(0, -FIN.length) + `<span class="unite">${u.replace(' ', '\u00a0')}${p}</span>` + FIN); return `⟦M${maths.length - 1}⟧`;
 });
 function rendre(md, enLigne = false) {
@@ -64,7 +73,7 @@ function rendre(md, enLigne = false) {
   // Une ligne écrite = une ligne imprimée, sauf autour des formules centrées (déjà seules sur leur ligne).
   const centree = i => maths[+i].startsWith('<span class="katex-display');
   const net = html.replace(/<br>\s*⟦M(\d+)⟧/g, (m, i) => centree(i) ? `⟦M${i}⟧` : m).replace(/⟦M(\d+)⟧\s*<br>/g, (m, i) => centree(i) ? `⟦M${i}⟧` : m);
-  return restaurerMaths(coller(collerUnite(net, maths)), maths);
+  return restaurerMaths(ouvrir(coller(collerUnite(net, maths)), maths), maths);
 }
 
 function construireChapitre(fichier) {
@@ -133,6 +142,7 @@ function construireChapitre(fichier) {
       ouvert = true;
     } else {
       let morceau = m.type === 'md' ? rendre(m.txt) : `<aside class="bloc ${m.cls}"><p class="bloc-t">${m.titre}</p>${m.html}</aside>`;
+      if (/^(prop|thm|formule)$/.test(m.cls || '')) morceau = `<div class="ombre">${morceau}</div>`;
       if (ouvert && /^\s*<h[23]/.test(morceau)) { html += '</div>'; ouvert = false; }
       html += morceau;
     }

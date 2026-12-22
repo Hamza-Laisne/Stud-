@@ -287,14 +287,14 @@ Sachant que $24 \times 13 = 312$, donner sans poser le calcul :
 Poser et calculer :
 1. $6{,}4 \times 3$
 2. $12{,}5 \times 8$
-3. $3{,}7 \times 2{,}9$
+3. $4{,}3 \times 2{,}6$
 4. $0{,}45 \times 1{,}2$
 5. $15{,}6 \times 2{,}05$
 
 ::: corrige
 1. $19{,}2$
 2. $100$
-3. $10{,}73$
+3. $11{,}18$
 4. $0{,}54$
 5. $31{,}98$
 :::
@@ -366,8 +366,8 @@ Choisir l’ordre de grandeur le plus proche :
 
 #### Exercice Placer la virgule
 Chaque résultat a été écrit sans virgule. Placer la virgule grâce à un ordre de grandeur.
-1. $5{,}2 \times 3{,}9 = 2028$
-2. $48{,}6 \times 2{,}1 = 10206$
+1. $5{,}2 \times 3{,}9 = 2\,028$
+2. $48{,}6 \times 2{,}1 = 10\,206$
 3. $0{,}7 \times 31 = 217$
 
 ::: corrige
@@ -426,7 +426,10 @@ Une voiture consomme $6{,}4$ L d’essence aux $100$ km. L’essence coûte $1{,
 Lina a $58{,}40$ € sur son compte. Elle dépense $12{,}75$ € au cinéma, puis reçoit $20$ € pour son anniversaire, puis achète $3$ magazines à $4{,}90$ € chacun. Combien a-t-elle à la fin ?
 
 ::: corrige
-$58{,}40 - 12{,}75 = 45{,}65$ ; $45{,}65 + 20 = 65{,}65$ ; les magazines coûtent $3 \times 4{,}90 = 14{,}70$ € ; il reste $65{,}65 - 14{,}70 = 50{,}95$ €.
+Après le cinéma : $58{,}40 - 12{,}75 = 45{,}65$ €.
+Après l’anniversaire : $45{,}65 + 20 = 65{,}65$ €.
+Prix des magazines : $3 \times 4{,}90 = 14{,}70$ €.
+À la fin : $65{,}65 - 14{,}70 = 50{,}95$ €.
 :::
 
 #### Exercice Le jardin {Contrôle}
@@ -467,7 +470,7 @@ On cherche par essais : $3 + 7 = 10$ et $3 \times 7 = 21$. Les nombres sont $3$ 
 Poser et calculer :
 1. $43{,}8 - 35{,}24$
 2. $36{,}39 + 53{,}4$
-3. $81{,}7 + 1$
+3. $81{,}7 + 9{,}45$
 4. $51 - 12{,}34$
 5. $72 - 28$
 6. $73{,}39 - 22$
@@ -477,7 +480,7 @@ Poser et calculer :
 ::: corrige
 1. $8{,}56$
 2. $89{,}79$
-3. $82{,}7$
+3. $91{,}15$
 4. $38{,}66$
 5. $44$
 6. $51{,}39$
@@ -565,11 +568,11 @@ Calculer de tête :
 ::: corrige
 1. $310$
 2. $7\,325$
-3. $0{,}01975$
+3. $0{,}019\,75$
 4. $566{,}3$
 5. $340$
 6. $6\,150$
-7. $0{,}07045$
+7. $0{,}070\,45$
 8. $730$
 :::
 
@@ -589,9 +592,9 @@ Calculer de tête :
 2. $1\,940$
 3. $0{,}74$
 4. $927{,}8$
-5. $0{,}5348$
+5. $0{,}534\,8$
 6. $2\,640$
-7. $0{,}0319$
+7. $0{,}031\,9$
 8. $23\,300$
 :::
 
@@ -607,12 +610,12 @@ Calculer de tête :
 8. $40{,}6 \times 0{,}01$
 
 ::: corrige
-1. $0{,}0683$
+1. $0{,}068\,3$
 2. $550$
 3. $544$
 4. $94\,700$
-5. $0{,}4657$
-6. $0{,}0406$
+5. $0{,}465\,7$
+6. $0{,}040\,6$
 7. $0{,}39$
 8. $0{,}406$
 :::
@@ -630,8 +633,8 @@ Calculer de tête :
 
 ::: corrige
 1. $0{,}38$
-2. $0{,}9196$
-3. $0{,}07102$
+2. $0{,}919\,6$
+3. $0{,}071\,02$
 4. $700{,}1$
 5. $56\,000$
 6. $5{,}5$
@@ -641,24 +644,24 @@ Calculer de tête :
 
 #### Exercice Produits de décimaux 1
 Poser et calculer :
-1. $4{,}42 \times 10$
+1. $4{,}42 \times 6$
 2. $18{,}35 \times 7{,}7$
 3. $6{,}33 \times 5$
-4. $1{,}57 \times 10$
+4. $1{,}57 \times 3{,}4$
 5. $2{,}01 \times 2$
 6. $18{,}25 \times 9$
 7. $15{,}7 \times 4$
-8. $19{,}8 \times 10$
+8. $19{,}8 \times 2{,}5$
 
 ::: corrige
-1. $44{,}2$
+1. $26{,}52$
 2. $141{,}295$
 3. $31{,}65$
-4. $15{,}7$
+4. $5{,}338$
 5. $4{,}02$
 6. $164{,}25$
 7. $62{,}8$
-8. $198$
+8. $49{,}5$
 :::
 
 #### Exercice Produits de décimaux 2
@@ -668,7 +671,7 @@ Poser et calculer :
 3. $25{,}2 \times 12$
 4. $25{,}19 \times 9{,}6$
 5. $10{,}3 \times 9$
-6. $28{,}58 \times 10$
+6. $28{,}58 \times 7$
 7. $5{,}2 \times 7$
 8. $30 \times 8{,}3$
 
@@ -678,7 +681,7 @@ Poser et calculer :
 3. $302{,}4$
 4. $241{,}824$
 5. $92{,}7$
-6. $285{,}8$
+6. $200{,}06$
 7. $36{,}4$
 8. $249$
 :::
@@ -714,7 +717,7 @@ Poser et calculer :
 5. $20{,}08 \times 8$
 6. $9{,}84 \times 2$
 7. $28{,}8 \times 5$
-8. $22{,}5 \times 1$
+8. $22{,}5 \times 1{,}6$
 
 ::: corrige
 1. $19{,}2$
@@ -724,5 +727,5 @@ Poser et calculer :
 5. $160{,}64$
 6. $19{,}68$
 7. $144$
-8. $22{,}5$
+8. $36$
 :::

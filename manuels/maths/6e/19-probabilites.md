@@ -28,7 +28,7 @@ La **probabilité** d’un évènement est un nombre qui mesure ses « chances �
 - Un évènement **certain** a une probabilité égale à $1$ (obtenir un nombre entre $1$ et $6$).
 :::
 
-<figure class="fig"><svg viewBox="0 0 340 70" width="340" height="70"><line x1="20" y1="30" x2="320" y2="30" stroke="#0A0F1F" stroke-width="2.5"/><g stroke="#0A0F1F" stroke-width="2"><line x1="20" y1="22" x2="20" y2="38"/><line x1="170" y1="22" x2="170" y2="38"/><line x1="320" y1="22" x2="320" y2="38"/></g><g font-family="Inter" font-size="11" text-anchor="middle"><text x="20" y="54">0</text><text x="20" y="66">impossible</text><text x="170" y="54">1/2 = 0,5</text><text x="170" y="66">une chance sur deux</text><text x="320" y="54">1</text><text x="320" y="66">certain</text><text x="95" y="18">peu probable</text><text x="245" y="18">très probable</text></g></svg><figcaption>L’échelle des probabilités.</figcaption></figure>
+<figure class="fig"><svg viewBox="-15 0 370 72" width="370" height="72"><line x1="20" y1="30" x2="320" y2="30" stroke="#0A0F1F" stroke-width="2.5"/><g stroke="#0A0F1F" stroke-width="2"><line x1="20" y1="22" x2="20" y2="38"/><line x1="170" y1="22" x2="170" y2="38"/><line x1="320" y1="22" x2="320" y2="38"/></g><g font-family="Inter" font-size="11" text-anchor="middle"><text x="20" y="54">0</text><text x="20" y="66">impossible</text><text x="170" y="54">1/2 = 0,5</text><text x="170" y="66">une chance sur deux</text><text x="320" y="54">1</text><text x="320" y="66">certain</text><text x="95" y="18">peu probable</text><text x="245" y="18">très probable</text></g></svg><figcaption>L’échelle des probabilités.</figcaption></figure>
 
 ::: prop Plusieurs écritures
 Une probabilité peut s’écrire sous forme de **fraction**, de **nombre décimal** ou de **pourcentage** : « une chance sur quatre » $= \dfrac{1}{4} = 0{,}25 = 25\,\%$.
@@ -70,7 +70,7 @@ On lance une pièce $20$ fois : on obtient $13$ fois « pile ». La fréquence d
 ### Niveau 1 · Le vocabulaire
 
 #### Exercice {Échauffement}
-Pour chaque évènement, dire s’il est impossible, peu probable, une chance sur deux, très probable ou certain.
+Pour chaque évènement, choisir : impossible, peu probable, une chance sur deux, très probable ou certain.
 1. Obtenir $7$ en lançant un dé à six faces.
 2. Obtenir « pile » en lançant une pièce équilibrée.
 3. Obtenir un nombre entre $1$ et $6$ en lançant un dé à six faces.

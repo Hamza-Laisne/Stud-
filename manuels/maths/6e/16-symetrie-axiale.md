@@ -62,7 +62,7 @@ Une droite est un **axe de symétrie d’une figure** si le symétrique de la fi
 | triangle équilatéral | $3$ |
 | rectangle (non carré) | $2$ |
 | carré | $4$ |
-| cercle | une infinité (tous ses diamètres) |
+| cercle | une infinité (toutes les droites qui passent par son centre) |
 :::
 
 ## Exercices
@@ -72,9 +72,9 @@ Une droite est un **axe de symétrie d’une figure** si le symétrique de la fi
 #### Exercice {Échauffement}
 Compléter :
 1. Le symétrique de $M$ par rapport à $(d)$ est le point $M'$ tel que $(d)$ est la … de $[MM']$.
-2. Si un point est sur l’axe, son symétrique est ….
-3. Le symétrique d’un segment de $5$ cm est un segment de ….
-4. Le symétrique d’un angle de $40°$ est un angle de ….
+2. Si un point est sur l’axe, son symétrique est …
+3. Le symétrique d’un segment de $5$ cm est un segment de …
+4. Le symétrique d’un angle de $40°$ est un angle de …
 
 ::: corrige
 1. médiatrice
@@ -274,32 +274,32 @@ A′, B′, C′ sont les symétriques de A, B, C par rapport à une droite. Ré
 
 #### Exercice Sur quadrillage 1
 Placer le symétrique :
-1. A est à 1 carreau à gauche de l’axe vertical. Où est A′ ?
-2. A est à 9 carreaux à gauche de l’axe vertical. Où est A′ ?
-3. A est à 7 carreaux à droite de l’axe vertical. Où est A′ ?
-4. A est à 5 carreaux à droite de l’axe vertical. Où est A′ ?
-5. A est à 8 carreaux à gauche de l’axe vertical. Où est A′ ?
+1. A est à 1 carreau à droite de l’axe vertical. Où est A′ ?
+2. A est à 3 carreaux à gauche de l’axe vertical. Où est A′ ?
+3. A est à 5 carreaux à droite de l’axe vertical. Où est A′ ?
+4. A est à 8 carreaux à droite de l’axe vertical. Où est A′ ?
+5. A est à 3 carreaux à droite de l’axe vertical. Où est A′ ?
 
 ::: corrige
-1. À 1 carreau à droite de l’axe, sur la même ligne.
-2. À 9 carreaux à droite de l’axe, sur la même ligne.
-3. À 7 carreaux à gauche de l’axe, sur la même ligne.
-4. À 5 carreaux à gauche de l’axe, sur la même ligne.
-5. À 8 carreaux à droite de l’axe, sur la même ligne.
+1. À 1 carreau à gauche de l’axe, sur la même ligne.
+2. À 3 carreaux à droite de l’axe, sur la même ligne.
+3. À 5 carreaux à gauche de l’axe, sur la même ligne.
+4. À 8 carreaux à gauche de l’axe, sur la même ligne.
+5. À 3 carreaux à gauche de l’axe, sur la même ligne.
 :::
 
 #### Exercice Sur quadrillage 2
 Placer le symétrique :
-1. A est à 3 carreaux à gauche de l’axe vertical. Où est A′ ?
+1. A est à 4 carreaux à gauche de l’axe vertical. Où est A′ ?
 2. A est à 7 carreaux à droite de l’axe vertical. Où est A′ ?
-3. A est à 9 carreaux à gauche de l’axe vertical. Où est A′ ?
-4. A est à 8 carreaux à gauche de l’axe vertical. Où est A′ ?
-5. A est à 5 carreaux à gauche de l’axe vertical. Où est A′ ?
+3. A est à 8 carreaux à gauche de l’axe vertical. Où est A′ ?
+4. A est à 6 carreaux à gauche de l’axe vertical. Où est A′ ?
+5. A est à 2 carreaux à gauche de l’axe vertical. Où est A′ ?
 
 ::: corrige
-1. À 3 carreaux à droite de l’axe, sur la même ligne.
+1. À 4 carreaux à droite de l’axe, sur la même ligne.
 2. À 7 carreaux à gauche de l’axe, sur la même ligne.
-3. À 9 carreaux à droite de l’axe, sur la même ligne.
-4. À 8 carreaux à droite de l’axe, sur la même ligne.
-5. À 5 carreaux à droite de l’axe, sur la même ligne.
+3. À 8 carreaux à droite de l’axe, sur la même ligne.
+4. À 6 carreaux à droite de l’axe, sur la même ligne.
+5. À 2 carreaux à droite de l’axe, sur la même ligne.
 :::

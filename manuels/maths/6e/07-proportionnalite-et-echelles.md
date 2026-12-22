@@ -39,7 +39,7 @@ Si $5$ cahiers coûtent $8$ € et $10$ cahiers coûtent $16$ €, alors $5 + 10
 :::
 
 ::: methode Passer par l’unité
-$1$ cahier coûte $8 \div 5 = 1{,}6$ €, donc $15$ cahiers coûtent $15 \times 1{,}6 = 24$ €.
+$1$ cahier coûte $8 \div 5 = 1{,}60$ €, donc $15$ cahiers coûtent $15 \times 1{,}6 = 24$ €.
 :::
 
 ::: methode Utiliser un tableau
@@ -288,50 +288,50 @@ Avec $3$ poules en $3$ jours : $3$ œufs. Avec $6$ poules (deux fois plus) en $3
 
 #### Exercice Prix proportionnels 1
 Les prix sont proportionnels. Répondre :
-1. 2 baguettes coûtent 16 €. Prix de 7 baguettes ?
-2. 5 cahiers coûtent 6 €. Prix de 11 cahiers ?
-3. 2 kg de cerises coûtent 0,4 €. Prix de 14 kg de cerises ?
-4. 9 baguettes coûtent 72 €. Prix de 15 baguettes ?
-5. 2 kg de cerises coûtent 16 €. Prix de 8 kg de cerises ?
+1. 6 baguettes coûtent 6,30 €. Prix de 9 baguettes ?
+2. 3 places de cinéma coûtent 27,60 €. Prix de 8 places de cinéma ?
+3. 3 stylos coûtent 6,30 €. Prix de 11 stylos ?
+4. 9 mètres de tissu coûtent 70,20 €. Prix de 7 mètres de tissu ?
+5. 3 kg de pommes coûtent 5,70 €. Prix de 4 kg de pommes ?
 
 ::: corrige
-1. 8 € l’unité, donc 56 €.
-2. 1,2 € l’unité, donc 13,2 €.
-3. 0,2 € l’unité, donc 2,8 €.
-4. 8 € l’unité, donc 120 €.
-5. 8 € l’unité, donc 64 €.
+1. 6,30 ÷ 6 = 1,05 et 1,05 × 9 = 9,45 : 9 baguettes coûtent 9,45 €.
+2. 27,60 ÷ 3 = 9,20 et 9,20 × 8 = 73,60 : 8 places de cinéma coûtent 73,60 €.
+3. 6,30 ÷ 3 = 2,10 et 2,10 × 11 = 23,10 : 11 stylos coûtent 23,10 €.
+4. 70,20 ÷ 9 = 7,80 et 7,80 × 7 = 54,60 : 7 mètres de tissu coûtent 54,60 €.
+5. 5,70 ÷ 3 = 1,90 et 1,90 × 4 = 7,60 : 4 kg de pommes coûtent 7,60 €.
 :::
 
 #### Exercice Prix proportionnels 2
 Les prix sont proportionnels. Répondre :
-1. 5 places de cinéma coûtent 7,5 €. Prix de 4 places de cinéma ?
-2. 3 cahiers coûtent 1,8 €. Prix de 13 cahiers ?
-3. 4 kg de cerises coûtent 48 €. Prix de 6 kg de cerises ?
-4. 2 places de cinéma coûtent 1,6 €. Prix de 7 places de cinéma ?
-5. 3 baguettes coûtent 3,6 €. Prix de 4 baguettes ?
+1. 6 tickets de manège coûtent 18 €. Prix de 2 tickets de manège ?
+2. 5 kg de cerises coûtent 27,50 €. Prix de 6 kg de cerises ?
+3. 6 places de cinéma coûtent 55,20 €. Prix de 7 places de cinéma ?
+4. 4 stylos coûtent 4,80 €. Prix de 7 stylos ?
+5. 8 mètres de tissu coûtent 72 €. Prix de 4 mètres de tissu ?
 
 ::: corrige
-1. 1,5 € l’unité, donc 6 €.
-2. 0,6 € l’unité, donc 7,8 €.
-3. 12 € l’unité, donc 72 €.
-4. 0,8 € l’unité, donc 5,6 €.
-5. 1,2 € l’unité, donc 4,8 €.
+1. 18 ÷ 6 = 3 et 3 × 2 = 6 : 2 tickets de manège coûtent 6 €.
+2. 27,50 ÷ 5 = 5,50 et 5,50 × 6 = 33 : 6 kg de cerises coûtent 33 €.
+3. 55,20 ÷ 6 = 9,20 et 9,20 × 7 = 64,40 : 7 places de cinéma coûtent 64,40 €.
+4. 4,80 ÷ 4 = 1,20 et 1,20 × 7 = 8,40 : 7 stylos coûtent 8,40 €.
+5. 72 ÷ 8 = 9 et 9 × 4 = 36 : 4 mètres de tissu coûtent 36 €.
 :::
 
 #### Exercice Prix proportionnels 3
 Les prix sont proportionnels. Répondre :
-1. 8 mètres de tissu coûtent 20 €. Prix de 10 mètres de tissu ?
-2. 7 cahiers coûtent 14 €. Prix de 6 cahiers ?
-3. 5 kg de cerises coûtent 6 €. Prix de 4 kg de cerises ?
-4. 7 cahiers coûtent 31,5 €. Prix de 6 cahiers ?
-5. 6 cahiers coûtent 12 €. Prix de 14 cahiers ?
+1. 2 mètres de tissu coûtent 12 €. Prix de 5 mètres de tissu ?
+2. 4 kg de cerises coûtent 28 €. Prix de 5 kg de cerises ?
+3. 7 stylos coûtent 6,30 €. Prix de 4 stylos ?
+4. 7 baguettes coûtent 7,35 €. Prix de 5 baguettes ?
+5. 2 kg de cerises coûtent 11 €. Prix de 6 kg de cerises ?
 
 ::: corrige
-1. 2,5 € l’unité, donc 25 €.
-2. 2 € l’unité, donc 12 €.
-3. 1,2 € l’unité, donc 4,8 €.
-4. 4,5 € l’unité, donc 27 €.
-5. 2 € l’unité, donc 28 €.
+1. 12 ÷ 2 = 6 et 6 × 5 = 30 : 5 mètres de tissu coûtent 30 €.
+2. 28 ÷ 4 = 7 et 7 × 5 = 35 : 5 kg de cerises coûtent 35 €.
+3. 6,30 ÷ 7 = 0,90 et 0,90 × 4 = 3,60 : 4 stylos coûtent 3,60 €.
+4. 7,35 ÷ 7 = 1,05 et 1,05 × 5 = 5,25 : 5 baguettes coûtent 5,25 €.
+5. 11 ÷ 2 = 5,50 et 5,50 × 6 = 33 : 6 kg de cerises coûtent 33 €.
 :::
 
 #### Exercice Distances réelles 1

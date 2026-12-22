@@ -99,14 +99,14 @@ Donner le quotient et le reste, de tête :
 Poser et effectuer les divisions euclidiennes, puis vérifier avec une égalité du type $47 = 5 \times 9 + 2$.
 1. $758 \div 6$
 2. $2\,345 \div 9$
-3. $1\,573 \div 12$
+3. $1\,859 \div 14$
 4. $8\,040 \div 25$
 5. $9\,999 \div 47$
 
 ::: corrige
 1. $758 = 6 \times 126 + 2$.
 2. $2\,345 = 9 \times 260 + 5$.
-3. $1\,573 = 12 \times 131 + 1$.
+3. $1\,859 = 14 \times 132 + 11$.
 4. $8\,040 = 25 \times 321 + 15$.
 5. $9\,999 = 47 \times 212 + 35$.
 :::
@@ -221,14 +221,14 @@ Calculer de tête :
 
 #### Exercice
 Poser et calculer :
-1. $27{,}6 \div 4$
+1. $33{,}5 \div 5$
 2. $45{,}5 \div 7$
 3. $3{,}12 \div 6$
 4. $81{,}9 \div 9$
 5. $0{,}56 \div 8$
 
 ::: corrige
-1. $6{,}9$
+1. $6{,}7$
 2. $6{,}5$
 3. $0{,}52$
 4. $9{,}1$
@@ -237,13 +237,13 @@ Poser et calculer :
 
 #### Exercice Ajouter des zéros
 Poser et calculer en ajoutant des zéros après la virgule :
-1. $9 \div 4$
+1. $11 \div 4$
 2. $13 \div 8$
 3. $7{,}1 \div 5$
 4. $3 \div 8$
 
 ::: corrige
-1. $2{,}25$
+1. $2{,}75$
 2. $1{,}625$
 3. $1{,}42$
 4. $0{,}375$
@@ -251,12 +251,12 @@ Poser et calculer en ajoutant des zéros après la virgule :
 
 #### Exercice Des divisions qui ne s’arrêtent pas
 Calculer, puis donner un arrondi au centième :
-1. $10 \div 3$
+1. $7 \div 3$
 2. $5 \div 6$
 3. $20 \div 7$
 
 ::: corrige
-1. $10 \div 3 = 3{,}333\ldots \approx 3{,}33$
+1. $7 \div 3 = 2{,}333\ldots \approx 2{,}33$
 2. $5 \div 6 = 0{,}833\ldots \approx 0{,}83$
 3. $20 \div 7 = 2{,}857\ldots \approx 2{,}86$
 :::
@@ -352,14 +352,14 @@ Effectuer la division euclidienne et donner le quotient et le reste :
 8. $1\,254 \div 87$
 
 ::: corrige
-1. $\text{quotient } 1926,\ \text{reste } 1\quad (7\,705 = 4 \times 1926 + 1)$
-2. $\text{quotient } 381,\ \text{reste } 10\quad (6\,487 = 17 \times 381 + 10)$
-3. $\text{quotient } 36,\ \text{reste } 15\quad (771 = 21 \times 36 + 15)$
-4. $\text{quotient } 95,\ \text{reste } 2\quad (1\,902 = 20 \times 95 + 2)$
-5. $\text{quotient } 56,\ \text{reste } 34\quad (4\,010 = 71 \times 56 + 34)$
-6. $\text{quotient } 27,\ \text{reste } 31\quad (2\,569 = 94 \times 27 + 31)$
-7. $\text{quotient } 28,\ \text{reste } 17\quad (605 = 21 \times 28 + 17)$
-8. $\text{quotient } 14,\ \text{reste } 36\quad (1\,254 = 87 \times 14 + 36)$
+1. <span class="une-colonne"></span>$7\,705 = 4 \times 1\,926 + 1$ : quotient $1\,926$, reste $1$
+2. $6\,487 = 17 \times 381 + 10$ : quotient $381$, reste $10$
+3. $771 = 21 \times 36 + 15$ : quotient $36$, reste $15$
+4. $1\,902 = 20 \times 95 + 2$ : quotient $95$, reste $2$
+5. $4\,010 = 71 \times 56 + 34$ : quotient $56$, reste $34$
+6. $2\,569 = 94 \times 27 + 31$ : quotient $27$, reste $31$
+7. $605 = 21 \times 28 + 17$ : quotient $28$, reste $17$
+8. $1\,254 = 87 \times 14 + 36$ : quotient $14$, reste $36$
 :::
 
 #### Exercice Divisions euclidiennes 2
@@ -374,14 +374,14 @@ Effectuer la division euclidienne et donner le quotient et le reste :
 8. $5\,498 \div 29$
 
 ::: corrige
-1. $\text{quotient } 192,\ \text{reste } 7\quad (3\,847 = 20 \times 192 + 7)$
-2. $\text{quotient } 106,\ \text{reste } 22\quad (7\,548 = 71 \times 106 + 22)$
-3. $\text{quotient } 99,\ \text{reste } 39\quad (6\,969 = 70 \times 99 + 39)$
-4. $\text{quotient } 338,\ \text{reste } 2\quad (9\,804 = 29 \times 338 + 2)$
-5. $\text{quotient } 141,\ \text{reste } 3\quad (1\,977 = 14 \times 141 + 3)$
-6. $\text{quotient } 1323,\ \text{reste } 1\quad (6\,616 = 5 \times 1323 + 1)$
-7. $\text{quotient } 73,\ \text{reste } 32\quad (3\,390 = 46 \times 73 + 32)$
-8. $\text{quotient } 189,\ \text{reste } 17\quad (5\,498 = 29 \times 189 + 17)$
+1. <span class="une-colonne"></span>$3\,847 = 20 \times 192 + 7$ : quotient $192$, reste $7$
+2. $7\,548 = 71 \times 106 + 22$ : quotient $106$, reste $22$
+3. $6\,969 = 70 \times 99 + 39$ : quotient $99$, reste $39$
+4. $9\,804 = 29 \times 338 + 2$ : quotient $338$, reste $2$
+5. $1\,977 = 14 \times 141 + 3$ : quotient $141$, reste $3$
+6. $6\,616 = 5 \times 1\,323 + 1$ : quotient $1\,323$, reste $1$
+7. $3\,390 = 46 \times 73 + 32$ : quotient $73$, reste $32$
+8. $5\,498 = 29 \times 189 + 17$ : quotient $189$, reste $17$
 :::
 
 #### Exercice Divisions euclidiennes 3
@@ -396,14 +396,14 @@ Effectuer la division euclidienne et donner le quotient et le reste :
 8. $3\,400 \div 20$
 
 ::: corrige
-1. $\text{quotient } 115,\ \text{reste } 42\quad (6\,137 = 53 \times 115 + 42)$
-2. $\text{quotient } 54,\ \text{reste } 10\quad (4\,276 = 79 \times 54 + 10)$
-3. $\text{quotient } 125,\ \text{reste } 16\quad (3\,641 = 29 \times 125 + 16)$
-4. $\text{quotient } 174,\ \text{reste } 7\quad (9\,751 = 56 \times 174 + 7)$
-5. $\text{quotient } 106,\ \text{reste } 7\quad (9\,229 = 87 \times 106 + 7)$
-6. $\text{quotient } 87,\ \text{reste } 4\quad (874 = 10 \times 87 + 4)$
-7. $\text{quotient } 227,\ \text{reste } 0\quad (5\,902 = 26 \times 227 + 0)$
-8. $\text{quotient } 170,\ \text{reste } 0\quad (3\,400 = 20 \times 170 + 0)$
+1. <span class="une-colonne"></span>$6\,137 = 53 \times 115 + 42$ : quotient $115$, reste $42$
+2. $4\,276 = 79 \times 54 + 10$ : quotient $54$, reste $10$
+3. $3\,641 = 29 \times 125 + 16$ : quotient $125$, reste $16$
+4. $9\,751 = 56 \times 174 + 7$ : quotient $174$, reste $7$
+5. $9\,229 = 87 \times 106 + 7$ : quotient $106$, reste $7$
+6. $874 = 10 \times 87 + 4$ : quotient $87$, reste $4$
+7. $5\,902 = 26 \times 227 + 0$ : quotient $227$, reste $0$
+8. $3\,400 = 20 \times 170 + 0$ : quotient $170$, reste $0$
 :::
 
 #### Exercice Divisions euclidiennes 4
@@ -418,14 +418,14 @@ Effectuer la division euclidienne et donner le quotient et le reste :
 8. $3\,846 \div 85$
 
 ::: corrige
-1. $\text{quotient } 296,\ \text{reste } 14\quad (6\,230 = 21 \times 296 + 14)$
-2. $\text{quotient } 238,\ \text{reste } 0\quad (1\,428 = 6 \times 238 + 0)$
-3. $\text{quotient } 92,\ \text{reste } 70\quad (8\,994 = 97 \times 92 + 70)$
-4. $\text{quotient } 63,\ \text{reste } 37\quad (3\,754 = 59 \times 63 + 37)$
-5. $\text{quotient } 247,\ \text{reste } 8\quad (7\,171 = 29 \times 247 + 8)$
-6. $\text{quotient } 65,\ \text{reste } 68\quad (6\,308 = 96 \times 65 + 68)$
-7. $\text{quotient } 203,\ \text{reste } 17\quad (5\,498 = 27 \times 203 + 17)$
-8. $\text{quotient } 45,\ \text{reste } 21\quad (3\,846 = 85 \times 45 + 21)$
+1. <span class="une-colonne"></span>$6\,230 = 21 \times 296 + 14$ : quotient $296$, reste $14$
+2. $1\,428 = 6 \times 238 + 0$ : quotient $238$, reste $0$
+3. $8\,994 = 97 \times 92 + 70$ : quotient $92$, reste $70$
+4. $3\,754 = 59 \times 63 + 37$ : quotient $63$, reste $37$
+5. $7\,171 = 29 \times 247 + 8$ : quotient $247$, reste $8$
+6. $6\,308 = 96 \times 65 + 68$ : quotient $65$, reste $68$
+7. $5\,498 = 27 \times 203 + 17$ : quotient $203$, reste $17$
+8. $3\,846 = 85 \times 45 + 21$ : quotient $45$, reste $21$
 :::
 
 #### Exercice Divisions euclidiennes 5
@@ -440,14 +440,14 @@ Effectuer la division euclidienne et donner le quotient et le reste :
 8. $9\,164 \div 74$
 
 ::: corrige
-1. $\text{quotient } 13,\ \text{reste } 38\quad (870 = 64 \times 13 + 38)$
-2. $\text{quotient } 155,\ \text{reste } 33\quad (5\,613 = 36 \times 155 + 33)$
-3. $\text{quotient } 139,\ \text{reste } 37\quad (5\,597 = 40 \times 139 + 37)$
-4. $\text{quotient } 88,\ \text{reste } 30\quad (6\,718 = 76 \times 88 + 30)$
-5. $\text{quotient } 83,\ \text{reste } 63\quad (5\,375 = 64 \times 83 + 63)$
-6. $\text{quotient } 55,\ \text{reste } 1\quad (1\,651 = 30 \times 55 + 1)$
-7. $\text{quotient } 71,\ \text{reste } 32\quad (3\,014 = 42 \times 71 + 32)$
-8. $\text{quotient } 123,\ \text{reste } 62\quad (9\,164 = 74 \times 123 + 62)$
+1. <span class="une-colonne"></span>$870 = 64 \times 13 + 38$ : quotient $13$, reste $38$
+2. $5\,613 = 36 \times 155 + 33$ : quotient $155$, reste $33$
+3. $5\,597 = 40 \times 139 + 37$ : quotient $139$, reste $37$
+4. $6\,718 = 76 \times 88 + 30$ : quotient $88$, reste $30$
+5. $5\,375 = 64 \times 83 + 63$ : quotient $83$, reste $63$
+6. $1\,651 = 30 \times 55 + 1$ : quotient $55$, reste $1$
+7. $3\,014 = 42 \times 71 + 32$ : quotient $71$, reste $32$
+8. $9\,164 = 74 \times 123 + 62$ : quotient $123$, reste $62$
 :::
 
 #### Exercice Diviser un décimal par un entier 1

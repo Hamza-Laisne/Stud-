@@ -51,9 +51,11 @@ On place le milieu $I$ de $[AB]$, puis on trace la perpendiculaire à $(AB)$ pas
 
 ::: def Bissectrice
 La **bissectrice** d’un angle est la droite qui partage cet angle en **deux angles adjacents de même mesure**. C’est un **axe de symétrie** de l’angle.
+
+En pratique, on trace souvent seulement la demi-droite qui part du sommet : on l’appelle aussi la bissectrice.
 :::
 
-<figure class="fig"><svg viewBox="0 0 240 140" width="240" height="140"><line x1="20" y1="120" x2="225" y2="120" stroke="#0A0F1F" stroke-width="2"/><line x1="20" y1="120" x2="116.4" y2="5.1" stroke="#0A0F1F" stroke-width="2"/><line x1="20" y1="120" x2="210.3" y2="31.3" stroke="#2F5BFF" stroke-width="2"/><path d="M80 120 A60 60 0 0 0 74.4 94.6" fill="none" stroke="#E5484D" stroke-width="2"/><path d="M74.4 94.6 A60 60 0 0 0 58.6 74" fill="none" stroke="#1E9E6A" stroke-width="2"/><g font-family="Inter" font-size="12"><text x="8" y="134">O</text><text x="86" y="114" fill="#E5484D">25°</text><text x="66" y="80" fill="#1E9E6A">25°</text><text x="150" y="40" fill="#2F5BFF">bissectrice</text></g></svg><figcaption>La bissectrice partage un angle de $50°$ en deux angles de $25°$.</figcaption></figure>
+<figure class="fig"><svg viewBox="0 0 240 140" width="240" height="140"><line x1="20" y1="120" x2="225" y2="120" stroke="#0A0F1F" stroke-width="2"/><line x1="20" y1="120" x2="116.4" y2="5.1" stroke="#0A0F1F" stroke-width="2"/><line x1="20" y1="120" x2="210.3" y2="31.3" stroke="#2F5BFF" stroke-width="2"/><path d="M80 120 A60 60 0 0 0 74.4 94.6" fill="none" stroke="#E5484D" stroke-width="2"/><path d="M74.4 94.6 A60 60 0 0 0 58.6 74" fill="none" stroke="#1E9E6A" stroke-width="2"/><g font-family="Inter" font-size="12"><text x="8" y="134">O</text><text x="86" y="114" fill="#E5484D">25°</text><text x="76" y="82" fill="#1E9E6A">25°</text><text x="172" y="72" fill="#2F5BFF">bissectrice</text></g></svg><figcaption>La bissectrice partage un angle de $50°$ en deux angles de $25°$.</figcaption></figure>
 
 ::: methode Construire la bissectrice au rapporteur
 1. On mesure l’angle (par exemple $70°$).
@@ -71,8 +73,8 @@ On plie la feuille en faisant coïncider les deux côtés de l’angle : le pli 
 
 #### Exercice {Échauffement}
 Compléter :
-1. La médiatrice d’un segment est la droite … à ce segment qui passe par son ….
-2. La bissectrice d’un angle partage cet angle en deux angles … de même ….
+1. La médiatrice d’un segment est la droite … à ce segment qui passe par son …
+2. La bissectrice d’un angle partage cet angle en deux angles … de même …
 3. Un point de la médiatrice de $[EF]$ est à la même … de $E$ et de $F$.
 
 ::: corrige
@@ -226,50 +228,50 @@ Avec $140°$ : $\widehat{uOv} = 35 + 35 = 70°$. On remarque que $\widehat{uOv}$
 
 #### Exercice Bissectrice 1
 On trace la bissectrice d’un angle. Répondre :
-1. Chacun des deux angles obtenus mesure 71°. Mesure de l’angle de départ ?
-2. Chacun des deux angles obtenus mesure 79°. Mesure de l’angle de départ ?
-3. Chacun des deux angles obtenus mesure 27°. Mesure de l’angle de départ ?
-4. L’angle mesure 128°. Mesure de chacun des deux angles obtenus ?
-5. Chacun des deux angles obtenus mesure 39°. Mesure de l’angle de départ ?
+1. Chacun des deux angles obtenus mesure 84°. Mesure de l’angle de départ ?
+2. L’angle mesure 172°. Mesure de chacun des deux angles obtenus ?
+3. L’angle mesure 178°. Mesure de chacun des deux angles obtenus ?
+4. Chacun des deux angles obtenus mesure 20°. Mesure de l’angle de départ ?
+5. L’angle mesure 122°. Mesure de chacun des deux angles obtenus ?
 
 ::: corrige
-1. 71 × 2 = 142°
-2. 79 × 2 = 158°
-3. 27 × 2 = 54°
-4. 128 ÷ 2 = 64°
-5. 39 × 2 = 78°
+1. 84 × 2 = 168°
+2. 172 ÷ 2 = 86°
+3. 178 ÷ 2 = 89°
+4. 20 × 2 = 40°
+5. 122 ÷ 2 = 61°
 :::
 
 #### Exercice Bissectrice 2
 On trace la bissectrice d’un angle. Répondre :
-1. Chacun des deux angles obtenus mesure 6°. Mesure de l’angle de départ ?
-2. L’angle mesure 96°. Mesure de chacun des deux angles obtenus ?
-3. Chacun des deux angles obtenus mesure 39°. Mesure de l’angle de départ ?
-4. Chacun des deux angles obtenus mesure 84°. Mesure de l’angle de départ ?
-5. L’angle mesure 148°. Mesure de chacun des deux angles obtenus ?
+1. L’angle mesure 56°. Mesure de chacun des deux angles obtenus ?
+2. Chacun des deux angles obtenus mesure 74°. Mesure de l’angle de départ ?
+3. Chacun des deux angles obtenus mesure 12°. Mesure de l’angle de départ ?
+4. L’angle mesure 92°. Mesure de chacun des deux angles obtenus ?
+5. L’angle mesure 96°. Mesure de chacun des deux angles obtenus ?
 
 ::: corrige
-1. 6 × 2 = 12°
-2. 96 ÷ 2 = 48°
-3. 39 × 2 = 78°
-4. 84 × 2 = 168°
-5. 148 ÷ 2 = 74°
+1. 56 ÷ 2 = 28°
+2. 74 × 2 = 148°
+3. 12 × 2 = 24°
+4. 92 ÷ 2 = 46°
+5. 96 ÷ 2 = 48°
 :::
 
 #### Exercice Bissectrice 3
 On trace la bissectrice d’un angle. Répondre :
-1. L’angle mesure 98°. Mesure de chacun des deux angles obtenus ?
-2. Chacun des deux angles obtenus mesure 33°. Mesure de l’angle de départ ?
-3. L’angle mesure 148°. Mesure de chacun des deux angles obtenus ?
-4. L’angle mesure 148°. Mesure de chacun des deux angles obtenus ?
-5. L’angle mesure 132°. Mesure de chacun des deux angles obtenus ?
+1. Chacun des deux angles obtenus mesure 43°. Mesure de l’angle de départ ?
+2. L’angle mesure 26°. Mesure de chacun des deux angles obtenus ?
+3. Chacun des deux angles obtenus mesure 60°. Mesure de l’angle de départ ?
+4. L’angle mesure 12°. Mesure de chacun des deux angles obtenus ?
+5. L’angle mesure 154°. Mesure de chacun des deux angles obtenus ?
 
 ::: corrige
-1. 98 ÷ 2 = 49°
-2. 33 × 2 = 66°
-3. 148 ÷ 2 = 74°
-4. 148 ÷ 2 = 74°
-5. 132 ÷ 2 = 66°
+1. 43 × 2 = 86°
+2. 26 ÷ 2 = 13°
+3. 60 × 2 = 120°
+4. 12 ÷ 2 = 6°
+5. 154 ÷ 2 = 77°
 :::
 
 #### Exercice Sur la médiatrice ? 1

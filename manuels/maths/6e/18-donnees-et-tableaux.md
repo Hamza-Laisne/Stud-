@@ -67,7 +67,7 @@ Quand on étudie comment une grandeur évolue en fonction d’une autre (la temp
 3. pour chaque mesure, on place un point en face de ses deux valeurs.
 :::
 
-<figure class="fig"><svg viewBox="0 0 300 170" width="300" height="170"><g stroke="#C9CDD6" stroke-width="1"><line x1="40" y1="40" x2="290" y2="40"/><line x1="40" y1="80" x2="290" y2="80"/><line x1="40" y1="120" x2="290" y2="120"/></g><line x1="40" y1="140" x2="290" y2="140" stroke="#0A0F1F" stroke-width="2"/><line x1="40" y1="10" x2="40" y2="140" stroke="#0A0F1F" stroke-width="2"/><g fill="#E5484D"><circle cx="70" cy="96" r="4.5"/><circle cx="130" cy="64" r="4.5"/><circle cx="190" cy="40" r="4.5"/><circle cx="250" cy="52" r="4.5"/></g><g font-family="Inter" font-size="11"><text x="26" y="144">0</text><text x="26" y="124">5</text><text x="20" y="84">15</text><text x="20" y="44">25</text><text x="60" y="156">8 h</text><text x="120" y="156">10 h</text><text x="180" y="156">12 h</text><text x="240" y="156">14 h</text><text x="44" y="14">°C</text></g></svg><figcaption>Températures relevées dans la cour : $11$ °C à $8$ h, $19$ °C à $10$ h, $25$ °C à $12$ h, $22$ °C à $14$ h.</figcaption></figure>
+<figure class="fig"><svg viewBox="0 0 300 170" width="300" height="170"><g stroke="#C9CDD6" stroke-width="1"><line x1="40" y1="120" x2="290" y2="120"/><line x1="40" y1="100" x2="290" y2="100"/><line x1="40" y1="80" x2="290" y2="80"/><line x1="40" y1="60" x2="290" y2="60"/><line x1="40" y1="40" x2="290" y2="40"/></g><line x1="40" y1="140" x2="290" y2="140" stroke="#0A0F1F" stroke-width="2"/><line x1="40" y1="10" x2="40" y2="140" stroke="#0A0F1F" stroke-width="2"/><g fill="#E5484D"><circle cx="70" cy="96" r="4.5"/><circle cx="130" cy="64" r="4.5"/><circle cx="190" cy="40" r="4.5"/><circle cx="250" cy="52" r="4.5"/></g><g font-family="Inter" font-size="11"><text x="34" y="144" text-anchor="end">0</text><text x="34" y="124" text-anchor="end">5</text><text x="34" y="104" text-anchor="end">10</text><text x="34" y="84" text-anchor="end">15</text><text x="34" y="64" text-anchor="end">20</text><text x="34" y="44" text-anchor="end">25</text><text x="60" y="156">8 h</text><text x="120" y="156">10 h</text><text x="180" y="156">12 h</text><text x="240" y="156">14 h</text><text x="46" y="18">°C</text></g></svg><figcaption>Températures relevées dans la cour : $11$ °C à $8$ h, $19$ °C à $10$ h, $25$ °C à $12$ h, $22$ °C à $14$ h.</figcaption></figure>
 
 ## Exercices
 
@@ -156,12 +156,12 @@ Voici des offres de covoiturage pour un même trajet.
 | David | $13$ h $00$ | $4$ h $50$ | $30$ € | $3$ |
 
 1. Quelle est l’offre la moins chère ? La plus rapide ?
-2. Trois amis veulent voyager ensemble et arriver avant $15$ h. Quelles offres conviennent ? Laquelle est la moins chère ?
+2. Deux amis veulent voyager ensemble et arriver avant $15$ h. Quelles offres conviennent ? Laquelle est la moins chère ?
 3. Lina veut partir l’après-midi. Combien paiera-t-elle et à quelle heure arrivera-t-elle ?
 
 ::: corrige
 1. La moins chère : Chloé ($27$ €). La plus rapide : Bruno ($4$ h $45$).
-2. Il faut $3$ places : Chloé ou David. Chloé arrive à $14$ h $45$, David à $17$ h $50$. Seule Chloé convient, pour $3 \times 27 = 81$ €.
+2. Il faut $2$ places : Amel, Chloé ou David. Amel arrive à $12$ h $10$, Chloé à $14$ h $45$ et David à $17$ h $50$. Les offres d’Amel et de Chloé conviennent. La moins chère est celle de Chloé : $2 \times 27 = 54$ € pour les deux.
 3. Avec David : $30$ €, arrivée à $17$ h $50$.
 :::
 
@@ -172,15 +172,15 @@ Voici les résultats d’un tournoi de football.
 |---|---|---|---|
 | Lions | $4$ | $1$ | $1$ |
 | Aigles | $3$ | $3$ | $0$ |
-| Requins | $2$ | $2$ | $2$ |
-| Loups | $1$ | $2$ | $3$ |
+| Requins | $1$ | $2$ | $3$ |
+| Loups | $0$ | $2$ | $4$ |
 
 Une victoire rapporte $3$ points, un nul $1$ point, une défaite $0$.
 1. Calculer le nombre de points de chaque équipe.
 2. Établir le classement.
 
 ::: corrige
-1. Lions : $12 + 1 = 13$ ; Aigles : $9 + 3 = 12$ ; Requins : $6 + 2 = 8$ ; Loups : $3 + 2 = 5$.
+1. Lions : $12 + 1 = 13$ ; Aigles : $9 + 3 = 12$ ; Requins : $3 + 2 = 5$ ; Loups : $0 + 2 = 2$.
 2. Lions, Aigles, Requins, Loups.
 :::
 

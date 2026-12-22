@@ -25,6 +25,13 @@ const files = [];
         for (const a of G[i]) for (const c of G[j]) if (a.left < c.right - 1 && c.left < a.right - 1 && Math.abs((a.top+a.bottom)/2 - (c.top+c.bottom)/2) > 8) worst = Math.min(worst, Math.max(c.top - a.bottom, a.top - c.bottom));
         if (worst < -0.5) out.push('TROP SERRÉ : [' + ks[i].textContent.slice(0,25) + '] / [' + ks[j].textContent.slice(0,25) + '] écart=' + worst.toFixed(1));
       }
+      // Une fraction ne doit pas toucher le texte de la ligne du dessus ou du dessous.
+      for (const z of document.querySelectorAll('p,li,td')) { if (!z.querySelector('.mfrac')) continue;
+        const gl = [...z.querySelectorAll('.mfrac *')].filter(e => !e.children.length && e.textContent.trim()).map(e => e.getBoundingClientRect()).filter(r => r.width > 0);
+        const w = document.createTreeWalker(z, NodeFilter.SHOW_TEXT); let pire = 99, t;
+        while (t = w.nextNode()) { if (!t.data.trim() || t.parentElement.closest('.katex-html')) continue; const r = document.createRange(); r.selectNodeContents(t);
+          for (const c of r.getClientRects()) for (const a of gl) if (a.left < c.right && c.left < a.right && Math.abs((a.top+a.bottom)/2 - (c.top+c.bottom)/2) > 14) pire = Math.min(pire, Math.max(c.top - a.bottom, a.top - c.bottom)); }
+        if (pire < -0.5) out.push('FRACTION CONTRE LE TEXTE écart=' + pire.toFixed(1) + ' : ' + txt(z)); }
       for (const k of ks) if (!k.closest('.katex-display') && k.getClientRects().length > 1 && k.querySelector('.mfrac')) out.push('FRACTION COUPÉE EN FIN DE LIGNE : [' + k.textContent.slice(0,40) + ']');
       for (const k of ks) { let s = k.nextSibling || (k.parentElement.classList.contains('nw') && k.parentElement.nextSibling); if (!s || s.nodeType !== 3) continue;
         const m = s.textContent.match(/^(e|\s(?:[kcdm]?m[²³]?(?:\/[hs])?|[km]?g(?:\/\S+)?|[mcd]?L(?:\/\S+)?|h|min|s|€|°C|kWh?|t))(?![\p{L}\p{N}’'\/])/u); if (!m) continue;

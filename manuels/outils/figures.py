@@ -35,6 +35,17 @@ def droite(a, b, pas=1, pts=None, lab=None, u=36, leg=''):
         o += [f'<circle cx="{X(v):.1f}" cy="{y}" r="4.2" fill="{BLUE}"/>', T(X(v), y - 13, nom, BLUE, 14, w=700)]
     return svg(w, 62, o, leg)
 
+def frise(etapes, sauts, larg=None, leg=''):
+    """Frise d'horaires : etapes = horaires écrits sous l'axe, sauts = durées écrites sur les flèches."""
+    larg = larg or [150] * len(sauts); X = [40]
+    for l in larg: X.append(X[-1] + l)
+    y = 62; o = [L(12, y, X[-1] + 40, y), f'<path d="M{X[-1]+34} {y-5}L{X[-1]+43} {y}L{X[-1]+34} {y+5}" fill="none" stroke="{INK}" stroke-width="1.6"/>']
+    for x, e in zip(X, etapes): o += [L(x, y - 6, x, y + 6, w=2), T(x, y + 24, e, s=13, w=600)]
+    for x, z, t in zip(X, X[1:], sauts):
+        o += [f'<path d="M{x+3} {y-9}Q{(x+z)/2} {y-48} {z-4} {y-10}" fill="none" stroke="{BLUE}" stroke-width="1.8"/>',
+              f'<path d="M{z-13} {y-13}L{z-3} {y-9}L{z-6} {y-19}" fill="none" stroke="{BLUE}" stroke-width="1.8"/>', T((x + z) / 2, y - 37, t, BLUE, 13, w=700)]
+    return svg(X[-1] + 50, 96, o, leg)
+
 def repere(x0, x1, y0, y1, pts=None, u=22, courbe=None, nuage=None, px=1, py=1, lx='', ly='', leg='', seg=None, ux=None, uy=None, pas_lab=1):
     """Repère orthogonal. px, py : valeur d'une graduation. courbe : liste de points reliés ; nuage : points sans nom."""
     ux, uy = ux or u, uy or u
@@ -48,7 +59,7 @@ def repere(x0, x1, y0, y1, pts=None, u=22, courbe=None, nuage=None, px=1, py=1, 
     ax, ay = max(x0, 0), max(y0, 0)
     o += [L(X(x0), Y(ay), X(x1) + 9, Y(ay), w=1.8), L(X(ax), Y(y0), X(ax), Y(y1) - 9, w=1.8)]
     o += [f'<path d="M{X(x1)+4:.1f} {Y(ay)-4:.1f}L{X(x1)+10:.1f} {Y(ay):.1f}L{X(x1)+4:.1f} {Y(ay)+4:.1f}M{X(ax)-4:.1f} {Y(y1)-4:.1f}L{X(ax):.1f} {Y(y1)-10:.1f}L{X(ax)+4:.1f} {Y(y1)-4:.1f}" fill="none" stroke="{INK}" stroke-width="1.6"/>']
-    f = lambda v: n(int(v) if v == int(v) else float(v))
+    base, o = o, []; f = lambda v: n(int(v) if v == int(v) else float(v))
     for i in range(0, round((x1 - x0) / px) + 1, pas_lab):
         v = x0 + i * px
         if v != 0 or x0 >= 0: o.append(T(X(v), Y(ay) + 14, f(v), s=10.5))
@@ -58,8 +69,10 @@ def repere(x0, x1, y0, y1, pts=None, u=22, courbe=None, nuage=None, px=1, py=1, 
     if x0 < 0: o.append(T(X(0) - 6, Y(0) + 14, 'O', s=11, a='end', w=700))
     if lx: o.append(T(W - 2, Y(ay) - 7, lx, s=11, a='end', w=600))
     if ly: o.append(T(X(ax) + 8, 12, ly, s=11, a='start', w=600))
+    grad, o = [_halo(t).replace('stroke-width="4"', 'stroke-width="2.4"') for t in o], base   # les nombres passent par-dessus les tracés, sur fond blanc
     for (a, b) in seg or []: o.append(L(X(a[0]), Y(a[1]), X(b[0]), Y(b[1]), CORAL, 1.8))
     if courbe: o.append(f'<polyline points="{" ".join("%.1f,%.1f" % (X(a), Y(b)) for a, b in courbe)}" fill="none" stroke="{BLUE}" stroke-width="2.4" stroke-linejoin="round"/>')
+    o += grad
     for a, b in nuage or []: o.append(f'<circle cx="{X(a):.1f}" cy="{Y(b):.1f}" r="3.8" fill="{CORAL}"/>')
     for nom, (a, b) in (pts or {}).items():
         o += [f'<circle cx="{X(a):.1f}" cy="{Y(b):.1f}" r="3.8" fill="{BLUE}"/>', T(X(a) + 7, Y(b) + (16 if b < 0 else -6), nom, BLUE, 13, 'start', 700)]

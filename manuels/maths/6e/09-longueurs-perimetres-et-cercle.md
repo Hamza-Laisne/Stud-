@@ -43,7 +43,7 @@ Un rectangle de $7$ cm sur $4{,}5$ cm : périmètre $= 2 \times (7 + 4{,}5) = 2 
 
 ### 3. Le cercle et le nombre $\pi$
 
-<figure class="fig"><svg viewBox="0 0 200 140" width="200" height="140"><circle cx="100" cy="70" r="55" fill="#FFF3D1" stroke="#0A0F1F" stroke-width="2"/><line x1="45" y1="70" x2="155" y2="70" stroke="#2F5BFF" stroke-width="2"/><line x1="100" y1="70" x2="139" y2="31" stroke="#E5484D" stroke-width="2"/><circle cx="100" cy="70" r="3" fill="#0A0F1F"/><g font-family="Inter" font-size="12"><text x="92" y="88">O</text><text x="60" y="64" fill="#2F5BFF">diamètre</text><text x="122" y="58" fill="#E5484D">rayon</text></g></svg><figcaption>Un cercle de centre $O$. Le diamètre mesure deux fois le rayon.</figcaption></figure>
+<figure class="fig"><svg viewBox="0 0 230 134" width="230" height="134"><circle cx="100" cy="70" r="55" fill="#FFF3D1" stroke="#0A0F1F" stroke-width="2"/><line x1="45" y1="70" x2="155" y2="70" stroke="#2F5BFF" stroke-width="2"/><line x1="100" y1="70" x2="139" y2="31" stroke="#E5484D" stroke-width="2"/><circle cx="100" cy="70" r="3" fill="#0A0F1F"/><g font-family="Inter" font-size="12"><text x="102" y="86">O</text><text x="48" y="86" font-size="11" fill="#2F5BFF">diamètre</text><text x="146" y="28" fill="#E5484D">rayon</text></g></svg><figcaption>Un cercle de centre $O$. Le diamètre mesure deux fois le rayon.</figcaption></figure>
 
 ::: prop Le nombre $\pi$
 Pour **tous** les cercles, la longueur du cercle divisée par son diamètre donne toujours le **même nombre**. On l’appelle $\pi$ (« pi »).
@@ -180,7 +180,7 @@ Le côté commun n’est pas sur le contour. Le contour est formé de $3$ côté
 Compléter :
 1. Un cercle de rayon $3$ cm a un diamètre de … cm.
 2. Un cercle de diamètre $11$ cm a un rayon de … cm.
-3. La valeur approchée de $\pi$ au centième est ….
+3. La valeur approchée de $\pi$ au centième est …
 
 ::: corrige
 1. $6$ cm
@@ -237,7 +237,7 @@ Arc : $\dfrac{8\pi}{2} = 4\pi \approx 12{,}57$ cm. Périmètre : $4\pi + 8 \appr
 Un cercle mesure $94{,}2$ cm de long. En prenant $\pi \approx 3{,}14$, trouver son diamètre.
 
 ::: corrige
-Diamètre $=$ longueur $\div \pi$ : $94{,}2 \div 3{,}14 = 30$ cm.
+$\text{Diamètre} = \text{longueur} \div \pi$ : $94{,}2 \div 3{,}14 = 30$ cm.
 :::
 
 ### Niveau 4 · Comme au contrôle
@@ -260,152 +260,152 @@ Nappe ronde : $2 \times \pi \times 60 = 120\pi \approx 377$ cm. Nappe carrée : 
 :::
 
 #### Exercice Défi
-Un carré et un cercle ont le même « diamètre » : le côté du carré est égal au diamètre du cercle. Expliquer, sans calculatrice, pourquoi le périmètre du carré est toujours plus grand que la longueur du cercle.
+Le côté d’un carré est égal au diamètre d’un cercle. Expliquer, sans calculatrice, pourquoi le périmètre du carré est toujours plus grand que la longueur du cercle.
 
 ::: corrige
-Périmètre du carré $= 4 \times$ côté ; longueur du cercle $= \pi \times$ diamètre. Le côté et le diamètre sont égaux, et $\pi \approx 3{,}14$ est plus petit que $4$ : le périmètre du carré est donc toujours plus grand. (Sur un dessin, le cercle est à l’intérieur du carré.)
+Périmètre du carré $= 4 \times \text{côté}$ ; longueur du cercle $= \pi \times \text{diamètre}$. Le côté et le diamètre sont égaux, et $\pi \approx 3{,}14$ est plus petit que $4$ : le périmètre du carré est donc toujours plus grand. (Sur un dessin, le cercle est à l’intérieur du carré.)
 :::
 
 ### Niveau 5 · Entraînement intensif
 
 #### Exercice Conversions de longueurs 1
 Convertir :
-1. 87 km = … dm
-2. 97,1 cm = … hm
-3. 47,6 m = … cm
-4. 24 m = … dam
-5. 22,2 dm = … dam
-6. 77,2 mm = … hm
-7. 73,49 km = … mm
-8. 49,48 cm = … dm
+1. 67 dam = … hm
+2. 94,4 dm = … m
+3. 6 704 m = … km
+4. 63 dam = … m
+5. 4,94 m = … cm
+6. 33,3 dam = … m
+7. 80,69 dam = … m
+8. 29,8 dam = … m
 
 ::: corrige
-1. 87 km = 870 000 dm
-2. 97,1 cm = 0,00971 hm
-3. 47,6 m = 4 760 cm
-4. 24 m = 2,4 dam
-5. 22,2 dm = 0,222 dam
-6. 77,2 mm = 0,000772 hm
-7. 73,49 km = 73 490 000 mm
-8. 49,48 cm = 4,948 dm
+1. 67 dam = 6,7 hm
+2. 94,4 dm = 9,44 m
+3. 6 704 m = 6,704 km
+4. 63 dam = 630 m
+5. 4,94 m = 494 cm
+6. 33,3 dam = 333 m
+7. 80,69 dam = 806,9 m
+8. 29,8 dam = 298 m
 :::
 
 #### Exercice Conversions de longueurs 2
 Convertir :
-1. 38,4 m = … dm
-2. 89,65 cm = … mm
-3. 18,3 m = … hm
-4. 75,6 m = … cm
-5. 80,1 dm = … hm
-6. 50 km = … dm
-7. 32,26 m = … hm
-8. 42,5 km = … dm
+1. 25 dm = … cm
+2. 26,1 dam = … hm
+3. 7 m = … cm
+4. 21,7 km = … m
+5. 31,85 km = … m
+6. 90,3 dm = … mm
+7. 17,4 km = … m
+8. 53,8 m = … dm
 
 ::: corrige
-1. 38,4 m = 384 dm
-2. 89,65 cm = 896,5 mm
-3. 18,3 m = 0,183 hm
-4. 75,6 m = 7 560 cm
-5. 80,1 dm = 0,0801 hm
-6. 50 km = 500 000 dm
-7. 32,26 m = 0,3226 hm
-8. 42,5 km = 425 000 dm
+1. 25 dm = 250 cm
+2. 26,1 dam = 2,61 hm
+3. 7 m = 700 cm
+4. 21,7 km = 21 700 m
+5. 31,85 km = 31 850 m
+6. 90,3 dm = 9 030 mm
+7. 17,4 km = 17 400 m
+8. 53,8 m = 538 dm
 :::
 
 #### Exercice Conversions de longueurs 3
 Convertir :
-1. 53,6 cm = … mm
-2. 77 mm = … dam
-3. 69,1 mm = … dm
-4. 33,18 dam = … m
-5. 80,7 cm = … dam
-6. 67,88 dam = … km
-7. 83,9 hm = … cm
-8. 95,17 dam = … hm
+1. 34,18 km = … hm
+2. 45 m = … dam
+3. 7 170 mm = … m
+4. 9,56 km = … dam
+5. 75,8 dm = … cm
+6. 19,8 km = … dam
+7. 36,5 m = … dam
+8. 33,2 km = … m
 
 ::: corrige
-1. 53,6 cm = 536 mm
-2. 77 mm = 0,0077 dam
-3. 69,1 mm = 0,691 dm
-4. 33,18 dam = 331,8 m
-5. 80,7 cm = 0,0807 dam
-6. 67,88 dam = 0,6788 km
-7. 83,9 hm = 839 000 cm
-8. 95,17 dam = 9,517 hm
+1. 34,18 km = 341,8 hm
+2. 45 m = 4,5 dam
+3. 7 170 mm = 7,17 m
+4. 9,56 km = 956 dam
+5. 75,8 dm = 758 cm
+6. 19,8 km = 1 980 dam
+7. 36,5 m = 3,65 dam
+8. 33,2 km = 33 200 m
 :::
 
 #### Exercice Conversions de longueurs 4
 Convertir :
-1. 16,58 dm = … hm
-2. 41 m = … km
-3. 88 dm = … hm
-4. 81 dm = … m
-5. 47 dm = … dam
-6. 85,2 dam = … km
-7. 31 cm = … mm
-8. 59,4 dm = … mm
+1. 89,4 dm = … mm
+2. 3 745 mm = … m
+3. 13 m = … dam
+4. 76 hm = … km
+5. 65,41 dm = … mm
+6. 69,05 hm = … m
+7. 38,6 dm = … cm
+8. 88 cm = … m
 
 ::: corrige
-1. 16,58 dm = 0,01658 hm
-2. 41 m = 0,041 km
-3. 88 dm = 0,088 hm
-4. 81 dm = 8,1 m
-5. 47 dm = 0,47 dam
-6. 85,2 dam = 0,852 km
-7. 31 cm = 310 mm
-8. 59,4 dm = 5 940 mm
+1. 89,4 dm = 8 940 mm
+2. 3 745 mm = 3,745 m
+3. 13 m = 1,3 dam
+4. 76 hm = 7,6 km
+5. 65,41 dm = 6 541 mm
+6. 69,05 hm = 6 905 m
+7. 38,6 dm = 386 cm
+8. 88 cm = 0,88 m
 :::
 
 #### Exercice Longueur d’un cercle 1
 Donner la longueur du cercle : valeur exacte, puis arrondi au dixième :
-1. Diamètre 37 cm
-2. Diamètre 7,8 cm
-3. Diamètre 18,2 cm
-4. Rayon 34 cm
-5. Diamètre 2,9 cm
-6. Rayon 4 cm
+1. Diamètre 24 cm
+2. Rayon 3 cm
+3. Rayon 27 cm
+4. Diamètre 9 cm
+5. Rayon 38 cm
+6. Diamètre 4 cm
 
 ::: corrige
-1. π × 37 = 37π cm ≈ 116,2 cm
-2. π × 7,8 = 7,8π cm ≈ 24,5 cm
-3. π × 18,2 = 18,2π cm ≈ 57,2 cm
-4. 2 × π × 34 = 68π cm ≈ 213,6 cm
-5. π × 2,9 = 2,9π cm ≈ 9,1 cm
-6. 2 × π × 4 = 8π cm ≈ 25,1 cm
+1. π × 24 = 24π cm ≈ 75,4 cm
+2. 2 × π × 3 = 6π cm ≈ 18,8 cm
+3. 2 × π × 27 = 54π cm ≈ 169,6 cm
+4. π × 9 = 9π cm ≈ 28,3 cm
+5. 2 × π × 38 = 76π cm ≈ 238,8 cm
+6. π × 4 = 4π cm ≈ 12,6 cm
 :::
 
 #### Exercice Longueur d’un cercle 2
 Donner la longueur du cercle : valeur exacte, puis arrondi au dixième :
-1. Diamètre 11 cm
-2. Rayon 40 cm
-3. Diamètre 11 cm
-4. Diamètre 10 cm
-5. Rayon 24 cm
-6. Diamètre 11 cm
+1. Diamètre 7,2 cm
+2. Rayon 22 cm
+3. Rayon 40 cm
+4. Rayon 12 cm
+5. Diamètre 12,6 cm
+6. Diamètre 25 cm
 
 ::: corrige
-1. π × 11 = 11π cm ≈ 34,6 cm
-2. 2 × π × 40 = 80π cm ≈ 251,3 cm
-3. π × 11 = 11π cm ≈ 34,6 cm
-4. π × 10 = 10π cm ≈ 31,4 cm
-5. 2 × π × 24 = 48π cm ≈ 150,8 cm
-6. π × 11 = 11π cm ≈ 34,6 cm
+1. π × 7,2 = 7,2π cm ≈ 22,6 cm
+2. 2 × π × 22 = 44π cm ≈ 138,2 cm
+3. 2 × π × 40 = 80π cm ≈ 251,3 cm
+4. 2 × π × 12 = 24π cm ≈ 75,4 cm
+5. π × 12,6 = 12,6π cm ≈ 39,6 cm
+6. π × 25 = 25π cm ≈ 78,5 cm
 :::
 
 #### Exercice Longueur d’un cercle 3
 Donner la longueur du cercle : valeur exacte, puis arrondi au dixième :
-1. Diamètre 12 cm
-2. Rayon 4,6 cm
-3. Rayon 19 cm
-4. Diamètre 7 cm
-5. Diamètre 15,5 cm
-6. Diamètre 9 cm
+1. Rayon 23 cm
+2. Diamètre 10,9 cm
+3. Rayon 18,7 cm
+4. Rayon 16 cm
+5. Diamètre 9,5 cm
+6. Diamètre 32 cm
 
 ::: corrige
-1. π × 12 = 12π cm ≈ 37,7 cm
-2. 2 × π × 4,6 = 9,2π cm ≈ 28,9 cm
-3. 2 × π × 19 = 38π cm ≈ 119,4 cm
-4. π × 7 = 7π cm ≈ 22 cm
-5. π × 15,5 = 15,5π cm ≈ 48,7 cm
-6. π × 9 = 9π cm ≈ 28,3 cm
+1. 2 × π × 23 = 46π cm ≈ 144,5 cm
+2. π × 10,9 = 10,9π cm ≈ 34,2 cm
+3. 2 × π × 18,7 = 37,4π cm ≈ 117,5 cm
+4. 2 × π × 16 = 32π cm ≈ 100,5 cm
+5. π × 9,5 = 9,5π cm ≈ 29,8 cm
+6. π × 32 = 32π cm ≈ 100,5 cm
 :::

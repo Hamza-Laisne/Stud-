@@ -193,10 +193,10 @@ Encadrer par deux entiers consécutifs, puis par deux fractions de dénominateur
 :::
 
 #### Exercice Qui a mangé le plus ?
-Léo a mangé $\dfrac{3}{8}$ d’une tarte et Mia les $\dfrac{5}{12}$ d’une tarte identique. Qui en a mangé le plus ?
+Léo a mangé $\dfrac{1}{3}$ d’une tarte et Mia les $\dfrac{5}{12}$ d’une tarte identique. Qui en a mangé le plus ?
 
 ::: corrige
-Avec le dénominateur $24$ : $\dfrac{3}{8} = \dfrac{9}{24}$ et $\dfrac{5}{12} = \dfrac{10}{24}$. Mia en a mangé le plus.
+Avec le dénominateur $12$ : $\dfrac{1}{3} = \dfrac{4}{12}$, et $\dfrac{4}{12} < \dfrac{5}{12}$. Mia en a mangé le plus.
 :::
 
 ### Niveau 3 · Additions et soustractions
@@ -265,10 +265,10 @@ $\dfrac{1}{4} + \dfrac{1}{8} = \dfrac{2}{8} + \dfrac{1}{8} = \dfrac{3}{8}$ L.
 :::
 
 #### Exercice La journée
-Une journée, Ilyes passe $\dfrac{1}{3}$ du temps à dormir et $\dfrac{1}{4}$ au collège. Quelle fraction de la journée lui reste-t-il ? Combien d’heures cela représente-t-il ?
+Une journée, Ilyes passe $\dfrac{3}{8}$ du temps à dormir et $\dfrac{1}{4}$ au collège. Quelle fraction de la journée lui reste-t-il ? Combien d’heures cela représente-t-il ?
 
 ::: corrige
-$\dfrac{1}{3} + \dfrac{1}{4} = \dfrac{4}{12} + \dfrac{3}{12} = \dfrac{7}{12}$. Il reste $1 - \dfrac{7}{12} = \dfrac{5}{12}$ de la journée, soit $24 \div 12 \times 5 = 10$ heures.
+$\dfrac{3}{8} + \dfrac{1}{4} = \dfrac{3}{8} + \dfrac{2}{8} = \dfrac{5}{8}$. Il reste $1 - \dfrac{5}{8} = \dfrac{3}{8}$ de la journée, soit $24 \div 8 \times 3 = 9$ heures.
 :::
 
 ### Niveau 4 · Multiplier par un entier
@@ -349,90 +349,90 @@ $\dfrac{1}{2} + \dfrac{1}{3} + \dfrac{1}{6} = \dfrac{3}{6} + \dfrac{2}{6} + \dfr
 
 #### Exercice Additions et soustractions de fractions 1
 Calculer et donner le résultat sous forme simplifiée :
-1. $\dfrac{4}{5} + \dfrac{4}{5}$
-2. $\dfrac{9}{6} + \dfrac{30}{18}$
-3. $\dfrac{13}{8} + \dfrac{18}{16}$
+1. $\dfrac{11}{6} - \dfrac{7}{18}$
+2. $\dfrac{12}{7} + \dfrac{13}{7}$
+3. $\dfrac{7}{5} + \dfrac{1}{5}$
 4. $\dfrac{1}{2} + \dfrac{3}{2}$
-5. $\dfrac{5}{4} + \dfrac{12}{8}$
-6. $\dfrac{8}{5} + \dfrac{3}{5}$
-7. $\dfrac{1}{2} + \dfrac{2}{2}$
-8. $\dfrac{22}{12} - \dfrac{14}{12}$
+5. $\dfrac{8}{5} - \dfrac{6}{5}$
+6. $\dfrac{13}{8} + \dfrac{15}{8}$
+7. $\dfrac{12}{7} + \dfrac{29}{21}$
+8. $\dfrac{7}{4} - \dfrac{1}{4}$
 
 ::: corrige
-1. $\dfrac{8}{5}$
-2. $\dfrac{19}{6}$
-3. $\dfrac{11}{4}$
+1. $\dfrac{13}{9}$
+2. $\dfrac{25}{7}$
+3. $\dfrac{8}{5}$
 4. $2$
-5. $\dfrac{11}{4}$
-6. $\dfrac{11}{5}$
-7. $\dfrac{3}{2}$
-8. $\dfrac{2}{3}$
+5. $\dfrac{2}{5}$
+6. $\dfrac{7}{2}$
+7. $\dfrac{65}{21}$
+8. $\dfrac{3}{2}$
 :::
 
 #### Exercice Additions et soustractions de fractions 2
 Calculer et donner le résultat sous forme simplifiée :
-1. $\dfrac{2}{5} + \dfrac{16}{10}$
-2. $\dfrac{8}{4} + \dfrac{16}{8}$
-3. $\dfrac{14}{12} + \dfrac{18}{12}$
-4. $\dfrac{17}{12} - \dfrac{10}{12}$
-5. $\dfrac{11}{12} + \dfrac{14}{12}$
-6. $\dfrac{8}{10} + \dfrac{31}{20}$
-7. $\dfrac{6}{5} + \dfrac{8}{5}$
-8. $\dfrac{18}{12} - \dfrac{12}{12}$
+1. $\dfrac{1}{9} + \dfrac{14}{9}$
+2. $\dfrac{15}{8} + \dfrac{15}{8}$
+3. $\dfrac{3}{2} + \dfrac{7}{8}$
+4. $\dfrac{2}{5} + \dfrac{7}{5}$
+5. $\dfrac{9}{14} + \dfrac{13}{7}$
+6. $\dfrac{9}{7} - \dfrac{6}{7}$
+7. $\dfrac{4}{3} + \dfrac{10}{9}$
+8. $\dfrac{21}{20} - \dfrac{3}{10}$
 
 ::: corrige
-1. $2$
-2. $4$
-3. $\dfrac{8}{3}$
-4. $\dfrac{7}{12}$
-5. $\dfrac{25}{12}$
-6. $\dfrac{47}{20}$
-7. $\dfrac{14}{5}$
-8. $\dfrac{1}{2}$
+1. $\dfrac{5}{3}$
+2. $\dfrac{15}{4}$
+3. $\dfrac{19}{8}$
+4. $\dfrac{9}{5}$
+5. $\dfrac{5}{2}$
+6. $\dfrac{3}{7}$
+7. $\dfrac{22}{9}$
+8. $\dfrac{3}{4}$
 :::
 
 #### Exercice Additions et soustractions de fractions 3
 Calculer et donner le résultat sous forme simplifiée :
-1. $\dfrac{8}{6} - \dfrac{5}{12}$
-2. $\dfrac{4}{10} + \dfrac{10}{10}$
-3. $\dfrac{4}{2} - \dfrac{1}{2}$
-4. $\dfrac{12}{6} + \dfrac{29}{18}$
-5. $\dfrac{2}{2} + \dfrac{7}{4}$
-6. $\dfrac{11}{10} + \dfrac{26}{20}$
-7. $\dfrac{14}{8} - \dfrac{33}{24}$
-8. $\dfrac{4}{8} - \dfrac{1}{24}$
+1. $\dfrac{5}{3} - \dfrac{1}{3}$
+2. $\dfrac{34}{21} - \dfrac{5}{7}$
+3. $\dfrac{12}{7} - \dfrac{1}{7}$
+4. $\dfrac{1}{6} + \dfrac{2}{3}$
+5. $\dfrac{1}{2} + \dfrac{7}{4}$
+6. $\dfrac{6}{5} - \dfrac{1}{15}$
+7. $\dfrac{1}{2} + \dfrac{11}{6}$
+8. $\dfrac{7}{12} + \dfrac{1}{3}$
 
 ::: corrige
-1. $\dfrac{11}{12}$
-2. $\dfrac{7}{5}$
-3. $\dfrac{3}{2}$
-4. $\dfrac{65}{18}$
-5. $\dfrac{11}{4}$
-6. $\dfrac{12}{5}$
-7. $\dfrac{3}{8}$
-8. $\dfrac{11}{24}$
+1. $\dfrac{4}{3}$
+2. $\dfrac{19}{21}$
+3. $\dfrac{11}{7}$
+4. $\dfrac{5}{6}$
+5. $\dfrac{9}{4}$
+6. $\dfrac{17}{15}$
+7. $\dfrac{7}{3}$
+8. $\dfrac{11}{12}$
 :::
 
 #### Exercice Additions et soustractions de fractions 4
 Calculer et donner le résultat sous forme simplifiée :
-1. $\dfrac{14}{10} + \dfrac{9}{10}$
-2. $\dfrac{9}{8} - \dfrac{2}{8}$
-3. $\dfrac{4}{2} - \dfrac{2}{4}$
-4. $\dfrac{5}{4} - \dfrac{3}{8}$
-5. $\dfrac{4}{2} - \dfrac{2}{2}$
-6. $\dfrac{5}{3} + \dfrac{5}{3}$
-7. $\dfrac{3}{4} - \dfrac{5}{12}$
-8. $\dfrac{7}{10} + \dfrac{32}{30}$
+1. $\dfrac{39}{20} - \dfrac{1}{5}$
+2. $\dfrac{9}{5} - \dfrac{2}{5}$
+3. $\dfrac{5}{3} + \dfrac{1}{3}$
+4. $\dfrac{5}{4} + \dfrac{19}{16}$
+5. $\dfrac{13}{9} + \dfrac{10}{9}$
+6. $\dfrac{8}{9} + \dfrac{2}{27}$
+7. $\dfrac{13}{10} + \dfrac{1}{10}$
+8. $\dfrac{7}{4} - \dfrac{13}{8}$
 
 ::: corrige
-1. $\dfrac{23}{10}$
-2. $\dfrac{7}{8}$
-3. $\dfrac{3}{2}$
-4. $\dfrac{7}{8}$
-5. $1$
-6. $\dfrac{10}{3}$
-7. $\dfrac{1}{3}$
-8. $\dfrac{53}{30}$
+1. $\dfrac{7}{4}$
+2. $\dfrac{7}{5}$
+3. $2$
+4. $\dfrac{39}{16}$
+5. $\dfrac{23}{9}$
+6. $\dfrac{26}{27}$
+7. $\dfrac{7}{5}$
+8. $\dfrac{1}{8}$
 :::
 
 #### Exercice Simplifier 1
@@ -485,7 +485,7 @@ Simplifier le plus possible :
 2. $\dfrac{72}{88}$
 3. $\dfrac{8}{40}$
 4. $\dfrac{81}{45}$
-5. $\dfrac{24}{40}$
+5. $\dfrac{28}{42}$
 6. $\dfrac{45}{60}$
 7. $\dfrac{8}{48}$
 8. $\dfrac{2}{22}$
@@ -495,7 +495,7 @@ Simplifier le plus possible :
 2. $\dfrac{9}{11}$
 3. $\dfrac{1}{5}$
 4. $\dfrac{9}{5}$
-5. $\dfrac{3}{5}$
+5. $\dfrac{2}{3}$
 6. $\dfrac{3}{4}$
 7. $\dfrac{1}{6}$
 8. $\dfrac{1}{11}$
@@ -503,68 +503,68 @@ Simplifier le plus possible :
 
 #### Exercice Encore des sommes et différences 1
 Calculer et simplifier :
-1. $\dfrac{9}{5} + \dfrac{23}{15}$
-2. $\dfrac{1}{8} + \dfrac{3}{24}$
-3. $\dfrac{9}{8} + \dfrac{2}{8}$
-4. $\dfrac{15}{8} + \dfrac{7}{8}$
-5. $\dfrac{6}{4} + \dfrac{13}{8}$
-6. $\dfrac{3}{2} + \dfrac{3}{4}$
-7. $\dfrac{15}{10} - \dfrac{16}{30}$
-8. $\dfrac{8}{4} + \dfrac{8}{4}$
+1. $\dfrac{5}{6} + \dfrac{2}{3}$
+2. $\dfrac{1}{2} + \dfrac{5}{4}$
+3. $\dfrac{25}{16} - \dfrac{3}{4}$
+4. $\dfrac{7}{12} + \dfrac{1}{6}$
+5. $\dfrac{8}{7} - \dfrac{4}{7}$
+6. $\dfrac{13}{10} - \dfrac{3}{5}$
+7. $\dfrac{39}{28} - \dfrac{8}{7}$
+8. $\dfrac{11}{6} - \dfrac{5}{3}$
 
 ::: corrige
-1. $\dfrac{10}{3}$
-2. $\dfrac{1}{4}$
-3. $\dfrac{11}{8}$
-4. $\dfrac{11}{4}$
-5. $\dfrac{25}{8}$
-6. $\dfrac{9}{4}$
-7. $\dfrac{29}{30}$
-8. $4$
+1. $\dfrac{3}{2}$
+2. $\dfrac{7}{4}$
+3. $\dfrac{13}{16}$
+4. $\dfrac{3}{4}$
+5. $\dfrac{4}{7}$
+6. $\dfrac{7}{10}$
+7. $\dfrac{1}{4}$
+8. $\dfrac{1}{6}$
 :::
 
 #### Exercice Encore des sommes et différences 2
 Calculer et simplifier :
-1. $\dfrac{5}{8} + \dfrac{3}{8}$
-2. $\dfrac{4}{3} + \dfrac{4}{3}$
-3. $\dfrac{1}{6} + \dfrac{7}{6}$
-4. $\dfrac{6}{4} + \dfrac{6}{4}$
-5. $\dfrac{17}{12} - \dfrac{16}{12}$
-6. $\dfrac{4}{4} + \dfrac{20}{12}$
-7. $\dfrac{13}{10} + \dfrac{13}{10}$
-8. $\dfrac{4}{4} + \dfrac{15}{12}$
+1. $\dfrac{13}{12} + \dfrac{41}{24}$
+2. $\dfrac{4}{9} - \dfrac{1}{9}$
+3. $\dfrac{11}{16} + \dfrac{9}{8}$
+4. $\dfrac{1}{4} + \dfrac{23}{12}$
+5. $\dfrac{17}{14} + \dfrac{1}{7}$
+6. $\dfrac{23}{14} + \dfrac{3}{7}$
+7. $\dfrac{11}{8} + \dfrac{1}{24}$
+8. $\dfrac{1}{3} + \dfrac{10}{9}$
 
 ::: corrige
-1. $1$
-2. $\dfrac{8}{3}$
-3. $\dfrac{4}{3}$
-4. $3$
-5. $\dfrac{1}{12}$
-6. $\dfrac{8}{3}$
-7. $\dfrac{13}{5}$
-8. $\dfrac{9}{4}$
+1. $\dfrac{67}{24}$
+2. $\dfrac{1}{3}$
+3. $\dfrac{29}{16}$
+4. $\dfrac{13}{6}$
+5. $\dfrac{19}{14}$
+6. $\dfrac{29}{14}$
+7. $\dfrac{17}{12}$
+8. $\dfrac{13}{9}$
 :::
 
 #### Exercice Encore des sommes et différences 3
 Calculer et simplifier :
-1. $\dfrac{4}{6} + \dfrac{10}{6}$
-2. $\dfrac{6}{10} + \dfrac{7}{10}$
-3. $\dfrac{5}{4} + \dfrac{8}{4}$
-4. $\dfrac{1}{10} + \dfrac{8}{10}$
-5. $\dfrac{3}{3} + \dfrac{9}{9}$
-6. $\dfrac{11}{6} - \dfrac{22}{18}$
-7. $\dfrac{6}{4} + \dfrac{2}{4}$
-8. $\dfrac{1}{10} + \dfrac{49}{30}$
+1. $\dfrac{7}{8} + \dfrac{5}{4}$
+2. $\dfrac{5}{18} - \dfrac{1}{6}$
+3. $\dfrac{11}{9} + \dfrac{17}{27}$
+4. $\dfrac{17}{10} + \dfrac{13}{20}$
+5. $\dfrac{8}{5} + \dfrac{2}{5}$
+6. $\dfrac{7}{8} + \dfrac{15}{16}$
+7. $\dfrac{1}{2} + \dfrac{11}{8}$
+8. $\dfrac{4}{3} + \dfrac{8}{9}$
 
 ::: corrige
-1. $\dfrac{7}{3}$
-2. $\dfrac{13}{10}$
-3. $\dfrac{13}{4}$
-4. $\dfrac{9}{10}$
+1. $\dfrac{17}{8}$
+2. $\dfrac{1}{9}$
+3. $\dfrac{50}{27}$
+4. $\dfrac{47}{20}$
 5. $2$
-6. $\dfrac{11}{18}$
-7. $2$
-8. $\dfrac{26}{15}$
+6. $\dfrac{29}{16}$
+7. $\dfrac{15}{8}$
+8. $\dfrac{20}{9}$
 :::
 
 #### Exercice Multiplier par un entier 1
@@ -594,7 +594,7 @@ Calculer et simplifier :
 1. $12 \times \dfrac{1}{5}$
 2. $9 \times \dfrac{3}{7}$
 3. $12 \times \dfrac{2}{3}$
-4. $6 \times \dfrac{2}{3}$
+4. $6 \times \dfrac{3}{8}$
 5. $2 \times \dfrac{1}{3}$
 6. $8 \times \dfrac{2}{5}$
 7. $5 \times \dfrac{1}{6}$
@@ -604,7 +604,7 @@ Calculer et simplifier :
 1. $\dfrac{12}{5}$
 2. $\dfrac{27}{7}$
 3. $8$
-4. $4$
+4. $\dfrac{9}{4}$
 5. $\dfrac{2}{3}$
 6. $\dfrac{16}{5}$
 7. $\dfrac{5}{6}$

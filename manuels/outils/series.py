@@ -1,6 +1,6 @@
 """Génère des séries d'entraînement (énoncés + corrigés calculés) au format des fiches.
 Usage : python3 manuels/outils/series.py <type> <nb_series> <graine>  → affiche le Markdown."""
-import random, sys
+import random, re, sys
 from decimal import Decimal as D
 
 def f(x):
@@ -8,6 +8,7 @@ def f(x):
     if '.' in s: e, d = s.split('.')
     else: e, d = s, ''
     e = '{:,}'.format(int(e)).replace(',', '\\,') if e not in ('-0',) else e
+    if len(d) > 3: d = '\\,'.join(d[i:i + 3] for i in range(0, len(d), 3))
     return e + ('{,}' + d if d else '')
 
 def dec(r, a, b, nd):
@@ -39,7 +40,7 @@ def _(r):
 def _(r):
     b = r.randint(3, 99); a = r.randint(b * 3, 9999)
     q, rr = divmod(a, b)
-    return f'{f(a)} \\div {b}', f'\\text{{quotient }} {q},\\ \\text{{reste }} {rr}\\quad ({f(a)} = {b} \\times {q} + {rr})'
+    return f"{f(a)} \\div {b}", f"{f(a)} = {b} \\times {f(q)} + {rr}$ : quotient ${f(q)}$, reste ${rr}"
 
 @gen('divdec')
 def _(r):
@@ -67,11 +68,16 @@ def fr(x):
 
 @gen('fracadd')
 def _(r):
-    d = r.choice([2, 3, 4, 5, 6, 8, 10, 12]); k = r.choice([1, 1, 2, 3]); d2 = d * k
-    a, b = r.randint(1, 2 * d), r.randint(1, 2 * d2)
-    x, y = F(a, d), F(b, d2)
-    if r.random() < .5 or x <= y: return f'{fr_raw(a, d)} + {fr_raw(b, d2)}', fr(x + y)
-    return f'{fr_raw(a, d)} - {fr_raw(b, d2)}', fr(x - y)
+    from math import gcd
+    while True:
+        d = r.choice([2, 3, 4, 5, 6, 7, 8, 9, 10, 12]); d2 = d * r.choice([1, 2, 2, 3, 4])
+        if d2 > 30: continue
+        a, b = r.randint(1, 2 * d), r.randint(1, 2 * d2)
+        if gcd(a, d) > 1 or gcd(b, d2) > 1: continue
+        if r.random() < .5: a, b, d, d2 = b, a, d2, d
+        x, y = F(a, d), F(b, d2)
+        if r.random() < .5: return f'{fr_raw(a, d)} + {fr_raw(b, d2)}', fr(x + y)
+        if x > y: return f'{fr_raw(a, d)} - {fr_raw(b, d2)}', fr(x - y)
 def fr_raw(a, b): return f'\\dfrac{{{a}}}{{{b}}}'
 
 @gen('simplif')
@@ -93,17 +99,22 @@ def _(r):
 
 @gen('proportion')
 def _(r):
-    tout = r.choice([2, 4, 5, 10, 20, 25, 50]); part = r.randint(1, tout)
-    return f'{part} \\text{{ sur }} {tout}', f'{f(D(part) * 100 / tout)}\\,\\%'
+    tout = r.choice([5, 10, 20, 20, 25, 25, 50, 50, 200, 500, 1000]); part = r.randint(1, tout - 1) if tout < 200 else tout // 100 * r.randint(3, 97)
+    return f'{part} \\text{{ sur }} {f(tout)}', f'{f(D(part) * 100 / tout)}\\,\\%'
 
 def tf(x): return f(x).replace('{,}', ',').replace('\\,', '\u202f')
 
+def prix(x): x = D(x); return tf(x) if x == x.to_integral() else f'{x:.2f}'.replace('.', ',')
+# objet au pluriel, prix unitaires réalistes, quantités possibles
+OBJ = [('baguettes', ['1.05', '1.10', '1.15', '1.20', '1.30'], range(2, 11)), ('cahiers', ['1.50', '1.80', '2.40', '2.75', '3.20'], range(2, 13)),
+       ('places de cinéma', ['6', '7.50', '8', '8.50', '9.20'], range(2, 9)), ('mètres de tissu', ['4.50', '6', '7.80', '9', '12.50'], range(2, 10)),
+       ('kg de cerises', ['5.50', '6.40', '7', '7.80'], range(2, 7)), ('kg de pommes', ['1.90', '2.20', '2.50', '2.80'], range(2, 10)),
+       ('stylos', ['0.90', '1.20', '1.45', '2.10'], range(2, 13)), ('tickets de manège', ['2.50', '3', '3.50'], range(2, 11))]
 @gen('prop4')
 def _(r):
-    u = D(r.choice([15, 25, 4, 12, 35, 8, 6, 45, 125, 2])) / (10 if r.random() < .5 else 1)
-    a = r.randint(2, 9); b = r.choice([x for x in range(2, 16) if x != a])
-    obj = r.choice(['cahiers', 'baguettes', 'places de cinéma', 'mètres de tissu', 'kg de cerises'])
-    return f'§{a} {obj} coûtent {tf(u * a)} €. Prix de {b} {obj} ?', f'§{tf(u)} € l’unité, donc {tf(u * b)} €.'
+    obj, P, Q = r.choice(OBJ); u = D(r.choice(P)); a, b = r.sample(list(Q), 2)
+    de = lambda n: f'{n} {obj}'
+    return f'§{de(a)} coûtent {prix(u * a)} €. Prix de {de(b)} ?', f'§{prix(u * a)} ÷ {a} = {prix(u)} et {prix(u)} × {b} = {prix(u * b)} : {de(b)} coûtent {prix(u * b)} €.'
 
 @gen('echelle')
 def _(r):
@@ -123,14 +134,18 @@ def _(r):
 UL = ['km', 'hm', 'dam', 'm', 'dm', 'cm', 'mm']
 @gen('convlong')
 def _(r):
-    i, j = r.sample(range(7), 2); x = dec(r, 0, 99, r.choice([0, 1, 2])) or D(4)
+    i, j = r.choice([(0, 3), (3, 0), (3, 5), (5, 3), (3, 6), (6, 3), (5, 6), (6, 5), (4, 5), (5, 4), (4, 6), (3, 4), (4, 3), (1, 3), (3, 1), (2, 3), (3, 2), (0, 1), (1, 0), (2, 1), (0, 2)])
+    x = dec(r, 1, 99, r.choice([0, 1, 1, 2])) if j > i else dec(r, 2, 99, r.choice([0, 0, 1])) if i - j < 3 else D(r.randint(12, 9800))
+    if j > i and i == 0: x = dec(r, 1, 40, r.choice([1, 2]))
     y = x * D(10) ** (j - i)
     return f'§{tf(x)} {UL[i]} = … {UL[j]}', f'§{tf(x)} {UL[i]} = {tf(y)} {UL[j]}'
 
 @gen('cercle')
 def _(r):
     import math
-    v = r.randint(1, 40) if r.random() < .7 else dec(r, 1, 20, 1)
+    while True:  # on évite un arrondi au dixième qui tombe sur un entier (27,0)
+        v = r.randint(2, 40) if r.random() < .7 else dec(r, 1, 20, 1)
+        if all(round(k * float(v) * math.pi, 1) % 1 for k in (1, 2)): break
     if r.random() < .5:
         return f'§Rayon {tf(v)} cm', f'§2 × π × {tf(v)} = {tf(2 * v)}π cm ≈ {tf(D(str(round(2 * float(v) * math.pi, 1))))} cm'
     return f'§Diamètre {tf(v)} cm', f'§π × {tf(v)} = {tf(v)}π cm ≈ {tf(D(str(round(float(v) * math.pi, 1))))} cm'
@@ -167,6 +182,7 @@ def _(r):
 
 def hm(m, horaire=True):
     h, mn = divmod(m, 60)
+    if not mn: return f'{h % 24 if horaire else h} h'
     if horaire: return f'{h % 24} h {mn:02d}'
     return f'{h} h {mn:02d} min' if h else f'{mn} min'
 
@@ -183,7 +199,7 @@ def _(r):
 
 @gen('natangle')
 def _(r):
-    a = r.choice([r.randint(1, 89), r.randint(91, 179), 90, 180, r.randint(1, 179)])
+    a = r.choice([r.randint(1, 89), r.randint(91, 179), 90, r.randint(1, 179)])
     n = 'droit' if a == 90 else 'plat' if a == 180 else 'aigu' if a < 90 else 'obtus'
     s = 180 - a
     return f'§{a}°', f'§{n} ; supplémentaire : {s}°'
@@ -734,6 +750,28 @@ def _(r):
     if t == 1: N = r.choice([20, 25, 40, 50, 80, 200]); k = r.randint(1, N - 1); return f'§Quel pourcentage représentent ${k}$ sur ${N}$ ?', f'§$\\dfrac{{{k}}}{{{N}}} \\times 100 = {f(D(k * 100) / N)}$, soit ${f(D(k * 100) / N)}\\,\\%$'
     p, q = r.choice([5, 10, 15, 20, 25, 30, 40]), r.randint(2, 20) * 10; h = r.random() < .5; m = D(p * q) / 100
     return f'§${q}$ € {"augmentés" if h else "diminués"} de ${p}\\,\\%$', f'§$\\dfrac{{{p}}}{{100}} \\times {q} = {f(m)}$ et ${q} {"+" if h else "-"} {f(m)} = {f(q + m if h else q - m)}$, soit ${f(q + m if h else q - m)}$ €'
+
+def cle(q):
+    """Deux questions de même clé sont considérées comme identiques."""
+    q = re.sub(r'\s+', ' ', q.lstrip('§').strip('$ .'))
+    return q
+CLES = {'fracadd': lambda q, a: ' '.join(sorted(q.split(' '))), 'bissect': lambda q, a: max(map(int, re.findall(r'\d+', a))), 'cercle': lambda q, a: q.split(' ', 1)[1], 'symcarreaux': lambda q, a: q}
+
+def refaire(fichier, titres, typ, graine, exclus=()):
+    """Remplace sur place les questions des séries citées (énoncé et corrigé), sans doublon dans le chapitre."""
+    s = open(fichier, encoding='utf-8').read(); r = random.Random(graine); k = CLES.get(typ, lambda q, a: cle(q))
+    reste = s
+    for t in titres: reste = re.sub(r'(#### Exercice ' + re.escape(t) + r'\n).*?\n:::\n', '', reste, flags=re.S)
+    vus = set(exclus); ecrit = lambda x: x[1:] if isinstance(x, str) and x.startswith('§') else f'${x if isinstance(x, str) else f(x)}$'
+    for t in titres:
+        m = re.search(r'(#### Exercice ' + re.escape(t) + r'\n[^\n]*\n)(.*?)(\n+::: corrige\n)(.*?)(\n:::)', s, re.S); n = len(re.findall(r'^\d+\. ', m[2], re.M)); Q = []
+        while len(Q) < n:
+            q, a = GEN[typ](r); c = k(q, a)
+            if c in vus or q.lstrip('§') in reste: continue
+            vus.add(c); Q.append((q, a))
+        num = lambda i: '\n'.join(f'{j + 1}. {ecrit(x[i])}' for j, x in enumerate(Q))
+        s = s[:m.start()] + m[1] + num(0) + m[3] + num(1) + m[5] + s[m.end():]
+    open(fichier, 'w', encoding='utf-8').write(s)
 
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []

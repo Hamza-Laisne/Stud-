@@ -539,9 +539,9 @@ Calculer astucieusement :
 2. $3 \times 19$
 3. $15 \times 102$
 4. $23 \times 8 + 23 \times 2$
-5. $11 \times 1001$
+5. $11 \times 1\,001$
 6. $25 \times 99$
-7. $8 \times 1001$
+7. $8 \times 1\,001$
 8. $13 \times 30 - 13 \times 18$
 
 ::: corrige

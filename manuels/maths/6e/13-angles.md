@@ -302,68 +302,68 @@ Deux droites $(d_1)$ et $(d_2)$ se coupent en $O$. On appelle $\widehat{1}$, $\w
 
 #### Exercice Nature et supplémentaire 1
 Donner la nature de l’angle, puis la mesure de son supplémentaire :
-1. 41°
-2. 180°
-3. 145°
-4. 57°
-5. 147°
-6. 160°
-7. 180°
-8. 90°
+1. 73°
+2. 88°
+3. 95°
+4. 105°
+5. 33°
+6. 12°
+7. 153°
+8. 126°
 
 ::: corrige
-1. aigu ; supplémentaire : 139°
-2. plat ; supplémentaire : 0°
-3. obtus ; supplémentaire : 35°
-4. aigu ; supplémentaire : 123°
-5. obtus ; supplémentaire : 33°
-6. obtus ; supplémentaire : 20°
-7. plat ; supplémentaire : 0°
-8. droit ; supplémentaire : 90°
+1. aigu ; supplémentaire : 107°
+2. aigu ; supplémentaire : 92°
+3. obtus ; supplémentaire : 85°
+4. obtus ; supplémentaire : 75°
+5. aigu ; supplémentaire : 147°
+6. aigu ; supplémentaire : 168°
+7. obtus ; supplémentaire : 27°
+8. obtus ; supplémentaire : 54°
 :::
 
 #### Exercice Nature et supplémentaire 2
 Donner la nature de l’angle, puis la mesure de son supplémentaire :
-1. 173°
-2. 24°
-3. 139°
-4. 41°
-5. 134°
-6. 59°
-7. 56°
-8. 159°
+1. 162°
+2. 28°
+3. 158°
+4. 51°
+5. 23°
+6. 155°
+7. 82°
+8. 128°
 
 ::: corrige
-1. obtus ; supplémentaire : 7°
-2. aigu ; supplémentaire : 156°
-3. obtus ; supplémentaire : 41°
-4. aigu ; supplémentaire : 139°
-5. obtus ; supplémentaire : 46°
-6. aigu ; supplémentaire : 121°
-7. aigu ; supplémentaire : 124°
-8. obtus ; supplémentaire : 21°
+1. obtus ; supplémentaire : 18°
+2. aigu ; supplémentaire : 152°
+3. obtus ; supplémentaire : 22°
+4. aigu ; supplémentaire : 129°
+5. aigu ; supplémentaire : 157°
+6. obtus ; supplémentaire : 25°
+7. aigu ; supplémentaire : 98°
+8. obtus ; supplémentaire : 52°
 :::
 
 #### Exercice Nature et supplémentaire 3
 Donner la nature de l’angle, puis la mesure de son supplémentaire :
-1. 20°
-2. 180°
-3. 180°
-4. 126°
-5. 90°
-6. 90°
-7. 90°
-8. 144°
+1. 113°
+2. 29°
+3. 122°
+4. 99°
+5. 81°
+6. 114°
+7. 118°
+8. 90°
 
 ::: corrige
-1. aigu ; supplémentaire : 160°
-2. plat ; supplémentaire : 0°
-3. plat ; supplémentaire : 0°
-4. obtus ; supplémentaire : 54°
-5. droit ; supplémentaire : 90°
-6. droit ; supplémentaire : 90°
-7. droit ; supplémentaire : 90°
-8. obtus ; supplémentaire : 36°
+1. obtus ; supplémentaire : 67°
+2. aigu ; supplémentaire : 151°
+3. obtus ; supplémentaire : 58°
+4. obtus ; supplémentaire : 81°
+5. aigu ; supplémentaire : 99°
+6. obtus ; supplémentaire : 66°
+7. obtus ; supplémentaire : 62°
+8. droit ; supplémentaire : 90°
 :::
 
 #### Exercice Droites sécantes 1
