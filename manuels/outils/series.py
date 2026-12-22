@@ -60,6 +60,32 @@ def _(r):
     b = r.choice([2, 4, 5, 8, 10, 20, 25]); a = r.randint(1, 3 * b)
     return f'\\dfrac{{{a}}}{{{b}}}', D(a) / b
 
+from fractions import Fraction as F
+def fr(x):
+    x = F(x)
+    return str(x.numerator) if x.denominator == 1 else f'\\dfrac{{{x.numerator}}}{{{x.denominator}}}'
+
+@gen('fracadd')
+def _(r):
+    d = r.choice([2, 3, 4, 5, 6, 8, 10, 12]); k = r.choice([1, 1, 2, 3]); d2 = d * k
+    a, b = r.randint(1, 2 * d), r.randint(1, 2 * d2)
+    x, y = F(a, d), F(b, d2)
+    if r.random() < .5 or x <= y: return f'{fr_raw(a, d)} + {fr_raw(b, d2)}', fr(x + y)
+    return f'{fr_raw(a, d)} - {fr_raw(b, d2)}', fr(x - y)
+def fr_raw(a, b): return f'\\dfrac{{{a}}}{{{b}}}'
+
+@gen('simplif')
+def _(r):
+    a, b = r.randint(1, 9), r.randint(2, 12)
+    while F(a, b).denominator == 1: a, b = r.randint(1, 9), r.randint(2, 12)
+    k = r.randint(2, 9)
+    return fr_raw(a * k, b * k), fr(F(a, b))
+
+@gen('fracent')
+def _(r):
+    b = r.choice([3, 4, 5, 6, 7, 8, 9, 10]); a = r.randint(1, b - 1); k = r.randint(2, 12)
+    return f'{k} \\times {fr_raw(a, b)}', fr(k * F(a, b))
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):
