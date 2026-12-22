@@ -177,3 +177,117 @@ def _(r):
     if k == 4: return f'f(x) = \\dfrac{{{abs(a)}}}{{x^2 + {abs(b)}}}', '§Paire.'
     if k == 5: return f'f(x) = {pol([a, b, 0])}', f'§Ni l’une ni l’autre : $f(1) = {a+b}$ et $f(-1) = {a-b}$.'
     return f'f(x) = {pol([a, 0, 0, c])}', f'§Ni l’une ni l’autre : $f(1) = {a+c}$ et $f(-1) = {c-a}$.'
+def E_(a, v=''): return '\\mathrm{e}' if (a == '1') else f'\\mathrm{{e}}^{{{a}}}'
+@gen('exp_simp')
+def _(r):
+    k = r.randint(0, 6); a, b, c = nz(r, -7, 9), nz(r, -7, 9), nz(r, -6, 6)
+    if a == 1: a = 2
+    if k == 0: return f'{E_(str(a))} \\times {E_(str(b))}', f'\\mathrm{{e}}^{{{a+b}}}' if a + b not in (0, 1) else ('\\mathrm{e}^0 = 1' if a + b == 0 else '\\mathrm{e}^1 = \\mathrm{e}')
+    if k == 1: return f'\\dfrac{{{E_(str(a))}}}{{{E_(str(b))}}}', f'\\mathrm{{e}}^{{{a-b}}}' if a - b not in (0, 1) else ('\\mathrm{e}^0 = 1' if a == b else '\\mathrm{e}^1 = \\mathrm{e}')
+    if k == 2: n_ = r.choice([2, 3, 4, 5]); return f'\\left(\\mathrm{{e}}^{{{a}}}\\right)^{{{n_}}}', f'\\mathrm{{e}}^{{{a*n_}}}'
+    if k == 3: m, n_ = r.randint(1, 5), r.randint(1, 5); return f'\\mathrm{{e}}^{{{aff(m, b)}}} \\times \\mathrm{{e}}^{{{aff(n_, c)}}}', f'\\mathrm{{e}}^{{{aff(m+n_, b+c)}}}'
+    if k == 4: m, n_ = r.randint(3, 6), r.randint(1, 2); return f'\\dfrac{{\\mathrm{{e}}^{{{aff(m, b)}}}}}{{\\mathrm{{e}}^{{{aff(n_, c)}}}}}', f'\\mathrm{{e}}^{{{aff(m-n_, b-c)}}}'
+    if k == 5: m, n_ = r.choice([-1, 2, 3, -2]), r.choice([2, 3]); return f'\\left(\\mathrm{{e}}^{{{aff(m, 0)}}}\\right)^{n_} \\times \\mathrm{{e}}^{{{aff(1, b)}}}', f'\\mathrm{{e}}^{{{aff(m*n_+1, b)}}}'
+    return f'\\dfrac{{1}}{{\\mathrm{{e}}^{{{a}}}}}', f'\\mathrm{{e}}^{{{-a}}}'
+@gen('exp_eq')
+def _(r):
+    k = r.randint(0, 5); a = r.choice([2, 3, 4, 5, -1, -2]); x = nz(r, -5, 6); b = -a * x
+    if k == 0: return f'\\mathrm{{e}}^{{{aff(a, b)}}} = 1', f'S = \\{{{x}\\}}'
+    if k == 1: return f'\\mathrm{{e}}^{{{aff(a, b+1)}}} = \\mathrm{{e}}', f'S = \\{{{x}\\}}'
+    if k == 2: c = nz(r, -4, 4); c = c if c != a else a + 1 ; c = c or 1; return (f'\\mathrm{{e}}^{{{aff(a, 0)}}} = \\mathrm{{e}}^{{{aff(c, (a-c)*x)}}}', f'S = \\{{{x}\\}}') if a != c else None
+    if k == 3: s = r.choice(SG); return f'\\mathrm{{e}}^{{{aff(a, b)}}} {s} 1', 'S = ' + demi(x, s, a)
+    if k == 4: s = r.choice(SG); d = nz(r, 2, 7); return f'\\mathrm{{e}}^{{{aff(a, b+d)}}} {s} \\mathrm{{e}}^{{{d}}}', 'S = ' + demi(x, s, a)
+    n_ = r.randint(1, 9); return (f'\\mathrm{{e}}^{{{aff(a, b)}}} = -{n_}', '§$S = \\varnothing$ (une exponentielle est strictement positive)')
+def demi(x, s, a):
+    g = '>' in s or 'geq' in s; L_ = 'q' in s
+    return f'{"[" if L_ else "]"}{x} \\,;\\, +\\infty[' if g == (a > 0) else f']-\\infty \\,;\\, {x}{"]" if L_ else "["}'
+@gen('exp_der')
+def _(r):
+    k = r.randint(0, 4); a, b, c = nz(r, -5, 7), nz(r, -7, 7), nz(r, -5, 5); c = c if c != 1 else 2
+    ex = lambda t: f'\\mathrm{{e}}^{{{aff(t, 0)}}}'
+    if k == 0: return f'f(x) = {_s(a, ex(c), True)}', f"f'(x) = {_s(a*c, ex(c), True)}"
+    if k == 1: return f'f(x) = ({aff(a, b)})\\mathrm{{e}}^x', f"f'(x) = " + (f'({aff(a, a+b)})' if a + b else aff(a, 0)) + '\\mathrm{e}^x'
+    if k == 2: return f'f(x) = {_s(a, ex(1), True)}{_s(b, "x")}{_s(c, "")}', f"f'(x) = {_s(a, ex(1), True)}{_s(b, '')}"
+    if k == 3: return f'f(x) = ({poly2(1, b, c)})\\mathrm{{e}}^x', f"f'(x) = ({poly2(1, b+2, b+c)})\\mathrm{{e}}^x"
+    return f'f(x) = {ex(c)}{_s(a, "x^2")}', f"f'(x) = {_s(c, ex(c), True)}{_s(2*a, 'x')}"
+def pis(q):
+    q = F(q)
+    if q == 0: return '0'
+    s = '-' if q < 0 else ''; q = abs(q); h = ('' if q.numerator == 1 else str(q.numerator)) + '\\pi'
+    return s + (h if q.denominator == 1 else f'\\dfrac{{{h}}}{{{q.denominator}}}')
+@gen('rad_conv')
+def _(r):
+    if r.random() < .5: d = r.choice([15, 20, 36, 40, 45, 50, 75, 80, 108, 135, 150, 160, 240, 270, 300, 315, 330]); return f'{d}^\\circ', f'§${pis(F(d, 180))}$ rad'
+    q = r.choice([F(a, b) for b in (3, 4, 5, 6, 9, 10, 12) for a in range(1, 2*b) if math.gcd(a, b) == 1]); return f'§${pis(q)}$ rad', f'{int(q*180)}^\\circ'
+RM = {0: '0', 1: '\\dfrac{1}{2}', 2: '\\dfrac{\\sqrt{2}}{2}', 3: '\\dfrac{\\sqrt{3}}{2}', 4: '1'}
+def vr(d, f):
+    v = math.cos(math.radians(d)) if f == 'cos' else math.sin(math.radians(d)); k = round(4 * v * v); return ('-' if v < -1e-9 else '') + RM[k]
+@gen('trig_val')
+def _(r):
+    d = r.choice([a for a in range(-330, 780, 15) if (a % 30 == 0 or a % 45 == 0) and a not in (0, 30, 45, 60, 90)]); f = r.choice(['cos', 'sin']); t = pis(F(d, 180))
+    return f'\\{f}\\left({t}\\right)' if 'dfrac' in t or d < 0 else f'\\{f}({t})', vr(d, f)
+def cp(x, y): return f'({x} \\,;\\, {y})'
+@gen('ps_coord')
+def _(r):
+    a, b, c, d = (r.randint(-7, 8) for _ in range(4))
+    if (a, b) == (0, 0) or (c, d) == (0, 0): a, d = 3, 2
+    return f'§$\\vec{{u}}{cp(a, b)}$ et $\\vec{{v}}{cp(c, d)}$', str(a*c + b*d)
+@gen('ps_trois')
+def _(r):
+    while True:
+        a, b, c = r.randint(2, 12), r.randint(2, 12), r.randint(2, 14)
+        if a + b > c and abs(a - b) < c: break
+    return f'§$AB = {a}$, $AC = {b}$ et $BC = {c}$', f'\\dfrac{{1}}{{2}}({a*a} + {b*b} - {c*c}) = {fr(F(a*a+b*b-c*c, 2)) if a*a+b*b >= c*c else "-" + fr(F(c*c-a*a-b*b, 2))}'
+@gen('ps_norme')
+def _(r):
+    a, b = r.randint(1, 8), r.randint(1, 8); p = r.randint(-a*b + 1, a*b - 1) if a*b > 1 else 0; N = lambda t: f'\\left\\lVert\\vec{{{t}}}\\right\\rVert'
+    return f'§${N("u")} = {a}$, ${N("v")} = {b}$ et $\\vec{{u}} \\cdot \\vec{{v}} = {p}$', f'§${a*a+b*b+2*p}$ et ${a*a+b*b-2*p}$'
+def eqd(a, b, c):
+    s = _s(a, 'x', True) if a else ''; s += _s(b, 'y', not s); return s + _s(c, '') + ' = 0'
+@gen('normal_eq')
+def _(r):
+    a, b, x, y = nz(r, -6, 7), nz(r, -6, 7), r.randint(-6, 6), r.randint(-6, 6)
+    return f'§$A{cp(x, y)}$ et $\\vec{{n}}{cp(a, b)}$', eqd(a, b, -a*x - b*y)
+@gen('cercle_can')
+def _(r):
+    a, b, R2 = r.randint(-6, 6), r.randint(-6, 6), r.choice([1, 4, 9, 16, 25, 36, 2, 3, 5, 7, 10])
+    if a == b == 0: a = 3
+    e = 'x^2 + y^2' + _s(-2*a, 'x') + _s(-2*b, 'y') + _s(a*a + b*b - R2, '') + ' = 0'; k = int(R2 ** .5)
+    return e, f'§Centre ${cp(a, b)}$, rayon ${k if k*k == R2 else chr(92) + "sqrt{" + str(R2) + "}"}$'
+@gen('projete')
+def _(r):
+    while True:
+        a, b, k = nz(r, -3, 4), nz(r, -3, 3), nz(r, -2, 2); hx, hy = r.randint(-5, 5), r.randint(-5, 5)
+        if math.gcd(a, b) == 1: break
+    return f'§$d$ : ${eqd(a, b, -a*hx - b*hy)}$ et $C{cp(hx + k*a, hy + k*b)}$', f'H{cp(hx, hy)}'
+def dc(q):
+    """Fraction décimale -> écriture française."""
+    from decimal import Decimal
+    q = F(q); d = Decimal(q.numerator) / Decimal(q.denominator); s = format(d.normalize(), 'f'); return s.replace('.', '{,}')
+@gen('pr_totale')
+def _(r):
+    a, b, c = r.randint(1, 9), r.randint(1, 9), r.randint(1, 9)
+    if b == c: c = b % 9 + 1
+    p, q, s = F(a, 10), F(b, 10), F(c, 10)
+    return f'§$P(A) = {dc(p)}$, $P_A(B) = {dc(q)}$ et $P_{{\\overline{{A}}}}(B) = {dc(s)}$', f'{dc(p)} \\times {dc(q)} + {dc(1-p)} \\times {dc(s)} = {dc(p*q+(1-p)*s)}'
+@gen('pr_indep')
+def _(r):
+    a, b = F(r.randint(1, 9), 10), F(r.randint(1, 9), 10); v = a * b; ok = r.random() < .5; i = v
+    if not ok:
+        i = v + r.choice([-1, 1]) * F(r.randint(1, 4), 100)
+        if i <= 0 or i >= min(a, b) or a + b - i > 1: return None
+    return f'§$P(A) = {dc(a)}$, $P(B) = {dc(b)}$ et $P(A \\cap B) = {dc(i)}$', f'§${dc(a)} \\times {dc(b)} = {dc(v)}$ : {"oui" if ok else "non"}.'
+@gen('pr_bern')
+def _(r):
+    n_ = r.choice([2, 3, 3, 4]); p = r.choice([F(1, 2), F(1, 3), F(1, 4), F(1, 5), F(2, 5), F(3, 4), F(2, 3)]); k = r.randint(0, 2); e = f'§$n = {n_}$ et $p = {fr(p)}$ : probabilité '
+    from math import comb
+    if k == 0: return e + f'd’avoir {n_} succès', fr(p ** n_)
+    if k == 1: return e + 'd’avoir au moins un succès', fr(1 - (1 - p) ** n_)
+    return e + 'd’avoir exactement un succès', fr(n_ * p * (1 - p) ** (n_ - 1))
+def loi(r):
+    X = sorted(r.sample(range(-5, 11), 3)); a = r.randint(1, 6); b = r.randint(1, 9 - a); P = [F(a, 10), F(b, 10), F(10 - a - b, 10)]
+    return X, P, '§' + ', '.join(f'$P(X = {x}) = {dc(p)}$' for x, p in zip(X[:2], P[:2])) + f' et $P(X = {X[2]}) = {dc(P[2])}$'
+@gen('va_esp')
+def _(r): X, P, t = loi(r); return t, 'E(X) = ' + dc(sum(x * p for x, p in zip(X, P)))
+@gen('va_var')
+def _(r): X, P, t = loi(r); m = sum(x * p for x, p in zip(X, P)); return t, f'§$E(X) = {dc(m)}$ et $V(X) = {dc(sum(x*x*p for x, p in zip(X, P)) - m*m)}$'

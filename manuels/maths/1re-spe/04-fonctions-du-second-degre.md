@@ -288,9 +288,10 @@ Déterminer la fonction $f$ du second degré dans chaque cas.
 :::
 
 #### Exercice Déplacer la parabole
-$f$ est la fonction carré, définie par $f(x) = x^2$. Donner l’expression de la fonction obtenue quand on déplace la courbe de $f$ :
-1. de $4$ unités vers la droite
-2. de $2$ unités vers la gauche et de $5$ unités vers le bas
+$f$ est la fonction carré, définie par $f(x) = x^2$.
+
+1. On déplace la courbe de $f$ de $4$ unités vers la droite. Donner l’expression de la fonction obtenue.
+2. Même question si on déplace la courbe de $f$ de $2$ unités vers la gauche et de $5$ unités vers le bas.
 3. Quel déplacement fait passer de la courbe de $f$ à la parabole d’équation $y = x^2 + 8x + 10$ ?
 
 ::: corrige
@@ -406,7 +407,7 @@ $f(x) = ax^2 + bx + c$ avec $a \neq 0$. Justifier chaque réponse.
    b. Vérifier que $1$ est une racine de $f$, puis trouver l’autre racine avec le produit des racines.
    c. Dresser le tableau de variations et le tableau de signes de $f$.
 2. La parabole $\mathscr{P}$ a pour sommet $S(-1 \,;\, 4)$ et passe par le point $A(1 \,;\, 0)$. Déterminer la fonction qu’elle représente.
-3. Le plus grand produit possible de deux nombres dont la somme est $30$ : le trouver en posant $x$ l’un des deux nombres.
+3. La somme de deux nombres est $30$. On note $x$ l’un de ces nombres. Quelle est la plus grande valeur possible de leur produit ?
 
 ::: corrige
 1. a. $f(x) = -3(x^2 - 6x) - 15 = -3\left[(x - 3)^2 - 9\right] - 15 = -3(x - 3)^2 + 12$

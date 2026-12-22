@@ -474,7 +474,7 @@ def arbre(noeuds, L_=100, h=34, leg='', titre=None):
     for x, y, z, d in B:
         x2 = x + L_; o.append(L(x, y, x2 - 1, z, w=1.5)); t = lab[(d, z)]
         if t != '':
-            q = .56; mx, my = x + q * L_, y + q * (z - y); o.append(TX(mx, my + 4, t, BLUE, 12.5, w=700).replace('<text ', '<text paint-order="stroke" stroke="#fff" stroke-width="7" stroke-linejoin="round" ') if '/' not in str(t) else f'<rect x="{mx-9:.1f}" y="{my-15:.1f}" width="18" height="30" fill="#fff"/>' + TX(mx, my + 4, t, BLUE, 12.5, w=700))
+            q = .7 if '/' in str(t) else .56; mx, my = x + q * L_, y + q * (z - y); o.append(TX(mx, my + 4, t, BLUE, 12.5, w=700).replace('<text ', '<text paint-order="stroke" stroke="#fff" stroke-width="7" stroke-linejoin="round" ') if '/' not in str(t) else f'<rect x="{mx-9:.1f}" y="{my-15:.1f}" width="18" height="30" fill="#fff"/>' + TX(mx, my + 4, t, BLUE, 12.5, w=700))
     p = prof(noeuds); W = 14 + p * L_ + p * 26 + 14
     return svg(W, 22 + F[0] * h - h + 22, o, leg)
 

@@ -14,16 +14,11 @@ objectifs: Connaître les dérivées usuelles | Dériver une somme, un produit, 
 Une fonction $f$ est **dérivable sur un intervalle** $I$ si elle est dérivable en tout réel de $I$. La **fonction dérivée** de $f$, notée $f'$, est la fonction qui à tout réel $x$ de $I$ associe le nombre dérivé $f'(x)$.
 :::
 
-::: astuce
-En physique, on note parfois la dérivée $\dfrac{\mathrm{d}y}{\mathrm{d}x}$. Par exemple, la vitesse est $v = \dfrac{\mathrm{d}x}{\mathrm{d}t}$, où $x$ est la position et $t$ le temps.
-:::
-
 ### 2. Dérivées usuelles
 
 | Fonction $f$ | Dérivée $f'$ | Dérivable sur |
 |---|---|---|
 | $f(x) = k$ (constante) | $f'(x) = 0$ | $\mathbb{R}$ |
-| $f(x) = x$ | $f'(x) = 1$ | $\mathbb{R}$ |
 | $f(x) = mx + p$ | $f'(x) = m$ | $\mathbb{R}$ |
 | $f(x) = x^2$ | $f'(x) = 2x$ | $\mathbb{R}$ |
 | $f(x) = x^3$ | $f'(x) = 3x^2$ | $\mathbb{R}$ |
@@ -42,6 +37,10 @@ Soit $a \neq 0$ et $h \neq 0$ avec $a + h$ du même signe que $a$.
 $\dfrac{1}{h}\left(\dfrac{1}{a+h} - \dfrac{1}{a}\right) = \dfrac{1}{h} \times \dfrac{a - (a+h)}{a(a+h)} = \dfrac{-1}{a(a+h)}$
 
 Quand $h$ tend vers $0$, ce taux tend vers $-\dfrac{1}{a^2}$.
+:::
+
+::: astuce
+En physique, on note parfois la dérivée $\dfrac{\mathrm{d}y}{\mathrm{d}x}$. Par exemple, la vitesse est $v = \dfrac{\mathrm{d}x}{\mathrm{d}t}$, où $x$ est la position et $t$ le temps.
 :::
 
 ::: attention
@@ -436,7 +435,7 @@ Calculer $f'(x)$ et donner le résultat développé.
 4. $f(x) = (x + 4)(x^2 - 2)$
 5. $f(x) = (3x + 3)(x^2 + 3)$
 6. $f(x) = (2x + 7)(3x - 5)$
-7. $f(x) = (x - 1)(x - 1)$
+7. $f(x) = (x - 1)(x + 6)$
 8. $f(x) = (3x - 7)(x^2 + 2x)$
 
 ::: corrige
@@ -446,7 +445,7 @@ Calculer $f'(x)$ et donner le résultat développé.
 4. $f'(x) = 3x^2 + 8x - 2$
 5. $f'(x) = 9x^2 + 6x + 9$
 6. $f'(x) = 12x + 11$
-7. $f'(x) = 2x - 2$
+7. $f'(x) = 2x + 5$
 8. $f'(x) = 9x^2 - 2x - 14$
 :::
 
