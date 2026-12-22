@@ -84,6 +84,7 @@ Compléter :
 :::
 
 #### Exercice Vrai ou faux
+Dire si chaque affirmation est vraie ou fausse. Justifier.
 1. Toute droite qui passe par le milieu d’un segment est sa médiatrice.
 2. Toute droite perpendiculaire à un segment est sa médiatrice.
 3. La médiatrice d’un segment est un axe de symétrie de ce segment.

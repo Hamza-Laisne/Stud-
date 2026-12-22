@@ -150,6 +150,7 @@ Quel angle (en degrés) correspond à :
 :::
 
 #### Exercice Vrai ou faux
+Dire si chaque affirmation est vraie ou fausse. Justifier.
 1. Un angle obtus est plus grand qu’un angle droit.
 2. Si on allonge les côtés d’un angle, sa mesure augmente.
 3. Un angle aigu peut mesurer $90°$.
@@ -211,13 +212,14 @@ Inès a mesuré un angle aigu et trouvé $130°$.
 :::
 
 #### Exercice Le triangle mesuré
-Tracer un triangle quelconque. Mesurer ses trois angles au rapporteur et les additionner. Que remarque-t-on ? Comparer avec ses voisins.
+Tracer un triangle quelconque. Mesurer ses trois angles au rapporteur et les additionner. Recommencer avec un autre triangle. Que remarque-t-on ?
 
 ::: corrige
 On trouve toujours environ $180°$ (aux erreurs de mesure près). C’est une propriété du triangle, étudiée dans le chapitre « Triangles ».
 :::
 
 #### Exercice Programme de construction
+Suivre les étapes dans l’ordre.
 1. Tracer un segment $[AB]$ de $6$ cm.
 2. Construire l’angle $\widehat{BAx}$ de $50°$.
 3. Construire l’angle $\widehat{ABy}$ de $70°$, du même côté de $[AB]$.

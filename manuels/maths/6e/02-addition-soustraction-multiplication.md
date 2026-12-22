@@ -129,6 +129,7 @@ Poser et calculer :
 :::
 
 #### Exercice Calculer astucieusement
+Calculer sans poser d’opération, en regroupant bien les nombres.
 1. $2{,}7 + 5{,}8 + 7{,}3$
 2. $14{,}6 + 3{,}9 + 0{,}4 + 6{,}1$
 3. $0{,}25 + 9{,}5 + 0{,}75 + 0{,}5$
@@ -140,6 +141,7 @@ Poser et calculer :
 :::
 
 #### Exercice Compléter
+Recopier et compléter chaque égalité.
 1. $4{,}6 + \ldots = 10$
 2. $\ldots - 3{,}2 = 5{,}5$
 3. $12 - \ldots = 7{,}25$
@@ -212,6 +214,7 @@ Calculer :
 :::
 
 #### Exercice Compléter
+Recopier et compléter chaque égalité.
 1. $3{,}8 \times \ldots = 380$
 2. $72 \times \ldots = 0{,}72$
 3. $0{,}6 \times \ldots = 600$
@@ -253,6 +256,7 @@ Sachant que $1$ m $= 100$ cm et $1$ cm $= 0{,}01$ m :
 :::
 
 #### Exercice Vrai ou faux
+Dire si chaque affirmation est vraie ou fausse. Justifier.
 1. Multiplier un nombre par $0{,}1$ le rend plus grand.
 2. $0{,}5 \times 100 = 50$.
 3. $23 \times 0{,}01 = 2{,}3$.
@@ -300,6 +304,7 @@ Poser et calculer :
 :::
 
 #### Exercice Calculer astucieusement
+Calculer sans poser d’opération, en regroupant bien les nombres.
 1. $2{,}5 \times 7{,}3 \times 4$
 2. $0{,}5 \times 13 \times 2$
 3. $1{,}25 \times 8 \times 0{,}6$

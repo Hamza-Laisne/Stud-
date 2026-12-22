@@ -265,7 +265,7 @@ Un producteur vend ses pommes $2{,}40$ € le kilo. Le graphique donne le prix p
 2. Lire une valeur approchée du prix de $3$ kg. Donner ensuite la valeur exacte par le calcul.
 3. On note $p(x)$ le prix, en euros, de $x$ kilos. Exprimer $p(x)$.
 4. Quelle masse peut-on acheter avec $15$ € ?
-5. À partir de $5$ kg achetés, le producteur fait une remise de $10$ %. Combien paie-t-on pour $6$ kg ?
+5. Le producteur décide de faire une remise de $10$ % sur le prix total à partir de $5$ kg achetés. Combien paie-t-on alors pour $6$ kg ?
 
 ::: corrige
 1. Oui : la représentation graphique est une droite qui passe par l’origine.

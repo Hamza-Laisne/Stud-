@@ -96,6 +96,7 @@ Parmi les lettres majuscules A, B, C, H, N, O, S, T, X, Z, lesquelles ont :
 :::
 
 #### Exercice Vrai ou faux
+Dire si chaque affirmation est vraie ou fausse. Justifier.
 1. Le symétrique d’un carré est un carré de même côté.
 2. Le symétrique d’un triangle rectangle est un triangle rectangle.
 3. Une figure et sa symétrique ont toujours le même périmètre.

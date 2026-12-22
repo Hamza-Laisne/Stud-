@@ -63,7 +63,7 @@ Développer et réduire l’expression $B = 4y(3y - 1)$.
 <div class="q">
 
 **Question 7**
-Recopier la réponse permettant de compléter l’égalité $3{,}57$ L $= \ldots$ cm³.
+Recopier sur la copie et compléter l’égalité : $3{,}57$ L $= \ldots$ cm³.
 
 </div>
 

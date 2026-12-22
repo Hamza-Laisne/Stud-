@@ -395,6 +395,7 @@ Décomposer comme dans l’exemple : $6{,}43 = 6 + \dfrac{4}{10} + \dfrac{3}{100
 :::
 
 #### Exercice Vrai ou faux
+Dire si chaque affirmation est vraie ou fausse. Justifier.
 1. $3{,}5 = 3{,}50$
 2. $3{,}5 = 3{,}05$
 3. $\dfrac{25}{100} = 0{,}25$

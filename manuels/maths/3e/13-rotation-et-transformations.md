@@ -113,11 +113,10 @@ Sur le quadrillage, la figure bleue numérotée $1$ a été transformée. Quelle
 :::
 
 #### Exercice L’horloge
-De quel angle tourne la grande aiguille d’une horloge en :
-1. $15$ minutes ?
-2. $5$ minutes ?
-3. $40$ minutes ?
-4. De quel angle tourne la petite aiguille en une heure ?
+1. De quel angle la grande aiguille d’une horloge tourne-t-elle en $15$ minutes ?
+2. Et en $5$ minutes ?
+3. Et en $40$ minutes ?
+4. De quel angle la petite aiguille tourne-t-elle en une heure ?
 
 ::: corrige
 La grande aiguille fait $360°$ en $60$ minutes, donc $6°$ par minute.
@@ -246,12 +245,12 @@ Ce pavage est formé de pièces identiques en forme de L.
 
 
 Ce pavage est formé de triangles équilatéraux identiques. Répondre sans justifier.
-1. Quelle est l’image du triangle $1$ par la translation qui transforme le triangle $1$ en le triangle $3$ ? Quelle est l’image du triangle $12$ par cette translation ?
+1. Une translation transforme le triangle $1$ en le triangle $3$. Quelle est l’image du triangle $12$ par cette translation ?
 2. Le triangle $2$ est l’image du triangle $1$ par une symétrie centrale. Où se trouve son centre ?
 3. On part du triangle $1$. Par une rotation de centre le sommet commun aux triangles $1$, $2$ et $3$, d’angle $60°$ dans le sens horaire, quel triangle obtient-on ?
 
 ::: corrige
-1. Le triangle $1$ a pour image le triangle $3$ : on se décale d’un côté vers la droite. Le triangle $12$ a pour image le triangle $14$.
+1. Du triangle $1$ au triangle $3$, on se décale d’un côté vers la droite. Le triangle $12$ a donc pour image le triangle $14$.
 2. Au milieu de leur côté commun.
 3. Le triangle $2$.
 :::

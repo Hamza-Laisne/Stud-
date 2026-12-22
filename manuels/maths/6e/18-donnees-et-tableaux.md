@@ -282,8 +282,8 @@ Donner l’effectif de chaque valeur et l’effectif total :
 2. Valeurs relevées : A ; C ; C ; C ; C ; C ; D ; C ; D ; C.
 
 ::: corrige
-1. 1 : 2 ; 2 : 3 ; 3 : 4 ; 4 : 2 ; 5 : 0. Effectif total : 11.
-2. A : 1 ; B : 0 ; C : 7 ; D : 2. Effectif total : 10.
+1. 1 : 2 ; 2 : 3 ; 3 : 4 ; 4 : 2. Effectif total : 11.
+2. A : 1 ; C : 7 ; D : 2. Effectif total : 10.
 :::
 
 #### Exercice Compter les effectifs 2
@@ -292,8 +292,8 @@ Donner l’effectif de chaque valeur et l’effectif total :
 2. Valeurs relevées : 1 ; 4 ; 5 ; 5 ; 4 ; 1 ; 3 ; 3 ; 4 ; 4 ; 3 ; 5 ; 3.
 
 ::: corrige
-1. A : 2 ; B : 4 ; C : 0 ; D : 4. Effectif total : 10.
-2. 1 : 2 ; 2 : 0 ; 3 : 4 ; 4 : 4 ; 5 : 3. Effectif total : 13.
+1. A : 2 ; B : 4 ; D : 4. Effectif total : 10.
+2. 1 : 2 ; 3 : 4 ; 4 : 4 ; 5 : 3. Effectif total : 13.
 :::
 
 #### Exercice Compter les effectifs 3
@@ -312,6 +312,6 @@ Donner l’effectif de chaque valeur et l’effectif total :
 2. Valeurs relevées : vert ; rouge ; vert ; vert ; bleu ; vert ; vert ; rouge ; bleu ; vert ; rouge ; rouge.
 
 ::: corrige
-1. 1 : 2 ; 2 : 1 ; 3 : 4 ; 4 : 0 ; 5 : 3. Effectif total : 10.
+1. 1 : 2 ; 2 : 1 ; 3 : 4 ; 5 : 3. Effectif total : 10.
 2. rouge : 4 ; bleu : 2 ; vert : 6. Effectif total : 12.
 :::

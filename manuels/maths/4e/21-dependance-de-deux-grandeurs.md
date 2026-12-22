@@ -141,7 +141,7 @@ Ce graphique représente la distance parcourue par un randonneur en fonction du 
 
 
 1. Quelle distance a-t-il parcourue au bout de $2$ h ?
-2. Que s’est-il passé entre la $2$e et la $3$e heure ?
+2. Que s’est-il passé entre $2$ h et $3$ h après le départ ?
 3. Calculer sa vitesse moyenne pendant les deux premières heures, puis pendant les deux dernières.
 4. La distance est-elle proportionnelle à la durée ?
 
@@ -157,7 +157,7 @@ Ce graphique représente la distance parcourue par un randonneur en fonction du 
 #### Exercice La bougie {Échauffement}
 Une bougie de $20$ cm diminue de $4$ cm par heure. On note $x$ la durée en heures et $L$ sa longueur en centimètres.
 1. Exprimer $L$ en fonction de $x$.
-2. Compléter un tableau de valeurs pour $x = 0$ ; $1$ ; $2$ ; $3{,}5$ ; $5$.
+2. Faire un tableau de valeurs pour $x = 0$ ; $1$ ; $2$ ; $3{,}5$ ; $5$.
 3. Tracer le graphique.
 4. Au bout de combien de temps la bougie est-elle entièrement consumée ?
 

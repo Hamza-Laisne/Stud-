@@ -172,7 +172,7 @@ $ACH$ est rectangle en $H$ : $AC^2 = 12^2 + 16^2 = 144 + 256 = 400$, donc $AC = 
 ### Niveau 4 · Comme au contrôle
 
 #### Exercice L’étagère {Contrôle}
-Malik fixe une étagère sur un mur vertical. Il mesure $RS = 48$ cm, $RT = 36$ cm et $ST = 61$ cm.
+Malik fixe une étagère $[RS]$ contre un mur vertical. Les points $R$ et $T$ sont sur le mur, l’un au-dessus de l’autre. Malik mesure $RS = 48$ cm, $RT = 36$ cm et $ST = 61$ cm.
 
 <figure class="fig"><svg viewBox="0 0 205 196" width="205" height="196" font-family="Inter"><line x1="51.0" y1="24.0" x2="51.0" y2="171.6" stroke="#0A0F1F" stroke-width="1.8"/><line x1="51.0" y1="52.8" x2="180.6" y2="52.8" stroke="#0A0F1F" stroke-width="1.8"/><line x1="180.6" y1="52.8" x2="51.0" y2="150.0" stroke="#0A0F1F" stroke-width="1.8"/><text x="38.0" y="57.8" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">R</text><text x="193.6" y="57.8" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">S</text><text x="38.0" y="159.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">T</text><text x="115.8" y="44.2" fill="#0A0F1F" font-size="12.5" text-anchor="middle" font-weight="600">48 cm</text><text x="24.0" y="105.4" fill="#0A0F1F" font-size="12.5" text-anchor="middle" font-weight="600">36 cm</text><text x="141.0" y="116.2" fill="#0A0F1F" font-size="12.5" text-anchor="middle" font-weight="600">61 cm</text></svg></figure>
 

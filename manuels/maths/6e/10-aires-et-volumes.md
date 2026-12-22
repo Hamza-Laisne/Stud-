@@ -116,6 +116,7 @@ On trace sur papier quadrillé (carreaux de $1$ cm) un rectangle de $6$ carreaux
 :::
 
 #### Exercice Vrai ou faux
+Dire si chaque affirmation est vraie ou fausse. Justifier.
 1. Deux figures de même aire ont toujours le même périmètre.
 2. Si on double le côté d’un carré, son périmètre double.
 3. Si on double le côté d’un carré, son aire double.

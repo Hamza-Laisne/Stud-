@@ -100,6 +100,7 @@ Donner toutes les issues de chaque expérience :
 :::
 
 #### Exercice Vrai ou faux
+Dire si chaque affirmation est vraie ou fausse. Justifier.
 1. Une probabilité peut valoir $1{,}2$.
 2. Une probabilité de $0{,}5$ signifie « une chance sur deux ».
 3. Un évènement de probabilité $0$ est impossible.

@@ -197,6 +197,7 @@ Dans chaque cas, trouver toutes les valeurs possibles du chiffre manquant ■.
 :::
 
 #### Exercice Vrai ou faux
+Dire si chaque affirmation est vraie ou fausse. Justifier.
 1. Un nombre divisible par $9$ est divisible par $3$.
 2. Un nombre divisible par $3$ est divisible par $9$.
 3. Un nombre divisible par $10$ est divisible par $2$ et par $5$.

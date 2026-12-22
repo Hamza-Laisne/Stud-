@@ -246,7 +246,7 @@ Quand l’eau gèle, le volume de glace obtenu est proportionnel au volume d’e
 :::
 
 #### Exercice Défi
-Trois amis achètent ensemble un lot à $90$ €. Ils se le partagent proportionnellement à leurs âges : $12$ ans, $15$ ans et $18$ ans. Combien paie chacun ?
+Trois amis achètent ensemble un lot à $90$ €. Ils se partagent le prix proportionnellement à leurs âges : $12$ ans, $15$ ans et $18$ ans. Combien paie chacun ?
 
 ::: corrige
 La somme des âges est $12 + 15 + 18 = 45$. Le coefficient de proportionnalité est $90 \div 45 = 2$ € par année.

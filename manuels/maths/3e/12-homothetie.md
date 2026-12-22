@@ -180,7 +180,7 @@ Une homothétie de rapport positif transforme une figure d’aire $12$ cm² en u
 :::
 
 #### Exercice Le projecteur
-Un projecteur est placé en $O$. La diapositive est un rectangle de $36$ mm sur $24$ mm, placé à $5$ cm de $O$. L’écran est parallèle à la diapositive, à $4$ m de $O$. L’image est l’homothétique de la diapositive par l’homothétie de centre $O$.
+Un projecteur est placé en $O$. La diapositive est un rectangle de $36$ mm sur $24$ mm, placé entre $O$ et l’écran, à $5$ cm de $O$. L’écran est parallèle à la diapositive, à $4$ m de $O$. L’image projetée est l’image de la diapositive par une homothétie de centre $O$.
 1. Calculer le rapport de l’homothétie.
 2. Calculer les dimensions de l’image sur l’écran, en mètres.
 

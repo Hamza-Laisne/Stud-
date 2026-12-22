@@ -222,6 +222,7 @@ Simplifier l’écriture, puis calculer.
 :::
 
 #### Exercice Calculer
+Calculer chaque expression.
 1. $D = 4 - 9 + 2$
 2. $E = -5 - 6 + 11$
 3. $F = 12 - 20 - 3 + 7$

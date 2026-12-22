@@ -238,6 +238,7 @@ Calculer le volume de chaque solide.
 :::
 
 #### Exercice Convertir
+Convertir chaque volume dans l’unité demandée.
 1. $3$ m³ en dm³
 2. $4\,500$ cm³ en dm³
 3. $2{,}7$ L en cm³
@@ -266,7 +267,7 @@ Les bases sont les triangles : leur aire est $1{,}6 \times 1{,}5 \div 2 = 1{,}2$
 
 #### Exercice Retrouver la hauteur
 1. Un prisme droit a un volume de $96$ cm³ et une base d’aire $12$ cm². Quelle est sa hauteur ?
-2. On verse $1$ L d’eau dans un pavé droit dont le fond mesure $10$ cm sur $8$ cm. Jusqu’à quelle hauteur l’eau monte-t-elle ?
+2. Un vase a la forme d’un pavé droit de $20$ cm de hauteur. Son fond mesure $10$ cm sur $8$ cm. On y verse $1$ L d’eau. Jusqu’à quelle hauteur l’eau monte-t-elle ?
 
 ::: corrige
 1. $12 \times \text{hauteur} = 96$, donc la hauteur est $96 \div 12 = 8$ cm.

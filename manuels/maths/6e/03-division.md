@@ -112,6 +112,7 @@ Poser et effectuer les divisions euclidiennes, puis vérifier avec une égalité
 :::
 
 #### Exercice Vrai ou faux
+Dire si chaque affirmation est vraie ou fausse. Justifier.
 1. L’égalité $87 = 9 \times 9 + 6$ traduit la division euclidienne de $87$ par $9$.
 2. L’égalité $87 = 9 \times 8 + 15$ traduit la division euclidienne de $87$ par $8$.
 3. L’égalité $87 = 8 \times 10 + 7$ traduit la division euclidienne de $87$ par $10$.

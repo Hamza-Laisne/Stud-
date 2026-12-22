@@ -126,6 +126,7 @@ $MNP$ est isocèle en $M$.
 :::
 
 #### Exercice Vrai ou faux
+Dire si chaque affirmation est vraie ou fausse. Justifier.
 1. Un triangle équilatéral est aussi isocèle.
 2. Un triangle peut avoir deux angles droits.
 3. Un triangle rectangle peut être isocèle.

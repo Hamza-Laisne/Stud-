@@ -93,6 +93,7 @@ Traduire chaque égalité par une phrase avec le mot « image », puis avec le m
 :::
 
 #### Exercice Traduire par une égalité
+Traduire chaque phrase par une ou plusieurs égalités.
 1. L’image de $5$ par $f$ est $-2$.
 2. $7$ est un antécédent de $1$ par $f$.
 3. $-4$ a pour image $9$ par $g$.

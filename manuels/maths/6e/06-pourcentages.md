@@ -71,14 +71,14 @@ $15\,\%$ de $80$ € : $80 \div 100 \times 15 = 0{,}8 \times 15 = 12$ €.
 2. $7\,\%$
 3. $100\,\%$
 4. $60\,\%$
-5. $3{,}5\,\%$
+5. $130\,\%$
 
 ::: corrige
 1. $\dfrac{45}{100} = 0{,}45$
 2. $\dfrac{7}{100} = 0{,}07$
 3. $\dfrac{100}{100} = 1$
 4. $\dfrac{60}{100} = 0{,}6$
-5. $\dfrac{3{,}5}{100} = 0{,}035$
+5. $\dfrac{130}{100} = 1{,}3$
 :::
 
 #### Exercice {Échauffement}
@@ -116,6 +116,7 @@ Relier chaque phrase au bon pourcentage ($25\,\%$, $50\,\%$, $75\,\%$, $100\,\%$
 :::
 
 #### Exercice Vrai ou faux
+Dire si chaque affirmation est vraie ou fausse. Justifier.
 1. $50\,\%$ d’un nombre, c’est sa moitié.
 2. $25\,\%$ et $\dfrac{1}{4}$ représentent la même proportion.
 3. $5\,\%$ est plus grand que $\dfrac{1}{10}$.

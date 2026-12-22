@@ -93,6 +93,7 @@ Voici des nombres : $-3$ ; $5{,}2$ ; $0$ ; $-0{,}7$ ; $+12$ ; $-100$ ; $\dfrac{3
 :::
 
 #### Exercice Traduire par un nombre relatif
+Traduire chaque information par un nombre relatif.
 1. Un plongeur est à $18$ m sous la surface de l’eau.
 2. Il fait $4$ degrés au-dessous de zéro.
 3. Le mont Blanc culmine à environ $4\,806$ m d’altitude.

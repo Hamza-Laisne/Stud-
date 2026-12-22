@@ -175,12 +175,12 @@ $\dfrac{3}{8} = \dfrac{9}{24}$ et $\dfrac{5}{12} = \dfrac{10}{24}$. On a un peu 
 #### Exercice Lancer un dé {Échauffement}
 1. Lancer $30$ fois un dé et noter les résultats dans un tableau d’effectifs et de fréquences.
 2. Comparer la fréquence de chaque issue avec sa probabilité.
-3. Mettre en commun les résultats avec d’autres élèves et recommencer. Que constate-t-on ?
+3. Continuer jusqu’à $100$ lancers et calculer les nouvelles fréquences. Que constate-t-on ?
 
 ::: corrige
 1. Les résultats dépendent des lancers. La somme des effectifs doit être $30$ et celle des fréquences $1$.
 2. La probabilité de chaque issue est $\dfrac{1}{6} \approx 0{,}17$. Avec $30$ lancers, les fréquences peuvent en être assez éloignées.
-3. Avec beaucoup plus de lancers, les fréquences se rapprochent en général de $0{,}17$.
+3. Avec plus de lancers, les fréquences se rapprochent en général de $0{,}17$.
 :::
 
 #### Exercice Une urne mystère

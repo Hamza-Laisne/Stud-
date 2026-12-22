@@ -84,6 +84,7 @@ Le diamètre est le **double** du rayon : $\text{diamètre} = 2 \times \text{ray
 :::
 
 #### Exercice Vrai ou faux
+Dire si chaque affirmation est vraie ou fausse. Justifier.
 1. $[AB]$ et $[BA]$ désignent le même segment.
 2. $[AB)$ et $[BA)$ désignent la même demi-droite.
 3. $AB = 4$ cm est une écriture correcte.
@@ -127,7 +128,7 @@ Pour chaque situation, s’agit-il plutôt d’un cercle ou d’un disque ?
 $M$ est le milieu de $[AB]$ et $AB = 9$ cm.
 1. Combien mesure $AM$ ?
 2. Combien mesure $MB$ ?
-3. Si $AM = 3{,}2$ cm pour un autre segment $[AB]$, combien mesure $AB$ ?
+3. $M$ est aussi le milieu d’un autre segment $[CD]$, et $CM = 3{,}2$ cm. Combien mesure $CD$ ?
 
 ::: corrige
 1. $4{,}5$ cm.
@@ -262,5 +263,5 @@ On considère le cercle de centre $O$ et de rayon $2{,}5$ cm.
 Trois villes $A$, $B$ et $C$ veulent construire une piscine à $10$ km au plus de chacune d’elles. $AB = 12$ km, $BC = 14$ km, $AC = 16$ km. Décrire, avec des disques, la zone où l’on peut construire la piscine, puis la dessiner à l’échelle $1$ cm pour $2$ km.
 
 ::: corrige
-La piscine doit être dans le disque de centre $A$ de rayon $10$ km, dans celui de centre $B$ et dans celui de centre $C$ : c’est la zone commune aux trois disques. À l’échelle, on trace un triangle de côtés $6$ cm, $7$ cm et $8$ cm, puis trois cercles de rayon $5$ cm : la zone hachurée est l’intersection des trois disques (elle n’est pas vide).
+La piscine doit être dans le disque de centre $A$ de rayon $10$ km, dans celui de centre $B$ et dans celui de centre $C$ : c’est la zone commune aux trois disques. À l’échelle, on trace un triangle de côtés $6$ cm, $7$ cm et $8$ cm, puis trois cercles de rayon $5$ cm : la zone cherchée est l’intersection des trois disques (elle n’est pas vide).
 :::

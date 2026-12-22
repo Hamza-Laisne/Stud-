@@ -265,6 +265,7 @@ Développer.
 :::
 
 #### Exercice Factoriser
+Factoriser chaque expression.
 1. $7x + 7 \times 5$
 2. $4x + 12$
 3. $10x - 25$
@@ -294,6 +295,7 @@ Réduire si c’est possible.
 :::
 
 #### Exercice Développer puis réduire
+Développer, puis réduire chaque expression.
 1. $A = 3(x + 2) + 4x$
 2. $B = 2(5x + 1) + 3(x - 4) + 15$
 
