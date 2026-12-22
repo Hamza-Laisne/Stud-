@@ -24,6 +24,7 @@ Un **centimètre carré** ($1$ cm²) est l’aire d’un carré de $1$ cm de cô
 
 ::: formule Conversions
 Un carré de $1$ m de côté mesure $100$ cm × $100$ cm : $1$ m² $= 10\,000$ cm².
+
 | km² | hm² | dam² | m² | dm² | cm² | mm² |
 |---|---|---|---|---|---|---|
 | ×100 ↓ | ×100 ↓ | ×100 ↓ | ×100 ↓ | ×100 ↓ | ×100 ↓ | |
@@ -41,15 +42,15 @@ $1$ m $= 100$ cm, mais $1$ m² $= 10\,000$ cm² !
 ### 3. Aire du carré et du rectangle
 
 ::: formule
-- Rectangle de longueur $L$ et de largeur $\ell$ : $\mathcal{A} = L \times \ell$.
-- Carré de côté $c$ : $\mathcal{A} = c \times c$.
+- Rectangle : $\text{aire} = \text{longueur} \times \text{largeur}$.
+- Carré : $\text{aire} = \text{côté} \times \text{côté}$.
 
 Les deux longueurs doivent être dans la **même unité** ; l’aire s’exprime alors dans l’unité « carré » correspondante.
 :::
 
 ::: exemple
-Rectangle de $8$ cm sur $5$ cm : $\mathcal{A} = 8 \times 5 = 40$ cm².
-Carré de côté $1{,}5$ m : $\mathcal{A} = 1{,}5 \times 1{,}5 = 2{,}25$ m².
+Rectangle de $8$ cm sur $5$ cm : aire $= 8 \times 5 = 40$ cm².
+Carré de côté $1{,}5$ m : aire $= 1{,}5 \times 1{,}5 = 2{,}25$ m².
 :::
 
 ::: methode Figures composées
@@ -63,13 +64,13 @@ Le **volume** d’un solide mesure la **place qu’il occupe** dans l’espace. 
 :::
 
 ::: formule Pavé droit
-Pour un pavé droit (une boîte) de longueur $L$, de largeur $\ell$ et de hauteur $h$ :
-$$\mathcal{V} = L \times \ell \times h.$$
-Pour un cube d’arête $a$ : $\mathcal{V} = a \times a \times a$.
+Pour un pavé droit (une boîte) :
+$$\text{volume} = \text{longueur} \times \text{largeur} \times \text{hauteur}.$$
+Pour un cube : $\text{volume} = \text{arête} \times \text{arête} \times \text{arête}$.
 :::
 
 ::: exemple
-Une boîte de $5$ cm × $4$ cm × $3$ cm : une couche de $5 \times 4 = 20$ cubes de $1$ cm³, et $3$ couches : $\mathcal{V} = 60$ cm³.
+Une boîte de $5$ cm × $4$ cm × $3$ cm : une couche de $5 \times 4 = 20$ cubes de $1$ cm³, et $3$ couches : volume $= 60$ cm³.
 :::
 
 ::: formule Volume et contenance

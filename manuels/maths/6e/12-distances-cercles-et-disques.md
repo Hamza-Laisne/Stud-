@@ -44,15 +44,15 @@ Le **milieu** d’un segment $[AB]$ est le point $M$ du segment situé à la **m
 <figure class="fig"><svg viewBox="0 0 330 150" width="330" height="150"><circle cx="80" cy="75" r="60" fill="none" stroke="#0A0F1F" stroke-width="2.5"/><circle cx="250" cy="75" r="60" fill="#FFC531" stroke="#0A0F1F" stroke-width="2.5"/><circle cx="80" cy="75" r="3" fill="#0A0F1F"/><circle cx="250" cy="75" r="3" fill="#0A0F1F"/><line x1="80" y1="75" x2="122" y2="32" stroke="#E5484D" stroke-width="2"/><line x1="20" y1="75" x2="140" y2="75" stroke="#2F5BFF" stroke-width="2"/><line x1="40" y1="120" x2="125" y2="115" stroke="#1E9E6A" stroke-width="2"/><g font-family="Inter" font-size="11"><text x="70" y="92">O</text><text x="106" y="52" fill="#E5484D">rayon</text><text x="24" y="70" fill="#2F5BFF">diamètre</text><text x="70" y="132" fill="#1E9E6A">corde</text><text x="214" y="148">le disque</text><text x="50" y="148">le cercle</text></g></svg><figcaption>Le cercle est la ligne ; le disque est toute la surface colorée, bord compris.</figcaption></figure>
 
 ::: def Cercle
-Le **cercle** de centre $O$ et de rayon $r$ est l’ensemble des points situés **exactement** à la distance $r$ de $O$.
-- Si $M$ est sur le cercle, alors $OM = r$.
-- Si $OM = r$, alors $M$ est sur le cercle.
+Le **cercle** de centre $O$ et de rayon $2$ cm est l’ensemble des points situés **exactement** à $2$ cm de $O$.
+- Si $M$ est sur ce cercle, alors $OM = 2$ cm.
+- Si $OM = 2$ cm, alors $M$ est sur ce cercle.
 :::
 
 ::: def Disque
-Le **disque** de centre $O$ et de rayon $r$ est l’ensemble des points dont la distance à $O$ est **inférieure ou égale** à $r$.
-- Si $OM \leqslant r$, alors $M$ appartient au disque.
-- Si $OM > r$, alors $M$ n’appartient pas au disque.
+Le **disque** de centre $O$ et de rayon $2$ cm est l’ensemble des points dont la distance à $O$ est **inférieure ou égale** à $2$ cm.
+- Si $OM \leqslant 2$ cm, alors $M$ appartient au disque.
+- Si $OM > 2$ cm, alors $M$ n’appartient pas au disque.
 :::
 
 ::: def Rayon, diamètre, corde
@@ -62,7 +62,7 @@ Le **disque** de centre $O$ et de rayon $r$ est l’ensemble des points dont la 
 :::
 
 ::: prop
-Le diamètre est le **double** du rayon : $d = 2 \times r$. C’est la **plus longue** de toutes les cordes.
+Le diamètre est le **double** du rayon : $\text{diamètre} = 2 \times \text{rayon}$. C’est la **plus longue** de toutes les cordes.
 :::
 
 ## Exercices

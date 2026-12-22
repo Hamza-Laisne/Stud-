@@ -25,7 +25,9 @@ Sur le schéma, il y a $4$ barres identiques pour $60$ billes : une barre vaut $
 - « Tom a $3$ **fois plus** de billes que Léa » : on **multiplie** par $3$.
 :::
 
-### 2. Écrire un calcul en une seule ligne
+### 2. Pour aller plus loin : écrire un calcul en une ligne
+
+Cette partie prépare la 5ᵉ, où les priorités de calcul sont étudiées en détail.
 
 ::: prop Priorités opératoires
 Dans un calcul sans parenthèses, on effectue **d’abord** les multiplications et les divisions, **ensuite** les additions et les soustractions. Les calculs entre **parenthèses** sont prioritaires.
@@ -64,7 +66,7 @@ Un **motif évolutif** est une suite de figures qui changent d’une étape à l
 
 ## Exercices
 
-### Niveau 1 · Calculs en ligne
+### Niveau 1 · Calculs en ligne (pour aller plus loin)
 
 #### Exercice {Échauffement}
 Calculer en respectant les priorités :
@@ -177,6 +179,20 @@ On coupe un ruban de $1{,}5$ m en deux morceaux. L’un est deux fois plus long 
 $3$ barres $= 1{,}5$ m, une barre $= 0{,}5$ m. Les morceaux mesurent $0{,}5$ m et $1$ m.
 :::
 
+#### Exercice Les fruits
+Un melon et deux ananas coûtent $7$ €. Un melon et un ananas coûtent $4{,}50$ €. Quel est le prix d’un ananas ? D’un melon ? (Faire un schéma en barres.)
+
+::: corrige
+La différence entre les deux achats est un ananas : $7 - 4{,}5 = 2{,}5$. Un ananas coûte $2{,}50$ €, donc un melon coûte $4{,}50 - 2{,}50 = 2$ €. Vérification : $2 + 2 \times 2{,}5 = 7$ ✓.
+:::
+
+#### Exercice Les primes
+Une prime de $300$ € est partagée entre trois gagnants. Le premier reçoit $60$ € de plus que le deuxième, et le troisième reçoit $30$ € de moins que le deuxième. Combien reçoit chacun ?
+
+::: corrige
+Schéma : deuxième $= 1$ barre ; premier $= 1$ barre $+ 60$ ; troisième $= 1$ barre $- 30$. Total : $3$ barres $+ 30 = 300$, donc $3$ barres $= 270$ et une barre $= 90$ €. Premier : $150$ € ; deuxième : $90$ € ; troisième : $60$ €. Vérification : $150 + 90 + 60 = 300$ ✓.
+:::
+
 ### Niveau 3 · Motifs évolutifs
 
 #### Exercice {Échauffement}
@@ -277,7 +293,7 @@ Dans une ferme, il y a des poules et des lapins. On compte $10$ têtes et $28$ p
 Si tous les animaux étaient des poules : $10 \times 2 = 20$ pattes. Il manque $8$ pattes ; chaque lapin apporte $2$ pattes de plus qu’une poule : $8 \div 2 = 4$ lapins (et $6$ poules). Vérification : $4 \times 4 + 6 \times 2 = 28$ ✓.
 :::
 
-### Niveau 5 · Entraînement intensif
+### Niveau 5 · Entraînement intensif (pour aller plus loin)
 
 #### Exercice Priorités opératoires 1
 Calculer en respectant les priorités :

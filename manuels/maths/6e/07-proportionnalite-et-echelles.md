@@ -22,7 +22,7 @@ Le prix des pommes à $3$ € le kilo : $2$ kg coûtent $6$ €, $4$ kg coûtent
 La taille d’un enfant et son âge : à $5$ ans, Lina mesure $1{,}10$ m ; à $10$ ans, elle ne mesure pas $2{,}20$ m !
 :::
 
-::: attention Dans la vie courante
+::: astuce Dans la vie courante
 « Deux fois plus », « trois fois moins », « le prix au kilo », « la vitesse en km/h », « $3$ œufs pour $250$ g de farine » sont des expressions qui annoncent souvent une proportionnalité.
 :::
 

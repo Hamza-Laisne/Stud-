@@ -59,7 +59,7 @@ $1 = \dfrac{10}{10}$, $\quad \dfrac{1}{10} = \dfrac{10}{100}$, $\quad \dfrac{1}{
 :::
 
 ::: def Nombre décimal
-Un **nombre décimal** peut s’écrire avec une virgule. La virgule sépare la **partie entière** (à gauche) de la **partie décimale** (à droite).
+Un **nombre décimal** est un nombre qui peut s’écrire avec une fraction décimale, par exemple $\dfrac{347\,205}{1\,000}$. On l’écrit le plus souvent avec une virgule : c’est son **écriture décimale**, $347{,}205$. La virgule sépare la **partie entière** (à gauche) de la **partie décimale** (à droite).
 :::
 
 | centaines | dizaines | unités | , | dixièmes | centièmes | millièmes |

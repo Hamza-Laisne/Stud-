@@ -32,13 +32,13 @@ Le **périmètre** d’une figure est la **longueur de son contour**. Pour un po
 :::
 
 ::: formule Formules utiles
-- Carré de côté $c$ : $\mathcal{P} = 4 \times c$.
-- Rectangle de longueur $L$ et de largeur $\ell$ : $\mathcal{P} = 2 \times (L + \ell)$.
-- Triangle équilatéral de côté $c$ : $\mathcal{P} = 3 \times c$.
+- Carré : $\text{périmètre} = 4 \times \text{côté}$.
+- Rectangle : $\text{périmètre} = 2 \times (\text{longueur} + \text{largeur})$.
+- Triangle équilatéral : $\text{périmètre} = 3 \times \text{côté}$.
 :::
 
 ::: exemple
-Un rectangle de $7$ cm sur $4{,}5$ cm : $\mathcal{P} = 2 \times (7 + 4{,}5) = 2 \times 11{,}5 = 23$ cm.
+Un rectangle de $7$ cm sur $4{,}5$ cm : périmètre $= 2 \times (7 + 4{,}5) = 2 \times 11{,}5 = 23$ cm.
 :::
 
 ### 3. Le cercle et le nombre $\pi$
@@ -52,12 +52,12 @@ $\pi$ n’est pas un nombre décimal : il a une infinité de chiffres après la 
 :::
 
 ::: formule Longueur d’un cercle
-Pour un cercle de diamètre $d$ et de rayon $r$ :
-$$\mathcal{L} = \pi \times d = 2 \times \pi \times r.$$
+La longueur d’un cercle (on dit aussi son **périmètre**) est égale au produit de $\pi$ par son diamètre :
+$$\text{longueur} = \pi \times \text{diamètre} = 2 \times \pi \times \text{rayon}.$$
 :::
 
 ::: exemple
-Cercle de rayon $5$ cm : $\mathcal{L} = 2 \times \pi \times 5 = 10\pi$ cm (valeur exacte) $\approx 31{,}4$ cm (valeur approchée au dixième).
+Cercle de rayon $5$ cm : longueur $= 2 \times \pi \times 5 = 10\pi$ cm (valeur exacte) $\approx 31{,}4$ cm (valeur approchée au dixième).
 :::
 
 ::: attention
@@ -145,7 +145,7 @@ Calculer le périmètre :
 Calculer le périmètre d’un rectangle de longueur $1{,}2$ m et de largeur $45$ cm. Donner le résultat en cm, puis en m.
 
 ::: corrige
-$1{,}2$ m $= 120$ cm. $\mathcal{P} = 2 \times (120 + 45) = 330$ cm $= 3{,}3$ m.
+$1{,}2$ m $= 120$ cm. Périmètre : $2 \times (120 + 45) = 330$ cm $= 3{,}3$ m.
 :::
 
 #### Exercice Retrouver un côté
@@ -237,7 +237,7 @@ Arc : $\dfrac{8\pi}{2} = 4\pi \approx 12{,}57$ cm. Périmètre : $4\pi + 8 \appr
 Un cercle mesure $94{,}2$ cm de long. En prenant $\pi \approx 3{,}14$, trouver son diamètre.
 
 ::: corrige
-$d = \mathcal{L} \div \pi \approx 94{,}2 \div 3{,}14 = 30$ cm.
+Diamètre $=$ longueur $\div \pi$ : $94{,}2 \div 3{,}14 = 30$ cm.
 :::
 
 ### Niveau 4 · Comme au contrôle

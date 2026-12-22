@@ -11,7 +11,7 @@ objectifs: Trouver des fractions égales | Comparer et ranger des fractions | Ad
 ### 1. Fractions égales
 
 ::: prop
-On ne change pas une fraction en **multipliant** (ou en **divisant**) le nombre du haut et le nombre du bas par un **même** nombre (pas par $0$) :
+On ne change pas une fraction en **multipliant** (ou en **divisant**) son numérateur et son dénominateur par un **même** nombre non nul :
 $$\frac{2}{3} = \frac{2 \times 4}{3 \times 4} = \frac{8}{12}.$$
 :::
 
@@ -54,7 +54,7 @@ $$\frac{2}{7} + \frac{3}{7} = \frac{2 + 3}{7} = \frac{5}{7}.$$
 :::
 
 ::: exemple
-$\dfrac{2}{7} + \dfrac{3}{7} = \dfrac{5}{7}$ et $\dfrac{9}{10} - \dfrac{4}{10} = \dfrac{5}{10} = \dfrac{1}{2}$.
+$\dfrac{4}{9} + \dfrac{2}{9} = \dfrac{6}{9} = \dfrac{2}{3}$ et $\dfrac{9}{10} - \dfrac{4}{10} = \dfrac{5}{10} = \dfrac{1}{2}$.
 :::
 
 ::: methode Dénominateurs différents
@@ -73,8 +73,8 @@ Pour multiplier une fraction par un nombre entier, on multiplie le **numérateur
 $$3 \times \frac{2}{5} = \frac{3 \times 2}{5} = \frac{6}{5}.$$
 :::
 
-::: exemple
-$3 \times \dfrac{2}{5} = \dfrac{6}{5}$. En effet, $\dfrac{2}{5} + \dfrac{2}{5} + \dfrac{2}{5} = \dfrac{6}{5}$.
+::: exemple Pourquoi ?
+Multiplier par $3$, c’est additionner trois fois : $\dfrac{2}{5} + \dfrac{2}{5} + \dfrac{2}{5} = \dfrac{6}{5}$.
 :::
 
 ## Exercices

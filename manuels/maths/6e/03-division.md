@@ -33,7 +33,7 @@ Le reste doit toujours être **plus petit que le diviseur**. Si on trouve un res
 
 ::: methode Poser une division euclidienne
 Exemple : $1\,573 \div 12$.
-1. On prend le plus petit nombre formé par les premiers chiffres du dividende qui soit plus grand que le diviseur : $15$.
+1. On prend le plus petit nombre formé par les premiers chiffres du dividende qui soit supérieur ou égal au diviseur : $15$.
 2. En $15$, combien de fois $12$ ? $1$ fois. $15 - 12 = 3$.
 3. On abaisse le chiffre suivant : $37$. En $37$, combien de fois $12$ ? $3$ fois ($36$). $37 - 36 = 1$.
 4. On abaisse le dernier chiffre : $13$. En $13$, combien de fois $12$ ? $1$ fois. $13 - 12 = 1$.
