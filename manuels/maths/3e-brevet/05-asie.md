@@ -1,5 +1,5 @@
 ---
-titre: Asie, 15 juin 2026
+titre: Asie 2026
 niveau: Brevet 3e
 matiere: maths
 numero: 5

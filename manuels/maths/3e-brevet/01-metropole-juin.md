@@ -1,5 +1,5 @@
 ---
-titre: Métropole, 30 juin 2026
+titre: Métropole 2026
 niveau: Brevet 3e
 matiere: maths
 numero: 1

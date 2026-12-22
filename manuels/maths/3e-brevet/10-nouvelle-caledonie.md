@@ -1,5 +1,5 @@
 ---
-titre: Nouvelle-Calédonie, 10 décembre 2026
+titre: Nouvelle-Calédonie 2026
 niveau: Brevet 3e
 matiere: maths
 numero: 10

@@ -1,5 +1,5 @@
 ---
-titre: Polynésie, 7 septembre 2026
+titre: Polynésie 2026 (septembre)
 niveau: Brevet 3e
 matiere: maths
 numero: 8

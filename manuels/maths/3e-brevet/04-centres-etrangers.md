@@ -1,5 +1,5 @@
 ---
-titre: Centres étrangers, 18 juin 2026
+titre: Centres étrangers 2026
 niveau: Brevet 3e
 matiere: maths
 numero: 4

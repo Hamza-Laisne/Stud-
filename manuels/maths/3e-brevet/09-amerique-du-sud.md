@@ -1,5 +1,5 @@
 ---
-titre: Amérique du Sud, 25 novembre 2026
+titre: Amérique du Sud 2026
 niveau: Brevet 3e
 matiere: maths
 numero: 9

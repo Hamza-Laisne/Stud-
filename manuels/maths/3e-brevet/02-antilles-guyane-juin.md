@@ -1,5 +1,5 @@
 ---
-titre: Antilles-Guyane, 30 juin 2026
+titre: Antilles-Guyane 2026
 niveau: Brevet 3e
 matiere: maths
 numero: 2

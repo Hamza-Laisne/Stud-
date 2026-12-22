@@ -129,3 +129,4 @@ li:has(>ul>li>.sl):has(.mfrac){line-height:inherit}
 .sujet .ex-t+p{break-inside:avoid}
 .q .qcm{margin:.35em 0}.qf>.tab{flex:none;margin:0}.qf>.fig{line-height:0}
 .sujet .ex:has(.saut){break-before:page}
+.sujet p:has(>strong:only-child):has(+ol){break-after:avoid}

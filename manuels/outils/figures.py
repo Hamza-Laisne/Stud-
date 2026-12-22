@@ -95,7 +95,8 @@ def repere(x0, x1, y0, y1, pts=None, u=22, courbe=None, nuage=None, px=1, py=1, 
     for j in range(round((y1 - y0) / py) + 1):
         v = y0 + j * py
         if v != 0: mettre([(X(ax) - 6, Y(v) + 4 + d, f(v), 'end') for d in (0, -4, 4)] + [(X(ax) + e, Y(v) + 4 + d, f(v), 'start') for e in (6, 3) for d in (0, -4, 4, -7, 7)] + [(X(ax) - 3, Y(v) + 4 + d, f(v), 'end') for d in (0, -4, 4, -7, 7)])
-    if x0 < 0: mettre([(X(0) - 6, Y(0) + 14, 'O', 'end'), (X(0) + 6, Y(0) + 14, 'O', 'start'), (X(0) - 6, Y(0) - 6, 'O', 'end'), (X(0) + 6, Y(0) - 6, 'O', 'start'), (X(0) - 5, Y(0) + 20, 'O', 'end'), (X(0) + 5, Y(0) + 20, 'O', 'start')], 11, 700)
+    serre = [(X(0) - 5, Y(0) - 5, 'O', 'end'), (X(0) + 5, Y(0) - 5, 'O', 'start')] if ux < 27 else []   # peu de place : on évite « −1O », qui se lit « −10 »
+    if x0 < 0: mettre(serre + [(X(0) - 6, Y(0) + 14, 'O', 'end'), (X(0) + 6, Y(0) + 14, 'O', 'start'), (X(0) - 6, Y(0) - 6, 'O', 'end'), (X(0) + 6, Y(0) - 6, 'O', 'start'), (X(0) - 5, Y(0) + 20, 'O', 'end'), (X(0) + 5, Y(0) + 20, 'O', 'start')], 11, 700)
     if lx: o.append(T(W - 2, Y(ay) - 7, lx, s=11, a='end', w=600))
     if ly: o.append(T(X(ax) + 8, 12, ly, s=11, a='start', w=600))
     grad, o = [_halo(t).replace('stroke-width="4"', 'stroke-width="2.4"') for t in o], base   # les nombres passent par-dessus les tracés, sur fond blanc

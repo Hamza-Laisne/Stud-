@@ -1,5 +1,5 @@
 ---
-titre: Polynésie, 26 juin 2026
+titre: Polynésie 2026
 niveau: Brevet 3e
 matiere: maths
 numero: 6

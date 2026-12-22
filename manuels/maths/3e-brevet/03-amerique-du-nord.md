@@ -1,5 +1,5 @@
 ---
-titre: Amérique du Nord, 3 juin 2026
+titre: Amérique du Nord 2026
 niveau: Brevet 3e
 matiere: maths
 numero: 3
