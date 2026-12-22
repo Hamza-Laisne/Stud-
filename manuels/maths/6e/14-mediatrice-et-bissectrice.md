@@ -281,11 +281,11 @@ Répondre en justifiant :
 5. MA = 5,7 cm et MB = 5,7 cm. M est-il sur la médiatrice de [AB] ?
 
 ::: corrige
-1. Non, car il n’est pas à égale distance de a et de b.
-2. Oui, car il est à égale distance de a et de b.
-3. Oui, car il est à égale distance de a et de b.
-4. Oui, car il est à égale distance de a et de b.
-5. Oui, car il est à égale distance de a et de b.
+1. Non, car il n’est pas à égale distance de A et de B.
+2. Oui, car il est à égale distance de A et de B.
+3. Oui, car il est à égale distance de A et de B.
+4. Oui, car il est à égale distance de A et de B.
+5. Oui, car il est à égale distance de A et de B.
 :::
 
 #### Exercice Sur la médiatrice ? 2
@@ -297,9 +297,9 @@ Répondre en justifiant :
 5. MA = 5,4 cm et MB = 5,4 cm. M est-il sur la médiatrice de [AB] ?
 
 ::: corrige
-1. Oui, car il est à égale distance de a et de b.
-2. Non, car il n’est pas à égale distance de a et de b.
-3. Non, car il n’est pas à égale distance de a et de b.
-4. Non, car il n’est pas à égale distance de a et de b.
-5. Oui, car il est à égale distance de a et de b.
+1. Oui, car il est à égale distance de A et de B.
+2. Non, car il n’est pas à égale distance de A et de B.
+3. Non, car il n’est pas à égale distance de A et de B.
+4. Non, car il n’est pas à égale distance de A et de B.
+5. Oui, car il est à égale distance de A et de B.
 :::

@@ -193,7 +193,7 @@ def _(r):
     x = dec(r, 2, 12, 1); y = x if r.random() < .5 else x + dec(r, 1, 3, 1) * r.choice([1, -1])
     if y <= 0: y = x
     rep = 'oui, car il est à égale distance de A et de B' if x == y else 'non, car il n’est pas à égale distance de A et de B'
-    return f'§MA = {tf(x)} cm et MB = {tf(y)} cm. M est-il sur la médiatrice de [AB] ?', f'§{rep.capitalize()}.'
+    return f'§MA = {tf(x)} cm et MB = {tf(y)} cm. M est-il sur la médiatrice de [AB] ?', f'§{rep[0].upper() + rep[1:]}.'
 
 @gen('angtri')
 def _(r):

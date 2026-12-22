@@ -217,5 +217,5 @@ Il faut $2$ faces de $4$ cm sur $2$ cm, $2$ faces de $4$ cm sur $1$ cm et $2$ fa
 Avec $4$ cubes identiques collés face contre face, combien d’assemblages différents peut-on construire (deux assemblages qu’on peut faire tourner pour qu’ils se superposent comptent pour un seul) ? En dessiner le plus possible.
 
 ::: corrige
-On peut en construire $8$ : la barre de $4$, le carré $2 \times 2$, le T, le L, le S (ou Z), et trois assemblages « en relief » qui ne tiennent pas à plat (dont deux sont images l’un de l’autre dans un miroir). Toute réponse bien justifiée avec au moins les $5$ formes planes est déjà très bien.
+On peut en construire $8$ : la barre de $4$, le carré $2 \times 2$, le T, le L, le S (ou Z), et trois assemblages « en relief » qui ne tiennent pas à plat (dont deux sont l’image l’un de l’autre dans un miroir). Toute réponse bien justifiée avec au moins les $5$ formes planes est déjà très bien.
 :::
