@@ -209,7 +209,7 @@ function page({ meta, html, htmlCorr, nbEx }, avecCorriges, feuille) {
   <p class="compte">${meta.type === 'guide' ? meta.compte : meta.type === 'sujet' ? `2 heures · 20 points · ${nbEx - 1} exercices et une partie d’automatismes${avecCorriges ? ' · corrigé complet' : ''}` : `${nbEx} exercices${avecCorriges ? ', tous corrigés' : ''}`}</p>
 </header>
 <main>${html}</main>
-${avecCorriges && htmlCorr ? `<section class="corriges"><h2>Corrigés</h2>${htmlCorr}</section>` : ''}
+${avecCorriges && htmlCorr ? `<section class="corriges"><h2>Corrigés<small>${meta.type === 'sujet' ? 'Sujet' : 'Chapitre'} ${meta.numero} : ${meta.titre}</small></h2>${htmlCorr}</section>` : ''}
 </body></html>`;
 }
 
