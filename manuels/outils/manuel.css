@@ -63,3 +63,7 @@ h2.saut,.corriges{break-before:page}
 .fig{margin:10px 0 12px;text-align:center;break-inside:avoid}
 .fig svg{max-width:100%;height:auto}
 .fig figcaption{font-size:9pt;color:var(--muted);margin-top:4px}
+/* Fractions : plus d’air pour qu’elles ne se touchent pas d’une ligne à l’autre */
+li:has(.mfrac){margin:.6em 0}
+p:has(.mfrac),td:has(.mfrac){line-height:2.1}
+td:has(.mfrac){padding-top:6px;padding-bottom:6px}

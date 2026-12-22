@@ -113,17 +113,17 @@ Dans tout ce paragraphe, $u$ et $v$ sont deux fonctions dérivables sur un inter
 
 ::: exemple Dériver un produit
 $f(x) = (2x+1)(x-3)$. On pose $u(x) = 2x+1$ et $v(x) = x-3$, donc $u'(x) = 2$ et $v'(x) = 1$.
-$f'(x) = 2(x-3) + (2x+1)\times 1 = 2x - 6 + 2x + 1 = 4x - 5.$
+$$f'(x) = 2(x-3) + (2x+1)\times 1 = 2x - 6 + 2x + 1 = 4x - 5.$$
 :::
 
 ::: exemple Dériver un quotient
 $f(x) = \dfrac{2x+1}{x-1}$ sur $]1\,;+\infty[$. On pose $u(x) = 2x+1$, $v(x) = x-1$, donc $u' = 2$ et $v' = 1$.
-$f'(x) = \dfrac{2(x-1) - (2x+1)\times 1}{(x-1)^2} = \dfrac{-3}{(x-1)^2}.$
+$$f'(x) = \dfrac{2(x-1) - (2x+1)\times 1}{(x-1)^2} = \dfrac{-3}{(x-1)^2}.$$
 :::
 
 ::: exemple Dériver $g(ax+b)$
 $f(x) = \sqrt{2x+5}$ sur $\left]-\tfrac{5}{2}\,;+\infty\right[$. Ici $g(X) = \sqrt{X}$, $a = 2$, $b = 5$, donc
-$f'(x) = 2 \times \dfrac{1}{2\sqrt{2x+5}} = \dfrac{1}{\sqrt{2x+5}}.$
+$$f'(x) = 2 \times \dfrac{1}{2\sqrt{2x+5}} = \dfrac{1}{\sqrt{2x+5}}.$$
 :::
 
 ::: attention Les erreurs les plus fréquentes
@@ -461,7 +461,7 @@ Dériver sur un intervalle où le dénominateur ne s’annule pas.
 1. $f'(x) = \dfrac{2(x-1) - (2x+1)}{(x-1)^2} = \dfrac{-3}{(x-1)^2}$.
 2. $f'(x) = \dfrac{2x(x+2) - x^2}{(x+2)^2} = \dfrac{x^2 + 4x}{(x+2)^2}$.
 3. $f'(x) = \dfrac{3(x^2+1) - (3x-1) \times 2x}{(x^2+1)^2} = \dfrac{-3x^2 + 2x + 3}{(x^2+1)^2}$.
-4. $f'(x) = \dfrac{\frac{1}{2\sqrt{x}}(x+1) - \sqrt{x}}{(x+1)^2}$. On multiplie en haut et en bas par $2\sqrt{x}$ : $f'(x) = \dfrac{(x+1) - 2x}{2\sqrt{x}(x+1)^2} = \dfrac{1 - x}{2\sqrt{x}(x+1)^2}$.
+4. $$f'(x) = \dfrac{\frac{1}{2\sqrt{x}}(x+1) - \sqrt{x}}{(x+1)^2}.$$ On multiplie en haut et en bas par $2\sqrt{x}$ : $$f'(x) = \dfrac{(x+1) - 2x}{2\sqrt{x}(x+1)^2} = \dfrac{1 - x}{2\sqrt{x}(x+1)^2}.$$
 5. $f'(x) = \dfrac{(x^2+3) - (x+1) \times 2x}{(x^2+3)^2} = \dfrac{-x^2 - 2x + 3}{(x^2+3)^2}$.
 :::
 

@@ -1,0 +1,37 @@
+// Vérifie la mise en page des chapitres fabriqués (_build) : formules qui se chevauchent, fractions trop serrées
+// ou coupées en fin de ligne, formules et tableaux qui débordent.
+// Usage : node manuels/verifications/mise-en-page.js manuels/_build
+const { chromium } = require(require.resolve('playwright', { paths: [__dirname + '/../outils'] }));
+const fs = require('fs'), path = require('path');
+const dir = path.resolve(process.argv[2] || path.join(__dirname, '..', '_build'));
+const files = [];
+(function walk(d){ for (const f of fs.readdirSync(d)) { const p = path.join(d,f); if (fs.statSync(p).isDirectory()) walk(p); else if (p.endsWith('-corrige.html')) files.push(p); } })(dir);
+(async () => {
+  const b = await chromium.launch(); const pg = await b.newPage({ viewport: { width: 680, height: 1000 } });
+  await pg.emulateMedia({ media: 'print' });
+  for (const f of files.sort()) {
+    await pg.goto('file://' + f); await pg.evaluate(() => document.fonts.ready);
+    const pb = await pg.evaluate(() => {
+      const out = [];
+      const txt = e => (e.closest('li,p,td,.katex-display')||e).textContent.replace(/\s+/g,' ').slice(0,70);
+      const ks = [...document.querySelectorAll('.katex')].filter(k => !k.parentElement.closest('.katex'));
+      const R = ks.map(k => [...k.getClientRects()]);
+      for (let i = 0; i < ks.length; i++) for (let j = i+1; j < Math.min(ks.length, i+40); j++) {
+        for (const a of R[i]) for (const c of R[j]) if (a.width && c.width && a.left < c.right-1 && c.left < a.right-1 && a.top < c.bottom-2 && c.top < a.bottom-2) out.push('CHEVAUCHEMENT : [' + ks[i].textContent.slice(0,30) + '] ⟷ [' + ks[j].textContent.slice(0,30) + '] h=' + Math.round(a.height)+'/'+Math.round(c.height)+' recouvrement=' + Math.round(Math.min(a.bottom,c.bottom)-Math.max(a.top,c.top)));
+      }
+      const G = ks.map(k => [...k.querySelectorAll('.katex-html *')].filter(e => !e.children.length && e.textContent.trim()).map(e => e.getBoundingClientRect()).filter(r => r.width > 0));
+      for (let i = 0; i < ks.length; i++) for (let j = i+1; j < Math.min(ks.length, i+8); j++) {
+        let worst = 99;
+        for (const a of G[i]) for (const c of G[j]) if (a.left < c.right - 1 && c.left < a.right - 1 && Math.abs((a.top+a.bottom)/2 - (c.top+c.bottom)/2) > 8) worst = Math.min(worst, Math.max(c.top - a.bottom, a.top - c.bottom));
+        if (worst < -0.5) out.push('TROP SERRÉ : [' + ks[i].textContent.slice(0,25) + '] / [' + ks[j].textContent.slice(0,25) + '] écart=' + worst.toFixed(1));
+      }
+      for (const k of ks) if (!k.closest('.katex-display') && k.getClientRects().length > 1 && k.querySelector('.mfrac')) out.push('FRACTION COUPÉE EN FIN DE LIGNE : [' + k.textContent.slice(0,40) + ']');
+      for (const d of document.querySelectorAll('.katex-display')) if (d.scrollWidth > d.clientWidth + 2) out.push('FORMULE COUPÉE : ' + txt(d));
+      for (const t of document.querySelectorAll('table')) { const p = t.parentElement; if (t.getBoundingClientRect().right > p.getBoundingClientRect().right + 2) out.push('TABLEAU TROP LARGE : ' + t.textContent.slice(0,60)); }
+      for (const s of document.querySelectorAll('svg')) { const p = s.parentElement; if (s.getBoundingClientRect().right > document.body.getBoundingClientRect().right + 2) out.push('FIGURE TROP LARGE'); }
+      return out;
+    });
+    if (pb.length) console.log('## ' + path.basename(f) + '\n  ' + [...new Set(pb)].join('\n  '));
+  }
+  await b.close(); console.log('fin', files.length, 'fichiers');
+})();

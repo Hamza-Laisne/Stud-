@@ -332,7 +332,10 @@ Inventer un problème dont la solution se calcule avec $\dfrac{1}{2} + \dfrac{1}
 
 ::: corrige
 Exemple : « Sami boit $\dfrac{1}{2}$ L d’eau le matin et $\dfrac{1}{4}$ L l’après-midi. Combien a-t-il bu ? »
-Réponse : $\dfrac{2}{4} + \dfrac{1}{4} = \dfrac{3}{4}$ L. (Toute situation où l’on ajoute une moitié et un quart d’une même unité convient.)
+
+Réponse : $\dfrac{2}{4} + \dfrac{1}{4} = \dfrac{3}{4}$ L.
+
+(Toute situation où l’on ajoute une moitié et un quart d’une même unité convient.)
 :::
 
 #### Exercice Défi
