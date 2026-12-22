@@ -19,6 +19,7 @@
 <meta property="og:image:alt" content="Stud+ : cours de maths et physique-chimie à domicile, 25 € de l’heure après crédit d’impôt immédiat">
 <meta name="theme-color" content="#FFC531">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../brand/icone-stud-plus.svg">
 <link rel="icon" type="image/png" href="../favicon.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <script>document.documentElement.classList.add('js')</script>
@@ -398,6 +399,10 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
 .vids figure{transition:transform .3s}
 @media(hover:hover){.vids figure:hover{transform:rotate(0) scale(1.04)!important}}
 .vids video{width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;display:block}
+.vids figure{position:relative}
+.vplay{position:absolute;right:10px;bottom:10px;z-index:2;width:44px;height:44px;display:grid;place-items:center;border:2px solid var(--ink);border-radius:50%;background:#fff;color:var(--ink);cursor:pointer;box-shadow:3px 3px 0 var(--ink)}
+.vplay svg{width:18px;height:18px;fill:currentColor}.vplay .i-play{display:none}.vplay.paused .i-play{display:block}.vplay.paused .i-pause{display:none}
+.vplay:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
 .js .hero .in{opacity:0;animation:hin .7s cubic-bezier(.2,.7,.2,1) forwards}
 @keyframes hin{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
 .js .hero .price.in{animation:pricein .6s cubic-bezier(.3,1.6,.5,1) forwards}
@@ -424,7 +429,7 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
 
 <header class="nav">
   <div class="wrap nav-in">
-    <a class="logo" href="#top" aria-label="Stud+, retour en haut"><img src="../brand/logo-stud-plus.svg" alt="Stud+" width="94" height="38"></a>
+    <a class="logo" href="#top" aria-label="Stud+, retour en haut"><img src="../brand/logo-stud-plus.svg" alt="Stud+" width="94" height="38" fetchpriority="high"></a>
     <ul id="nav-links">
       <li><a href="#suivi">Le suivi</a></li>
       <li><a href="#prof">Le prof</a></li>
@@ -738,10 +743,10 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
       <p>Chaque semaine, des défis sans calculatrice en vidéo, de la 6<sup>e</sup> à la terminale, à retrouver sur TikTok et Instagram.</p>
     </div>
     <div class="vids">
-      <figure class="rv" style="--r:-2deg"><video src="img/video-01-defis-5e.mp4" poster="img/video-01-defis-5e.jpg" muted loop playsinline autoplay preload="metadata"></video><figcaption class="sr">Défi vidéo : as-tu vraiment le niveau 5e ?</figcaption></figure>
-      <figure class="rv" style="--r:2deg"><img src="img/video-02-defis-4e.jpg" alt="Défi vidéo : as-tu vraiment le niveau 4e ?" loading="lazy" decoding="async" width="540" height="960"></figure>
-      <figure class="rv" style="--r:-1deg"><img src="img/video-07-defis-tle.jpg" alt="Défi vidéo : as-tu vraiment le niveau terminale ?" loading="lazy" decoding="async" width="540" height="960"></figure>
-      <figure class="rv" style="--r:3deg"><img src="img/video-12-pc-tle.jpg" alt="Défi vidéo de physique-chimie : as-tu vraiment le niveau terminale ?" loading="lazy" decoding="async" width="540" height="960"></figure>
+      <figure class="rv" style="--r:-2deg"><button class="vplay" type="button" aria-label="Mettre la vidéo en pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" d="M8 5.5v13l10.5-6.5z"/></svg></button><video src="img/video-01-defis-5e.mp4" poster="img/video-01-defis-5e.webp" muted loop playsinline autoplay preload="metadata"></video><figcaption class="sr">Défi vidéo : as-tu vraiment le niveau 5e ?</figcaption></figure>
+      <figure class="rv" style="--r:2deg"><img src="img/video-02-defis-4e.webp" alt="Défi vidéo : as-tu vraiment le niveau 4e ?" loading="lazy" decoding="async" width="540" height="960"></figure>
+      <figure class="rv" style="--r:-1deg"><img src="img/video-07-defis-tle.webp" alt="Défi vidéo : as-tu vraiment le niveau terminale ?" loading="lazy" decoding="async" width="540" height="960"></figure>
+      <figure class="rv" style="--r:3deg"><img src="img/video-12-pc-tle.webp" alt="Défi vidéo de physique-chimie : as-tu vraiment le niveau terminale ?" loading="lazy" decoding="async" width="540" height="960"></figure>
     </div>
   </div>
 </section>
@@ -943,9 +948,11 @@ function showLevel(b) {
   document.getElementById('pgo').href = 'https://wa.me/33782923889?text=' + encodeURIComponent('Bonjour Hamza, je souhaite des informations sur les cours Stud+ (' + b.textContent + ', objectif : ' + d.e + ').');
   const pr = document.getElementById('prog');
   pr.setAttribute('aria-labelledby', b.id);
-  pr.classList.remove('sw'); void pr.offsetWidth; pr.classList.add('sw');
+  if (lvReady) { pr.classList.remove('sw'); void pr.offsetWidth; pr.classList.add('sw'); }
 }
+let lvReady = false;
 tabs(lvBtns, showLevel);
+lvReady = true;
 showLevel(lvBtns[0]);
 
 /* Calculateur : taux horaire après crédit d'impôt (25 ou 35 €), séances de 2 h, 4 semaines */
@@ -975,6 +982,17 @@ document.getElementById('n-minus').onclick = () => { if (n > 1) { n--; sim(); } 
 document.getElementById('n-plus').onclick = () => { if (n < 4) { n++; sim(); } };
 document.querySelectorAll('input[name="f"]').forEach(r => r.addEventListener('change', sim));
 sim();
+
+/* Vidéo du défi : bouton pause, arrêt hors écran, pas de lecture automatique si l'utilisateur limite les animations */
+{
+  const v = document.querySelector('.vids video'), vb = document.querySelector('.vplay');
+  let userPaused = reduce;
+  const ui = () => { const p = v.paused; vb.classList.toggle('paused', p); vb.setAttribute('aria-label', p ? 'Lire la vidéo' : 'Mettre la vidéo en pause'); };
+  if (reduce) { v.removeAttribute('autoplay'); v.pause(); }
+  vb.addEventListener('click', () => { if (v.paused) { userPaused = false; v.play().catch(() => {}); } else { userPaused = true; v.pause(); } });
+  v.addEventListener('play', ui); v.addEventListener('pause', ui); ui();
+  if ('IntersectionObserver' in window) new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting) v.pause(); else if (!userPaused) v.play().catch(() => {}); }), { threshold: .25 }).observe(v);
+}
 
 document.getElementById('copy-num').addEventListener('click', e => {
   const b = e.currentTarget;
