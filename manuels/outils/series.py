@@ -484,10 +484,117 @@ def _(r):
         k = r.randint(2, N - 1); q = N - k; return f'§Dé équilibré à ${N}$ faces numérotées de $1$ à ${N}$. Probabilité d’obtenir un nombre strictement plus grand que ${k}$ ?', f'§${fr_raw(q, N)}' + (f' = {fr(F(q, N))}' if gcd(q, N) > 1 else '') + '$'
     k = r.choice([2, 3, 4, 5]); q = N // k; return f'§Dé équilibré à ${N}$ faces numérotées de $1$ à ${N}$. Probabilité d’obtenir un multiple de ${k}$ ?', f'§${fr_raw(q, N)}' + (f' = {fr(F(q, N))}' if gcd(q, N) > 1 else '') + '$'
 
+# ---------- 4e ----------
+def fq(x):
+    """Fraction signée, le signe devant le trait."""
+    x = F(x); a = abs(x); t = str(a.numerator) if a.denominator == 1 else fr_raw(a.numerator, a.denominator)
+    return ('-' if x < 0 else '') + t
+def fpar(x): return f'\\left({fq(x)}\\right)' if x < 0 else fq(x)
+def fraleat(r, m=9, signe=.4):
+    while True:
+        b = r.randint(2, m); a = r.randint(1, m + 3)
+        if gcd(a, b) == 1: return F(a, b) * (-1 if r.random() < signe else 1)
+
+@gen('mulrel')
+def _(r):
+    while True:
+        a, b = rel(r, 12, r.choice([0, 0, 1])), rel(r, 10, 0)
+        if min(abs(a), abs(b)) > 1 and min(a, b) < 0: break
+    return f'{f(a)} \\times {par_(b)}', a * b
+
+@gen('divrel')
+def _(r):
+    while True:
+        b, q = rel(r, 10, 0), rel(r, 12, r.choice([0, 0, 1]))
+        if min(abs(b), abs(q)) > 1 and min(b, q) < 0: break
+    return f'{f(b * q)} \\div {par_(b)}', q
+
+@gen('prodrel')
+def _(r):
+    L = [D(r.choice([-1, 1, -1]) * r.randint(2, 5)) for _ in range(r.choice([3, 4]))]
+    if min(L) > 0: L[1] = -L[1]
+    k = sum(x < 0 for x in L); p = D(1)
+    for x in L: p *= x
+    return f(L[0]) + ''.join(f' \\times {par_(x)}' for x in L[1:]), f'§${k}$ facteur{"s" if k > 1 else ""} négatif{"s" if k > 1 else ""} : le produit est {"négatif" if k % 2 else "positif"} et vaut ${f(p)}$.'
+
+@gen('priorel')
+def _(r):
+    while True:
+        a, b, c = rel(r, 12, 0), rel(r, 9, 0), rel(r, 9, 0)
+        if min(abs(b), abs(c)) > 1 and min(b, c) < 0 and a + b: break
+    t = r.randint(0, 2)
+    if t == 0: return f'{f(a)} + {par_(b)} \\times {par_(c)}', f'{f(a)} + {par_(b * c)} = {f(a + b * c)}'
+    if t == 1: return f'{f(a)} - {par_(b)} \\times {par_(c)}', f'{f(a)} - {par_(b * c)} = {f(a - b * c)}'
+    d = a + b; return f'({f(a)} {"+" if b > 0 else "-"} {f(abs(b))}) \\times {par_(c)}', f'{f(d)} \\times {par_(c)} = {f(d * c)}'
+
+@gen('facprem')
+def _(r):
+    while True:
+        N = 1; P = []
+        for p in r.choices([2, 2, 2, 3, 3, 5, 5, 7, 11, 13], k=r.choice([3, 4, 5])): N *= p; P.append(p)
+        if 40 <= N <= 1500 and len(set(P)) > 1: break
+    P.sort(); e = ' \\times '.join(str(p) if P.count(p) == 1 else f'{p}^{{{P.count(p)}}}' for p in sorted(set(P)))
+    return f(N), f'{f(N)} = {e}'
+
+@gen('irred')
+def _(r):
+    while True:
+        a, b, k = r.randint(2, 15), r.randint(2, 15), r.choice([6, 10, 12, 14, 15, 18, 21, 22, 26, 30, 35])
+        if gcd(a, b) == 1 and a * k < 400 and b * k < 400: return fr_raw(a * k, b * k), f'\\dfrac{{{a} \\times {k}}}{{{b} \\times {k}}} = {fr_raw(a, b)}'
+
+@gen('fracaddrel')
+def _(r):
+    while True:
+        a, b = fraleat(r), fraleat(r); op = r.choice([1, -1])
+        if a.denominator != b.denominator and (a < 0 or b < 0 or op < 0): break
+    m = a.denominator * b.denominator // gcd(a.denominator, b.denominator); u, v = a * m, b * m; t = u + op * v
+    sig = lambda z: ('-' if z < 0 else '') + fr_raw(abs(int(z)), m); par = lambda z: f'\\left({sig(z)}\\right)' if z < 0 else sig(z)
+    e = f'{sig(u)} {"+" if op > 0 else "-"} {par(v)} = {sig(t) if t else 0}'
+    return f'{fq(a)} {"+" if op > 0 else "-"} {fpar(b)}', e + (f' = {fq(a + op * b)}' if t and gcd(int(abs(t)), m) > 1 else '')
+
+@gen('fracmul')
+def _(r):
+    a, b = fraleat(r), fraleat(r, 9, .35); p = a * b; N, M = abs(a.numerator * b.numerator), a.denominator * b.denominator; s = '-' if p < 0 else ''
+    return f'{fq(a)} \\times {fpar(b)}', f'{s}\\dfrac{{{abs(a.numerator)} \\times {abs(b.numerator)}}}{{{a.denominator} \\times {b.denominator}}} = {s}{fr_raw(N, M)}' + (f' = {fq(p)}' if gcd(N, M) > 1 else '')
+
+@gen('fracdiv')
+def _(r):
+    a, b = fraleat(r), fraleat(r, 9, .35)
+    if r.random() < .25: b = F(r.randint(2, 9))
+    p = a / b; i = 1 / b; N, M = abs(a.numerator * i.numerator), a.denominator * i.denominator; s = '-' if p < 0 else ''
+    return f'{fq(a)} \\div {fpar(b)}', f'{fq(a)} \\times {fpar(i)} = {s}{fr_raw(N, M)}' + (f' = {fq(p)}' if gcd(N, M) > 1 else '')
+
+@gen('puis')
+def _(r):
+    a = r.choice([-5, -4, -3, -2, 2, 3, 4, 5, 10]); n = r.randint(2, 4 if abs(a) > 2 else 6); t = r.random()
+    if a < 0 and t < .35: return f'{a}^{{{n}}}', f'-({" \\times ".join([str(-a)] * n)}) = {f(-(-a) ** n)}'
+    return (f'({a})' if a < 0 else str(a)) + f'^{{{n}}}', ' \\times '.join([f'({a})' if a < 0 else str(a)] * n) + f' = {f(a ** n)}'
+
+@gen('scient')
+def _(r):
+    m = D(r.randint(100, 999)) / 100; m = m if m % 1 else m + D('0.5'); k = r.choice([-6, -5, -4, -3, -2, 3, 4, 5, 6, 7])
+    x = m * D(10) ** k; return f(x), f'{f(m)} \\times 10^{{{k}}}'
+
+@gen('scientinv')
+def _(r):
+    m = D(r.randint(11, 99)) / 10; k = r.choice([-5, -4, -3, -2, -1, 2, 3, 4, 5, 6]); return f'{f(m)} \\times 10^{{{k}}}', m * D(10) ** k
+
+@gen('puis10')
+def _(r):
+    a, b = r.randint(-6, 8), r.randint(-6, 6)
+    while a == 0 or b == 0: a, b = r.randint(-6, 8), r.randint(-6, 6)
+    if r.random() < .55: return f'10^{{{a}}} \\times 10^{{{b}}}', f'10^{{{a} + {par_(D(b))}}} = 10^{{{a + b}}}'
+    return f'\\dfrac{{10^{{{a}}}}}{{10^{{{b}}}}}', f'10^{{{a} - {par_(D(b))}}} = 10^{{{a - b}}}'
+
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):
-        items = [GEN[typ](r) for _ in range(par)]
+        items, vus = [], set()
+        for _ in range(par * 40):
+            it = GEN[typ](r)
+            if it[0] not in vus: vus.add(it[0]); items.append(it)
+            if len(items) == par: break
         out.append(f'#### Exercice {titre} {i+1}\nCalculer :\n' + '\n'.join(f'{k+1}. ' + (q[1:] if q.startswith('§') else f'${q}$') for k, (q, _) in enumerate(items)))
         out.append('::: corrige\n' + '\n'.join(f'{k+1}. ' + (a[1:] if isinstance(a, str) and a.startswith('§') else f'${a if isinstance(a, str) else f(a)}$') for k, (_, a) in enumerate(items)) + '\n:::')
     return '\n\n'.join(out)
