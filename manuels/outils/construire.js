@@ -67,6 +67,25 @@ const finir = (html, maths) => html.split(/(<[^>]+>)/).map((x, i) => i % 2 ? x :
     maths[+i].includes('katex court') && maths[+i].replace(/<[^>]*>/g, '').length <= 6 ? `<span class="nw">${mot}\u00a0⟦M${i}⟧${p}</span>` : tout)
   .replace(/ ([\p{L}’]{1,4}[.!?])(?=\s*(?:<\/(?:p|li)>|<br>))/gu, '\u00a0$1');
 
+// Deux fractions l'une sous l'autre se touchent parfois quand une ligne passe à la suivante : on écarte les lignes de ce paragraphe.
+async function aerer(p, h) {
+  await p.setViewportSize({ width: 680, height: 1000 }); await p.emulateMedia({ media: 'print' });
+  const n = await p.evaluate(() => {
+    const vus = new Set();
+    for (const inter of ['2.6', '3', '3.4']) {
+      const serre = new Set(), ks = [...document.querySelectorAll('.katex')].filter(k => !k.parentElement.closest('.katex'));
+      const G = ks.map(k => [...k.querySelectorAll('.katex-html *')].filter(e => !e.children.length && e.textContent.trim()).map(e => e.getBoundingClientRect()).filter(r => r.width > 0));
+      ks.forEach((k, i) => { const z = k.closest('li,p'); if (!z || !z.querySelector('.mfrac') || k.closest('.katex-display')) return;
+        for (let j = i + 1; j < Math.min(ks.length, i + 8); j++) { if (ks[j].closest('li,p') !== z) continue;
+          for (const a of G[i]) for (const c of G[j]) if (a.left < c.right - 1 && c.left < a.right - 1 && Math.abs((a.top + a.bottom) / 2 - (c.top + c.bottom) / 2) > 8 && Math.max(c.top - a.bottom, a.top - c.bottom) < 0.5) serre.add(z); } });
+      if (!serre.size) break;
+      for (const z of serre) { z.style.setProperty('line-height', inter, 'important'); vus.add(z); }
+    }
+    return vus.size;
+  });
+  if (n) fs.writeFileSync(h, await p.content());
+}
+
 /* ---------- Lecture d'une fiche ---------- */
 function lireFiche(fichier) {
   const brut = fs.readFileSync(fichier, 'utf8');
@@ -249,6 +268,7 @@ async function main() {
       fs.mkdirSync(path.dirname(pdf), { recursive: true });
       await p.goto('file://' + h);
       await p.evaluate(() => document.fonts.ready);
+      await aerer(p, h);
       await p.pdf({ path: pdf, format: 'A4', printBackground: true, margin: { top: '16mm', bottom: '18mm', left: '15mm', right: '15mm' },
         displayHeaderFooter: true, headerTemplate: '<span></span>',
         footerTemplate: `<div style="width:100%;font:9px Helvetica,Arial;color:#6B7290;padding:0 15mm;display:flex;justify-content:space-between"><span>Stud+ · ${ch.meta.niveau} · ${ch.meta.titre.replace(/</g, '&lt;')}</span><span>07 82 92 38 89 · studplus.fr</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>` });

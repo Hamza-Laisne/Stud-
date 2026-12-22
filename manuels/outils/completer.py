@@ -4,7 +4,7 @@
 Usage : python3 manuels/outils/completer.py fiche.md …"""
 import re, sys, os
 sys.path.insert(0, os.path.dirname(__file__))
-import figures, series, series1re
+import figures, series, series1re, seriestle
 for p in sys.argv[1:]:
     s = open(p, encoding='utf-8').read()
     s = re.sub(r'\[\[fig: (.*?)\]\]\n', lambda m: eval(m[1].replace('\n', ' '), dict(vars(figures))) + '\n\n', s, flags=re.S)

@@ -69,7 +69,11 @@ def placer(cands, polys, pris, s=10.5, mini=1.8, w=500):
         if all(ecart(b, q) >= mini for q in polys) and all(b[2] < p[0] or p[2] < b[0] or b[3] < p[1] or p[3] < b[1] for p in pris):
             pris.append(b); return x, y, t, a
 
-def repere(x0, x1, y0, y1, pts=None, u=22, courbe=None, nuage=None, px=1, py=1, lx='', ly='', leg='', seg=None, ux=None, uy=None, pas_lab=1, polys=(), pris=None):
+def _pi(k):
+    """k × π/2 en toutes lettres : π/2, π, 3π/2, 2π…"""
+    a = abs(k); return ('−' if k < 0 else '') + (('' if a == 2 else str(a // 2)) + 'π' if a % 2 == 0 else ('' if a == 1 else str(a)) + 'π/2')
+
+def repere(x0, x1, y0, y1, pts=None, u=22, courbe=None, nuage=None, px=1, py=1, lx='', ly='', leg='', seg=None, ux=None, uy=None, pas_lab=1, polys=(), pris=None, nu=False):
     """Repère orthogonal. px, py : valeur d'une graduation. courbe : liste de points reliés ; nuage : points sans nom."""
     ux, uy = ux or u, uy or u
     G, B = (38 if x0 >= 0 else 14), 24
@@ -83,15 +87,18 @@ def repere(x0, x1, y0, y1, pts=None, u=22, courbe=None, nuage=None, px=1, py=1, 
     o += [L(X(x0), Y(ay), X(x1) + 9, Y(ay), w=1.8), L(X(ax), Y(y0), X(ax), Y(y1) - 9, w=1.8)]
     o += [f'<path d="M{X(x1)+4:.1f} {Y(ay)-4:.1f}L{X(x1)+10:.1f} {Y(ay):.1f}L{X(x1)+4:.1f} {Y(ay)+4:.1f}M{X(ax)-4:.1f} {Y(y1)-4:.1f}L{X(ax):.1f} {Y(y1)-10:.1f}L{X(ax)+4:.1f} {Y(y1)-4:.1f}" fill="none" stroke="{INK}" stroke-width="1.6"/>']
     base, o = o, []; f = lambda v: n(int(v) if v == int(v) else float(v))
+    if abs(px / math.pi * 2 - round(px / math.pi * 2)) < 1e-9 and px > 1: f = lambda v: _pi(round(2 * v / math.pi)) if round(v, 9) in {round(x0 + i * px, 9) for i in range(99)} else n(int(v) if v == int(v) else float(v))   # graduations en multiples de π
     traces = list(polys) + ([[(X(a), Y(b)) for a, b in courbe]] if courbe else []) + [[(X(a[0]), Y(a[1])), (X(b[0]), Y(b[1]))] for a, b in seg or []]
     pris = [] if pris is None else pris
     def mettre(c, s=10.5, w=500):
+        if nu: return   # repère sans graduations écrites
         r = placer(c, traces, pris, s, w=w)
         if r: o.append(T(r[0], r[1], r[2], s=s, a=r[3], w=w))
         else: print('  ! graduation sans place :', c[0][2])
     for i in range(0, round((x1 - x0) / px) + 1, pas_lab):
         v = x0 + i * px
-        if v != 0 or x0 >= 0: mettre([(X(v) + d, Y(ay) + h, f(v), 'middle') for h, d in ((14, 0), (14, 4), (14, -4), (14, 7), (14, -7), (-6, 0), (-6, 5), (-6, -5), (-6, 8), (-6, -8))])
+        if abs(v) < 1e-9: v = 0
+        if v != 0 or x0 >= 0: mettre([(X(v) + d, Y(ay) + h, f(v), 'middle') for h, d in ((14, 0), (14, 4), (14, -4), (14, 7), (14, -7), (-6, 0), (-6, 5), (-6, -5), (-6, 8), (-6, -8)) + (((14, 13), (14, -13), (14, 16), (14, -16), (-6, 14), (-6, -14), (-6, 18), (-6, -18)) if px > 1.5 and px != int(px) else ())])
     for j in range(round((y1 - y0) / py) + 1):
         v = y0 + j * py
         if v != 0: mettre([(X(ax) - 6, Y(v) + 4 + d, f(v), 'end') for d in (0, -4, 4)] + [(X(ax) + e, Y(v) + 4 + d, f(v), 'start') for e in (6, 3) for d in (0, -4, 4, -7, 7)] + [(X(ax) - 3, Y(v) + 4 + d, f(v), 'end') for d in (0, -4, 4, -7, 7)])
@@ -334,7 +341,7 @@ def emboite(am, mb, haut=2.6, bc=4.2, ap=1.1, noms='AMBNC', textes=(), leg='', k
 def TX(x, y, t, c=INK, s=13, a='middle', w=500):
     """Texte où « p/q » (nombres) devient une fraction superposée, « vec:AB » une flèche au-dessus des lettres."""
     t = str(t).replace('-', '−')
-    m = re.fullmatch(r'(−?)(\w+)/(\w+)', t)
+    m = re.fullmatch(r'(−?)([\w√]+)/([\w√]+)', t)
     if m:
         l = max(len(m[2]), len(m[3])) * 7.4 + 3; g = 9 if m[1] else 0; x0 = x + (0 if a == 'middle' else (l + g) / 2 if a == 'start' else -(l + g) / 2) + g / 2
         return (T(x0 - l / 2 - 5, y, '−', c, s, w=w) if g else '') + T(x0, y - 7, m[2], c, s - 1, w=w) + L(x0 - l / 2, y - 4, x0 + l / 2, y - 4, c, 1.1) + T(x0, y + 8.5, m[3], c, s - 1, w=w)
@@ -385,18 +392,18 @@ def tsigne(xs, lignes, G=100, pas=74, leg=''):
 
 def tvar(xs, vals, nom='f', G=70, pas=84, leg='', barres=()):
     """Tableau de variations. vals : (texte, niveau 0 bas … 1 haut) pour chaque x, texte '' si rien ; barres : indices des doubles barres
-    (la valeur est alors un couple (niveau à gauche, niveau à droite))."""
+    (la valeur est alors un couple (niveau à gauche, niveau à droite), suivi si besoin des deux limites écrites de part et d'autre)."""
     dem = lambda i: 22 if i in barres else max(22, 9 + 3.9 * max(len(str(vals[i][0]).split('/')[0]), len(str(xs[i]).split('/')[0])))
     mg, md = dem(0), dem(len(xs) - 1) + 4
     W = G + pas * (len(xs) - 1) + mg + md; X = lambda i: G + mg + i * pas; o = _cadre(W, [32, 92], G); o += [T(G / 2 + 2, 25, 'x', i=True, s=14), T(G / 2 + 2, 88, nom, s=14, i=True)]; Y = lambda q: 118 - 62 * q
     for i, v in enumerate(xs): o.append(TX(X(i), 25, v))
     P = []
     for i, v in enumerate(vals):
-        if i in barres: o += [L(X(i) - 2, 36, X(i) - 2, 128, w=1.2), L(X(i) + 2, 36, X(i) + 2, 128, w=1.2)]; P.append((X(i), Y(v[0]), Y(v[1]), 9)); continue
-        t, q = v; P.append((X(i), Y(q), Y(q), 7 + 3.6 * len(str(t).split('/')[0]) if t != '' else 3))
+        if i in barres: o += [L(X(i) - 2, 36, X(i) - 2, 128, w=1.2), L(X(i) + 2, 36, X(i) + 2, 128, w=1.2)]; P.append((X(i), Y(v[0]), Y(v[1]), 9 if len(v) == 2 else 30)); [o.append(TX(X(i) + d, Y(q) + 5, t, w=600)) for d, q, t in ((-20, v[0], v[2]), (20, v[1], v[3])) if t] if len(v) > 2 else 0; continue
+        t, q = v; P.append((X(i), Y(q), Y(q), (4 + 3.7 * (max(map(len, t.split('/'))) if re.fullmatch('-?[\\w√]+/[\\w√]+', t) else len(t)), 16 if '/' in t and ' ' not in t else 9) if t != '' else 3))
         if t != '': o.append(TX(X(i), Y(q) + 5, t, w=600))
     for (xa, _, ya, ra), (xb, yb, _, rb) in zip(P, P[1:]):
-        d = math.hypot(xb - xa, yb - ya); ux, uy = (xb - xa) / d, (yb - ya) / d; ra += 5; rb += 5
+        d = math.hypot(xb - xa, yb - ya); ux, uy = (xb - xa) / d, (yb - ya) / d; ra, rb = (z + 5 if not isinstance(z, tuple) else 5 + min(z[0] / (abs(ux) or 1e-9), z[1] / (abs(uy) or 1e-9)) for z in (ra, rb))
         o.append(fleche(xa + ra * ux, ya + ra * uy, xb - rb * ux, yb - rb * uy, BLUE, 1.7))
     return svg(W, 132, o, leg)
 
@@ -452,7 +459,7 @@ def plan(x0, x1, y0, y1, f=(), pts=None, vec=(), seg=(), pointilles=(), textes=(
         if lib: ap.append(_halo(T(X(a) + dx, Y(b) + dy + (4 if dy > 0 else 0), lib, INK, 13, 'middle', 700))); kw.setdefault('pris', []).append(boite(X(a) + dx, Y(b) + dy, lib, 13))
         polys.append([(X(a) - 3, Y(b)), (X(a) + 3, Y(b))])
     for x, y, t, c in textes: ap.append(_halo(TX(X(x), Y(y) + 4, t, c, 13, w=700))); kw.setdefault('pris', []).append(boite(X(x), Y(y) + 4, str(t), 13))
-    s = repere(x0, x1, y0, y1, u=u, polys=polys, leg=leg, **kw); i = s.index('<text'); s = s[:i] + ''.join(o) + s[i:]
+    s = repere(x0, x1, y0, y1, u=u, polys=polys, leg=leg, **kw); i = s.index('<text') if '<text' in s else s.index('</svg>'); s = s[:i] + ''.join(o) + s[i:]
     return s.replace('</svg>', ''.join(ap) + '</svg>')
 
 def arbre(noeuds, L_=100, h=34, leg='', titre=None):
