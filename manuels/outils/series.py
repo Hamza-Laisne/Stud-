@@ -111,6 +111,15 @@ def _(r):
     reel = c * e
     return f'§Échelle 1/{tf(e)} : {tf(c)} cm sur le plan.', f'§{tf(c)} × {tf(e)} = {tf(reel)} cm, soit {tf(reel / 100)} m.'
 
+@gen('priorites')
+def _(r):
+    a, b, c = r.randint(2, 20), r.randint(2, 9), r.randint(2, 9)
+    forms = [(f'{a} + {b} \\times {c}', a + b * c), (f'({a} + {b}) \\times {c}', (a + b) * c),
+             (f'{a * c + b * c} - {b} \\times {c}', a * c), (f'{a * b} \\div {b} + {c}', a + c),
+             (f'{(a + c) * b} \\div ({a} + {c})', b), (f'{b} \\times {c} - {b} + {a}', b * c - b + a),
+             (f'{a} \\times ({b + c} - {c})', a * b)]
+    q, v = r.choice(forms); return q, D(v)
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):
