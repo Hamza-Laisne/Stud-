@@ -420,7 +420,7 @@ On veut démontrer qu’il existe une seule fonction $f$ dérivable sur $\mathbb
 2. $\mathrm{e}^{-7}$
 3. $\mathrm{e}^{-2}$
 4. $\mathrm{e}^{-4}$
-5. $\mathrm{e}^{1}$
+5. $\mathrm{e}$, c’est-à-dire $\mathrm{e}^1$
 6. $\mathrm{e}^{2}$
 7. $\mathrm{e}^{3x + 3}$
 8. $\mathrm{e}^{7x - 2}$

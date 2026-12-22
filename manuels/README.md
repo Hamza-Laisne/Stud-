@@ -11,7 +11,7 @@ Tout le contenu est rédigé pour Stud+, à partir des programmes officiels de l
   - `chapitre.pdf` : version **élève** (cours + exercices, sans les corrigés) ;
   - `chapitre-corrige.pdf` : version **complète**, avec tous les corrigés à la fin.
 - `outils/` : le programme qui fabrique les PDF.
-- `verifications/` : contrôle des calculs (`egalites.py`, `series-2de.py`…) et de la mise en page (`mise-en-page.js`).
+- `verifications/` : contrôle des calculs (`egalites.py`, `series-2de.py`, `series-1re.py`, `python-1re.py`…) et de la mise en page (`mise-en-page.js`).
 
 ## Fabriquer les PDF
 
@@ -73,7 +73,7 @@ Chaque niveau suit le programme officiel en vigueur. Les textes de référence u
 
 **2ⁿᵈᵉ** (programme 2026) ✅ Arithmétique · ✅ Ensembles de nombres et intervalles · ✅ Valeur absolue et encadrements · ✅ Fractions, puissances et racines carrées · ✅ Calcul littéral et identités remarquables · ✅ Équations · ✅ Inégalités et inéquations · ✅ Notion de fonction · ✅ Fonctions affines · ✅ Variations et extremums · ✅ Fonctions de référence · ✅ Tableaux de signes · ✅ Vecteurs · ✅ Vecteurs et coordonnées · ✅ Droites du plan · ✅ Proportions et évolutions · ✅ Statistiques · ✅ Tableaux croisés et fréquences · ✅ Probabilités · ✅ Probabilités conditionnelles · ✅ Programmer en Python · ✅ Logique et raisonnement
 
-**1ʳᵉ spécialité** ⬜ Second degré · ⬜ Suites · ⬜ Suites arithmétiques et géométriques · ✅ Dérivation · ⬜ Variations et dérivée · ⬜ Fonction exponentielle · ⬜ Trigonométrie · ⬜ Produit scalaire · ⬜ Géométrie repérée · ⬜ Probabilités conditionnelles · ⬜ Variables aléatoires
+**1ʳᵉ spécialité** (programme 2026) ✅ Suites numériques · ✅ Suites arithmétiques · ✅ Suites géométriques · ✅ Fonctions du second degré · ✅ Équations et inéquations du second degré · ✅ Nombre dérivé et tangente · ✅ Fonction dérivée · ✅ Variations, parité et optimisation · ✅ Fonction exponentielle · ✅ Trigonométrie · ✅ Produit scalaire · ✅ Géométrie repérée · ✅ Probabilités conditionnelles et indépendance · ✅ Variables aléatoires · ✅ Ensembles, logique et raisonnement · ✅ Algorithmique : les listes en Python · ✅ Automatismes de l’épreuve anticipée
 
 **Terminale spécialité** ⬜ Récurrence · ⬜ Limites de suites · ⬜ Limites de fonctions · ⬜ Continuité · ⬜ Dérivation et convexité · ⬜ Logarithme népérien · ⬜ Fonctions sinus et cosinus · ⬜ Primitives et équations différentielles · ⬜ Intégration · ⬜ Dénombrement · ⬜ Loi binomiale · ⬜ Sommes de variables aléatoires · ⬜ Droites et plans de l’espace · ⬜ Orthogonalité dans l’espace · ⬜ Sujets type bac
 

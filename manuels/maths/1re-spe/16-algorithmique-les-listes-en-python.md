@@ -31,7 +31,7 @@ while 2 ** n < 1000:   # boucle non bornée : tant que la condition est vraie
 ### 2. Créer une liste
 
 ::: def
-Une **liste** est une suite ordonnée d’éléments, écrite entre crochets et séparés par des virgules.
+Une **liste** est une suite ordonnée d’éléments, écrits entre crochets et séparés par des virgules.
 :::
 
 ::: methode Trois façons de créer une liste
