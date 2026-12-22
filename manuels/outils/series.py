@@ -96,12 +96,27 @@ def _(r):
     tout = r.choice([2, 4, 5, 10, 20, 25, 50]); part = r.randint(1, tout)
     return f'{part} \\text{{ sur }} {tout}', f'{f(D(part) * 100 / tout)}\\,\\%'
 
+def tf(x): return f(x).replace('{,}', ',').replace('\\,', '\u202f')
+
+@gen('prop4')
+def _(r):
+    u = D(r.choice([15, 25, 4, 12, 35, 8, 6, 45, 125, 2])) / (10 if r.random() < .5 else 1)
+    a = r.randint(2, 9); b = r.choice([x for x in range(2, 16) if x != a])
+    obj = r.choice(['cahiers', 'baguettes', 'places de cinéma', 'mètres de tissu', 'kg de cerises'])
+    return f'§{a} {obj} coûtent {tf(u * a)} €. Prix de {b} {obj} ?', f'§{tf(u)} € l’unité, donc {tf(u * b)} €.'
+
+@gen('echelle')
+def _(r):
+    e = r.choice([100, 200, 500, 1000, 25000, 50000, 100000]); c = dec(r, 1, 15, 1)
+    reel = c * e
+    return f'§Échelle 1/{tf(e)} : {tf(c)} cm sur le plan.', f'§{tf(c)} × {tf(e)} = {tf(reel)} cm, soit {tf(reel / 100)} m.'
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):
         items = [GEN[typ](r) for _ in range(par)]
-        out.append(f'#### Exercice {titre} {i+1}\nCalculer :\n' + '\n'.join(f'{k+1}. ${q}$' for k, (q, _) in enumerate(items)))
-        out.append('::: corrige\n' + '\n'.join(f'{k+1}. ${a if isinstance(a, str) else f(a)}$' for k, (_, a) in enumerate(items)) + '\n:::')
+        out.append(f'#### Exercice {titre} {i+1}\nCalculer :\n' + '\n'.join(f'{k+1}. ' + (q[1:] if q.startswith('§') else f'${q}$') for k, (q, _) in enumerate(items)))
+        out.append('::: corrige\n' + '\n'.join(f'{k+1}. ' + (a[1:] if isinstance(a, str) and a.startswith('§') else f'${a if isinstance(a, str) else f(a)}$') for k, (_, a) in enumerate(items)) + '\n:::')
     return '\n\n'.join(out)
 
 if __name__ == '__main__':
