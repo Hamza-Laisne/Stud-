@@ -229,3 +229,56 @@ def blocs(prog, leg=''):
         return y
     y = pose(prog, 6, 6)
     return svg(large[0] + 8, y + 6, o, leg)
+
+# ---------- 4e ----------
+def _ell(cx, cy, r, e, bas=True):
+    return (f'<path d="M{cx-r} {cy}A{r} {e} 0 0 0 {cx+r} {cy}" fill="none" stroke="{INK}" stroke-width="1.7"/>'
+            f'<path d="M{cx-r} {cy}A{r} {e} 0 0 1 {cx+r} {cy}" fill="none" stroke="{INK}" stroke-width="1.3" stroke-dasharray="5 4"/>')
+def _halo(t): return t.replace('<text ', '<text paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round" ')
+def cone(r, h, tr='', th='', tg='', noms=True, leg=''):
+    """Cône de révolution : rayon tr, hauteur th, génératrice tg."""
+    e = r * .3; mg, md = 30 + 7 * len(tg), 34; cx, y0, y1 = mg + r, 24, 24 + h
+    o = [f'<path d="M{cx} {y0}L{cx-r} {y1}A{r} {e} 0 0 0 {cx+r} {y1}Z" fill="#EEF2FF" stroke="none"/>', _ell(cx, y1, r, e), L(cx, y0, cx - r, y1), L(cx, y0, cx + r, y1),
+         L(cx, y0, cx, y1, BLUE, 1.5, '5 4'), L(cx, y1, cx + r, y1, CORAL, 1.6, '5 4'), f'<path d="M{cx} {y1-9}h9v9" fill="none" stroke="{CORAL}" stroke-width="1.4"/>', f'<circle cx="{cx}" cy="{y1}" r="2.4" fill="{INK}"/>']
+    if noms: o += [T(cx, y0 - 8, 'S', w=700, s=14), T(cx - 11, y1 + 5, 'O', w=700, s=13)]
+    if tr: o.append(T(cx + r / 2 + 2, y1 + e + 15, tr, CORAL, 12.5, w=600))
+    if th: o.append(T(cx + 5, y0 + h * .62, th, BLUE, 12.5, 'start', 600))
+    if tg: o.append(T(cx - r / 2 - 8, y0 + h / 2, tg, INK, 12.5, 'end', 600))
+    return svg(mg + 2 * r + md, y1 + e + 22, o, leg)
+def pyramide(a, h, p=(44, -26), ta='', tb='', th='', leg='', noms='SABCD', deco=0):
+    """Pyramide à base rectangulaire en perspective cavalière ; deco décale le sommet."""
+    m = 34; A, B = (m, h + 40), (m + a, h + 40); C, D = (B[0] + p[0], B[1] + p[1]), (A[0] + p[0], A[1] + p[1])
+    O = ((A[0] + C[0]) / 2, (A[1] + C[1]) / 2); S = (O[0] + deco, O[1] - h); dy = 24 - S[1]
+    A, B, C, D, O, S = [(q[0], q[1] + dy) for q in (A, B, C, D, O, S)]
+    o = [poly([S, A, B]), poly([S, B, C], '#DCE5FF'), L(*A, *D, w=1.3, d='5 4'), L(*D, *C, w=1.3, d='5 4'), L(*S, *D, w=1.3, d='5 4')]
+    if th: o += [L(*S, *O, BLUE, 1.5, '5 4'), f'<circle cx="{O[0]}" cy="{O[1]}" r="2.4" fill="{INK}"/>', T(O[0] + 6, S[1] + (O[1] - S[1]) * .62, th, BLUE, 12.5, 'start', 600)]
+    if noms:
+        for q, t, dx, d2 in ((S, noms[0], 0, -8), (A, noms[1], -10, 10), (B, noms[2], 6, 15), (C, noms[3], 12, 4), (D, noms[4], -11, -2)): o.append(T(q[0] + dx, q[1] + d2, t, w=700, s=14))
+    if ta: o.append(T((A[0] + B[0]) / 2, A[1] + 17, ta, INK, 12.5, w=600))
+    if tb: o.append(T((B[0] + C[0]) / 2 + 9, (B[1] + C[1]) / 2 + 14, tb, INK, 12.5, 'start', 600))
+    return svg(C[0] + 24 + 6 * len(tb), A[1] + 28, o, leg)
+def pave3d(X_, Y_, Z_, pts=None, u=34, noms=None, leg=''):
+    """Repère de l'espace porté par un pavé droit : x vers l'avant (oblique), y vers la droite, z vers le haut."""
+    ox, oy = 36 + X_ * u * .5, 30 + Z_ * u; Q = lambda x, y, z: (ox + y * u - x * u * .5, oy - z * u + x * u * .38)
+    F = [[(X_,0,0),(X_,Y_,0),(X_,Y_,Z_),(X_,0,Z_)], [(X_,Y_,0),(0,Y_,0),(0,Y_,Z_),(X_,Y_,Z_)], [(X_,0,Z_),(X_,Y_,Z_),(0,Y_,Z_),(0,0,Z_)]]; o = []
+    for f_, c in zip(F, ('#EEF2FF', '#DCE5FF', '#F7F9FF')): o.append(poly([Q(*p) for p in f_], c).replace('/>', ' fill-opacity=".75"/>'))
+    for p in ((X_,0,0), (0,Y_,0), (0,0,Z_)): o.append(L(*Q(0,0,0), *Q(*p), w=1.3, d='5 4'))
+    for p, q, t, dx, dy in (((X_,0,0),(X_+.9,0,0),'x',-9,9), ((0,Y_,0),(0,Y_+.8,0),'y',6,-7), ((0,0,Z_),(0,0,Z_+.6),'z',10,2)): a, b = Q(*p), Q(*q); o += [L(*a, *b, BLUE, 1.8), T(b[0] + dx, b[1] + dy, t, BLUE, 13, w=700, i=True)]
+    for ax, N, dx, dy in (('x', X_, -9, 0), ('y', Y_, 3, 14), ('z', Z_, -8, 4)):
+        for i in range(1, N + 1): c = Q(*[(i if ax == k else 0) for k in 'xyz']); o += [f'<circle cx="{c[0]:.1f}" cy="{c[1]:.1f}" r="2.1" fill="{BLUE}"/>', T(c[0] + dx, c[1] + dy, str(i), BLUE, 10.5)]
+    c = Q(0, 0, 0); o.append(T(c[0] - 8, c[1] - 5, 'O', w=700, s=12))
+    for nom, p in (pts or {}).items(): c = Q(*p); o += [f'<circle cx="{c[0]:.1f}" cy="{c[1]:.1f}" r="3.6" fill="{CORAL}"/>', _halo(T(c[0] + 11, c[1] - 9, nom, CORAL, 13.5, w=700))]
+    return svg(ox + (Y_ + .8) * u + 24, oy + (X_ + .9) * u * .38 + 20, o, leg)
+def quad(W, H, figs=(), fleches=(), noms=(), u=18, leg=''):
+    """Quadrillage W×H carreaux (y vers le haut) ; figs = [(points, couleur)], fleches = [(A, B)], noms = [(x, y, texte)]."""
+    X = lambda p: (8 + p[0] * u, 8 + (H - p[1]) * u); o = [L(8 + i * u, 8, 8 + i * u, 8 + H * u, '#D3DAEE', .9) for i in range(W + 1)] + [L(8, 8 + j * u, 8 + W * u, 8 + j * u, '#D3DAEE', .9) for j in range(H + 1)]
+    for pts, c in figs: o.append(poly([X(p) for p in pts], c))
+    for A, B in fleches:
+        a, b = X(A), X(B); t = math.atan2(b[1] - a[1], b[0] - a[0]); o += [L(*a, *b, CORAL, 2.2), f'<path d="M{b[0]+9*math.cos(t+2.7):.1f} {b[1]+9*math.sin(t+2.7):.1f}L{b[0]:.1f} {b[1]:.1f}L{b[0]+9*math.cos(t-2.7):.1f} {b[1]+9*math.sin(t-2.7):.1f}" fill="none" stroke="{CORAL}" stroke-width="2.2"/>']
+    for x, y, t in noms: q = X((x, y)); o.append(T(q[0], q[1] + 5, t, w=700, s=13.5))
+    return svg(W * u + 16, H * u + 16, o, leg)
+def emboite(am, mb, haut=2.6, bc=4.2, ap=1.1, noms='AMBNC', textes=(), leg='', k=34):
+    """Triangles emboîtés : M sur [AB], N sur [AC], (MN) // (BC). am, mb : longueurs qui fixent la position de M."""
+    t = am / (am + mb); a, m_, b, n_, c = noms; P = {a: (ap, haut), b: (0, 0), c: (bc, 0)}
+    P[m_] = tuple(P[a][i] + t * (P[b][i] - P[a][i]) for i in (0, 1)); P[n_] = tuple(P[a][i] + t * (P[c][i] - P[a][i]) for i in (0, 1))
+    return geo(P, pol=[(a, b, c)], segs=[(m_, n_)], noms={a: (a, 0, -13), m_: (m_, -14, -4), b: (b, -12, 6), n_: (n_, 14, -4), c: (c, 12, 6)}, textes=textes, k=k, leg=leg)

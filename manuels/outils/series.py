@@ -587,6 +587,154 @@ def _(r):
     return f'\\dfrac{{10^{{{a}}}}}{{10^{{{b}}}}}', f'10^{{{a} - {par_(D(b))}}} = 10^{{{a - b}}}'
 
 
+import math
+def ar(x, nd): return D(str(round(x, nd))) + 0
+def f1(x): return f'{x:.1f}'.replace('.', '{,}')
+TRIP = [(3, 4, 5), (5, 12, 13), (8, 15, 17), (7, 24, 25), (20, 21, 29), (9, 40, 41)]
+@gen('pyth')
+def _(r):
+    A, B, C = r.sample(['A', 'B', 'C', 'D', 'E', 'F', 'K', 'L', 'M', 'R', 'S', 'T'], 3); h, p, q = B + C, A + B, A + C; t = r.randint(0, 3)
+    if t < 2:
+        a, b, c = r.choice(TRIP); k = r.choice([D(1), D(2), D(3), D('0.5'), D('0.1'), D('1.5')]); a, b, c = a * k, b * k, c * k
+        if t == 0: return f'§Triangle ${A}{B}{C}$ rectangle en ${A}$, ${p} = {f(a)}$ cm et ${q} = {f(b)}$ cm. Calculer ${h}$.', f'§${h}^2 = {f(a)}^2 + {f(b)}^2 = {f(c * c)}$, donc ${h} = {f(c)}$ cm.'
+        return f'§Triangle ${A}{B}{C}$ rectangle en ${A}$, ${h} = {f(c)}$ cm et ${p} = {f(a)}$ cm. Calculer ${q}$.', f'§${q}^2 = {f(c)}^2 - {f(a)}^2 = {f(b * b)}$, donc ${q} = {f(b)}$ cm.'
+    while True:
+        a, b = r.randint(2, 12), r.randint(2, 12); u = a * a + b * b if t == 2 else abs(a * a - b * b)
+        if u and math.isqrt(u) ** 2 != u: break
+    v = f1(math.sqrt(u)); nd = ' Arrondir au millimètre.'
+    if t == 2: return f'§Triangle ${A}{B}{C}$ rectangle en ${A}$, ${p} = {a}$ cm et ${q} = {b}$ cm. Calculer ${h}$.' + nd, f'§${h}^2 = {a}^2 + {b}^2 = {u}$, donc ${h} = \\sqrt{{{u}}} \\approx {v}$ cm.'
+    a, b = max(a, b), min(a, b); return f'§Triangle ${A}{B}{C}$ rectangle en ${A}$, ${h} = {a}$ cm et ${p} = {b}$ cm. Calculer ${q}$.' + nd, f'§${q}^2 = {a}^2 - {b}^2 = {u}$, donc ${q} = \\sqrt{{{u}}} \\approx {v}$ cm.'
+
+@gen('recip')
+def _(r):
+    A, B, C = r.sample(['A', 'B', 'C', 'D', 'E', 'F', 'K', 'L', 'M', 'R', 'S', 'T'], 3); a, b, c = r.choice(TRIP); k = r.choice([D(1), D(2), D('0.5'), D('0.2'), D('0.1')])
+    if r.random() < .5: b += r.choice([-1, 1]) if b + 1 < c else -1
+    a, b, c = a * k, b * k, c * k; ok = a * a + b * b == c * c; L = [f'{A}{B} = {f(a)}', f'{A}{C} = {f(b)}', f'{B}{C} = {f(c)}']; r.shuffle(L)
+    return f'§${L[0]}$ cm, ${L[1]}$ cm et ${L[2]}$ cm', f'§${B}{C}^2 = {f(c * c)}$ et ${A}{B}^2 + {A}{C}^2 = {f(a * a)} + {f(b * b)} = {f(a * a + b * b)}$. ' + (f'Égalité : triangle **rectangle** en ${A}$.' if ok else 'Pas d’égalité : triangle **non rectangle**.')
+
+def poln(L):
+    """Écrit un polynôme [(coef, 'x^2'), …]."""
+    o = ''
+    for c, v in L:
+        if c == 0: continue
+        a = abs(c); t = (f(D(a)) if a != 1 or not v else '') + v
+        o += (('-' if c < 0 else '') if not o else (' - ' if c < 0 else ' + ')) + t
+    return o or '0'
+def nz(r, a, b):
+    while True:
+        x = r.randint(a, b)
+        if x: return x
+@gen('develop4')
+def _(r):
+    k, a, b = nz(r, -7, 9), nz(r, -6, 8), nz(r, -9, 9)
+    if k == 1: k = 4
+    if r.random() < .4: return f'{poln([(k, "x")])}({poln([(a, "x"), (b, "")])})', poln([(k * a, 'x^2'), (k * b, 'x')])
+    if k == -1: k = -3
+    return f'{k}({poln([(a, "x"), (b, "")])})', poln([(k * a, 'x'), (k * b, '')])
+
+@gen('devred')
+def _(r):
+    k, a, b, c, d = nz(r, -6, 8), nz(r, -5, 7), nz(r, -9, 9), nz(r, -9, 9), nz(r, -12, 12)
+    if abs(k) == 1: k *= 3
+    u = poln([(k * a, 'x'), (k * b, '')])
+    if r.random() < .5: return f'{k}({poln([(a, "x"), (b, "")])}) {"+" if c > 0 else "-"} {poln([(abs(c), "x")])}', f'{u} {"+" if c > 0 else "-"} {poln([(abs(c), "x")])} = {poln([(k * a + c, "x"), (k * b, "")])}'
+    q = r.randint(2, 6); return f'{k}({poln([(a, "x"), (b, "")])}) + {q}({poln([(c, "x"), (d, "")])})', f'{u} {"+" if q * c > 0 else "-"} {poln([(abs(q * c), "x"), (q * d if q * c > 0 else q * d, "")])} = {poln([(k * a + q * c, "x"), (k * b + q * d, "")])}'
+
+@gen('factor4')
+def _(r):
+    while True:
+        k, a, b = r.randint(2, 9), r.randint(1, 9), nz(r, -9, 9)
+        if gcd(a, abs(b)) == 1: break
+    if r.random() < .35: return poln([(k * a, 'x^2'), (k * b, 'x')]), f'{k}x({poln([(a, "x"), (b, "")])})'
+    return poln([(k * a, 'x'), (k * b, '')]), f'{k}({poln([(a, "x"), (b, "")])})'
+
+@gen('equa4')
+def _(r):
+    x = r.choice([D(r.randint(-9, 9)), D(r.randint(-9, 9)), D(r.randint(-9, 9)) / 2]); a, b = nz(r, -7, 9), nz(r, -12, 15)
+    if abs(a) == 1: a *= 3
+    c = a * x + b; return f'{poln([(a, "x"), (b, "")])} = {f(c)}', f'{poln([(a, "x")])} = {f(c - b)}, \\text{{ donc }} x = {f(x)}'
+
+@gen('equa4b')
+def _(r):
+    x = r.choice([D(r.randint(-9, 9)), D(r.randint(-9, 9)), D(r.randint(-9, 9)) / 2])
+    while True:
+        a, c, b = nz(r, 2, 9), nz(r, -5, 7), nz(r, -12, 15); d = (a - c) * x + b
+        if a - c > 1 and d == int(d) and d: break
+    d = int(d); return f'{poln([(a, "x"), (b, "")])} = {poln([(c, "x"), (d, "")])}', f'{poln([(a - c, "x")])} = {d - b}, \\text{{ donc }} x = {f(x)}'
+
+@gen('prop4e')
+def _(r):
+    while True:
+        a, k, c = r.randint(2, 12), D(r.randint(3, 40)) / r.choice([2, 4, 5, 10]), r.randint(2, 20)
+        if a != c and k != int(k): break
+    b, x = a * k, c * k; L_ = [(a, c, b, x), (b, x, a, c)]; p, q, u, v = r.choice(L_)
+    return f'\\dfrac{{{f(p)}}}{{{f(u)}}} = \\dfrac{{{f(q)}}}{{x}}', f'x = {f(u)} \\times {f(q)} \\div {f(p)} = {f(v)}'
+
+@gen('convvit')
+def _(r):
+    t = r.randint(0, 3); m = D(r.randint(2, 70)) / 2
+    if t == 0: return f'§${f(m * D("3.6"))}$ km/h en m/s', f'§${f(m * D("3.6"))} \\div 3{{,}}6 = {f(m)}$ m/s'
+    if t == 1: return f'§${f(m)}$ m/s en km/h', f'§${f(m)} \\times 3{{,}}6 = {f(m * D("3.6"))}$ km/h'
+    q = D(r.randint(1, 60)) / 1000
+    if t == 2: return f'§${f(q)}$ m³/s en L/min', f'§${f(q)} \\times 1\\,000 \\times 60 = {f(q * 60000)}$ L/min'
+    return f'§${f(q * 60000)}$ L/min en m³/s', f'§${f(q * 60000)} \\div 60 \\div 1\\,000 = {f(q)}$ m³/s'
+
+@gen('thales')
+def _(r):
+    while True:
+        am, k = D(r.randint(4, 24)) / 2, D(r.choice([150, 200, 250, 300, 400])) / 100; an, mn = D(r.randint(4, 24)) / 2, D(r.randint(4, 20)) / 2; ab, ac, bc = am * k, an * k, mn * k
+        if max(ab, ac, bc) < min(ab + ac, ab + bc, ac + bc) and an != am: break
+    t = r.randint(0, 2); e = '\\dfrac{AM}{AB} = \\dfrac{AN}{AC} = \\dfrac{MN}{BC}'
+    if t == 0: return f'§$AM = {f(am)}$ cm, $AB = {f(ab)}$ cm et $AN = {f(an)}$ cm. Calculer $AC$.', f'§$AC = {f(ab)} \\times {f(an)} \\div {f(am)} = {f(ac)}$ cm'
+    if t == 1: return f'§$AM = {f(am)}$ cm, $AB = {f(ab)}$ cm et $BC = {f(bc)}$ cm. Calculer $MN$.', f'§$MN = {f(am)} \\times {f(bc)} \\div {f(ab)} = {f(mn)}$ cm'
+    return f'§$AN = {f(an)}$ cm, $AC = {f(ac)}$ cm et $MN = {f(mn)}$ cm. Calculer $BC$.', f'§$BC = {f(ac)} \\times {f(mn)} \\div {f(an)} = {f(bc)}$ cm'
+
+@gen('cosi')
+def _(r):
+    A, B, C = r.sample(['A', 'B', 'C', 'D', 'E', 'F', 'K', 'M', 'R', 'S', 'T'], 3); d, h = f'{A}{B}', f'{B}{C}'; ang = f'\\widehat{{{A}{B}{C}}}'; t = r.randint(0, 2); w = r.randint(15, 75); c = math.cos(math.radians(w)); p = f'§Triangle ${A}{B}{C}$ rectangle en ${A}$. '
+    if t == 0: H = r.randint(4, 20); return p + f'${h} = {H}$ cm et ${ang} = {w}°$. Calculer ${d}$.', f'§${d} = {H} \\times \\cos({w}°) \\approx {f1(H * c)}$ cm'
+    if t == 1: x = r.randint(3, 12); return p + f'${d} = {x}$ cm et ${ang} = {w}°$. Calculer ${h}$.', f'§${h} = {x} \\div \\cos({w}°) \\approx {f1(x / c)}$ cm'
+    H = r.randint(6, 20); x = r.randint(2, H - 1); return p + f'${d} = {x}$ cm et ${h} = {H}$ cm. Calculer ${ang}$.', f'§$\\cos({ang}) = {fr_raw(x, H)}$, donc ${ang} \\approx {f(ar(math.degrees(math.acos(x / H)), 0))}°$'
+
+@gen('agrand')
+def _(r):
+    k = r.choice([D(2), D(3), D(4), D(5), D(10), D('1.5'), D('0.5'), D('0.1'), D('0.2')]); g = 'agrandissement' if k > 1 else 'réduction'; t = r.randint(0, 2); x = r.randint(2, 20)
+    if t == 0: return f'§Une longueur de ${x}$ cm ; {g} de rapport ${f(k)}$', f'§${x} \\times {f(k)} = {f(x * k)}$ cm'
+    x *= 4; e = t + 1; return f'§{"Une aire" if t == 1 else "Un volume"} de ${x}$ cm{"²³"[t - 1]} ; {g} de rapport ${f(k)}$', f'§${x} \\times {f(k)}^{e} = {f(x * k ** e)}$ cm{"²³"[t - 1]}'
+
+@gen('volpyr')
+def _(r):
+    t = r.randint(0, 2); h = r.randint(2, 15)
+    if t == 0: B = r.randint(4, 40) * 3; return f'§Pyramide : aire de la base ${B}$ cm², hauteur ${h}$ cm', f'§$\\dfrac{{{B} \\times {h}}}{{3}} = {f(D(B * h) / 3)}$ cm³'
+    if t == 1: a, h = r.randint(2, 12), r.randint(1, 6) * 3; return f'§Pyramide à base carrée de côté ${a}$ cm, hauteur ${h}$ cm', f'§$\\dfrac{{{a}^2 \\times {h}}}{{3}} = {f(D(a * a * h) / 3)}$ cm³'
+    a, b, h = r.randint(2, 12), r.randint(2, 12), r.randint(1, 6) * 3; return f'§Pyramide à base rectangulaire de ${a}$ cm sur ${b}$ cm, hauteur ${h}$ cm', f'§$\\dfrac{{{a} \\times {b} \\times {h}}}{{3}} = {f(D(a * b * h) / 3)}$ cm³'
+
+@gen('volcone')
+def _(r):
+    R, h = r.randint(1, 10), r.randint(1, 6) * 3; k = R * R * h // 3
+    return f'§Cône de rayon ${R}$ cm et de hauteur ${h}$ cm', f'§$\\dfrac{{\\pi \\times {R}^2 \\times {h}}}{{3}} = {f(D(k)) if k > 1 else ""}\\pi \\approx {f(ar(math.pi * k, 0))}$ cm³'
+
+@gen('mediane')
+def _(r):
+    N = r.randint(7, 12); L_ = [r.randint(4, 30) for _ in range(N)]; S = sorted(L_); q = '§' + ' ; '.join(f'${x}$' for x in L_); o = '§' + ' ; '.join(f'${x}$' for x in S)
+    if N % 2: return q, o + f'. $N = {N}$ : la médiane est la ${(N + 1) // 2}$e valeur, ${S[N // 2]}$.'
+    a, b = S[N // 2 - 1], S[N // 2]; return q, o + f'. $N = {N}$ : $({a} + {b}) \\div 2 = {f(D(a + b) / 2)}$. Une médiane est ${f(D(a + b) / 2)}$.'
+
+@gen('procontr')
+def _(r):
+    t = r.randint(0, 2)
+    if t == 0: p = D(r.randint(1, 99)) / 100; return f'p = {f(p)}', f'1 - {f(p)} = {f(1 - p)}'
+    if t == 1: b = r.randint(3, 20); a = r.randint(1, b - 1); return f'p = {fr(F(a, b))}', f'1 - {fr(F(a, b))} = {fr(1 - F(a, b))}'
+    p = r.randint(1, 99); return f'p = {p}\\,\\%', f'100\\,\\% - {p}\\,\\% = {100 - p}\\,\\%'
+
+@gen('pourcent4')
+def _(r):
+    t = r.randint(0, 2)
+    if t == 0: p, q = r.choice([5, 8, 12, 15, 20, 30, 35, 45, 60, 75]), r.randint(2, 30) * 10; return f'§${p}\\,\\%$ de ${q}$', f'§$\\dfrac{{{p}}}{{100}} \\times {q} = {f(D(p * q) / 100)}$'
+    if t == 1: N = r.choice([20, 25, 40, 50, 80, 200]); k = r.randint(1, N - 1); return f'§Quel pourcentage représentent ${k}$ sur ${N}$ ?', f'§$\\dfrac{{{k}}}{{{N}}} \\times 100 = {f(D(k * 100) / N)}$, soit ${f(D(k * 100) / N)}\\,\\%$'
+    p, q = r.choice([5, 10, 15, 20, 25, 30, 40]), r.randint(2, 20) * 10; h = r.random() < .5; m = D(p * q) / 100
+    return f'§${q}$ € {"augmentés" if h else "diminués"} de ${p}\\,\\%$', f'§$\\dfrac{{{p}}}{{100}} \\times {q} = {f(m)}$ et ${q} {"+" if h else "-"} {f(m)} = {f(q + m if h else q - m)}$, soit ${f(q + m if h else q - m)}$ €'
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):
