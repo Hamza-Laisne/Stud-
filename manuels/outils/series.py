@@ -231,10 +231,12 @@ def _(r):
 
 @gen('urne')
 def _(r):
-    cols = r.sample(['rouges', 'bleues', 'vertes', 'jaunes', 'noires'], 3)
+    cols = r.sample(['rouge', 'bleue', 'verte', 'jaune', 'noire'], 3)
     nb = [r.randint(1, 9) for _ in cols]; tot = sum(nb); i = r.randrange(3)
+    pl = lambda n, w: f'{n} {w}' + ('s' if n > 1 else '')
     p = F(nb[i], tot)
-    return f'§Sac : {nb[0]} boules {cols[0]}, {nb[1]} {cols[1]}, {nb[2]} {cols[2]}. Probabilité de tirer une boule {cols[i][:-1]} ?', f'\\dfrac{{{nb[i]}}}{{{tot}}}' + (f' = {fr(p)}' if p.denominator != tot else '')
+    desc = f'{pl(nb[0], "boule " + cols[0]) if nb[0] == 1 else str(nb[0]) + " boules " + cols[0] + "s"}, {pl(nb[1], cols[1])}, {pl(nb[2], cols[2])}'
+    return f'§Sac : {desc}. Probabilité de tirer une boule {cols[i]} ?', f'\\dfrac{{{nb[i]}}}{{{tot}}}' + (f' = {fr(p)}' if p.denominator != tot else '')
 
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []

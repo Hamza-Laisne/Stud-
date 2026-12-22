@@ -253,10 +253,10 @@ Il a tort. Il y a $36$ couples possibles. La somme $2$ s’obtient d’une seule
 
 #### Exercice Tirages au hasard 1
 On tire une boule au hasard, sans regarder. Répondre :
-1. Sac : 8 boules noires, 1 bleues, 2 jaunes. Probabilité de tirer une boule noire ?
-2. Sac : 7 boules jaunes, 6 noires, 1 bleues. Probabilité de tirer une boule bleue ?
-3. Sac : 1 boules rouges, 9 bleues, 9 jaunes. Probabilité de tirer une boule bleue ?
-4. Sac : 6 boules rouges, 4 vertes, 1 bleues. Probabilité de tirer une boule verte ?
+1. Sac : 8 boules noires, 1 bleue, 2 jaunes. Probabilité de tirer une boule noire ?
+2. Sac : 7 boules jaunes, 6 noires, 1 bleue. Probabilité de tirer une boule bleue ?
+3. Sac : 1 boule rouge, 9 bleues, 9 jaunes. Probabilité de tirer une boule bleue ?
+4. Sac : 6 boules rouges, 4 vertes, 1 bleue. Probabilité de tirer une boule verte ?
 
 ::: corrige
 1. $\dfrac{8}{11}$
@@ -270,7 +270,7 @@ On tire une boule au hasard, sans regarder. Répondre :
 1. Sac : 9 boules noires, 6 bleues, 8 rouges. Probabilité de tirer une boule rouge ?
 2. Sac : 8 boules bleues, 7 jaunes, 9 noires. Probabilité de tirer une boule jaune ?
 3. Sac : 2 boules vertes, 4 rouges, 8 jaunes. Probabilité de tirer une boule verte ?
-4. Sac : 3 boules jaunes, 1 vertes, 3 bleues. Probabilité de tirer une boule verte ?
+4. Sac : 3 boules jaunes, 1 verte, 3 bleues. Probabilité de tirer une boule verte ?
 
 ::: corrige
 1. $\dfrac{8}{23}$
@@ -282,7 +282,7 @@ On tire une boule au hasard, sans regarder. Répondre :
 #### Exercice Tirages au hasard 3
 On tire une boule au hasard, sans regarder. Répondre :
 1. Sac : 5 boules rouges, 2 noires, 7 vertes. Probabilité de tirer une boule noire ?
-2. Sac : 1 boules noires, 3 rouges, 9 vertes. Probabilité de tirer une boule noire ?
+2. Sac : 1 boule noire, 3 rouges, 9 vertes. Probabilité de tirer une boule noire ?
 3. Sac : 7 boules noires, 9 rouges, 8 vertes. Probabilité de tirer une boule noire ?
 4. Sac : 4 boules bleues, 6 jaunes, 5 noires. Probabilité de tirer une boule bleue ?
 
@@ -298,7 +298,7 @@ On tire une boule au hasard, sans regarder. Répondre :
 1. Sac : 8 boules bleues, 5 rouges, 5 noires. Probabilité de tirer une boule rouge ?
 2. Sac : 2 boules vertes, 6 noires, 8 jaunes. Probabilité de tirer une boule verte ?
 3. Sac : 4 boules vertes, 8 bleues, 6 noires. Probabilité de tirer une boule verte ?
-4. Sac : 9 boules rouges, 1 noires, 9 bleues. Probabilité de tirer une boule rouge ?
+4. Sac : 9 boules rouges, 1 noire, 9 bleues. Probabilité de tirer une boule rouge ?
 
 ::: corrige
 1. $\dfrac{5}{18}$
