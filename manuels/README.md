@@ -1,0 +1,87 @@
+# Manuels Stud+
+
+Collection complète de cours et d’exercices corrigés, de la 6ᵉ à la terminale, en mathématiques et en physique-chimie. L’objectif : qu’un élève de Stud+ trouve tout au même endroit, sans avoir besoin d’un autre manuel.
+
+Tout le contenu est rédigé pour Stud+, à partir des programmes officiels de l’Éducation nationale. Aucun exercice n’est copié d’un manuel ou d’un site.
+
+## Où sont les fichiers
+
+- `maths/<niveau>/` et `physique-chimie/<niveau>/` : les chapitres en texte (un fichier `.md` par chapitre). C’est là qu’on écrit et qu’on corrige.
+- `pdf/` : les PDF prêts à imprimer ou à envoyer, deux par chapitre :
+  - `chapitre.pdf` : version **élève** (cours + exercices, sans les corrigés) ;
+  - `chapitre-corrige.pdf` : version **complète**, avec tous les corrigés à la fin.
+- `outils/` : le programme qui fabrique les PDF.
+
+## Fabriquer les PDF
+
+```
+cd manuels/outils && npm install && cd ../..
+node manuels/outils/construire.js                  # tous les chapitres
+node manuels/outils/construire.js maths/1re-spe    # un seul niveau
+```
+
+Le programme refuse de fabriquer un chapitre si un exercice n’a pas de corrigé.
+
+## Écrire un chapitre
+
+```
+---
+titre: Dérivation
+niveau: 1re spécialité
+matiere: maths            (ou physique-chimie)
+numero: 3
+objectifs: Objectif 1 | Objectif 2 | Objectif 3
+---
+
+## Le cours
+### 1. Titre de partie
+::: def Titre facultatif       (aussi : prop, thm, methode, exemple, attention, rappel, astuce, formule, histoire)
+Texte, formules entre $...$ ou $$...$$
+:::
+
+## Exercices
+### Niveau 1 · Titre du groupe
+#### Exercice Titre facultatif {Échauffement}
+Énoncé…
+::: corrige
+Corrigé détaillé…
+:::
+```
+
+Étiquettes conseillées : `{Échauffement}`, `{Approfondissement}`, `{Contrôle}`, `{Algorithmique}`, `{Brevet}`, `{Bac}`.
+
+Chaque chapitre suit le même plan : le cours (définitions, propriétés, méthodes, exemples, erreurs fréquentes), puis 40 à 60 exercices du plus simple au type contrôle, tous corrigés pas à pas.
+
+## Plan de la collection
+
+✅ écrit · ⬜ à écrire
+
+### Mathématiques
+
+**6ᵉ** ⬜ Nombres entiers et décimaux · ⬜ Addition, soustraction, multiplication · ⬜ Division · ⬜ Fractions · ⬜ Proportionnalité · ⬜ Droites, segments, cercles · ⬜ Angles · ⬜ Symétrie axiale · ⬜ Figures usuelles · ⬜ Périmètres et aires · ⬜ Volumes et unités · ⬜ Repérage · ⬜ Données et graphiques · ⬜ Programmation
+
+**5ᵉ** ⬜ Priorités opératoires · ⬜ Nombres relatifs (addition, soustraction) · ⬜ Fractions · ⬜ Calcul littéral · ⬜ Proportionnalité et pourcentages · ⬜ Triangles · ⬜ Parallélogrammes · ⬜ Symétrie centrale · ⬜ Aires et périmètres · ⬜ Prismes et cylindres · ⬜ Repérage dans le plan · ⬜ Statistiques · ⬜ Probabilités
+
+**4ᵉ** ⬜ Nombres relatifs (produit, quotient) · ⬜ Fractions (produit, quotient) · ⬜ Puissances · ⬜ Calcul littéral · ⬜ Équations · ⬜ Proportionnalité · ⬜ Théorème de Pythagore · ⬜ Théorème de Thalès (triangles) · ⬜ Cosinus · ⬜ Translations · ⬜ Pyramides et cônes · ⬜ Statistiques · ⬜ Probabilités · ⬜ Algorithmique
+
+**3ᵉ** ⬜ Arithmétique · ⬜ Calcul littéral et identités remarquables · ⬜ Équations et inéquations · ⬜ Notion de fonction · ⬜ Fonctions linéaires et affines · ⬜ Pourcentages · ⬜ Théorème de Thalès · ⬜ Trigonométrie · ⬜ Homothéties et rotations · ⬜ Agrandissement, réduction · ⬜ Sphère et boule · ⬜ Statistiques · ⬜ Probabilités · ⬜ Algorithmique · ⬜ Sujets type brevet
+
+**2ⁿᵈᵉ** ⬜ Nombres et intervalles · ⬜ Calcul littéral · ⬜ Équations et inéquations · ⬜ Généralités sur les fonctions · ⬜ Fonctions de référence · ⬜ Variations et extremums · ⬜ Vecteurs · ⬜ Repérage · ⬜ Droites et systèmes · ⬜ Évolutions et pourcentages · ⬜ Statistiques · ⬜ Probabilités · ⬜ Échantillonnage · ⬜ Algorithmique en Python
+
+**1ʳᵉ spécialité** ⬜ Second degré · ⬜ Suites · ⬜ Suites arithmétiques et géométriques · ✅ Dérivation · ⬜ Variations et dérivée · ⬜ Fonction exponentielle · ⬜ Trigonométrie · ⬜ Produit scalaire · ⬜ Géométrie repérée · ⬜ Probabilités conditionnelles · ⬜ Variables aléatoires
+
+**Terminale spécialité** ⬜ Récurrence · ⬜ Limites de suites · ⬜ Limites de fonctions · ⬜ Continuité · ⬜ Dérivation et convexité · ⬜ Logarithme népérien · ⬜ Fonctions sinus et cosinus · ⬜ Primitives et équations différentielles · ⬜ Intégration · ⬜ Dénombrement · ⬜ Loi binomiale · ⬜ Sommes de variables aléatoires · ⬜ Droites et plans de l’espace · ⬜ Orthogonalité dans l’espace · ⬜ Sujets type bac
+
+### Physique-chimie
+
+**5ᵉ** ⬜ États de la matière · ⬜ Mélanges et corps purs · ⬜ Masse, volume, masse volumique · ⬜ Circuits électriques · ⬜ Lumière · ⬜ Mouvements · ⬜ Sources d’énergie
+
+**4ᵉ** ⬜ Atomes et molécules · ⬜ Transformations chimiques · ⬜ Combustions · ⬜ Circuits en série et en dérivation · ⬜ Intensité et tension · ⬜ Vitesse · ⬜ Son · ⬜ Lumière et couleurs
+
+**3ᵉ** ⬜ Atomes, ions et pH · ⬜ Réactions acides et métaux · ⬜ Loi d’Ohm · ⬜ Puissance et énergie électriques · ⬜ Forces et interactions · ⬜ Poids et gravitation · ⬜ Énergie cinétique · ⬜ Signaux sonores et lumineux · ⬜ Sujets type brevet
+
+**2ⁿᵈᵉ** ⬜ Corps purs et mélanges · ⬜ Solutions et concentration · ⬜ L’atome · ⬜ Tableau périodique, ions et molécules · ⬜ La mole · ⬜ Transformations physiques · ⬜ Transformations chimiques · ⬜ Synthèse · ⬜ Transformations nucléaires · ⬜ Mouvement et vitesse · ⬜ Forces et principe d’inertie · ⬜ Ondes sonores · ⬜ Lumière, réfraction, lentilles · ⬜ Circuits électriques
+
+**1ʳᵉ spécialité** ⬜ Quantité de matière · ⬜ Spectrophotométrie · ⬜ Oxydoréduction · ⬜ Avancement · ⬜ Titrages · ⬜ Schémas de Lewis et géométrie · ⬜ Polarité et solubilité · ⬜ Chimie organique · ⬜ Mouvement et forces · ⬜ Interactions et champs · ⬜ Fluides au repos · ⬜ Énergie mécanique · ⬜ Ondes mécaniques · ⬜ Lentilles et couleurs · ⬜ Ondes et photons · ⬜ Énergie électrique
+
+**Terminale spécialité** ⬜ Acides et bases · ⬜ Titrages · ⬜ Cinétique · ⬜ Évolution spontanée · ⬜ Piles et électrolyse · ⬜ Équilibres acide-base · ⬜ Synthèse organique · ⬜ Radioactivité · ⬜ Deuxième loi de Newton · ⬜ Mouvement dans un champ uniforme · ⬜ Satellites et planètes · ⬜ Mécanique des fluides · ⬜ Thermodynamique · ⬜ Diffraction, interférences, Doppler · ⬜ Lunette astronomique · ⬜ Effet photoélectrique · ⬜ Circuit RC · ⬜ Sujets type bac

@@ -1,0 +1,214 @@
+#!/usr/bin/env node
+/*
+ * Construit les manuels Stud+ à partir des fiches Markdown.
+ *
+ *   node manuels/outils/construire.js                 → tous les chapitres
+ *   node manuels/outils/construire.js maths/1re-spe   → un dossier
+ *
+ * Pour chaque chapitre, produit dans manuels/pdf/<matière>/<niveau>/ :
+ *   - <chapitre>.pdf           version élève (cours + exercices)
+ *   - <chapitre>-corrige.pdf   version complète (avec tous les corrigés)
+ *
+ * Syntaxe des fiches : voir manuels/README.md.
+ */
+const fs = require('fs');
+const path = require('path');
+const { marked } = require('marked');
+const katex = require('katex');
+
+const RACINE = path.resolve(__dirname, '..');
+const SORTIE = path.join(RACINE, 'pdf');
+const BUILD = path.join(RACINE, '_build');
+const KATEX = path.dirname(require.resolve('katex/dist/katex.min.css'));
+
+const MATIERES = { maths: 'Mathématiques', 'physique-chimie': 'Physique-chimie' };
+const BLOCS = {
+  def: 'Définition', prop: 'Propriété', thm: 'Théorème', methode: 'Méthode',
+  exemple: 'Exemple', attention: 'Attention', rappel: 'Rappel', astuce: 'Astuce',
+  formule: 'À retenir', histoire: 'Pour aller plus loin'
+};
+
+/* ---------- Mathématiques : rendu KaTeX avant Markdown ---------- */
+function protegerMaths(src) {
+  const maths = [];
+  const garde = (tex, display) => { maths.push(katex.renderToString(tex.trim(), { displayMode: display, throwOnError: true, strict: 'ignore', output: 'html' })); return `⟦M${maths.length - 1}⟧`; };
+  src = src.replace(/\$\$([\s\S]+?)\$\$/g, (_, t) => garde(t, true));
+  src = src.replace(/(^|[^\\$])\$([^\n$]+?)\$/g, (_, a, t) => a + garde(t, false));
+  return { src, maths };
+}
+const restaurerMaths = (html, maths) => html.replace(/⟦M(\d+)⟧/g, (_, i) => maths[+i]);
+
+/* ---------- Lecture d'une fiche ---------- */
+function lireFiche(fichier) {
+  const brut = fs.readFileSync(fichier, 'utf8');
+  const m = brut.match(/^---\n([\s\S]*?)\n---\n/);
+  if (!m) throw new Error(`${fichier} : en-tête --- manquant`);
+  const meta = Object.fromEntries(m[1].split('\n').filter(Boolean).map(l => { const i = l.indexOf(':'); return [l.slice(0, i).trim(), l.slice(i + 1).trim()]; }));
+  return { meta, corps: brut.slice(m[0].length) };
+}
+
+/* ---------- Transformation ---------- */
+// Espaces insécables de la typographie française et ponctuation collée aux formules
+const typo = src => src.split(/(```[\s\S]*?```|`[^`\n]*`)/).map((m, i) => i % 2 ? m : m.replace(/ ([:;?!»])/g, '\u202F$1').replace(/« /g, '«\u202F')).join('');
+const coller = html => html.replace(/(⟦M\d+⟧)([.,;:!?)\u202F]*[.,;:!?)]+)/g, '<span class="nw">$1$2</span>');
+function rendre(md, enLigne = false) {
+  const p = protegerMaths(md); const src = typo(p.src), maths = p.maths;
+  const html = enLigne ? marked.parseInline(src) : marked.parse(src, { mangle: false, headerIds: false });
+  return restaurerMaths(coller(html), maths);
+}
+
+function construireChapitre(fichier) {
+  const { meta, corps } = lireFiche(fichier);
+  let n = 0;
+  const corriges = [];
+  let section = '';
+
+  // Découpe en lignes pour gérer les blocs ::: et la numérotation des exercices
+  const lignes = corps.split('\n');
+  const morceaux = [];
+  let tampon = [];
+  const vider = () => { if (tampon.length) { morceaux.push({ type: 'md', txt: tampon.join('\n') }); tampon = []; } };
+
+  for (let i = 0; i < lignes.length; i++) {
+    const l = lignes[i];
+    const ouverture = l.match(/^:::\s*(\w+)\s*(.*)$/);
+    if (ouverture) {
+      vider();
+      const [, type, titre] = ouverture;
+      const contenu = [];
+      i++;
+      while (i < lignes.length && !/^:::\s*$/.test(lignes[i])) contenu.push(lignes[i++]);
+      if (i >= lignes.length) throw new Error(`${fichier} : bloc ::: ${type} non fermé`);
+      if (type === 'corrige') {
+        if (!n) throw new Error(`${fichier} : corrigé sans exercice`);
+        corriges.push({ n, section, html: rendre(contenu.join('\n')) });
+      } else {
+        if (!BLOCS[type]) throw new Error(`${fichier} : bloc inconnu « ${type} »`);
+        morceaux.push({ type: 'bloc', cls: type, titre: BLOCS[type] + (titre ? ' · ' + rendre(titre, true) : ''), html: rendre(contenu.join('\n')) });
+      }
+      continue;
+    }
+    const h3 = l.match(/^### (.*)$/);
+    if (h3) section = h3[1];
+    if (/^#{2,3} /.test(l)) { vider(); morceaux.push({ type: 'md', txt: l }); continue; }
+    const ex = l.match(/^#### Exercice\s*(.*)$/);
+    if (ex) {
+      vider();
+      n++;
+      const tags = [];
+      let titre = ex[1].replace(/(?:^|\s)\{([A-ZÉÈÀ][^{}$]*)\}/g, (_, t) => { tags.push(t); return ''; }).trim();
+      titre = titre ? rendre(titre, true) : '';
+      morceaux.push({ type: 'ex', n, titre, tags });
+      continue;
+    }
+    tampon.push(l);
+  }
+  vider();
+
+  const nbSans = n - corriges.length;
+  if (nbSans) {
+    const avec = new Set(corriges.map(c => c.n));
+    const manquants = [...Array(n).keys()].map(k => k + 1).filter(k => !avec.has(k));
+    throw new Error(`${fichier} : ${nbSans} exercice(s) sans corrigé (n° ${manquants.join(', ')})`);
+  }
+
+  // Assemble en HTML, en ouvrant une <div class="ex"> par exercice
+  let html = '';
+  let ouvert = false;
+  for (const m of morceaux) {
+    if (m.type === 'ex') {
+      if (ouvert) html += '</div>';
+      const tags = m.tags.map(t => `<span class="tag">${t}</span>`).join('');
+      html += `<div class="ex" id="ex${m.n}"><p class="ex-t"><b>${m.n}</b>${m.titre ? `<span>${m.titre}</span>` : ''}${tags}</p>`;
+      ouvert = true;
+    } else {
+      let morceau = m.type === 'md' ? rendre(m.txt) : `<aside class="bloc ${m.cls}"><p class="bloc-t">${m.titre}</p>${m.html}</aside>`;
+      if (ouvert && /^\s*<h[23]/.test(morceau)) { html += '</div>'; ouvert = false; }
+      html += morceau;
+    }
+  }
+  if (ouvert) html += '</div>';
+
+  let htmlCorr = '';
+  let sec = '';
+  for (const c of corriges) {
+    if (c.section !== sec) { sec = c.section; htmlCorr += `<h3>${sec}</h3>`; }
+    htmlCorr += `<div class="cor"><p class="ex-t"><b>${c.n}</b></p>${c.html}</div>`;
+  }
+  return { meta, html, htmlCorr, nbEx: n };
+}
+
+/* ---------- Page ---------- */
+function css() {
+  let k = fs.readFileSync(path.join(KATEX, 'katex.min.css'), 'utf8');
+  k = k.replace(/url\(fonts\/([^)]+\.woff2)\)/g, (_, f) => `url(data:font/woff2;base64,${fs.readFileSync(path.join(KATEX, 'fonts', f)).toString('base64')})`)
+       .replace(/,url\(fonts\/[^)]+\.(woff|ttf)\) format\("(woff|truetype)"\)/g, '');
+  const police = f => fs.readFileSync(path.join(RACINE, '..', 'site', 'fonts', f)).toString('base64');
+  return k + `
+@font-face{font-family:Bricolage;font-weight:200 800;src:url(data:font/woff2;base64,${police('bricolage-latin.woff2')}) format('woff2')}
+@font-face{font-family:Inter;font-weight:100 900;src:url(data:font/woff2;base64,${police('inter-latin.woff2')}) format('woff2')}
+` + fs.readFileSync(path.join(__dirname, 'manuel.css'), 'utf8');
+}
+
+function page({ meta, html, htmlCorr, nbEx }, avecCorriges, feuille) {
+  const matiere = MATIERES[meta.matiere] || meta.matiere;
+  return `<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
+<title>${meta.titre} · ${meta.niveau} · Stud+</title>
+<style>${feuille}</style></head><body class="${meta.matiere}">
+<header class="couv">
+  <p class="marque">stud<span>+</span></p>
+  <p class="niv">${matiere} · ${meta.niveau}</p>
+  <h1><small>Chapitre ${meta.numero}</small>${meta.titre}</h1>
+  ${meta.objectifs ? `<ul class="obj">${meta.objectifs.split('|').map(o => `<li>${o.trim()}</li>`).join('')}</ul>` : ''}
+  <p class="compte">${nbEx} exercices${avecCorriges ? ', tous corrigés' : ''}</p>
+</header>
+<main>${html}</main>
+${avecCorriges ? `<section class="corriges"><h2>Corrigés</h2>${htmlCorr}</section>` : ''}
+<footer class="pied">Stud+ · Cours de maths et physique-chimie à domicile · 07 82 92 38 89 · studplus.fr</footer>
+</body></html>`;
+}
+
+/* ---------- Programme ---------- */
+async function main() {
+  const filtre = process.argv[2] || '';
+  const fiches = [];
+  for (const mat of Object.keys(MATIERES)) {
+    const dir = path.join(RACINE, mat);
+    if (!fs.existsSync(dir)) continue;
+    for (const niv of fs.readdirSync(dir).sort()) {
+      const d = path.join(dir, niv);
+      if (!fs.statSync(d).isDirectory()) continue;
+      for (const f of fs.readdirSync(d).filter(f => f.endsWith('.md')).sort()) {
+        const rel = `${mat}/${niv}/${f}`;
+        if (rel.includes(filtre)) fiches.push(rel);
+      }
+    }
+  }
+  if (!fiches.length) { console.log('Aucune fiche.'); return; }
+  const feuille = css();
+  const { chromium } = require('playwright');
+  const nav = await chromium.launch();
+  const p = await nav.newPage();
+  let total = 0;
+  for (const rel of fiches) {
+    const ch = construireChapitre(path.join(RACINE, rel));
+    total += ch.nbEx;
+    const base = rel.replace(/\.md$/, '');
+    for (const [suffixe, corr] of [['', false], ['-corrige', true]]) {
+      const h = path.join(BUILD, base + suffixe + '.html');
+      fs.mkdirSync(path.dirname(h), { recursive: true });
+      fs.writeFileSync(h, page(ch, corr, feuille));
+      const pdf = path.join(SORTIE, base + suffixe + '.pdf');
+      fs.mkdirSync(path.dirname(pdf), { recursive: true });
+      await p.goto('file://' + h);
+      await p.evaluate(() => document.fonts.ready);
+      await p.pdf({ path: pdf, format: 'A4', printBackground: true, margin: { top: '16mm', bottom: '18mm', left: '15mm', right: '15mm' },
+        displayHeaderFooter: true, headerTemplate: '<span></span>',
+        footerTemplate: `<div style="width:100%;font:9px Helvetica,Arial;color:#6B7290;padding:0 15mm;display:flex;justify-content:space-between"><span>Stud+ · ${ch.meta.niveau} · ${ch.meta.titre.replace(/</g, '&lt;')}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>` });
+    }
+    console.log(`✓ ${rel} : ${ch.nbEx} exercices`);
+  }
+  await nav.close();
+  console.log(`${fiches.length} chapitre(s), ${total} exercices.`);
+}
+main().catch(e => { console.error('✗ ' + e.message); process.exit(1); });
