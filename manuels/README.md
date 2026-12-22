@@ -7,10 +7,11 @@ Tout le contenu est rédigé pour Stud+, à partir des programmes officiels de l
 ## Où sont les fichiers
 
 - `maths/<niveau>/` et `physique-chimie/<niveau>/` : les chapitres en texte (un fichier `.md` par chapitre). C’est là qu’on écrit et qu’on corrige.
-- `pdf/` : les PDF prêts à imprimer ou à envoyer, deux par chapitre :
+- `pdf/` : les PDF fabriqués par l’outil. Ils ne sont pas enregistrés sur GitHub : les versions à jour sont sur Google Drive, dossier « Stud+ Manuels ». Deux par chapitre :
   - `chapitre.pdf` : version **élève** (cours + exercices, sans les corrigés) ;
   - `chapitre-corrige.pdf` : version **complète**, avec tous les corrigés à la fin.
 - `outils/` : le programme qui fabrique les PDF.
+- `verifications/` : contrôle des calculs (`egalites.py`) et de la mise en page (`mise-en-page.js`).
 
 ## Fabriquer les PDF
 
@@ -64,7 +65,7 @@ Chaque niveau suit le programme officiel en vigueur. Les textes de référence u
 
 **6ᵉ** (programme 2025) ✅ Nombres entiers et décimaux · ✅ Addition, soustraction, multiplication · ✅ Division · ✅ Fractions : le sens · ✅ Fractions : comparer et calculer · ✅ Pourcentages · ✅ Proportionnalité et échelles · ✅ Problèmes et motifs · ✅ Longueurs, périmètres et cercle · ✅ Aires et volumes · ✅ Durées et horaires · ✅ Distances, cercles et disques · ✅ Angles · ✅ Médiatrice et bissectrice · ✅ Triangles · ✅ Symétrie axiale · ✅ Vision dans l’espace · ✅ Données et tableaux · ✅ Probabilités · ✅ Pensée informatique
 
-**5ᵉ** (programme 2026) ⬜ Enchaîner les opérations · ⬜ Multiples, diviseurs et divisibilité · ⬜ Nombres relatifs · ⬜ Additionner et soustraire des relatifs · ⬜ Fractions · ⬜ Carrés et cubes · ⬜ Calcul littéral · ⬜ Équations · ⬜ Proportionnalité et pourcentages · ⬜ Grandeurs en fonction d’autres · ⬜ Repérage · ⬜ Angles et parallélisme · ⬜ Triangles · ⬜ Parallélogrammes · ⬜ Symétrie centrale · ⬜ Prismes et cylindres · ⬜ Statistiques · ⬜ Probabilités · ⬜ Algorithmique et programmation
+**5ᵉ** (programme 2026) ✅ Enchaîner les opérations · ✅ Multiples, diviseurs et divisibilité · ⬜ Nombres relatifs · ⬜ Additionner et soustraire des relatifs · ⬜ Fractions · ⬜ Carrés et cubes · ⬜ Calcul littéral · ⬜ Équations · ⬜ Proportionnalité et pourcentages · ⬜ Grandeurs en fonction d’autres · ⬜ Repérage · ⬜ Angles et parallélisme · ⬜ Triangles · ⬜ Parallélogrammes · ⬜ Symétrie centrale · ⬜ Prismes et cylindres · ⬜ Statistiques · ⬜ Probabilités · ⬜ Algorithmique et programmation
 
 **4ᵉ** ⬜ Nombres relatifs (produit, quotient) · ⬜ Fractions (produit, quotient) · ⬜ Puissances · ⬜ Calcul littéral · ⬜ Équations · ⬜ Proportionnalité · ⬜ Théorème de Pythagore · ⬜ Théorème de Thalès (triangles) · ⬜ Cosinus · ⬜ Translations · ⬜ Pyramides et cônes · ⬜ Statistiques · ⬜ Probabilités · ⬜ Algorithmique
 
