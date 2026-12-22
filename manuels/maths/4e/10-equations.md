@@ -199,7 +199,7 @@ Ces nombres sont $25$, $26$ et $27$. On vérifie : $25 + 26 + 27 = 78$.
 #### Exercice Même périmètre
 On juxtapose un triangle équilatéral et un carré. Le côté du triangle mesure $x$ cm. Le côté du carré et celui du triangle forment un segment de $14$ cm.
 
-<figure class="fig"><svg viewBox="0 0 216 164" width="216" height="164" font-family="Inter"><polygon points="24.0,107.1 120.0,107.1 72.0,24.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.8" stroke-linejoin="round"/><polygon points="120.0,107.1 192.0,107.1 192.0,35.1 120.0,35.1" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.8" stroke-linejoin="round"/><text x="72.0" y="124.6" fill="#0A0F1F" font-size="12.5" text-anchor="middle" font-weight="600">x</text><text x="108.0" y="144.1" fill="#0A0F1F" font-size="12.5" text-anchor="middle" font-weight="600">14 cm</text></svg></figure>
+<figure class="fig"><svg viewBox="0 0 216 176" width="216" height="176" font-family="Inter"><polygon points="24.0,107.1 120.0,107.1 72.0,24.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.8" stroke-linejoin="round"/><polygon points="120.0,107.1 192.0,107.1 192.0,35.1 120.0,35.1" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.8" stroke-linejoin="round"/><text x="72.0" y="131.0" fill="#0A0F1F" font-size="12.5" text-anchor="middle" font-weight="600">x</text><text x="108.0" y="164.0" fill="#0A0F1F" font-size="12.5" text-anchor="middle" font-weight="600">14 cm</text><line x1="24.0" y1="117.0" x2="120.0" y2="117.0" stroke="#0A0F1F" stroke-width="1.2"/><path d="M30 113.5L24 117L30 120.5M114 113.5L120 117L114 120.5" fill="none" stroke="#0A0F1F" stroke-width="1.2"/><line x1="24.0" y1="149.0" x2="192.0" y2="149.0" stroke="#0A0F1F" stroke-width="1.2"/><path d="M30 145.5L24 149L30 152.5M186 145.5L192 149L186 152.5" fill="none" stroke="#0A0F1F" stroke-width="1.2"/></svg></figure>
 
 
 1. Exprimer le côté du carré en fonction de $x$.
@@ -250,11 +250,14 @@ $\widehat{A} = 40°$, $\widehat{B} = 60°$ et $\widehat{C} = 80°$. On vérifie 
 :::
 
 #### Exercice Les bonbons
-Un sachet contient des bonbons. Si on les partage entre $5$ enfants, il en reste $3$. Si on donne $4$ bonbons à chacun des $5$ enfants, il en manque $2$. Quel est le nombre de bonbons ?
+Un animateur partage un sachet de bonbons entre des enfants. S’il donne $3$ bonbons à chacun, il en reste $5$. S’il veut en donner $4$ à chacun, il en manque $2$. Combien y a-t-il d’enfants ? Combien y a-t-il de bonbons ?
 
 ::: corrige
-Avec $4$ bonbons par enfant, il en faudrait $5 \times 4 = 20$. Il en manque $2$ : il y a donc $18$ bonbons.
-On vérifie : $18 = 5 \times 3 + 3$. Chaque enfant reçoit $3$ bonbons et il en reste bien $3$.
+On note $x$ le nombre d’enfants. Le nombre de bonbons est $3x + 5$ et aussi $4x - 2$.
+$3x + 5 = 4x - 2$
+$5 = x - 2$
+$x = 7$
+Il y a $7$ enfants et $3 \times 7 + 5 = 26$ bonbons. On vérifie : $4 \times 7 - 2 = 26$.
 :::
 
 #### Exercice Défi
@@ -283,14 +286,14 @@ Résoudre chaque équation.
 8. $-5x + 10 = -12{,}5$
 
 ::: corrige
-1. $-3x = 3, \text{ donc } x = -1$
-2. $3x = -9, \text{ donc } x = -3$
-3. $2x = -2, \text{ donc } x = -1$
-4. $-5x = -15, \text{ donc } x = 3$
-5. $9x = -27, \text{ donc } x = -3$
-6. $5x = 15, \text{ donc } x = 3$
-7. $3x = -21, \text{ donc } x = -7$
-8. $-5x = -22{,}5, \text{ donc } x = 4{,}5$
+1. $-3x = 3$, donc $x = -1$
+2. $3x = -9$, donc $x = -3$
+3. $2x = -2$, donc $x = -1$
+4. $-5x = -15$, donc $x = 3$
+5. $9x = -27$, donc $x = -3$
+6. $5x = 15$, donc $x = 3$
+7. $3x = -21$, donc $x = -7$
+8. $-5x = -22{,}5$, donc $x = 4{,}5$
 :::
 
 #### Exercice Équations en deux étapes 2
@@ -305,14 +308,14 @@ Résoudre chaque équation.
 8. $-3x - 4 = -16$
 
 ::: corrige
-1. $9x = 63, \text{ donc } x = 7$
-2. $5x = -22{,}5, \text{ donc } x = -4{,}5$
-3. $3x = -13{,}5, \text{ donc } x = -4{,}5$
-4. $3x = -3, \text{ donc } x = -1$
-5. $2x = -5, \text{ donc } x = -2{,}5$
-6. $2x = 12, \text{ donc } x = 6$
-7. $-3x = -4{,}5, \text{ donc } x = 1{,}5$
-8. $-3x = -12, \text{ donc } x = 4$
+1. $9x = 63$, donc $x = 7$
+2. $5x = -22{,}5$, donc $x = -4{,}5$
+3. $3x = -13{,}5$, donc $x = -4{,}5$
+4. $3x = -3$, donc $x = -1$
+5. $2x = -5$, donc $x = -2{,}5$
+6. $2x = 12$, donc $x = 6$
+7. $-3x = -4{,}5$, donc $x = 1{,}5$
+8. $-3x = -12$, donc $x = 4$
 :::
 
 #### Exercice Équations en deux étapes 3
@@ -327,14 +330,14 @@ Résoudre chaque équation.
 8. $9x - 7 = -16$
 
 ::: corrige
-1. $-7x = 56, \text{ donc } x = -8$
-2. $6x = 24, \text{ donc } x = 4$
-3. $-4x = -12, \text{ donc } x = 3$
-4. $3x = 7{,}5, \text{ donc } x = 2{,}5$
-5. $-4x = 28, \text{ donc } x = -7$
-6. $9x = 54, \text{ donc } x = 6$
-7. $3x = -18, \text{ donc } x = -6$
-8. $9x = -9, \text{ donc } x = -1$
+1. $-7x = 56$, donc $x = -8$
+2. $6x = 24$, donc $x = 4$
+3. $-4x = -12$, donc $x = 3$
+4. $3x = 7{,}5$, donc $x = 2{,}5$
+5. $-4x = 28$, donc $x = -7$
+6. $9x = 54$, donc $x = 6$
+7. $3x = -18$, donc $x = -6$
+8. $9x = -9$, donc $x = -1$
 :::
 
 #### Exercice L’inconnue des deux côtés 1
@@ -349,14 +352,14 @@ Résoudre chaque équation.
 8. $5x - 11 = 2x + 10$
 
 ::: corrige
-1. $6x = -6, \text{ donc } x = -1$
-2. $8x = -72, \text{ donc } x = -9$
-3. $4x = -20, \text{ donc } x = -5$
-4. $2x = 2, \text{ donc } x = 1$
-5. $7x = -14, \text{ donc } x = -2$
-6. $11x = 0, \text{ donc } x = 0$
-7. $2x = -2, \text{ donc } x = -1$
-8. $3x = 21, \text{ donc } x = 7$
+1. $6x = -6$, donc $x = -1$
+2. $8x = -72$, donc $x = -9$
+3. $4x = -20$, donc $x = -5$
+4. $2x = 2$, donc $x = 1$
+5. $7x = -14$, donc $x = -2$
+6. $11x = 0$, donc $x = 0$
+7. $2x = -2$, donc $x = -1$
+8. $3x = 21$, donc $x = 7$
 :::
 
 #### Exercice L’inconnue des deux côtés 2
@@ -371,14 +374,14 @@ Résoudre chaque équation.
 8. $5x - 2 = 2x - 29$
 
 ::: corrige
-1. $4x = -32, \text{ donc } x = -8$
-2. $6x = -9, \text{ donc } x = -1{,}5$
-3. $10x = -20, \text{ donc } x = -2$
-4. $7x = -56, \text{ donc } x = -8$
-5. $7x = 21, \text{ donc } x = 3$
-6. $5x = -30, \text{ donc } x = -6$
-7. $7x = 63, \text{ donc } x = 9$
-8. $3x = -27, \text{ donc } x = -9$
+1. $4x = -32$, donc $x = -8$
+2. $6x = -9$, donc $x = -1{,}5$
+3. $10x = -20$, donc $x = -2$
+4. $7x = -56$, donc $x = -8$
+5. $7x = 21$, donc $x = 3$
+6. $5x = -30$, donc $x = -6$
+7. $7x = 63$, donc $x = 9$
+8. $3x = -27$, donc $x = -9$
 :::
 
 #### Exercice L’inconnue des deux côtés 3
@@ -393,12 +396,12 @@ Résoudre chaque équation.
 8. $5x - 11 = 3x - 5$
 
 ::: corrige
-1. $11x = 11, \text{ donc } x = 1$
-2. $5x = -45, \text{ donc } x = -9$
-3. $2x = 6, \text{ donc } x = 3$
-4. $6x = 48, \text{ donc } x = 8$
-5. $2x = 9, \text{ donc } x = 4{,}5$
-6. $14x = -56, \text{ donc } x = -4$
-7. $10x = -50, \text{ donc } x = -5$
-8. $2x = 6, \text{ donc } x = 3$
+1. $11x = 11$, donc $x = 1$
+2. $5x = -45$, donc $x = -9$
+3. $2x = 6$, donc $x = 3$
+4. $6x = 48$, donc $x = 8$
+5. $2x = 9$, donc $x = 4{,}5$
+6. $14x = -56$, donc $x = -4$
+7. $10x = -50$, donc $x = -5$
+8. $2x = 6$, donc $x = 3$
 :::

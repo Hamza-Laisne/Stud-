@@ -102,23 +102,35 @@ Recopier et compléter le tableau avec la formule $y = x^2 + 1$.
 | $y$ | $5$ | $2$ | $1$ | $2$ | $10$ |
 :::
 
+#### Exercice Le bowling
+Un bowling demande $3$ € pour la location des chaussures, puis $6$ € par partie. On note $x$ le nombre de parties et $P$ le prix en euros.
+1. Exprimer $P$ en fonction de $x$.
+2. Calculer le prix de $4$ parties.
+3. Inès a payé $33$ €. Combien de parties a-t-elle jouées ?
+
+::: corrige
+1. $P = 6x + 3$
+2. $6 \times 4 + 3 = 27$. Le prix est $27$ €.
+3. $6x + 3 = 33$, donc $6x = 30$ et $x = 5$. Elle a joué $5$ parties.
+:::
+
 ### Niveau 2 · Lire un graphique
 
 #### Exercice La température {Échauffement}
 Ce graphique donne la température au cours d’une journée d’hiver.
 
-<figure class="fig"><svg viewBox="0 0 416 242" width="416" height="242" font-family="Inter"><line x1="38.0" y1="26.0" x2="38.0" y2="218.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="68.0" y1="26.0" x2="68.0" y2="218.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="98.0" y1="26.0" x2="98.0" y2="218.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="128.0" y1="26.0" x2="128.0" y2="218.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="158.0" y1="26.0" x2="158.0" y2="218.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="188.0" y1="26.0" x2="188.0" y2="218.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="218.0" y1="26.0" x2="218.0" y2="218.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="248.0" y1="26.0" x2="248.0" y2="218.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="278.0" y1="26.0" x2="278.0" y2="218.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="308.0" y1="26.0" x2="308.0" y2="218.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="338.0" y1="26.0" x2="338.0" y2="218.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="368.0" y1="26.0" x2="368.0" y2="218.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="398.0" y1="26.0" x2="398.0" y2="218.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="218.0" x2="398.0" y2="218.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="202.0" x2="398.0" y2="202.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="186.0" x2="398.0" y2="186.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="170.0" x2="398.0" y2="170.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="154.0" x2="398.0" y2="154.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="138.0" x2="398.0" y2="138.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="122.0" x2="398.0" y2="122.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="106.0" x2="398.0" y2="106.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="90.0" x2="398.0" y2="90.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="74.0" x2="398.0" y2="74.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="58.0" x2="398.0" y2="58.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="42.0" x2="398.0" y2="42.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="26.0" x2="398.0" y2="26.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="154.0" x2="407.0" y2="154.0" stroke="#0A0F1F" stroke-width="1.8"/><line x1="38.0" y1="218.0" x2="38.0" y2="17.0" stroke="#0A0F1F" stroke-width="1.8"/><path d="M402.0 150.0L408.0 154.0L402.0 158.0M34.0 22.0L38.0 16.0L42.0 22.0" fill="none" stroke="#0A0F1F" stroke-width="1.6"/><polyline points="38.0,170.0 98.0,202.0 128.0,202.0 158.0,170.0 188.0,122.0 218.0,74.0 248.0,42.0 278.0,58.0 308.0,106.0 338.0,138.0 398.0,186.0" fill="none" stroke="#2F5BFF" stroke-width="2.4" stroke-linejoin="round"/><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="38.0" y="168.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">0</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="68.0" y="168.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">2</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="98.0" y="168.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">4</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="128.0" y="168.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">6</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="158.0" y="168.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">8</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="188.0" y="168.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">10</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="218.0" y="168.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">12</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="248.0" y="168.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">14</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="278.0" y="168.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">16</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="308.0" y="168.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">18</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="338.0" y="168.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">20</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="368.0" y="168.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">22</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="398.0" y="168.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">24</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="222.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">−4</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="206.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">−3</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="190.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">−2</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="174.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">−1</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="142.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">1</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="126.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">2</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="110.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">3</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="94.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">4</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="78.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">5</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="62.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">6</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="46.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">7</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="30.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">8</text><text x="414.0" y="147.0" fill="#0A0F1F" font-size="11" text-anchor="end" font-weight="600">heure</text><text x="46.0" y="12.0" fill="#0A0F1F" font-size="11" text-anchor="start" font-weight="600">température (en °C)</text></svg></figure>
+<figure class="fig"><svg viewBox="0 0 416 206" width="416" height="206" font-family="Inter"><line x1="38.0" y1="26.0" x2="38.0" y2="182.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="68.0" y1="26.0" x2="68.0" y2="182.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="98.0" y1="26.0" x2="98.0" y2="182.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="128.0" y1="26.0" x2="128.0" y2="182.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="158.0" y1="26.0" x2="158.0" y2="182.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="188.0" y1="26.0" x2="188.0" y2="182.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="218.0" y1="26.0" x2="218.0" y2="182.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="248.0" y1="26.0" x2="248.0" y2="182.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="278.0" y1="26.0" x2="278.0" y2="182.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="308.0" y1="26.0" x2="308.0" y2="182.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="338.0" y1="26.0" x2="338.0" y2="182.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="368.0" y1="26.0" x2="368.0" y2="182.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="398.0" y1="26.0" x2="398.0" y2="182.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="182.0" x2="398.0" y2="182.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="169.0" x2="398.0" y2="169.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="156.0" x2="398.0" y2="156.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="143.0" x2="398.0" y2="143.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="130.0" x2="398.0" y2="130.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="117.0" x2="398.0" y2="117.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="104.0" x2="398.0" y2="104.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="91.0" x2="398.0" y2="91.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="78.0" x2="398.0" y2="78.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="65.0" x2="398.0" y2="65.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="52.0" x2="398.0" y2="52.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="39.0" x2="398.0" y2="39.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="26.0" x2="398.0" y2="26.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="130.0" x2="407.0" y2="130.0" stroke="#0A0F1F" stroke-width="1.8"/><line x1="38.0" y1="182.0" x2="38.0" y2="17.0" stroke="#0A0F1F" stroke-width="1.8"/><path d="M402.0 126.0L408.0 130.0L402.0 134.0M34.0 22.0L38.0 16.0L42.0 22.0" fill="none" stroke="#0A0F1F" stroke-width="1.6"/><polyline points="38.0,143.0 98.0,169.0 128.0,169.0 158.0,143.0 188.0,104.0 218.0,65.0 248.0,39.0 278.0,52.0 308.0,91.0 338.0,117.0 368.0,143.0 398.0,156.0" fill="none" stroke="#2F5BFF" stroke-width="2.4" stroke-linejoin="round"/><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="38.0" y="144.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">0</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="68.0" y="144.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">2</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="98.0" y="144.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">4</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="128.0" y="144.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">6</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="158.0" y="144.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">8</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="188.0" y="144.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">10</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="218.0" y="144.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">12</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="248.0" y="144.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">14</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="278.0" y="144.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">16</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="308.0" y="144.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">18</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="338.0" y="144.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">20</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="368.0" y="144.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">22</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="398.0" y="144.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">24</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="186.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">−4</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="173.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">−3</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="160.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">−2</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="147.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">−1</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="121.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">1</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="108.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">2</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="95.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">3</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="82.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">4</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="69.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">5</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="56.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">6</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="43.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">7</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="30.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">8</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="414.0" y="123.0" fill="#0A0F1F" font-size="11" text-anchor="end" font-weight="600">heure</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="46.0" y="12.0" fill="#0A0F1F" font-size="11" text-anchor="start" font-weight="600">température (en °C)</text></svg></figure>
 
 
 1. Quelle est la température à $12$ h ?
 2. Quelle est la température maximale ? À quelle heure est-elle atteinte ?
-3. À quelles heures la température est-elle de $-1\,°$C ? Donner celles qui se lisent exactement.
+3. À quelles heures la température est-elle de $-1\,°$C ?
 4. Pendant quelle période la température augmente-t-elle ?
 
 ::: corrige
 1. $5\,°$C
 2. $7\,°$C, à $14$ h
-3. À $0$ h et à $8$ h. On lit aussi une valeur située entre $20$ h et $24$ h.
+3. À $0$ h, à $8$ h et à $22$ h
 4. De $6$ h à $14$ h
 :::
 
@@ -236,7 +248,8 @@ On découpe un carré de côté $x$ cm à chaque coin d’une feuille carrée de
 3. Calculer $V$ pour $x = 1$ ; $3$ ; $4$. Parmi les valeurs testées, laquelle donne le plus grand volume ?
 
 ::: corrige
-1. Le fond est un carré de côté $12 - 2 \times 2 = 8$ cm et la hauteur est $2$ cm. Le volume est $8 \times 8 \times 2 = 128$ cm³.
+1. Le fond est un carré de côté $12 - 2 \times 2 = 8$ cm et la hauteur est $2$ cm.
+   Le volume est $8 \times 8 \times 2 = 128$ cm³.
 2. On enlève $x$ de chaque côté : le fond est un carré de côté $12 - 2x$. La hauteur est $x$. Le volume est $x \times (12 - 2x)^2$.
 3. $x = 1$ : $1 \times 10^2 = 100$ cm³. $x = 3$ : $3 \times 6^2 = 108$ cm³. $x = 4$ : $4 \times 4^2 = 64$ cm³. Le plus grand volume est obtenu pour $x = 2$.
 :::
@@ -259,7 +272,7 @@ Avec une corde de $20$ m, on délimite un rectangle. On note $x$ sa largeur, en 
 Calculer chaque expression pour les valeurs données.
 1. $8(x + 14)$ pour $x = 2$, $x = 6$ et $x = 8$
 2. $x^2 + 15$ pour $x = 1$, $x = 4$ et $x = 9$
-3. $9x$ pour $x = 5$, $x = 10$ et $x = 12$
+3. $-9x$ pour $x = 5$, $x = -10$ et $x = 0{,}5$
 4. $3x + 14$ pour $x = 5$, $x = 6$ et $x = 7$
 5. $x^2 + 2$ pour $x = 7$, $x = 8$ et $x = 11$
 6. $x^2 + 9$ pour $x = 2$, $x = 5$ et $x = 8$
@@ -267,7 +280,7 @@ Calculer chaque expression pour les valeurs données.
 ::: corrige
 1. $128$ ; $160$ ; $176$
 2. $16$ ; $31$ ; $96$
-3. $45$ ; $90$ ; $108$
+3. $-45$ ; $90$ ; $-4{,}5$
 4. $29$ ; $32$ ; $35$
 5. $51$ ; $66$ ; $123$
 6. $13$ ; $34$ ; $73$
@@ -275,36 +288,36 @@ Calculer chaque expression pour les valeurs données.
 
 #### Exercice Utiliser une formule 2
 Calculer chaque expression pour les valeurs données.
-1. $4x + 4$ pour $x = 4$, $x = 5$ et $x = 10$
+1. $10 - 4x$ pour $x = 4$, $x = -5$ et $x = 2{,}5$
 2. $5(x + 6)$ pour $x = 5$, $x = 10$ et $x = 11$
 3. $x^2 + 12$ pour $x = 0$, $x = 4$ et $x = 10$
-4. $x^2 + 5$ pour $x = 2$, $x = 6$ et $x = 12$
+4. $2x^2 + 5$ pour $x = 2$, $x = -3$ et $x = 10$
 5. $2(x + 3)$ pour $x = 9$, $x = 10$ et $x = 12$
 6. $7(x + 12)$ pour $x = 1$, $x = 5$ et $x = 7$
 
 ::: corrige
-1. $20$ ; $24$ ; $44$
+1. $-6$ ; $30$ ; $0$
 2. $55$ ; $80$ ; $85$
 3. $12$ ; $28$ ; $112$
-4. $9$ ; $41$ ; $149$
+4. $13$ ; $23$ ; $205$
 5. $24$ ; $26$ ; $30$
 6. $91$ ; $119$ ; $133$
 :::
 
 #### Exercice Utiliser une formule 3
 Calculer chaque expression pour les valeurs données.
-1. $4x$ pour $x = 0$, $x = 6$ et $x = 12$
+1. $-3x + 5$ pour $x = 0$, $x = 6$ et $x = -2$
 2. $6x + 9$ pour $x = 6$, $x = 11$ et $x = 12$
 3. $9(x + 10)$ pour $x = 1$, $x = 5$ et $x = 11$
 4. $4(x + 2)$ pour $x = 1$, $x = 7$ et $x = 10$
-5. $8x$ pour $x = 0$, $x = 6$ et $x = 11$
-6. $4x$ pour $x = 0$, $x = 6$ et $x = 11$
+5. $x^2 - 4x$ pour $x = 0$, $x = 3$ et $x = -1$
+6. $4(x - 6)$ pour $x = 1$, $x = 6$ et $x = -2$
 
 ::: corrige
-1. $0$ ; $24$ ; $48$
+1. $5$ ; $-13$ ; $11$
 2. $45$ ; $75$ ; $81$
 3. $99$ ; $135$ ; $189$
 4. $12$ ; $36$ ; $48$
-5. $0$ ; $48$ ; $88$
-6. $0$ ; $24$ ; $44$
+5. $0$ ; $-3$ ; $5$
+6. $-20$ ; $0$ ; $-32$
 :::

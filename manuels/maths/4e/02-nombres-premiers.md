@@ -222,7 +222,7 @@ Rendre chaque fraction irréductible en utilisant des décompositions en produit
 
 ::: methode Diviseurs communs et multiples communs
 - Pour faire le **plus grand nombre** de lots identiques, on cherche le **plus grand diviseur commun** : on garde les facteurs premiers communs aux deux décompositions.
-- Pour savoir quand deux événements réguliers se reproduisent **en même temps**, on cherche le **plus petit multiple commun**.
+- Pour savoir quand deux évènements réguliers se reproduisent **en même temps**, on cherche le **plus petit multiple commun**.
 :::
 
 #### Exercice {Échauffement}
@@ -368,24 +368,24 @@ Décomposer chaque nombre en produit de facteurs premiers.
 
 #### Exercice Décompositions 3
 Décomposer chaque nombre en produit de facteurs premiers.
-1. $154$
+1. $156$
 2. $52$
 3. $396$
 4. $210$
 5. $200$
 6. $98$
 7. $50$
-8. $165$
+8. $195$
 
 ::: corrige
-1. $154 = 2 \times 7 \times 11$
+1. $156 = 2^{2} \times 3 \times 13$
 2. $52 = 2^{2} \times 13$
 3. $396 = 2^{2} \times 3^{2} \times 11$
 4. $210 = 2 \times 3 \times 5 \times 7$
 5. $200 = 2^{3} \times 5^{2}$
 6. $98 = 2 \times 7^{2}$
 7. $50 = 2 \times 5^{2}$
-8. $165 = 3 \times 5 \times 11$
+8. $195 = 3 \times 5 \times 13$
 :::
 
 #### Exercice Fractions irréductibles 1

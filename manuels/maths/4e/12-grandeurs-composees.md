@@ -235,54 +235,54 @@ $120 \times 1{,}5 = 180$ : ils se croisent à $180$ km du départ du premier tra
 Répondre à chaque question.
 1. Combien de temps faut-il pour parcourir $240$ km à la vitesse moyenne de $80$ km/h ?
 2. Combien de temps faut-il pour parcourir $50$ km à la vitesse moyenne de $20$ km/h ?
-3. Quelle est la vitesse moyenne si on parcourt $110$ km en 1 h ?
-4. Quelle distance parcourt-on en 2 h à la vitesse moyenne de $60$ km/h ?
-5. Combien de temps faut-il pour parcourir $24$ km à la vitesse moyenne de $12$ km/h ?
-6. Combien de temps faut-il pour parcourir $10$ km à la vitesse moyenne de $20$ km/h ?
+3. Quelle est la vitesse moyenne si on parcourt $105$ km en $1$ h $30$ min ?
+4. Quelle distance parcourt-on en $2$ h $15$ min à la vitesse moyenne de $60$ km/h ?
+5. Combien de temps faut-il pour parcourir $24$ km à la vitesse moyenne de $15$ km/h ?
+6. Quelle distance parcourt-on en $30$ min à la vitesse moyenne de $18$ km/h ?
 
 ::: corrige
 1. $240 \div 80 = 3$ h
-2. $50 \div 20 = 2{,}5$ h, soit 2 h 30 min
-3. $110 \div 1 = 110$ km/h
-4. $2 \times 60 = 120$ km
-5. $24 \div 12 = 2$ h
-6. $10 \div 20 = 0{,}5$ h, soit 30 min
+2. $50 \div 20 = 2{,}5$ h, soit $2$ h $30$ min
+3. $1$ h $30$ min $= 1{,}5$ h et $105 \div 1{,}5 = 70$ km/h
+4. $2$ h $15$ min $= 2{,}25$ h et $60 \times 2{,}25 = 135$ km
+5. $24 \div 15 = 1{,}6$ h, soit $1$ h $36$ min
+6. $30$ min $= 0{,}5$ h et $18 \times 0{,}5 = 9$ km
 :::
 
 #### Exercice Vitesse, distance, durée 2
 Répondre à chaque question.
-1. Quelle distance parcourt-on en 2 h 30 min à la vitesse moyenne de $24$ km/h ?
-2. Quelle distance parcourt-on en 30 min à la vitesse moyenne de $20$ km/h ?
-3. Quelle distance parcourt-on en 1 h 30 min à la vitesse moyenne de $30$ km/h ?
-4. Quelle distance parcourt-on en 2 h 30 min à la vitesse moyenne de $100$ km/h ?
-5. Quelle distance parcourt-on en 2 h 30 min à la vitesse moyenne de $60$ km/h ?
-6. Quelle est la vitesse moyenne si on parcourt $220$ km en 2 h ?
+1. Quelle distance parcourt-on en $2$ h $30$ min à la vitesse moyenne de $24$ km/h ?
+2. Quelle distance parcourt-on en $45$ min à la vitesse moyenne de $20$ km/h ?
+3. Quelle est la vitesse moyenne si on parcourt $220$ km en $2$ h $30$ min ?
+4. Quelle distance parcourt-on en $12$ min à la vitesse moyenne de $100$ km/h ?
+5. Combien de temps faut-il pour parcourir $180$ km à la vitesse moyenne de $80$ km/h ?
+6. Quelle est la vitesse moyenne si on parcourt $9$ km en $36$ min ?
 
 ::: corrige
-1. $2{,}5 \times 24 = 60$ km
-2. $0{,}5 \times 20 = 10$ km
-3. $1{,}5 \times 30 = 45$ km
-4. $2{,}5 \times 100 = 250$ km
-5. $2{,}5 \times 60 = 150$ km
-6. $220 \div 2 = 110$ km/h
+1. $2$ h $30$ min $= 2{,}5$ h et $24 \times 2{,}5 = 60$ km
+2. $45$ min $= 0{,}75$ h et $20 \times 0{,}75 = 15$ km
+3. $2$ h $30$ min $= 2{,}5$ h et $220 \div 2{,}5 = 88$ km/h
+4. $12$ min $= 0{,}2$ h et $100 \times 0{,}2 = 20$ km
+5. $180 \div 80 = 2{,}25$ h, soit $2$ h $15$ min
+6. $36$ min $= 0{,}6$ h et $9 \div 0{,}6 = 15$ km/h
 :::
 
 #### Exercice Vitesse, distance, durée 3
 Répondre à chaque question.
-1. Quelle distance parcourt-on en 2 h 30 min à la vitesse moyenne de $15$ km/h ?
-2. Quelle distance parcourt-on en 3 h à la vitesse moyenne de $70$ km/h ?
-3. Quelle distance parcourt-on en 1 h 30 min à la vitesse moyenne de $4$ km/h ?
-4. Quelle est la vitesse moyenne si on parcourt $160$ km en 2 h ?
-5. Combien de temps faut-il pour parcourir $55$ km à la vitesse moyenne de $110$ km/h ?
-6. Quelle est la vitesse moyenne si on parcourt $120$ km en 2 h ?
+1. Quelle distance parcourt-on en $1$ h $12$ min à la vitesse moyenne de $15$ km/h ?
+2. Quelle est la vitesse moyenne si on parcourt $160$ km en $1$ h $36$ min ?
+3. Quelle distance parcourt-on en $1$ h $45$ min à la vitesse moyenne de $4$ km/h ?
+4. Combien de temps faut-il pour parcourir $55$ km à la vitesse moyenne de $110$ km/h ?
+5. Quelle est la vitesse moyenne si on parcourt $81$ km en $45$ min ?
+6. Combien de temps faut-il pour parcourir $35$ km à la vitesse moyenne de $14$ km/h ?
 
 ::: corrige
-1. $2{,}5 \times 15 = 37{,}5$ km
-2. $3 \times 70 = 210$ km
-3. $1{,}5 \times 4 = 6$ km
-4. $160 \div 2 = 80$ km/h
-5. $55 \div 110 = 0{,}5$ h, soit 30 min
-6. $120 \div 2 = 60$ km/h
+1. $1$ h $12$ min $= 1{,}2$ h et $15 \times 1{,}2 = 18$ km
+2. $1$ h $36$ min $= 1{,}6$ h et $160 \div 1{,}6 = 100$ km/h
+3. $1$ h $45$ min $= 1{,}75$ h et $4 \times 1{,}75 = 7$ km
+4. $55 \div 110 = 0{,}5$ h, soit $30$ min
+5. $45$ min $= 0{,}75$ h et $81 \div 0{,}75 = 108$ km/h
+6. $35 \div 14 = 2{,}5$ h, soit $2$ h $30$ min
 :::
 
 #### Exercice Conversions 1

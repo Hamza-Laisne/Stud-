@@ -87,11 +87,14 @@ const collerUnite = (html, maths) => html.replace(UNITE, (tout, i, u, p) => {
 });
 function rendre(md, enLigne = false) {
   const p = protegerMaths(md); const src = typo(p.src), maths = p.maths;
-  const html = enLigne ? marked.parseInline(src) : marked.parse(src, { mangle: false, headerIds: false, breaks: true });
+  const brutHtml = enLigne ? marked.parseInline(src) : marked.parse(src, { mangle: false, headerIds: false, breaks: true });
+  // Les textes des figures ne sont jamais découpés : une balise ajoutée dans un <svg> le casse.
+  const figs = []; const html = brutHtml.replace(/<svg[\s\S]*?<\/svg>/g, f => `<i data-fig="${figs.push(f) - 1}"></i>`);
   // Une ligne écrite = une ligne imprimée, sauf autour des formules centrées (déjà seules sur leur ligne).
   const centree = i => maths[+i].startsWith('<span class="katex-display');
   const net = html.replace(/<br>\s*⟦M(\d+)⟧/g, (m, i) => centree(i) ? `⟦M${i}⟧` : m).replace(/⟦M(\d+)⟧\s*<br>/g, (m, i) => centree(i) ? `⟦M${i}⟧` : m);
-  return restaurerMaths(ouvrir(coller(finir(collerUnite(net, maths), maths)), maths), maths);
+  const fini = ouvrir(coller(finir(collerUnite(net, maths), maths)), maths);
+  return restaurerMaths(fini.replace(/<i data-fig="(\d+)"><\/i>/g, (m, i) => figs[+i]), maths);
 }
 
 function construireChapitre(fichier) {

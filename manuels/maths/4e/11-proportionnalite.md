@@ -119,6 +119,7 @@ Pour chaque graphique, dire si les deux grandeurs sont proportionnelles.
 :::
 
 #### Exercice Vrai ou faux
+Dire si chaque affirmation est vraie ou fausse. Justifier.
 1. L’âge et la taille d’un enfant sont proportionnels.
 2. Le périmètre d’un carré est proportionnel à la longueur de son côté.
 3. L’aire d’un carré est proportionnelle à la longueur de son côté.

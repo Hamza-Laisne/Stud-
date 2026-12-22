@@ -67,6 +67,7 @@ h2.saut,.corriges{break-before:page}
 /* Fractions : plus d’air pour qu’elles ne se touchent pas d’une ligne à l’autre */
 li:has(.mfrac){margin:.6em 0;line-height:2.2}
 p:has(.mfrac){line-height:2.2}
+li:has(.mfrac)>p:not(:has(.mfrac)),li:has(.mfrac)>ul>li:not(:has(.mfrac)){line-height:1.6}
 p:has(.katex-display .mfrac):not(:has(.katex.court .mfrac)){line-height:inherit}
 td:has(.mfrac){line-height:2.1}
 td:has(.mfrac){padding-top:6px;padding-bottom:6px}

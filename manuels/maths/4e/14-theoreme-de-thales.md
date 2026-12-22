@@ -80,7 +80,7 @@ On raconte que Thalès, savant grec du VIe siècle avant J.-C., aurait calculé 
 #### Exercice {Échauffement}
 Dans chaque figure, les droites en rouge sont parallèles. Écrire l’égalité des trois rapports.
 
-<div style="display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:center;align-items:flex-end"><figure class="fig"><svg viewBox="0 0 191 136" width="191" height="136" font-family="Inter"><polygon points="61.4,24.0 24.0,112.4 166.8,112.4" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.8" stroke-linejoin="round"/><line x1="39.0" y1="77.0" x2="124.6" y2="77.0" stroke="#FF5A4E" stroke-width="2.4"/><text x="61.4" y="16.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">R</text><text x="12.0" y="123.4" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">T</text><text x="178.8" y="123.4" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">V</text><text x="25.0" y="78.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">S</text><text x="138.6" y="78.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">U</text></svg><figcaption>1.</figcaption></figure><figure class="fig"><svg viewBox="0 0 178 149" width="178" height="149" font-family="Inter"><line x1="24.0" y1="106.8" x2="153.6" y2="124.8" stroke="#0A0F1F" stroke-width="1.8"/><line x1="24.0" y1="106.8" x2="139.2" y2="24.0" stroke="#0A0F1F" stroke-width="1.8"/><text x="11.4" y="115.1" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">E</text><text x="164.4" y="137.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">F</text><text x="146.4" y="18.1" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">G</text><text x="88.8" y="134.8" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">I</text><text x="77.6" y="57.4" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">J</text><line x1="153.6" y1="124.8" x2="139.2" y2="24.0" stroke="#FF5A4E" stroke-width="2.4"/><line x1="88.8" y1="115.8" x2="81.6" y2="65.4" stroke="#FF5A4E" stroke-width="2.4"/></svg><figcaption>2.</figcaption></figure></div>
+<div style="display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:center;align-items:flex-end"><figure class="fig"><svg viewBox="0 0 191 136" width="191" height="136" font-family="Inter"><polygon points="61.4,24.0 24.0,112.4 166.8,112.4" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.8" stroke-linejoin="round"/><line x1="39.0" y1="77.0" x2="124.6" y2="77.0" stroke="#FF5A4E" stroke-width="2.4"/><line x1="24.0" y1="112.4" x2="166.8" y2="112.4" stroke="#FF5A4E" stroke-width="2.4"/><text x="61.4" y="16.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">R</text><text x="12.0" y="123.4" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">T</text><text x="178.8" y="123.4" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">V</text><text x="25.0" y="78.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">S</text><text x="138.6" y="78.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">U</text></svg><figcaption>1.</figcaption></figure><figure class="fig"><svg viewBox="0 0 178 149" width="178" height="149" font-family="Inter"><line x1="24.0" y1="106.8" x2="153.6" y2="124.8" stroke="#0A0F1F" stroke-width="1.8"/><line x1="24.0" y1="106.8" x2="139.2" y2="24.0" stroke="#0A0F1F" stroke-width="1.8"/><text x="11.4" y="115.1" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">E</text><text x="164.4" y="137.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">F</text><text x="146.4" y="18.1" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">G</text><text x="88.8" y="134.8" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">I</text><text x="77.6" y="57.4" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">J</text><line x1="153.6" y1="124.8" x2="139.2" y2="24.0" stroke="#FF5A4E" stroke-width="2.4"/><line x1="88.8" y1="115.8" x2="81.6" y2="65.4" stroke="#FF5A4E" stroke-width="2.4"/></svg><figcaption>2.</figcaption></figure></div>
 
 
 ::: corrige
@@ -202,7 +202,9 @@ Pour calculer la hauteur d’un arbre, Zoé plante verticalement un bâton de $1
 À la même heure, un poteau vertical de $3$ m a une ombre de $4{,}2$ m et un immeuble a une ombre de $35$ m. Les rayons du soleil sont considérés comme parallèles. Calculer la hauteur de l’immeuble.
 
 ::: corrige
-Avec les rayons du soleil parallèles, on peut emboîter le triangle formé par le poteau et son ombre dans celui de l’immeuble. D’après le théorème de Thalès, les longueurs sont proportionnelles : $\dfrac{4{,}2}{35} = \dfrac{3}{h}$.
+Avec les rayons du soleil parallèles, on peut emboîter le triangle formé par le poteau et son ombre dans celui de l’immeuble. D’après le théorème de Thalès, les longueurs sont proportionnelles.
+
+$\dfrac{4{,}2}{35} = \dfrac{3}{h}$
 $h = \dfrac{35 \times 3}{4{,}2} = 25$. L’immeuble mesure $25$ m de haut.
 :::
 
@@ -221,7 +223,10 @@ Avec une règle non graduée et un compas, expliquer comment partager un segment
 
 ::: corrige
 On trace une demi-droite d’origine $A$, non portée par la droite $(AB)$. Avec le compas, on y reporte trois fois la même longueur : on obtient $C$, $D$ et $E$ tels que $AC = CD = DE$. On trace $(EB)$, puis les parallèles à $(EB)$ passant par $C$ et par $D$. Elles coupent $[AB]$ en $F$ et en $G$.
-D’après le théorème de Thalès dans le triangle $AEB$ : $\dfrac{AF}{AB} = \dfrac{AC}{AE} = \dfrac{1}{3}$ et $\dfrac{AG}{AB} = \dfrac{AD}{AE} = \dfrac{2}{3}$. Les segments $[AF]$, $[FG]$ et $[GB]$ mesurent donc chacun un tiers de $AB$.
+
+D’après le théorème de Thalès dans le triangle $AEB$ : $\dfrac{AF}{AB} = \dfrac{AC}{AE} = \dfrac{1}{3}$ et $\dfrac{AG}{AB} = \dfrac{AD}{AE} = \dfrac{2}{3}$.
+
+Les segments $[AF]$, $[FG]$ et $[GB]$ mesurent donc chacun un tiers de $AB$.
 :::
 
 ### Niveau 5 · Entraînement intensif

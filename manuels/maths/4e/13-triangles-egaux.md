@@ -61,7 +61,7 @@ Si deux triangles ont un **côté** de même longueur, compris **entre deux angl
 ::: exemple
 $[AC]$ et $[BD]$ se coupent en leur milieu $O$. Démontrer que $AB = CD$.
 
-<figure class="fig"><svg viewBox="0 0 185 139" width="185" height="139" font-family="Inter"><path d="M92.4 69.6L78.1 62.4A16 16 0 0 1 103.7 58.3Z" fill="#FF5A4E" fill-opacity=".28" stroke="#FF5A4E" stroke-width="1.4"/><path d="M92.4 69.6L106.7 76.8A16 16 0 0 1 81.1 80.9Z" fill="#FF5A4E" fill-opacity=".28" stroke="#FF5A4E" stroke-width="1.4"/><line x1="24.0" y1="35.4" x2="160.8" y2="103.8" stroke="#0A0F1F" stroke-width="1.8"/><line x1="138.0" y1="24.0" x2="46.8" y2="115.2" stroke="#0A0F1F" stroke-width="1.8"/><line x1="24.0" y1="35.4" x2="138.0" y2="24.0" stroke="#0A0F1F" stroke-width="1.8"/><line x1="160.8" y1="103.8" x2="46.8" y2="115.2" stroke="#0A0F1F" stroke-width="1.8"/><line x1="57.8" y1="57.9" x2="58.6" y2="47.1" stroke="#FF5A4E" stroke-width="1.7"/><line x1="126.2" y1="92.1" x2="127.0" y2="81.3" stroke="#FF5A4E" stroke-width="1.7"/><line x1="112.0" y1="42.9" x2="121.9" y2="47.2" stroke="#FF5A4E" stroke-width="1.7"/><line x1="108.5" y1="46.4" x2="118.4" y2="50.7" stroke="#FF5A4E" stroke-width="1.7"/><line x1="66.4" y1="88.5" x2="76.3" y2="92.8" stroke="#FF5A4E" stroke-width="1.7"/><line x1="62.9" y1="92.0" x2="72.8" y2="96.3" stroke="#FF5A4E" stroke-width="1.7"/><text x="12.4" y="34.6" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">A</text><text x="147.2" y="19.8" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">B</text><text x="172.4" y="114.6" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">C</text><text x="37.6" y="129.4" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">D</text><text x="109.4" y="75.6" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">O</text></svg></figure>
+<figure class="fig"><svg viewBox="0 0 185 139" width="185" height="139" font-family="Inter"><path d="M92.4 69.6L78.1 62.4A16 16 0 0 1 103.7 58.3Z" fill="#FF5A4E" fill-opacity=".28" stroke="#FF5A4E" stroke-width="1.4"/><path d="M92.4 69.6L106.7 76.8A16 16 0 0 1 81.1 80.9Z" fill="#FF5A4E" fill-opacity=".28" stroke="#FF5A4E" stroke-width="1.4"/><line x1="24.0" y1="35.4" x2="160.8" y2="103.8" stroke="#0A0F1F" stroke-width="1.8"/><line x1="138.0" y1="24.0" x2="46.8" y2="115.2" stroke="#0A0F1F" stroke-width="1.8"/><line x1="24.0" y1="35.4" x2="138.0" y2="24.0" stroke="#0A0F1F" stroke-width="1.8"/><line x1="160.8" y1="103.8" x2="46.8" y2="115.2" stroke="#0A0F1F" stroke-width="1.8"/><line x1="57.8" y1="57.9" x2="58.6" y2="47.1" stroke="#FF5A4E" stroke-width="1.7"/><line x1="126.2" y1="92.1" x2="127.0" y2="81.3" stroke="#FF5A4E" stroke-width="1.7"/><line x1="112.0" y1="42.9" x2="121.9" y2="47.2" stroke="#FF5A4E" stroke-width="1.7"/><line x1="108.5" y1="46.4" x2="118.4" y2="50.7" stroke="#FF5A4E" stroke-width="1.7"/><line x1="66.4" y1="88.5" x2="76.3" y2="92.8" stroke="#FF5A4E" stroke-width="1.7"/><line x1="62.9" y1="92.0" x2="72.8" y2="96.3" stroke="#FF5A4E" stroke-width="1.7"/><text x="12.4" y="34.6" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">A</text><text x="147.2" y="19.8" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">B</text><text x="172.4" y="114.6" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">C</text><text x="37.6" y="129.4" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">D</text><text x="119.0" y="74.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">O</text></svg></figure>
 
 
 Dans les triangles $AOB$ et $COD$ :
@@ -101,6 +101,7 @@ Les triangles $RST$ et $UVW$ sont égaux : $R$ correspond à $U$, $S$ à $V$ et 
 :::
 
 #### Exercice Vrai ou faux
+Dire si chaque affirmation est vraie ou fausse. Justifier.
 1. Deux triangles égaux ont la même aire.
 2. Deux triangles qui ont le même périmètre sont égaux.
 3. Deux triangles qui ont les mêmes angles sont égaux.
@@ -218,11 +219,11 @@ $ABC$ est un triangle isocèle en $A$. $D$ est un point de $[AB]$ et $E$ un poin
 
 ::: corrige
 1. Dans les triangles $ABE$ et $ACD$ :
-- $AB = AC$, car $ABC$ est isocèle en $A$ ;
-- $AE = AD$ d’après l’énoncé ;
-- l’angle $\widehat{A}$ est commun.
+   - $AB = AC$, car $ABC$ est isocèle en $A$ ;
+   - $AE = AD$ d’après l’énoncé ;
+   - l’angle $\widehat{A}$ est commun.
 
-Les deux triangles ont un angle de même mesure compris entre deux côtés deux à deux de même longueur : ils sont égaux.
+   Les deux triangles ont un angle de même mesure compris entre deux côtés deux à deux de même longueur : ils sont égaux.
 2. Les côtés homologues $[BE]$ et $[CD]$ ont la même longueur : $BE = CD$.
 :::
 
@@ -237,11 +238,11 @@ Pour estimer la largeur $AB$ d’une rivière, Noé plante un piquet en $A$, en 
 
 ::: corrige
 1. Dans les triangles $OAB$ et $OCD$ :
-- $OA = OC$, car $O$ est le milieu de $[AC]$ ;
-- $\widehat{OAB} = \widehat{OCD} = 90°$ ;
-- $\widehat{AOB} = \widehat{COD}$, car ces angles sont opposés par le sommet.
+   - $OA = OC$, car $O$ est le milieu de $[AC]$ ;
+   - $\widehat{OAB} = \widehat{OCD} = 90°$ ;
+   - $\widehat{AOB} = \widehat{COD}$, car ces angles sont opposés par le sommet.
 
-Les deux triangles ont un côté de même longueur compris entre deux angles deux à deux de même mesure : ils sont égaux.
+   Les deux triangles ont un côté de même longueur compris entre deux angles deux à deux de même mesure : ils sont égaux.
 2. Les côtés homologues $[AB]$ et $[CD]$ ont la même longueur : $AB = CD = 14$ m. La rivière mesure $14$ m de large.
 :::
 

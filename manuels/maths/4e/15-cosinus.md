@@ -117,6 +117,7 @@ Donner la mesure de l’angle aigu, au degré près.
 :::
 
 #### Exercice Vrai ou faux
+Dire si chaque affirmation est vraie ou fausse. Justifier.
 1. Il existe un angle aigu dont le cosinus est égal à $1{,}2$.
 2. Si on double toutes les longueurs d’un triangle rectangle, les cosinus de ses angles aigus doublent.
 3. Plus un angle aigu est grand, plus son cosinus est petit.
@@ -214,17 +215,18 @@ Une échelle de $5$ m est appuyée contre un mur vertical. Pour que l’échelle
 :::
 
 #### Exercice La rampe {Contrôle}
-Une rampe $[AB]$ mesure $4{,}10$ m. Elle permet de franchir une marche. La distance horizontale $AH$ est de $4$ m.
+Une rampe $[AB]$ mesure $4{,}10$ m. Elle permet d’accéder à un quai de chargement. La distance horizontale $AH$ est de $4$ m.
 
 <figure class="fig"><svg viewBox="0 0 264 113" width="264" height="113" font-family="Inter"><polygon points="24.0,72.6 240.0,72.6 240.0,24.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.8" stroke-linejoin="round"/><path d="M24.0 72.6L68.0 72.6A44 44 0 0 0 66.9 62.9Z" fill="#FF5A4E" fill-opacity=".28" stroke="#FF5A4E" stroke-width="1.4"/><path d="M230.0 72.6l0.0 -10.0l10.0 -0.0" fill="none" stroke="#FF5A4E" stroke-width="1.6"/><text x="11.1" y="79.1" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">A</text><text x="252.7" y="80.5" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">H</text><text x="251.9" y="23.7" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">B</text><text x="132.0" y="92.8" fill="#0A0F1F" font-size="12.5" text-anchor="middle" font-weight="600">4 m</text><text x="128.4" y="35.2" fill="#0A0F1F" font-size="12.5" text-anchor="middle" font-weight="600">4,10 m</text></svg></figure>
 
 
 1. Calculer la mesure de l’angle $\widehat{HAB}$, au degré près.
-2. Calculer la hauteur $BH$ de la marche, au centimètre près.
+2. Calculer la hauteur $BH$ du quai.
 
 ::: corrige
 1. $AHB$ est rectangle en $H$ : $\cos(\widehat{HAB}) = \dfrac{AH}{AB} = \dfrac{4}{4{,}1}$, donc $\widehat{HAB} \approx 13°$.
-2. D’après le théorème de Pythagore : $AB^2 = HA^2 + HB^2$, donc $BH^2 = 4{,}1^2 - 4^2 = 16{,}81 - 16 = 0{,}81$ et $BH = 0{,}9$. La marche mesure $0{,}90$ m, soit $90$ cm.
+2. D’après le théorème de Pythagore : $AB^2 = HA^2 + HB^2$.
+   $BH^2 = 4{,}1^2 - 4^2 = 16{,}81 - 16 = 0{,}81$, donc $BH = 0{,}9$. Le quai mesure $0{,}90$ m de haut, soit $90$ cm.
 :::
 
 #### Exercice Le téléphérique {Contrôle}

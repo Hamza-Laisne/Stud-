@@ -229,7 +229,8 @@ $ABC$ est un triangle isocèle en $A$, avec $AB = AC = 13$ cm et $BC = 10$ cm. $
 
 ::: corrige
 1. Dans un triangle isocèle en $A$, la hauteur issue de $A$ est aussi la médiatrice de $[BC]$. $H$ est donc le milieu de $[BC]$ et $BH = 10 \div 2 = 5$ cm.
-2. $ABH$ est rectangle en $H$. D’après le théorème de Pythagore : $AB^2 = HA^2 + HB^2$, donc $AH^2 = 13^2 - 5^2 = 169 - 25 = 144$ et $AH = 12$ cm.
+2. $ABH$ est rectangle en $H$. D’après le théorème de Pythagore : $AB^2 = HA^2 + HB^2$.
+   $AH^2 = 13^2 - 5^2 = 169 - 25 = 144$, donc $AH = 12$ cm.
 3. $\dfrac{10 \times 12}{2} = 60$. L’aire est $60$ cm².
 :::
 
@@ -298,7 +299,7 @@ La grande diagonale mesure environ $51{,}4$ cm, soit plus de $51$ cm : **oui**, 
 #### Exercice Calculs de longueurs 1
 Calculer la longueur demandée.
 1. Triangle $DFM$ rectangle en $D$, $FM = 6$ cm et $DF = 5$ cm. Calculer $DM$. Arrondir au millimètre.
-2. Triangle $RAB$ rectangle en $R$, $AB = 17$ cm et $RA = 8$ cm. Calculer $RB$.
+2. Triangle $RAB$ rectangle en $R$, $AB = 20$ cm et $RA = 12$ cm. Calculer $RB$.
 3. Triangle $MSE$ rectangle en $M$, $MS = 2$ cm et $ME = 7$ cm. Calculer $SE$. Arrondir au millimètre.
 4. Triangle $LAR$ rectangle en $L$, $AR = 10$ cm et $LA = 4$ cm. Calculer $LR$. Arrondir au millimètre.
 5. Triangle $LBC$ rectangle en $L$, $BC = 8$ cm et $LB = 2$ cm. Calculer $LC$. Arrondir au millimètre.
@@ -306,7 +307,7 @@ Calculer la longueur demandée.
 
 ::: corrige
 1. $DM^2 = 6^2 - 5^2 = 11$, donc $DM = \sqrt{11} \approx 3{,}3$ cm.
-2. $RB^2 = 17^2 - 8^2 = 225$, donc $RB = 15$ cm.
+2. $RB^2 = 20^2 - 12^2 = 256$, donc $RB = 16$ cm.
 3. $SE^2 = 2^2 + 7^2 = 53$, donc $SE = \sqrt{53} \approx 7{,}3$ cm.
 4. $LR^2 = 10^2 - 4^2 = 84$, donc $LR = \sqrt{84} \approx 9{,}2$ cm.
 5. $LC^2 = 8^2 - 2^2 = 60$, donc $LC = \sqrt{60} \approx 7{,}7$ cm.
@@ -316,7 +317,7 @@ Calculer la longueur demandée.
 #### Exercice Calculs de longueurs 2
 Calculer la longueur demandée.
 1. Triangle $RAS$ rectangle en $R$, $AS = 43{,}5$ cm et $RA = 30$ cm. Calculer $RS$.
-2. Triangle $LBD$ rectangle en $L$, $BD = 10$ cm et $LB = 7$ cm. Calculer $LD$. Arrondir au millimètre.
+2. Triangle $LBD$ rectangle en $L$, $BD = 12$ cm et $LB = 7$ cm. Calculer $LD$. Arrondir au millimètre.
 3. Triangle $MBD$ rectangle en $M$, $MB = 4$ cm et $MD = 10$ cm. Calculer $BD$. Arrondir au millimètre.
 4. Triangle $EKF$ rectangle en $E$, $KF = 3$ cm et $EK = 2$ cm. Calculer $EF$. Arrondir au millimètre.
 5. Triangle $DRE$ rectangle en $D$, $DR = 10{,}5$ cm et $DE = 36$ cm. Calculer $RE$.
@@ -324,7 +325,7 @@ Calculer la longueur demandée.
 
 ::: corrige
 1. $RS^2 = 43{,}5^2 - 30^2 = 992{,}25$, donc $RS = 31{,}5$ cm.
-2. $LD^2 = 10^2 - 7^2 = 51$, donc $LD = \sqrt{51} \approx 7{,}1$ cm.
+2. $LD^2 = 12^2 - 7^2 = 95$, donc $LD = \sqrt{95} \approx 9{,}7$ cm.
 3. $BD^2 = 4^2 + 10^2 = 116$, donc $BD = \sqrt{116} \approx 10{,}8$ cm.
 4. $EF^2 = 3^2 - 2^2 = 5$, donc $EF = \sqrt{5} \approx 2{,}2$ cm.
 5. $RE^2 = 10{,}5^2 + 36^2 = 1\,406{,}25$, donc $RE = 37{,}5$ cm.
@@ -356,7 +357,7 @@ Calculer la longueur demandée.
 3. Triangle $ATR$ rectangle en $A$, $TR = 9$ cm et $AT = 2$ cm. Calculer $AR$. Arrondir au millimètre.
 4. Triangle $SBL$ rectangle en $S$, $SB = 12$ cm et $SL = 11$ cm. Calculer $BL$. Arrondir au millimètre.
 5. Triangle $TCK$ rectangle en $T$, $CK = 6$ cm et $TC = 4$ cm. Calculer $TK$. Arrondir au millimètre.
-6. Triangle $SFR$ rectangle en $S$, $SF = 7$ cm et $SR = 4$ cm. Calculer $FR$. Arrondir au millimètre.
+6. Triangle $SFR$ rectangle en $S$, $SF = 6$ cm et $SR = 4$ cm. Calculer $FR$. Arrondir au millimètre.
 
 ::: corrige
 1. $CM^2 = 12{,}5^2 - 3{,}5^2 = 144$, donc $CM = 12$ cm.
@@ -364,7 +365,7 @@ Calculer la longueur demandée.
 3. $AR^2 = 9^2 - 2^2 = 77$, donc $AR = \sqrt{77} \approx 8{,}8$ cm.
 4. $BL^2 = 12^2 + 11^2 = 265$, donc $BL = \sqrt{265} \approx 16{,}3$ cm.
 5. $TK^2 = 6^2 - 4^2 = 20$, donc $TK = \sqrt{20} \approx 4{,}5$ cm.
-6. $FR^2 = 7^2 + 4^2 = 65$, donc $FR = \sqrt{65} \approx 8{,}1$ cm.
+6. $FR^2 = 6^2 + 4^2 = 52$, donc $FR = \sqrt{52} \approx 7{,}2$ cm.
 :::
 
 #### Exercice Calculs de longueurs 5

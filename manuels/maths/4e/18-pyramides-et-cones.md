@@ -105,6 +105,7 @@ $SABCD$ est une pyramide de sommet $S$, à base carrée $ABCD$.
 :::
 
 #### Exercice Vrai ou faux
+Dire si chaque affirmation est vraie ou fausse. Justifier.
 1. Une pyramide dont la base a $n$ côtés a $2n$ arêtes.
 2. Dans un cône de révolution, une génératrice est plus longue que la hauteur.
 3. Une pyramide a toujours autant de sommets que de faces.
@@ -314,7 +315,7 @@ Donner la valeur exacte, puis une valeur approchée au cm³ près.
 2. Cône de rayon $6$ cm et de hauteur $5$ cm
 3. Cône de rayon $5$ cm et de hauteur $9$ cm
 4. Cône de rayon $8$ cm et de hauteur $9$ cm
-5. Cône de rayon $4$ cm et de hauteur $9$ cm
+5. Cône de rayon $4$ cm et de hauteur $6$ cm
 6. Cône de rayon $6$ cm et de hauteur $18$ cm
 
 ::: corrige
@@ -322,6 +323,6 @@ Donner la valeur exacte, puis une valeur approchée au cm³ près.
 2. $\dfrac{\pi \times 6^2 \times 5}{3} = 60\pi \approx 188$ cm³
 3. $\dfrac{\pi \times 5^2 \times 9}{3} = 75\pi \approx 236$ cm³
 4. $\dfrac{\pi \times 8^2 \times 9}{3} = 192\pi \approx 603$ cm³
-5. $\dfrac{\pi \times 4^2 \times 9}{3} = 48\pi \approx 151$ cm³
+5. $\dfrac{\pi \times 4^2 \times 6}{3} = 32\pi \approx 101$ cm³
 6. $\dfrac{\pi \times 6^2 \times 18}{3} = 216\pi \approx 679$ cm³
 :::

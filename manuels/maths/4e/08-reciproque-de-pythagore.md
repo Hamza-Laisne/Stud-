@@ -188,7 +188,7 @@ Donc $ST^2 \neq RS^2 + RT^2$. $RST$ n’est pas rectangle : l’étagère **n’
 :::
 
 #### Exercice La corde à nœuds {Contrôle}
-Au Moyen Âge, les bâtisseurs utilisaient une corde fermée, avec $13$ nœuds formant $12$ intervalles égaux, pour tracer des angles droits.
+Au Moyen Âge, les bâtisseurs traçaient des angles droits avec une corde à $13$ nœuds régulièrement espacés, soit $12$ intervalles égaux. Ils réunissaient le premier et le dernier nœud.
 1. Ils formaient un triangle dont les côtés mesuraient $3$, $4$ et $5$ intervalles. Démontrer que ce triangle est rectangle.
 2. Peut-on obtenir un autre triangle rectangle avec cette corde, si l’un de ses côtés mesure $2$ intervalles et les autres un nombre entier d’intervalles ?
 
@@ -230,72 +230,72 @@ Seul $n = 3$ convient.
 
 #### Exercice Rectangle ou non 1
 Dans chaque cas, dire si le triangle est rectangle. Justifier.
-1. $RL = 7{,}5$ cm, $SL = 8{,}5$ cm et $RS = 4$ cm
-2. $KS = 4$ cm, $SM = 8{,}5$ cm et $KM = 7{,}5$ cm
-3. $ED = 8{,}5$ cm, $TD = 7{,}5$ cm et $TE = 4$ cm
-4. $SA = 29$ cm, $KS = 20$ cm et $KA = 22$ cm
-5. $LM = 1{,}8$ cm, $LC = 7{,}8$ cm et $MC = 8{,}2$ cm
-6. $RL = 5$ cm, $MR = 3$ cm et $ML = 4$ cm
+1. $KD = 22$ cm, $FK = 29$ cm et $DF = 20$ cm
+2. $SA = 5$ cm, $KA = 4$ cm et $KS = 3$ cm
+3. $LB = 1{,}8$ cm, $DL = 8{,}2$ cm et $DB = 7{,}8$ cm
+4. $BE = 26$ cm, $TB = 10$ cm et $ET = 24$ cm
+5. $SF = 11$ cm, $SA = 10$ cm et $FA = 14{,}5$ cm
+6. $TR = 7{,}5$ cm, $CT = 8{,}5$ cm et $RC = 4$ cm
 
 ::: corrige
-1. $SL^2 = 72{,}25$ et $RS^2 + RL^2 = 16 + 56{,}25 = 72{,}25$. Égalité : triangle **rectangle** en $R$.
-2. $SM^2 = 72{,}25$ et $KS^2 + KM^2 = 16 + 56{,}25 = 72{,}25$. Égalité : triangle **rectangle** en $K$.
-3. $ED^2 = 72{,}25$ et $TE^2 + TD^2 = 16 + 56{,}25 = 72{,}25$. Égalité : triangle **rectangle** en $T$.
-4. $SA^2 = 841$ et $KS^2 + KA^2 = 400 + 484 = 884$. Pas d’égalité : triangle **non rectangle**.
-5. $MC^2 = 67{,}24$ et $LM^2 + LC^2 = 3{,}24 + 60{,}84 = 64{,}08$. Pas d’égalité : triangle **non rectangle**.
-6. $RL^2 = 25$ et $MR^2 + ML^2 = 9 + 16 = 25$. Égalité : triangle **rectangle** en $M$.
+1. $FK^2 = 841$ et $DF^2 + DK^2 = 400 + 484 = 884$. Pas d’égalité : triangle **non rectangle**.
+2. $SA^2 = 25$ et $KS^2 + KA^2 = 9 + 16 = 25$. Égalité : triangle **rectangle** en $K$.
+3. $DL^2 = 67{,}24$ et $BL^2 + BD^2 = 3{,}24 + 60{,}84 = 64{,}08$. Pas d’égalité : triangle **non rectangle**.
+4. $BE^2 = 676$ et $TB^2 + TE^2 = 100 + 576 = 676$. Égalité : triangle **rectangle** en $T$.
+5. $FA^2 = 210{,}25$ et $SA^2 + SF^2 = 100 + 121 = 221$. Pas d’égalité : triangle **non rectangle**.
+6. $CT^2 = 72{,}25$ et $RC^2 + RT^2 = 16 + 56{,}25 = 72{,}25$. Égalité : triangle **rectangle** en $R$.
 :::
 
 #### Exercice Rectangle ou non 2
 Dans chaque cas, dire si le triangle est rectangle. Justifier.
-1. $DR = 11$ cm, $DT = 10$ cm et $TR = 14{,}5$ cm
-2. $AF = 10$ cm, $AC = 24$ cm et $FC = 26$ cm
-3. $AE = 8{,}5$ cm, $BE = 7{,}5$ cm et $BA = 4$ cm
-4. $TL = 2{,}5$ cm, $LD = 6{,}5$ cm et $TD = 5{,}5$ cm
-5. $LK = 1{,}6$ cm, $LE = 3{,}2$ cm et $KE = 3{,}4$ cm
-6. $ML = 5{,}5$ cm, $DL = 6{,}5$ cm et $MD = 2{,}5$ cm
+1. $LT = 3{,}4$ cm, $LR = 1{,}6$ cm et $RT = 3$ cm
+2. $RC = 2{,}5$ cm, $CB = 5{,}5$ cm et $RB = 6{,}5$ cm
+3. $MD = 3{,}2$ cm, $MR = 1{,}6$ cm et $RD = 3{,}4$ cm
+4. $TD = 2{,}9$ cm, $DM = 2{,}1$ cm et $MT = 2$ cm
+5. $EK = 6{,}5$ cm, $EA = 6$ cm et $AK = 2{,}5$ cm
+6. $CA = 2{,}5$ cm, $AB = 1{,}5$ cm et $BC = 1{,}5$ cm
 
 ::: corrige
-1. $TR^2 = 210{,}25$ et $DT^2 + DR^2 = 100 + 121 = 221$. Pas d’égalité : triangle **non rectangle**.
-2. $FC^2 = 676$ et $AF^2 + AC^2 = 100 + 576 = 676$. Égalité : triangle **rectangle** en $A$.
-3. $AE^2 = 72{,}25$ et $BA^2 + BE^2 = 16 + 56{,}25 = 72{,}25$. Égalité : triangle **rectangle** en $B$.
-4. $LD^2 = 42{,}25$ et $TL^2 + TD^2 = 6{,}25 + 30{,}25 = 36{,}5$. Pas d’égalité : triangle **non rectangle**.
-5. $KE^2 = 11{,}56$ et $LK^2 + LE^2 = 2{,}56 + 10{,}24 = 12{,}8$. Pas d’égalité : triangle **non rectangle**.
-6. $DL^2 = 42{,}25$ et $MD^2 + ML^2 = 6{,}25 + 30{,}25 = 36{,}5$. Pas d’égalité : triangle **non rectangle**.
+1. $LT^2 = 11{,}56$ et $RL^2 + RT^2 = 2{,}56 + 9 = 11{,}56$. Égalité : triangle **rectangle** en $R$.
+2. $RB^2 = 42{,}25$ et $CR^2 + CB^2 = 6{,}25 + 30{,}25 = 36{,}5$. Pas d’égalité : triangle **non rectangle**.
+3. $RD^2 = 11{,}56$ et $MR^2 + MD^2 = 2{,}56 + 10{,}24 = 12{,}8$. Pas d’égalité : triangle **non rectangle**.
+4. $TD^2 = 8{,}41$ et $MT^2 + MD^2 = 4 + 4{,}41 = 8{,}41$. Égalité : triangle **rectangle** en $M$.
+5. $EK^2 = 42{,}25$ et $AK^2 + AE^2 = 6{,}25 + 36 = 42{,}25$. Égalité : triangle **rectangle** en $A$.
+6. $CA^2 = 6{,}25$ et $BC^2 + BA^2 = 2{,}25 + 2{,}25 = 4{,}5$. Pas d’égalité : triangle **non rectangle**.
 :::
 
 #### Exercice Rectangle ou non 3
 Dans chaque cas, dire si le triangle est rectangle. Justifier.
-1. $RE = 2{,}5$ cm, $TE = 1{,}5$ cm et $TR = 1{,}5$ cm
-2. $FK = 4$ cm, $TK = 5$ cm et $FT = 3$ cm
-3. $SR = 1{,}6$ cm, $SF = 3$ cm et $RF = 3{,}4$ cm
-4. $BE = 4$ cm, $BA = 8$ cm et $EA = 8{,}5$ cm
-5. $CE = 0{,}8$ cm, $EL = 1{,}7$ cm et $CL = 1{,}6$ cm
-6. $RB = 2{,}2$ cm, $RF = 1$ cm et $FB = 2{,}6$ cm
+1. $FC = 4$ cm, $CR = 8{,}5$ cm et $FR = 8$ cm
+2. $RK = 1{,}6$ cm, $KB = 0{,}8$ cm et $BR = 1{,}7$ cm
+3. $FM = 1{,}2$ cm, $TF = 1{,}5$ cm et $MT = 0{,}9$ cm
+4. $DA = 9$ cm, $AC = 41$ cm et $CD = 40$ cm
+5. $FA = 2{,}2$ cm, $TF = 1$ cm et $TA = 2{,}6$ cm
+6. $RS = 3{,}5$ cm, $CS = 3{,}7$ cm et $RC = 1{,}2$ cm
 
 ::: corrige
-1. $RE^2 = 6{,}25$ et $TR^2 + TE^2 = 2{,}25 + 2{,}25 = 4{,}5$. Pas d’égalité : triangle **non rectangle**.
-2. $TK^2 = 25$ et $FT^2 + FK^2 = 9 + 16 = 25$. Égalité : triangle **rectangle** en $F$.
-3. $RF^2 = 11{,}56$ et $SR^2 + SF^2 = 2{,}56 + 9 = 11{,}56$. Égalité : triangle **rectangle** en $S$.
-4. $EA^2 = 72{,}25$ et $BE^2 + BA^2 = 16 + 64 = 80$. Pas d’égalité : triangle **non rectangle**.
-5. $EL^2 = 2{,}89$ et $CE^2 + CL^2 = 0{,}64 + 2{,}56 = 3{,}2$. Pas d’égalité : triangle **non rectangle**.
-6. $FB^2 = 6{,}76$ et $RF^2 + RB^2 = 1 + 4{,}84 = 5{,}84$. Pas d’égalité : triangle **non rectangle**.
+1. $CR^2 = 72{,}25$ et $FC^2 + FR^2 = 16 + 64 = 80$. Pas d’égalité : triangle **non rectangle**.
+2. $BR^2 = 2{,}89$ et $KB^2 + KR^2 = 0{,}64 + 2{,}56 = 3{,}2$. Pas d’égalité : triangle **non rectangle**.
+3. $TF^2 = 2{,}25$ et $MT^2 + MF^2 = 0{,}81 + 1{,}44 = 2{,}25$. Égalité : triangle **rectangle** en $M$.
+4. $AC^2 = 1\,681$ et $DA^2 + DC^2 = 81 + 1\,600 = 1\,681$. Égalité : triangle **rectangle** en $D$.
+5. $TA^2 = 6{,}76$ et $FT^2 + FA^2 = 1 + 4{,}84 = 5{,}84$. Pas d’égalité : triangle **non rectangle**.
+6. $CS^2 = 13{,}69$ et $RC^2 + RS^2 = 1{,}44 + 12{,}25 = 13{,}69$. Égalité : triangle **rectangle** en $R$.
 :::
 
 #### Exercice Rectangle ou non 4
 Dans chaque cas, dire si le triangle est rectangle. Justifier.
-1. $TD = 3$ cm, $TC = 1{,}6$ cm et $CD = 3{,}4$ cm
-2. $CK = 2{,}6$ cm, $MC = 1$ cm et $MK = 2{,}2$ cm
-3. $TM = 2{,}9$ cm, $KT = 2$ cm et $KM = 2{,}1$ cm
-4. $TF = 5$ cm, $BT = 1{,}4$ cm et $BF = 4{,}6$ cm
-5. $SF = 1{,}5$ cm, $FB = 2{,}5$ cm et $SB = 1{,}5$ cm
-6. $FS = 1{,}6$ cm, $SD = 3{,}4$ cm et $FD = 2{,}8$ cm
+1. $LC = 5{,}6$ cm, $LT = 3{,}3$ cm et $CT = 6{,}5$ cm
+2. $LT = 1{,}4$ cm, $LM = 5$ cm et $MT = 4{,}6$ cm
+3. $LA = 16$ cm, $LD = 12$ cm et $DA = 20$ cm
+4. $ST = 2{,}8$ cm, $RT = 1{,}6$ cm et $SR = 3{,}4$ cm
+5. $RT = 7$ cm, $MR = 12$ cm et $MT = 9$ cm
+6. $TM = 1{,}1$ cm, $DT = 6$ cm et $DM = 6{,}1$ cm
 
 ::: corrige
-1. $CD^2 = 11{,}56$ et $TC^2 + TD^2 = 2{,}56 + 9 = 11{,}56$. Égalité : triangle **rectangle** en $T$.
-2. $CK^2 = 6{,}76$ et $MC^2 + MK^2 = 1 + 4{,}84 = 5{,}84$. Pas d’égalité : triangle **non rectangle**.
-3. $TM^2 = 8{,}41$ et $KT^2 + KM^2 = 4 + 4{,}41 = 8{,}41$. Égalité : triangle **rectangle** en $K$.
-4. $TF^2 = 25$ et $BT^2 + BF^2 = 1{,}96 + 21{,}16 = 23{,}12$. Pas d’égalité : triangle **non rectangle**.
-5. $FB^2 = 6{,}25$ et $SF^2 + SB^2 = 2{,}25 + 2{,}25 = 4{,}5$. Pas d’égalité : triangle **non rectangle**.
-6. $SD^2 = 11{,}56$ et $FS^2 + FD^2 = 2{,}56 + 7{,}84 = 10{,}4$. Pas d’égalité : triangle **non rectangle**.
+1. $CT^2 = 42{,}25$ et $LT^2 + LC^2 = 10{,}89 + 31{,}36 = 42{,}25$. Égalité : triangle **rectangle** en $L$.
+2. $LM^2 = 25$ et $TL^2 + TM^2 = 1{,}96 + 21{,}16 = 23{,}12$. Pas d’égalité : triangle **non rectangle**.
+3. $DA^2 = 400$ et $LD^2 + LA^2 = 144 + 256 = 400$. Égalité : triangle **rectangle** en $L$.
+4. $SR^2 = 11{,}56$ et $TR^2 + TS^2 = 2{,}56 + 7{,}84 = 10{,}4$. Pas d’égalité : triangle **non rectangle**.
+5. $MR^2 = 144$ et $TR^2 + TM^2 = 49 + 81 = 130$. Pas d’égalité : triangle **non rectangle**.
+6. $DM^2 = 37{,}21$ et $TM^2 + TD^2 = 1{,}21 + 36 = 37{,}21$. Égalité : triangle **rectangle** en $T$.
 :::

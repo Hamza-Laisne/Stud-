@@ -206,17 +206,17 @@ $k^3 = 27$ et $3^3 = 27$, donc $k = 3$. L’aire est multipliée par $3^2 = 9$.
 #### Exercice Longueurs, aires et volumes 1
 Calculer la nouvelle mesure.
 1. Une aire de $64$ cm² ; agrandissement de rapport $5$
-2. Une aire de $64$ cm² ; réduction de rapport $0{,}2$
+2. Une aire de $75$ cm² ; réduction de rapport $0{,}2$
 3. Une longueur de $5$ cm ; agrandissement de rapport $1{,}5$
-4. Une aire de $68$ cm² ; réduction de rapport $0{,}2$
+4. Une aire de $300$ cm² ; réduction de rapport $0{,}1$
 5. Une longueur de $2$ cm ; agrandissement de rapport $10$
 6. Une longueur de $12$ cm ; réduction de rapport $0{,}1$
 
 ::: corrige
 1. $64 \times 5^2 = 1\,600$ cm²
-2. $64 \times 0{,}2^2 = 2{,}56$ cm²
+2. $75 \times 0{,}2^2 = 3$ cm²
 3. $5 \times 1{,}5 = 7{,}5$ cm
-4. $68 \times 0{,}2^2 = 2{,}72$ cm²
+4. $300 \times 0{,}1^2 = 3$ cm²
 5. $2 \times 10 = 20$ cm
 6. $12 \times 0{,}1 = 1{,}2$ cm
 :::
@@ -261,16 +261,16 @@ Calculer la nouvelle mesure.
 Calculer la nouvelle mesure.
 1. Une aire de $32$ cm² ; réduction de rapport $0{,}5$
 2. Un volume de $68$ cm³ ; agrandissement de rapport $5$
-3. Un volume de $28$ cm³ ; réduction de rapport $0{,}2$
+3. Un volume de $250$ cm³ ; réduction de rapport $0{,}2$
 4. Une aire de $68$ cm² ; agrandissement de rapport $4$
-5. Un volume de $28$ cm³ ; réduction de rapport $0{,}1$
+5. Un volume de $7\,500$ cm³ ; réduction de rapport $0{,}1$
 6. Une longueur de $6$ cm ; réduction de rapport $0{,}1$
 
 ::: corrige
 1. $32 \times 0{,}5^2 = 8$ cm²
 2. $68 \times 5^3 = 8\,500$ cm³
-3. $28 \times 0{,}2^3 = 0{,}224$ cm³
+3. $250 \times 0{,}2^3 = 2$ cm³
 4. $68 \times 4^2 = 1\,088$ cm²
-5. $28 \times 0{,}1^3 = 0{,}028$ cm³
+5. $7\,500 \times 0{,}1^3 = 7{,}5$ cm³
 6. $6 \times 0{,}1 = 0{,}6$ cm
 :::

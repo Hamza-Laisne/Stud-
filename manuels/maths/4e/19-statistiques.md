@@ -66,8 +66,8 @@ Une **médiane** d’une série est une valeur telle que :
 ::: methode Déterminer une médiane
 1. On **range** les valeurs dans l’ordre croissant.
 2. On regarde l’effectif total $N$.
-- Si $N$ est **impair**, la médiane est la valeur centrale.
-- Si $N$ est **pair**, on prend la moyenne des deux valeurs centrales.
+   - Si $N$ est **impair**, la médiane est la valeur centrale.
+   - Si $N$ est **pair**, on prend la moyenne des deux valeurs centrales.
 :::
 
 ::: exemple
@@ -104,12 +104,12 @@ On a demandé à $40$ élèves leur sport préféré : football, $16$ ; danse, $
 
 ::: corrige
 1. $360 \div 40 = 9$ : chaque élève correspond à $9°$.
-- Football : $16 \times 9 = 144$, soit $144°$.
-- Danse : $10 \times 9 = 90$, soit $90°$.
-- Basket : $8 \times 9 = 72$, soit $72°$.
-- Natation : $6 \times 9 = 54$, soit $54°$.
+   - Football : $16 \times 9 = 144$, soit $144°$.
+   - Danse : $10 \times 9 = 90$, soit $90°$.
+   - Basket : $8 \times 9 = 72$, soit $72°$.
+   - Natation : $6 \times 9 = 54$, soit $54°$.
 
-On vérifie : $144 + 90 + 72 + 54 = 360$.
+   On vérifie : $144 + 90 + 72 + 54 = 360$.
 2. On obtient :
 
 <figure class="fig"><svg viewBox="0 0 240 136" width="240" height="136" font-family="Inter"><path d="M68 68L68.00 6.00A62 62 0 0 1 104.44 118.16Z" fill="#2F5BFF" stroke="#fff" stroke-width="2"/><rect x="150" y="25" width="13" height="13" rx="3" fill="#2F5BFF"/><text x="170.0" y="36.0" fill="#0A0F1F" font-size="12" text-anchor="start" font-weight="400">Football</text><path d="M68 68L104.44 118.16A62 62 0 0 1 17.84 104.44Z" fill="#FFC531" stroke="#fff" stroke-width="2"/><rect x="150" y="47" width="13" height="13" rx="3" fill="#FFC531"/><text x="170.0" y="58.0" fill="#0A0F1F" font-size="12" text-anchor="start" font-weight="400">Danse</text><path d="M68 68L17.84 104.44A62 62 0 0 1 17.84 31.56Z" fill="#FF5A4E" stroke="#fff" stroke-width="2"/><rect x="150" y="69" width="13" height="13" rx="3" fill="#FF5A4E"/><text x="170.0" y="80.0" fill="#0A0F1F" font-size="12" text-anchor="start" font-weight="400">Basket</text><path d="M68 68L17.84 31.56A62 62 0 0 1 68.00 6.00Z" fill="#17C39A" stroke="#fff" stroke-width="2"/><rect x="150" y="91" width="13" height="13" rx="3" fill="#17C39A"/><text x="170.0" y="102.0" fill="#0A0F1F" font-size="12" text-anchor="start" font-weight="400">Natation</text></svg></figure>

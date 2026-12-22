@@ -264,6 +264,7 @@ Un code est formé de deux chiffres, chacun compris entre $0$ et $9$. On choisit
 
 ::: corrige
 Il y a $10 \times 10 = 100$ codes. L’évènement contraire est « le code ne contient aucun $7$ » : il y a $9 \times 9 = 81$ codes de ce type.
+
 $1 - \dfrac{81}{100} = \dfrac{19}{100}$. La probabilité est $0{,}19$.
 :::
 
@@ -320,7 +321,7 @@ Calculer chaque probabilité.
 3. Dé équilibré à $12$ faces numérotées de $1$ à $12$. Probabilité d’obtenir un nombre strictement plus grand que $3$ ?
 4. Dé équilibré à $8$ faces numérotées de $1$ à $8$. Probabilité d’obtenir un multiple de $2$ ?
 5. Dé équilibré à $10$ faces numérotées de $1$ à $10$. Probabilité d’obtenir un nombre strictement plus grand que $2$ ?
-6. Urne : $7$ boules rouges, $2$ bleues, $3$ vertes. Probabilité de tirer une boule qui n’est pas rouge ?
+6. Urne : $7$ boules rouges, $2$ bleues, $3$ vertes. Probabilité de tirer une boule bleue ?
 
 ::: corrige
 1. $\dfrac{11}{13}$
@@ -328,7 +329,7 @@ Calculer chaque probabilité.
 3. $\dfrac{9}{12} = \dfrac{3}{4}$
 4. $\dfrac{4}{8} = \dfrac{1}{2}$
 5. $\dfrac{8}{10} = \dfrac{4}{5}$
-6. $\dfrac{5}{12}$
+6. $\dfrac{2}{12} = \dfrac{1}{6}$
 :::
 
 #### Exercice Calculer des probabilités 2
@@ -337,7 +338,7 @@ Calculer chaque probabilité.
 2. Dé équilibré à $10$ faces numérotées de $1$ à $10$. Probabilité d’obtenir un multiple de $3$ ?
 3. Dé équilibré à $10$ faces numérotées de $1$ à $10$. Probabilité d’obtenir un nombre strictement plus grand que $3$ ?
 4. Urne : $6$ boules rouges, $1$ bleue, $1$ verte. Probabilité de tirer une boule qui n’est pas rouge ?
-5. Urne : $3$ boules rouges, $6$ bleues, $6$ vertes. Probabilité de tirer une boule qui n’est pas rouge ?
+5. Urne : $3$ boules rouges, $6$ bleues, $6$ vertes. Probabilité de tirer une boule verte ?
 6. Dé équilibré à $6$ faces numérotées de $1$ à $6$. Probabilité d’obtenir un nombre strictement plus grand que $4$ ?
 
 ::: corrige
@@ -345,24 +346,24 @@ Calculer chaque probabilité.
 2. $\dfrac{3}{10}$
 3. $\dfrac{7}{10}$
 4. $\dfrac{2}{8} = \dfrac{1}{4}$
-5. $\dfrac{12}{15} = \dfrac{4}{5}$
+5. $\dfrac{6}{15} = \dfrac{2}{5}$
 6. $\dfrac{2}{6} = \dfrac{1}{3}$
 :::
 
 #### Exercice Calculer des probabilités 3
 Calculer chaque probabilité.
 1. Urne : $2$ boules rouges, $8$ bleues, $1$ verte. Probabilité de tirer une boule qui n’est pas rouge ?
-2. Urne : $6$ boules rouges, $5$ bleues, $3$ vertes. Probabilité de tirer une boule qui n’est pas rouge ?
+2. Urne : $6$ boules rouges, $5$ bleues, $3$ vertes. Probabilité de tirer une boule rouge ?
 3. Urne : $7$ boules rouges, $4$ bleues, $6$ vertes. Probabilité de tirer une boule qui n’est pas rouge ?
-4. Dé équilibré à $8$ faces numérotées de $1$ à $8$. Probabilité d’obtenir un multiple de $2$ ?
+4. Dé équilibré à $8$ faces numérotées de $1$ à $8$. Probabilité d’obtenir un multiple de $3$ ?
 5. Dé équilibré à $20$ faces numérotées de $1$ à $20$. Probabilité d’obtenir un multiple de $3$ ?
 6. Dé équilibré à $8$ faces numérotées de $1$ à $8$. Probabilité d’obtenir un nombre strictement plus grand que $2$ ?
 
 ::: corrige
 1. $\dfrac{9}{11}$
-2. $\dfrac{8}{14} = \dfrac{4}{7}$
+2. $\dfrac{6}{14} = \dfrac{3}{7}$
 3. $\dfrac{10}{17}$
-4. $\dfrac{4}{8} = \dfrac{1}{2}$
+4. $\dfrac{2}{8} = \dfrac{1}{4}$
 5. $\dfrac{6}{20} = \dfrac{3}{10}$
 6. $\dfrac{6}{8} = \dfrac{3}{4}$
 :::

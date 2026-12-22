@@ -72,7 +72,7 @@ $$\dfrac{a}{b} \div \dfrac{c}{d} = \dfrac{a}{b} \times \dfrac{d}{c}$$
 ::: exemple
 - $\dfrac{3}{8} \div \dfrac{5}{7} = \dfrac{3}{8} \times \dfrac{7}{5} = \dfrac{21}{40}$
 - $-\dfrac{4}{9} \div 6 = -\dfrac{4}{9} \times \dfrac{1}{6} = -\dfrac{4}{54} = -\dfrac{2}{27}$
-- $\dfrac{\ \dfrac{2}{3}\ }{\ \dfrac{5}{4}\ } = \dfrac{2}{3} \times \dfrac{4}{5} = \dfrac{8}{15}$
+- $\dfrac{\ \dfrac{2}{3}\ \rule[-0.95em]{0em}{0.95em}}{\ \dfrac{5}{4}\ \rule{0em}{1.75em}} = \dfrac{2}{3} \times \dfrac{4}{5} = \dfrac{8}{15}$
 :::
 
 ### 4. Enchaîner les opérations
@@ -161,7 +161,7 @@ Calculer et simplifier si possible.
 3. $-\dfrac{7}{4} \div 3$
 4. $6 \div \dfrac{2}{3}$
 5. $-\dfrac{5}{12} \div \left(-\dfrac{15}{8}\right)$
-6. $\dfrac{\ \dfrac{4}{7}\ }{\ \dfrac{8}{21}\ }$
+6. $\dfrac{\ \dfrac{4}{7}\ \rule[-0.95em]{0em}{0.95em}}{\ \dfrac{8}{21}\ \rule{0em}{1.75em}}$
 
 ::: corrige
 1. $\dfrac{14}{9} \times \dfrac{2}{5} = \dfrac{28}{45}$
@@ -173,6 +173,7 @@ Calculer et simplifier si possible.
 :::
 
 #### Exercice Vrai ou faux
+Dire si chaque affirmation est vraie ou fausse. Justifier.
 1. L’inverse de $\dfrac{2}{3}$ est $-\dfrac{2}{3}$.
 2. Diviser par $\dfrac{1}{2}$ revient à multiplier par $2$.
 3. L’inverse d’un nombre négatif est négatif.
@@ -204,7 +205,7 @@ Calculer et donner le résultat sous la forme d’une fraction irréductible.
 1. $A = \dfrac{5}{3} - \dfrac{2}{3} \div \dfrac{4}{5}$
 2. $B = \left(\dfrac{3}{4} - 2\right) \times \dfrac{8}{15}$
 3. $C = \dfrac{7}{6} \div \left(\dfrac{1}{2} - \dfrac{4}{3}\right)$
-4. $D = \dfrac{1 + \dfrac{1}{2}}{1 - \dfrac{1}{4}}$
+4. $D = \dfrac{1 + \dfrac{1}{2}\rule[-0.95em]{0em}{0.95em}}{1 - \dfrac{1}{4}\rule{0em}{1.75em}}$
 
 ::: corrige
 1. $A = \dfrac{5}{3} - \dfrac{2}{3} \times \dfrac{5}{4} = \dfrac{5}{3} - \dfrac{10}{12} = \dfrac{20}{12} - \dfrac{10}{12} = \dfrac{5}{6}$
@@ -346,7 +347,7 @@ Calculer et simplifier si possible.
 4. $\dfrac{5}{4} \div \dfrac{10}{3}$
 5. $-\dfrac{7}{6} \div \dfrac{3}{5}$
 6. $-\dfrac{7}{5} \div \dfrac{3}{7}$
-7. $\dfrac{7}{5} \div \dfrac{7}{5}$
+7. $\dfrac{7}{5} \div \dfrac{14}{15}$
 8. $\dfrac{9}{5} \div 9$
 
 ::: corrige
@@ -356,7 +357,7 @@ Calculer et simplifier si possible.
 4. $\dfrac{5}{4} \times \dfrac{3}{10} = \dfrac{15}{40} = \dfrac{3}{8}$
 5. $-\dfrac{7}{6} \times \dfrac{5}{3} = -\dfrac{35}{18}$
 6. $-\dfrac{7}{5} \times \dfrac{7}{3} = -\dfrac{49}{15}$
-7. $\dfrac{7}{5} \times \dfrac{5}{7} = \dfrac{35}{35} = 1$
+7. $\dfrac{7}{5} \times \dfrac{15}{14} = \dfrac{105}{70} = \dfrac{3}{2}$
 8. $\dfrac{9}{5} \times \dfrac{1}{9} = \dfrac{9}{45} = \dfrac{1}{5}$
 :::
 

@@ -289,112 +289,112 @@ Dire si chaque affirmation est vraie ou fausse. Justifier.
 
 ### Niveau 5 · Entraînement intensif
 
-#### Exercice Calculs de puissances 1
+#### Exercice Puissances de nombres positifs
 Calculer.
-1. $5^{2}$
-2. $2^{3}$
-3. $4^{2}$
-4. $2^{6}$
-5. $4^{4}$
-6. $(-5)^{2}$
-7. $-2^{6}$
-8. $(-4)^{2}$
+1. $7^{2}$
+2. $2^{5}$
+3. $3^{3}$
+4. $10^{4}$
+5. $11^{2}$
+6. $6^{3}$
+7. $8^{1}$
+8. $4^{4}$
 
 ::: corrige
-1. $5 \times 5 = 25$
-2. $2 \times 2 \times 2 = 8$
-3. $4 \times 4 = 16$
-4. $2 \times 2 \times 2 \times 2 \times 2 \times 2 = 64$
-5. $4 \times 4 \times 4 \times 4 = 256$
-6. $(-5) \times (-5) = 25$
-7. $-(2 \times 2 \times 2 \times 2 \times 2 \times 2) = -64$
-8. $(-4) \times (-4) = 16$
+1. $7 \times 7 = 49$
+2. $2 \times 2 \times 2 \times 2 \times 2 = 32$
+3. $3 \times 3 \times 3 = 27$
+4. $10 \times 10 \times 10 \times 10 = 10\,000$
+5. $11 \times 11 = 121$
+6. $6 \times 6 \times 6 = 216$
+7. $8$
+8. $4 \times 4 \times 4 \times 4 = 256$
 :::
 
-#### Exercice Calculs de puissances 2
+#### Exercice Puissances de nombres négatifs
 Calculer.
-1. $(-2)^{3}$
-2. $5^{4}$
-3. $5^{2}$
-4. $-2^{3}$
-5. $4^{2}$
-6. $3^{2}$
-7. $5^{3}$
-8. $3^{3}$
+1. $(-6)^{2}$
+2. $-6^{2}$
+3. $(-4)^{3}$
+4. $(-2)^{5}$
+5. $-5^{2}$
+6. $(-10)^{3}$
+7. $-2^{5}$
+8. $(-1)^{12}$
 
 ::: corrige
-1. $(-2) \times (-2) \times (-2) = -8$
-2. $5 \times 5 \times 5 \times 5 = 625$
-3. $5 \times 5 = 25$
-4. $-(2 \times 2 \times 2) = -8$
-5. $4 \times 4 = 16$
-6. $3 \times 3 = 9$
-7. $5 \times 5 \times 5 = 125$
-8. $3 \times 3 \times 3 = 27$
+1. $(-6) \times (-6) = 36$
+2. $-(6 \times 6) = -36$
+3. $(-4) \times (-4) \times (-4) = -64$
+4. $(-2) \times (-2) \times (-2) \times (-2) \times (-2) = -32$
+5. $-(5 \times 5) = -25$
+6. $(-10) \times (-10) \times (-10) = -1\,000$
+7. $-(2 \times 2 \times 2 \times 2 \times 2) = -32$
+8. $1$, car l’exposant $12$ est pair.
 :::
 
-#### Exercice Calculs de puissances 3
+#### Exercice Puissances de décimaux et de fractions
 Calculer.
-1. $(-3)^{4}$
-2. $4^{4}$
-3. $(-2)^{5}$
-4. $(-4)^{2}$
-5. $5^{2}$
-6. $10^{4}$
-7. $3^{3}$
-8. $3^{4}$
+1. $0{,}1^{2}$
+2. $0{,}3^{2}$
+3. $1{,}2^{2}$
+4. $0{,}2^{3}$
+5. $\left(\dfrac{3}{7}\right)^2$
+6. $\left(\dfrac{1}{4}\right)^3$
+7. $\left(\dfrac{3}{2}\right)^3$
+8. $\left(-\dfrac{3}{4}\right)^2$
 
 ::: corrige
-1. $(-3) \times (-3) \times (-3) \times (-3) = 81$
-2. $4 \times 4 \times 4 \times 4 = 256$
-3. $(-2) \times (-2) \times (-2) \times (-2) \times (-2) = -32$
-4. $(-4) \times (-4) = 16$
-5. $5 \times 5 = 25$
-6. $10 \times 10 \times 10 \times 10 = 10\,000$
-7. $3 \times 3 \times 3 = 27$
-8. $3 \times 3 \times 3 \times 3 = 81$
+1. $0{,}1 \times 0{,}1 = 0{,}01$
+2. $0{,}3 \times 0{,}3 = 0{,}09$
+3. $1{,}2 \times 1{,}2 = 1{,}44$
+4. $0{,}2 \times 0{,}2 \times 0{,}2 = 0{,}008$
+5. $\dfrac{3}{7} \times \dfrac{3}{7} = \dfrac{9}{49}$
+6. $\dfrac{1}{4} \times \dfrac{1}{4} \times \dfrac{1}{4} = \dfrac{1}{64}$
+7. $\dfrac{3}{2} \times \dfrac{3}{2} \times \dfrac{3}{2} = \dfrac{27}{8}$
+8. $\left(-\dfrac{3}{4}\right) \times \left(-\dfrac{3}{4}\right) = \dfrac{9}{16}$
 :::
 
-#### Exercice Calculs de puissances 4
-Calculer.
-1. $3^{2}$
-2. $(-3)^{3}$
-3. $5^{4}$
-4. $(-4)^{3}$
-5. $2^{4}$
-6. $5^{3}$
-7. $2^{6}$
-8. $3^{4}$
+#### Exercice Une seule puissance
+Écrire sous la forme d’une seule puissance.
+1. $2^4 \times 2^2$
+2. $7^3 \times 7$
+3. $3^5 \times 3^2$
+4. $\dfrac{5^6}{5^2}$
+5. $\dfrac{6^4}{6}$
+6. $(2^3)^2$
+7. $(3^2)^4$
+8. $(-2)^3 \times (-2)^2$
 
 ::: corrige
-1. $3 \times 3 = 9$
-2. $(-3) \times (-3) \times (-3) = -27$
-3. $5 \times 5 \times 5 \times 5 = 625$
-4. $(-4) \times (-4) \times (-4) = -64$
-5. $2 \times 2 \times 2 \times 2 = 16$
-6. $5 \times 5 \times 5 = 125$
-7. $2 \times 2 \times 2 \times 2 \times 2 \times 2 = 64$
-8. $3 \times 3 \times 3 \times 3 = 81$
+1. $4$ facteurs, puis $2$ facteurs : $2^6$
+2. $3$ facteurs, puis $1$ facteur : $7^4$
+3. $5$ facteurs, puis $2$ facteurs : $3^7$
+4. $\dfrac{5 \times 5 \times 5 \times 5 \times 5 \times 5}{5 \times 5} = 5^4$
+5. $\dfrac{6 \times 6 \times 6 \times 6}{6} = 6^3$
+6. $2^3 \times 2^3 = 2^6$
+7. $3^2 \times 3^2 \times 3^2 \times 3^2 = 3^8$
+8. $3$ facteurs, puis $2$ facteurs : $(-2)^5$
 :::
 
-#### Exercice Calculs de puissances 5
+#### Exercice Puissances et priorités
 Calculer.
-1. $(-4)^{3}$
-2. $(-5)^{2}$
-3. $10^{3}$
-4. $(-3)^{3}$
-5. $2^{6}$
-6. $5^{3}$
-7. $-5^{3}$
-8. $(-2)^{2}$
+1. $5 \times 2^3$
+2. $10 + 3^2$
+3. $(1 + 4)^2$
+4. $4^2 - 3^2$
+5. $-2 \times 3^2$
+6. $50 - 7^2$
+7. $(-2)^3 + 10$
+8. $2^5 \div 4^2$
 
 ::: corrige
-1. $(-4) \times (-4) \times (-4) = -64$
-2. $(-5) \times (-5) = 25$
-3. $10 \times 10 \times 10 = 1\,000$
-4. $(-3) \times (-3) \times (-3) = -27$
-5. $2 \times 2 \times 2 \times 2 \times 2 \times 2 = 64$
-6. $5 \times 5 \times 5 = 125$
-7. $-(5 \times 5 \times 5) = -125$
-8. $(-2) \times (-2) = 4$
+1. $5 \times 8 = 40$
+2. $10 + 9 = 19$
+3. $5^2 = 25$
+4. $16 - 9 = 7$
+5. $-2 \times 9 = -18$
+6. $50 - 49 = 1$
+7. $-8 + 10 = 2$
+8. $32 \div 16 = 2$
 :::

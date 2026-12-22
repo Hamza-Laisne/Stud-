@@ -104,6 +104,7 @@ On ajoute $3$ à l’abscisse et on soustrait $2$ à l’ordonnée.
 :::
 
 #### Exercice Vrai ou faux
+Dire si chaque affirmation est vraie ou fausse. Justifier.
 1. Une translation peut agrandir une figure.
 2. L’image d’un cercle de rayon $3$ cm par une translation est un cercle de rayon $3$ cm.
 3. Une translation peut transformer un segment horizontal en segment vertical.

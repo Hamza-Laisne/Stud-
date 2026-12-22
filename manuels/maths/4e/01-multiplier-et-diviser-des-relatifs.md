@@ -432,7 +432,7 @@ Calculer.
 #### Exercice Quotients 2
 Calculer.
 1. $-84 \div 7$
-2. $-50 \div 5$
+2. $-54 \div 6$
 3. $-35{,}1 \div 3$
 4. $-72 \div 9$
 5. $-18 \div (-3)$
@@ -442,7 +442,7 @@ Calculer.
 
 ::: corrige
 1. $-12$
-2. $-10$
+2. $-9$
 3. $-11{,}7$
 4. $-8$
 5. $6$
