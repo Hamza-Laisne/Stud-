@@ -253,10 +253,10 @@ def _(r):
     a, b, c, d = r.randint(2, 12), r.randint(2, 9), r.randint(2, 9), r.randint(2, 6)
     forms = [(f'{a} + {b} \\times ({c} + {d})', a + b * (c + d)),
              (f'({a} + {b}) \\times ({c} + {d})', (a + b) * (c + d)),
-             (f'{a * b} \\div {b} - {c} + {d}', a - c + d if a - c + d >= 0 else None),
+             (f'{a * b} \\div {b} - {c} + {d}', a - c + d if a >= c else None),
              (f'{b} \\times [{a} + {c} \\times ({d} + 1)]', b * (a + c * (d + 1))),
              (f'{(a + c) * d} \\div {d} \\times {b}', (a + c) * b),
-             (f'{a * 10} - {b} \\times {c} - {d}', a * 10 - b * c - d),
+             (f'{a * 10} - {b} \\times {c} - {d}', a * 10 - b * c - d if a * 10 >= b * c + d else None),
              (f'\\dfrac{{{a * b + c * b}}}{{{a} + {c}}}', b),
              (f'{a} \\times {b} + {c} \\times {d}', a * b + c * d),
              (f'({a * d + 10} - {d} \\times {a}) \\times {b}', 10 * b)]
@@ -296,6 +296,36 @@ def _(r):
     q, rr = divmod(a, b)
     rep = f'oui : ${a} = {b} \\times {q}$.' if rr == 0 else f'non : ${a} = {b} \\times {q} + {rr}$, le reste n’est pas nul.'
     return f'§${a}$ est-il un multiple de ${b}$ ?', '§' + rep[0].upper() + rep[1:]
+
+def rel(r, m=20, nd=None):
+    """Relatif non nul, entier ou décimal."""
+    nd = r.choice([0, 0, 1]) if nd is None else nd
+    x = D(0)
+    while x == 0: x = D(r.randint(-m * 10**nd, m * 10**nd)) / D(10**nd)
+    return x
+def par_(x): return f'({f(x)})' if x < 0 else f(x)
+def sg(x): return f'({"+" if x > 0 else ""}{f(x)})'
+
+@gen('comprel')
+def _(r):
+    a = rel(r, 12); b = r.choice([-a, a + r.choice([-1, 1]) * D(r.randint(1, 9)) / 10, rel(r, 12)])
+    if b == a: b = -a
+    return f'{f(a)} \\ \\ldots\\ {{{f(b)}}}', f'{f(a)} {"<" if a < b else ">"} {f(b)}'
+
+@gen('addrel')
+def _(r):
+    a, b = rel(r), rel(r); return f'{sg(a)} + {sg(b)}', a + b
+
+@gen('sousrel')
+def _(r):
+    a, b = rel(r), rel(r); return f'{sg(a)} - {sg(b)}', f'{sg(a)} + {sg(-b)} = {f(a - b)}'
+
+@gen('sommealg')
+def _(r):
+    L = [D(r.choice([-1, 1]) * r.randint(1, 15)) for _ in range(4)]
+    q = f(L[0]) + ''.join(f' {"+" if x > 0 else "-"} {f(abs(x))}' for x in L[1:])
+    p, n = sum(x for x in L if x > 0), -sum(x for x in L if x < 0)
+    return q, (f'{f(p)} - {f(n)} = {f(sum(L))}' if p and n else sum(L))
 
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []

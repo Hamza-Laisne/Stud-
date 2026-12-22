@@ -53,8 +53,11 @@ const typo = src => src.split(/(```[\s\S]*?```|`[^`\n]*`)/).map((m, i) => i % 2 
 const coller = html => html.replace(/(⟦M\d+⟧)([.,;:!?)\u202F]*[.,;:!?)]+)/g, '<span class="nw">$1$2</span>');
 function rendre(md, enLigne = false) {
   const p = protegerMaths(md); const src = typo(p.src), maths = p.maths;
-  const html = enLigne ? marked.parseInline(src) : marked.parse(src, { mangle: false, headerIds: false });
-  return restaurerMaths(coller(html), maths);
+  const html = enLigne ? marked.parseInline(src) : marked.parse(src, { mangle: false, headerIds: false, breaks: true });
+  // Une ligne écrite = une ligne imprimée, sauf autour des formules centrées (déjà seules sur leur ligne).
+  const centree = i => maths[+i].startsWith('<span class="katex-display');
+  const net = html.replace(/<br>\s*⟦M(\d+)⟧/g, (m, i) => centree(i) ? `⟦M${i}⟧` : m).replace(/⟦M(\d+)⟧\s*<br>/g, (m, i) => centree(i) ? `⟦M${i}⟧` : m);
+  return restaurerMaths(coller(net), maths);
 }
 
 function construireChapitre(fichier) {
