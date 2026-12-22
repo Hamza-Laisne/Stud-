@@ -170,6 +170,10 @@ def secante(haut, bas, marques, noms=('A', 'B'), leg='', droites_=('(d)', '(d′
     nn['A'], nn['B'] = (noms[0], -dx, -10), (noms[1], dx, 13)
     if any(s == 0 and p == 'hg' for s, p, _, _ in marques): nn['A'] = (noms[0], 14, 14)
     if any(s == 1 and p == 'bd' for s, p, _, _ in marques): nn['B'] = (noms[1], -14, -10)
+    m_ = {(s, p) for s, p, _, _ in marques}   # la lettre va dans un secteur libre et large
+    if (1, 'bd') in m_ and (1, 'hg') in m_: nn['B'] = (noms[1], -17, 13)
+    elif bas > 100 and (1, 'bg') not in m_: nn['B'] = (noms[1], -14, 13)
+    if haut > 110 and (0, 'hd') not in m_: nn['A'] = (noms[0], 14, -10)
     return geo(P, segs=[('a0', 'a1'), ('b0', 'b1'), ('S', 'T')], angles=ang, noms=nn, textes=[(P['a1'][0] + .45, P['a1'][1], droites_[0]), (4.05, 0, droites_[1])], k=30, m=16, leg=leg)
 
 # ---------- Solides ----------

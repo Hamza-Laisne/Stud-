@@ -42,7 +42,25 @@ function protegerMaths(src) {
   src = src.replace(/(^|[^\\$])\$([^\n$]+?)\$/g, (_, a, t) => a + garde(t, false));
   return { src, maths };
 }
-const restaurerMaths = (html, maths) => html.replace(/⟦M(\d+)⟧/g, (_, i) => maths[+i]);
+// Une formule longue se coupe après un signe =, jamais au milieu d'un produit ou d'une somme courte.
+const BIN = /<span class="mbin">[^<]*<\/span><span class="mspace"[^>]*><\/span><\/span>$/;
+const souder = m => {
+  if (!m.startsWith('<span class="katex">')) return m;
+  const t = m.split('<span class="base">'); if (t.length < 3) return m;
+  const taille = x => x.replace(/<[^>]*>|\s/g, '').length, g = [[t[1]]];
+  for (const b of t.slice(2)) { const d = g[g.length - 1]; if (BIN.test(d[d.length - 1]) && taille(d.join('') + b) <= 34) d.push(b); else g.push([b]); }
+  const fin = '</span></span>', der = g[g.length - 1], z = der.length - 1;
+  if (!der[z].endsWith(fin)) return m;
+  der[z] = der[z].slice(0, -fin.length);
+  return t[0] + g.map(d => { const h = d.map(b => '<span class="base">' + b).join(''); return d.length > 1 ? `<span class="nw">${h}</span>` : h; }).join('') + fin;
+};
+const restaurerMaths = (html, maths) => html.replace(/⟦M(\d+)⟧/g, (_, i) => souder(maths[+i]));
+// « a-t-elle », « au-dessus » ne se coupent pas ; un mot ou un nombre très court ne reste pas seul sur la dernière ligne.
+const INSECABLE = /[\p{L}’]+-(?:t-)?(?:ils?|elles?|on|ce|je|tu|nous|vous)(?![\p{L}-])|[Aa]u-dess\p{L}+/gu;
+const finir = (html, maths) => html.split(/(<[^>]+>)/).map((x, i) => i % 2 ? x : x.replace(INSECABLE, m => `<span class="nw">${m}</span>`)).join('')
+  .replace(/([\p{L}’]+) ⟦M(\d+)⟧([\u202F]?[.,;:!?)]*)(?=\s*(?:<\/(?:p|li)>|<br>))/gu, (tout, mot, i, p) =>
+    maths[+i].includes('katex court') && maths[+i].replace(/<[^>]*>/g, '').length <= 6 ? `<span class="nw">${mot}\u00a0⟦M${i}⟧${p}</span>` : tout)
+  .replace(/ ([\p{L}’]{1,4}[.!?])(?=\s*(?:<\/(?:p|li)>|<br>))/gu, '\u00a0$1');
 
 /* ---------- Lecture d'une fiche ---------- */
 function lireFiche(fichier) {
@@ -73,7 +91,7 @@ function rendre(md, enLigne = false) {
   // Une ligne écrite = une ligne imprimée, sauf autour des formules centrées (déjà seules sur leur ligne).
   const centree = i => maths[+i].startsWith('<span class="katex-display');
   const net = html.replace(/<br>\s*⟦M(\d+)⟧/g, (m, i) => centree(i) ? `⟦M${i}⟧` : m).replace(/⟦M(\d+)⟧\s*<br>/g, (m, i) => centree(i) ? `⟦M${i}⟧` : m);
-  return restaurerMaths(ouvrir(coller(collerUnite(net, maths)), maths), maths);
+  return restaurerMaths(ouvrir(coller(finir(collerUnite(net, maths), maths)), maths), maths);
 }
 
 function construireChapitre(fichier) {

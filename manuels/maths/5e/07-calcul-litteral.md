@@ -405,7 +405,7 @@ Calculer chaque expression pour la valeur donnée :
 4. $x^2 + 9 \quad \text{pour } x = 2$
 5. $84 - 7x \quad \text{pour } x = 3$
 6. $x^2 + 10 \quad \text{pour } x = 9$
-7. $84 - 7x \quad \text{pour } x = 2$
+7. $50 - 6x \quad \text{pour } x = 7$
 8. $x^2 + 1 \quad \text{pour } x = 2$
 
 ::: corrige
@@ -415,7 +415,7 @@ Calculer chaque expression pour la valeur donnée :
 4. $2^2 + 9 = 13$
 5. $84 - 7 \times 3 = 63$
 6. $9^2 + 10 = 91$
-7. $84 - 7 \times 2 = 70$
+7. $50 - 6 \times 7 = 8$
 8. $2^2 + 1 = 5$
 :::
 
@@ -423,20 +423,20 @@ Calculer chaque expression pour la valeur donnée :
 Calculer chaque expression pour la valeur donnée :
 1. $9(x + 5) \quad \text{pour } x = 5$
 2. $4(x + 11) \quad \text{pour } x = 4$
-3. $9(x + 4) \quad \text{pour } x = 5$
+3. $7(10 - x) \quad \text{pour } x = 4$
 4. $108 - 9x \quad \text{pour } x = 3$
 5. $9x + 3 \quad \text{pour } x = 3$
-6. $x^2 + 9 \quad \text{pour } x = 2$
+6. $2x^2 + 3 \quad \text{pour } x = 5$
 7. $5x + 7 \quad \text{pour } x = 3$
 8. $60 - 5x \quad \text{pour } x = 4$
 
 ::: corrige
 1. $9 \times (5 + 5) = 90$
 2. $4 \times (4 + 11) = 60$
-3. $9 \times (5 + 4) = 81$
+3. $7 \times (10 - 4) = 42$
 4. $108 - 9 \times 3 = 81$
 5. $9 \times 3 + 3 = 30$
-6. $2^2 + 9 = 13$
+6. $2 \times 5^2 + 3 = 53$
 7. $5 \times 3 + 7 = 22$
 8. $60 - 5 \times 4 = 40$
 :::

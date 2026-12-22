@@ -333,7 +333,7 @@ Calculer le volume :
 Calculer le volume :
 1. Pavé droit de $11$ cm, $12$ cm et $12$ cm
 2. Prisme droit de hauteur $10$ cm ; base : triangle rectangle dont les côtés de l’angle droit mesurent $9$ cm et $7$ cm
-3. Prisme droit de hauteur $5$ cm ; base : triangle rectangle dont les côtés de l’angle droit mesurent $7$ cm et $9$ cm
+3. Prisme droit de hauteur $5$ cm ; base : triangle rectangle dont les côtés de l’angle droit mesurent $6$ cm et $9$ cm
 4. Pavé droit de $10$ cm, $4$ cm et $3$ cm
 5. Pavé droit de $2$ cm, $10$ cm et $9$ cm
 6. Cube d’arête $8$ cm
@@ -341,16 +341,16 @@ Calculer le volume :
 ::: corrige
 1. $11 \times 12 \times 12 = 1\,584$ cm³
 2. $9 \times 7 \div 2 \times 10 = 315$ cm³
-3. $7 \times 9 \div 2 \times 5 = 157{,}5$ cm³
+3. $6 \times 9 \div 2 \times 5 = 135$ cm³
 4. $10 \times 4 \times 3 = 120$ cm³
 5. $2 \times 10 \times 9 = 180$ cm³
 6. $8^3 = 512$ cm³
 :::
 
 #### Exercice Disques et cylindres 1
-Donner la valeur exacte, puis une valeur approchée :
+Donner la valeur exacte, puis une valeur approchée (au dixième pour une aire, à l’unité pour un volume) :
 1. Aire d’un disque de rayon $2$ cm
-2. Aire d’un disque de rayon $5$ cm
+2. Aire d’un disque de rayon $7$ cm
 3. Volume d’un cylindre de rayon $8$ cm et de hauteur $12$ cm
 4. Volume d’un cylindre de rayon $1$ cm et de hauteur $11$ cm
 5. Volume d’un cylindre de rayon $10$ cm et de hauteur $9$ cm
@@ -358,7 +358,7 @@ Donner la valeur exacte, puis une valeur approchée :
 
 ::: corrige
 1. $\pi \times 2^2 = 4\pi \approx 12{,}6$ cm²
-2. $\pi \times 5^2 = 25\pi \approx 78{,}5$ cm²
+2. $\pi \times 7^2 = 49\pi \approx 153{,}9$ cm²
 3. $\pi \times 8^2 \times 12 = 768\pi \approx 2\,413$ cm³
 4. $\pi \times 1^2 \times 11 = 11\pi \approx 35$ cm³
 5. $\pi \times 10^2 \times 9 = 900\pi \approx 2\,827$ cm³
@@ -366,11 +366,11 @@ Donner la valeur exacte, puis une valeur approchée :
 :::
 
 #### Exercice Disques et cylindres 2
-Donner la valeur exacte, puis une valeur approchée :
+Donner la valeur exacte, puis une valeur approchée (au dixième pour une aire, à l’unité pour un volume) :
 1. Aire d’un disque de rayon $6$ cm
 2. Volume d’un cylindre de rayon $9$ cm et de hauteur $15$ cm
 3. Aire d’un disque de rayon $8$ cm
-4. Aire d’un disque de rayon $3$ cm
+4. Aire d’un disque de rayon $9$ cm
 5. Volume d’un cylindre de rayon $3$ cm et de hauteur $15$ cm
 6. Volume d’un cylindre de rayon $4$ cm et de hauteur $15$ cm
 
@@ -378,7 +378,7 @@ Donner la valeur exacte, puis une valeur approchée :
 1. $\pi \times 6^2 = 36\pi \approx 113{,}1$ cm²
 2. $\pi \times 9^2 \times 15 = 1\,215\pi \approx 3\,817$ cm³
 3. $\pi \times 8^2 = 64\pi \approx 201{,}1$ cm²
-4. $\pi \times 3^2 = 9\pi \approx 28{,}3$ cm²
+4. $\pi \times 9^2 = 81\pi \approx 254{,}5$ cm²
 5. $\pi \times 3^2 \times 15 = 135\pi \approx 424$ cm³
 6. $\pi \times 4^2 \times 15 = 240\pi \approx 754$ cm³
 :::

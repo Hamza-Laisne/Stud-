@@ -269,23 +269,23 @@ Calculer la probabilité demandée :
 
 #### Exercice Tirages dans un sac 2
 Calculer la probabilité demandée :
-1. Sac : 5 boules noires, 9 jaunes, 8 vertes. Probabilité de tirer une boule jaune ?
+1. Sac : 5 boules noires, 9 jaunes, 8 vertes. Probabilité de tirer une boule noire ou verte ?
 2. Sac : 7 boules noires, 7 rouges, 2 vertes. Probabilité de tirer une boule verte ?
-3. Sac : 1 boule bleue, 7 jaunes, 6 rouges. Probabilité de tirer une boule jaune ?
+3. Sac : 1 boule bleue, 7 jaunes, 6 rouges. Probabilité de tirer une boule qui n’est pas jaune ?
 4. Sac : 5 boules bleues, 9 rouges, 6 noires. Probabilité de tirer une boule noire ?
-5. Sac : 5 boules noires, 9 bleues, 1 rouge. Probabilité de tirer une boule bleue ?
+5. Sac : 5 boules noires, 9 bleues, 1 rouge. Probabilité de tirer une boule qui n’est pas bleue ?
 6. Sac : 8 boules noires, 4 rouges, 3 vertes. Probabilité de tirer une boule verte ?
-7. Sac : 7 boules noires, 4 jaunes, 3 bleues. Probabilité de tirer une boule noire ?
+7. Sac : 7 boules noires, 4 jaunes, 1 bleue. Probabilité de tirer une boule jaune ou bleue ?
 8. Sac : 3 boules bleues, 1 verte, 9 rouges. Probabilité de tirer une boule verte ?
 
 ::: corrige
-1. $\dfrac{9}{22}$
+1. $\dfrac{13}{22}$
 2. $\dfrac{2}{16} = \dfrac{1}{8}$
 3. $\dfrac{7}{14} = \dfrac{1}{2}$
 4. $\dfrac{6}{20} = \dfrac{3}{10}$
-5. $\dfrac{9}{15} = \dfrac{3}{5}$
+5. $\dfrac{6}{15} = \dfrac{2}{5}$
 6. $\dfrac{3}{15} = \dfrac{1}{5}$
-7. $\dfrac{7}{14} = \dfrac{1}{2}$
+7. $\dfrac{5}{12}$
 8. $\dfrac{1}{13}$
 :::
 

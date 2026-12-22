@@ -244,7 +244,8 @@ Trois amis se partagent $84$ €. Ali reçoit une certaine somme, Bilal reçoit 
 ::: corrige
 1. Bilal reçoit $2x$ et Chloé reçoit $2x$.
 2. $x + 2x + 2x = 84$, c’est-à-dire $5x = 84$.
-3. $x = 84 \div 5 = 16{,}8$. Ali reçoit $16{,}80$ €, Bilal et Chloé reçoivent chacun $33{,}60$ €. Vérification : $16{,}8 + 33{,}6 + 33{,}6 = 84$ ✓.
+3. $x = 84 \div 5 = 16{,}8$. Ali reçoit $16{,}80$ €, Bilal et Chloé reçoivent chacun $33{,}60$ €.
+   Vérification : $16{,}8 + 33{,}6 + 33{,}6 = 84$ ✓.
 :::
 
 #### Exercice Défi
@@ -285,7 +286,7 @@ Résoudre :
 #### Exercice Résoudre des équations 2
 Résoudre :
 1. $20 = 11 + x$
-2. $3x = 21$
+2. $3x = 48$
 3. $12 = 8 + x$
 4. $x + 15 = 28$
 5. $8x = 52$
@@ -297,7 +298,7 @@ Résoudre :
 
 ::: corrige
 1. $x = 20 - 11 = 9$
-2. $x = 21 \div 3 = 7$
+2. $x = 48 \div 3 = 16$
 3. $x = 12 - 8 = 4$
 4. $x = 28 - 15 = 13$
 5. $x = 52 \div 8 = 6{,}5$
@@ -316,7 +317,7 @@ Résoudre :
 4. $8x = 40$
 5. $6x = 12$
 6. $4x = 60$
-7. $8x = 72$
+7. $8x = 100$
 8. $8 = 6 + x$
 9. $x - 5 = 2$
 10. $24 = 12 + x$
@@ -328,7 +329,7 @@ Résoudre :
 4. $x = 40 \div 8 = 5$
 5. $x = 12 \div 6 = 2$
 6. $x = 60 \div 4 = 15$
-7. $x = 72 \div 8 = 9$
+7. $x = 100 \div 8 = 12{,}5$
 8. $x = 8 - 6 = 2$
 9. $x = 2 + 5 = 7$
 10. $x = 24 - 12 = 12$
@@ -343,7 +344,7 @@ Résoudre :
 5. $4x = 4$
 6. $9 = 5 + x$
 7. $x + 4 = -4$
-8. $14 = 10 + x$
+8. $-2 = 10 + x$
 9. $16 = 6 + x$
 10. $22{,}5 = 5 + x$
 
@@ -355,7 +356,7 @@ Résoudre :
 5. $x = 4 \div 4 = 1$
 6. $x = 9 - 5 = 4$
 7. $x = -4 - 4 = -8$
-8. $x = 14 - 10 = 4$
+8. $x = -2 - 10 = -12$
 9. $x = 16 - 6 = 10$
 10. $x = 22{,}5 - 5 = 17{,}5$
 :::

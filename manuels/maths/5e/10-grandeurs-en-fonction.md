@@ -76,7 +76,7 @@ Un graphique n’est pas un dessin de la situation. Une courbe qui monte ne veut
 ### Niveau 1 · Lire un tableau
 
 #### Exercice {Échauffement}
-Compléter chaque phrase avec « en fonction de ».
+Réécrire chaque phrase en utilisant l’expression « en fonction de ».
 1. Un taxi : le prix de la course dépend de la distance.
 2. Un robinet coule : le volume d’eau dépend de la durée.
 3. Un cercle : le périmètre dépend du rayon.
@@ -271,7 +271,7 @@ Le graphique donne l’altitude d’un groupe de randonneurs en fonction de la d
 
 1. À quelle altitude le groupe se trouve-t-il au départ ? À l’arrivée ?
 2. Quelle est l’altitude maximale atteinte ? Après combien de kilomètres ?
-3. Que se passe-t-il entre le 3e et le 4e kilomètre ?
+3. Que se passe-t-il entre $3$ km et $4$ km ?
 4. Combien de mètres de montée le groupe a-t-il faits en tout ?
 
 ::: corrige
@@ -282,16 +282,20 @@ Le graphique donne l’altitude d’un groupe de randonneurs en fonction de la d
 :::
 
 #### Exercice Défi
-Une feuille de papier a une épaisseur de $0{,}1$ mm. On la plie en deux, encore et encore. Après $n$ pliages, quelle est l’épaisseur ? Faire un tableau de valeurs jusqu’à $10$ pliages. L’épaisseur est-elle proportionnelle au nombre de pliages ?
+Une feuille de papier a une épaisseur de $0{,}1$ mm. On la plie en deux, encore et encore.
+1. Faire un tableau donnant l’épaisseur obtenue en fonction du nombre de pliages, de $0$ à $10$ pliages.
+2. L’épaisseur est-elle proportionnelle au nombre de pliages ? Justifier.
 
 ::: corrige
-L’épaisseur **double** à chaque pliage.
+1. L’épaisseur **double** à chaque pliage.
 
 | Pliages | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ | $7$ | $8$ | $9$ | $10$ |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | Épaisseur (mm) | $0{,}1$ | $0{,}2$ | $0{,}4$ | $0{,}8$ | $1{,}6$ | $3{,}2$ | $6{,}4$ | $12{,}8$ | $25{,}6$ | $51{,}2$ | $102{,}4$ |
 
-Après $10$ pliages, on dépasse $10$ cm ! L’épaisseur n’est pas proportionnelle au nombre de pliages : de $1$ à $2$ pliages elle double, mais de $2$ à $4$ pliages elle est multipliée par $4$.
+Après $10$ pliages, on dépasse $10$ cm !
+
+2. Non, l’épaisseur n’est pas proportionnelle au nombre de pliages : de $1$ à $2$ pliages elle double, mais de $2$ à $4$ pliages elle est multipliée par $4$.
 :::
 
 ### Niveau 5 · Entraînement intensif
@@ -302,16 +306,16 @@ Calculer chaque expression pour les trois valeurs données :
 2. $9x + 12$ pour $x = 0$, $x = 6$ et $x = 7$
 3. $7(x + 8)$ pour $x = 9$, $x = 10$ et $x = 12$
 4. $5(x + 4)$ pour $x = 5$, $x = 7$ et $x = 8$
-5. $8x$ pour $x = 3$, $x = 10$ et $x = 11$
-6. $9x$ pour $x = 0$, $x = 6$ et $x = 11$
+5. $20 - 2x$ pour $x = 0$, $x = 4$ et $x = 9$
+6. $x^2 + x$ pour $x = 1$, $x = 5$ et $x = 9$
 
 ::: corrige
 1. $11$ ; $51$ ; $56$
 2. $12$ ; $66$ ; $75$
 3. $119$ ; $126$ ; $140$
 4. $45$ ; $55$ ; $60$
-5. $24$ ; $80$ ; $88$
-6. $0$ ; $54$ ; $99$
+5. $20$ ; $12$ ; $2$
+6. $2$ ; $30$ ; $90$
 :::
 
 #### Exercice Tableaux de valeurs 2
@@ -337,33 +341,33 @@ Calculer chaque expression pour les trois valeurs données :
 1. $2(x + 4)$ pour $x = 4$, $x = 5$ et $x = 9$
 2. $7(x + 9)$ pour $x = 2$, $x = 4$ et $x = 12$
 3. $9x + 8$ pour $x = 7$, $x = 10$ et $x = 11$
-4. $4x$ pour $x = 3$, $x = 8$ et $x = 12$
-5. $5x$ pour $x = 0$, $x = 1$ et $x = 9$
-6. $6x$ pour $x = 3$, $x = 8$ et $x = 11$
+4. $6(10 - x)$ pour $x = 2$, $x = 5$ et $x = 10$
+5. $2x^2$ pour $x = 0$, $x = 3$ et $x = 6$
+6. $\dfrac{x}{2} + 3$ pour $x = 4$, $x = 10$ et $x = 11$
 
 ::: corrige
 1. $16$ ; $18$ ; $26$
 2. $77$ ; $91$ ; $147$
 3. $71$ ; $98$ ; $107$
-4. $12$ ; $32$ ; $48$
-5. $0$ ; $5$ ; $45$
-6. $18$ ; $48$ ; $66$
+4. $48$ ; $30$ ; $0$
+5. $0$ ; $18$ ; $72$
+6. $5$ ; $8$ ; $8{,}5$
 :::
 
 #### Exercice Tableaux de valeurs 4
 Calculer chaque expression pour les trois valeurs données :
 1. $3x + 6$ pour $x = 1$, $x = 4$ et $x = 8$
-2. $4x$ pour $x = 3$, $x = 8$ et $x = 9$
+2. $50 - 4x$ pour $x = 3$, $x = 8$ et $x = 12$
 3. $4(x + 1)$ pour $x = 9$, $x = 10$ et $x = 12$
-4. $7x$ pour $x = 0$, $x = 3$ et $x = 7$
-5. $7x$ pour $x = 5$, $x = 10$ et $x = 11$
-6. $8x$ pour $x = 1$, $x = 10$ et $x = 11$
+4. $3x^2$ pour $x = 1$, $x = 2$ et $x = 10$
+5. $1{,}5x$ pour $x = 2$, $x = 6$ et $x = 10$
+6. $x(x + 2)$ pour $x = 1$, $x = 3$ et $x = 8$
 
 ::: corrige
 1. $9$ ; $18$ ; $30$
-2. $12$ ; $32$ ; $36$
+2. $38$ ; $18$ ; $2$
 3. $40$ ; $44$ ; $52$
-4. $0$ ; $21$ ; $49$
-5. $35$ ; $70$ ; $77$
-6. $8$ ; $80$ ; $88$
+4. $3$ ; $12$ ; $300$
+5. $3$ ; $9$ ; $15$
+6. $3$ ; $15$ ; $80$
 :::

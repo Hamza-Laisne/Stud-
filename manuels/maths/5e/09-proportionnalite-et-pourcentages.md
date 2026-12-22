@@ -304,39 +304,39 @@ Montée : $15 \div 10 = 1{,}5$ h. Descente : $15 \div 30 = 0{,}5$ h. Durée tota
 ### Niveau 6 · Entraînement intensif
 
 #### Exercice Vitesses moyennes 1
-Répondre :
-1. Durée pour parcourir $100$ km à la vitesse moyenne de $50$ km/h ?
-2. Distance parcourue en 2 h à la vitesse moyenne de $5$ km/h ?
-3. Vitesse moyenne si on parcourt $5$ km en 1 h ?
-4. Distance parcourue en 1 h à la vitesse moyenne de $15$ km/h ?
-5. Vitesse moyenne si on parcourt $150$ km en 2 h 30 min ?
-6. Distance parcourue en 30 min à la vitesse moyenne de $20$ km/h ?
+Répondre aux questions :
+1. Un bus parcourt $90$ km en $2$ h. Quelle est sa vitesse moyenne ?
+2. Une marcheuse avance à $5$ km/h de moyenne. Quelle distance parcourt-elle en $3$ h ?
+3. Une voiture roule à $80$ km/h de moyenne. Combien de temps met-elle pour parcourir $200$ km ?
+4. Un cycliste roule à $18$ km/h de moyenne. Quelle distance parcourt-il en $30$ min ?
+5. Un train parcourt $330$ km en $1$ h $30$ min. Quelle est sa vitesse moyenne ?
+6. Une coureuse parcourt $5$ km en $30$ min. Quelle est sa vitesse moyenne ?
 
 ::: corrige
-1. $100 \div 50 = 2$ h, soit 2 h
-2. $2 \times 5 = 10$ km
-3. $5 \div 1 = 5$ km/h
-4. $1 \times 15 = 15$ km
-5. $150 \div 2{,}5 = 60$ km/h
-6. $0{,}5 \times 20 = 10$ km
+1. $90 \div 2 = 45$ km/h
+2. $3 \times 5 = 15$ km
+3. $200 \div 80 = 2{,}5$ h, soit $2$ h $30$ min
+4. $0{,}5 \times 18 = 9$ km
+5. $330 \div 1{,}5 = 220$ km/h
+6. $5 \div 0{,}5 = 10$ km/h
 :::
 
 #### Exercice Vitesses moyennes 2
-Répondre :
-1. Durée pour parcourir $100$ km à la vitesse moyenne de $100$ km/h ?
-2. Vitesse moyenne si on parcourt $2$ km en 30 min ?
-3. Durée pour parcourir $30$ km à la vitesse moyenne de $30$ km/h ?
-4. Distance parcourue en 2 h à la vitesse moyenne de $18$ km/h ?
-5. Distance parcourue en 1 h 30 min à la vitesse moyenne de $60$ km/h ?
-6. Vitesse moyenne si on parcourt $6$ km en 30 min ?
+Répondre aux questions :
+1. Un camion parcourt $280$ km en $4$ h. Quelle est sa vitesse moyenne ?
+2. Un avion vole à $800$ km/h de moyenne. Quelle distance parcourt-il en $2$ h $30$ min ?
+3. Un bateau avance à $12$ km/h de moyenne. Combien de temps met-il pour parcourir $42$ km ?
+4. Une trottinette roule à $20$ km/h de moyenne. Quelle distance parcourt-elle en $15$ min ?
+5. Un marcheur avance à $4$ km/h de moyenne. Combien de temps met-il pour parcourir $3$ km ?
+6. Un train parcourt $600$ km en $2$ h $30$ min. Quelle est sa vitesse moyenne ?
 
 ::: corrige
-1. $100 \div 100 = 1$ h, soit 1 h
-2. $2 \div 0{,}5 = 4$ km/h
-3. $30 \div 30 = 1$ h, soit 1 h
-4. $2 \times 18 = 36$ km
-5. $1{,}5 \times 60 = 90$ km
-6. $6 \div 0{,}5 = 12$ km/h
+1. $280 \div 4 = 70$ km/h
+2. $2{,}5 \times 800 = 2\,000$ km
+3. $42 \div 12 = 3{,}5$ h, soit $3$ h $30$ min
+4. $15$ min $= 0{,}25$ h ; $0{,}25 \times 20 = 5$ km
+5. $3 \div 4 = 0{,}75$ h, soit $45$ min
+6. $600 \div 2{,}5 = 240$ km/h
 :::
 
 #### Exercice Pourcentages 1
@@ -370,8 +370,8 @@ Calculer :
 1. $75\,\% \text{ de } 80$
 2. $30\,\% \text{ de } 200$
 3. $80\,\% \text{ de } 40$
-4. $25\,\% \text{ de } 1\,000$
-5. $25\,\% \text{ de } 1\,000$
+4. $35\,\% \text{ de } 60$
+5. $45\,\% \text{ de } 80$
 6. $1\,\% \text{ de } 90$
 7. $10\,\% \text{ de } 45$
 8. $75\,\% \text{ de } 200$
@@ -382,8 +382,8 @@ Calculer :
 1. $60$
 2. $60$
 3. $32$
-4. $250$
-5. $250$
+4. $21$
+5. $36$
 6. $0{,}9$
 7. $4{,}5$
 8. $150$
@@ -392,7 +392,7 @@ Calculer :
 :::
 
 #### Exercice Échelles 1
-Calculer :
+Calculer la longueur réelle, en mètres ou en kilomètres :
 1. Échelle 1/500 : 10,3 cm sur le plan.
 2. Échelle 1/500 : 3,1 cm sur le plan.
 3. Échelle 1/50 000 : 13,4 cm sur le plan.
@@ -403,14 +403,14 @@ Calculer :
 ::: corrige
 1. 10,3 × 500 = 5 150 cm, soit 51,5 m.
 2. 3,1 × 500 = 1 550 cm, soit 15,5 m.
-3. 13,4 × 50 000 = 670 000 cm, soit 6 700 m.
-4. 10,8 × 100 000 = 1 080 000 cm, soit 10 800 m.
-5. 11,6 × 50 000 = 580 000 cm, soit 5 800 m.
+3. 13,4 × 50 000 = 670 000 cm, soit 6,7 km.
+4. 10,8 × 100 000 = 1 080 000 cm, soit 10,8 km.
+5. 11,6 × 50 000 = 580 000 cm, soit 5,8 km.
 6. 1,1 × 25 000 = 27 500 cm, soit 275 m.
 :::
 
 #### Exercice Échelles 2
-Calculer :
+Calculer la longueur réelle, en mètres ou en kilomètres :
 1. Échelle 1/200 : 4,9 cm sur le plan.
 2. Échelle 1/1 000 : 8 cm sur le plan.
 3. Échelle 1/100 : 6,4 cm sur le plan.
@@ -422,7 +422,7 @@ Calculer :
 1. 4,9 × 200 = 980 cm, soit 9,8 m.
 2. 8 × 1 000 = 8 000 cm, soit 80 m.
 3. 6,4 × 100 = 640 cm, soit 6,4 m.
-4. 6,3 × 100 000 = 630 000 cm, soit 6 300 m.
+4. 6,3 × 100 000 = 630 000 cm, soit 6,3 km.
 5. 11,7 × 100 = 1 170 cm, soit 11,7 m.
 6. 3,5 × 25 000 = 87 500 cm, soit 875 m.
 :::

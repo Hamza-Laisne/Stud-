@@ -274,7 +274,7 @@ On trace la bissectrice d’un angle. Répondre :
 5. 154 ÷ 2 = 77°
 :::
 
-#### Exercice Sur la médiatrice ? 1
+#### Exercice Sur la médiatrice ? (1)
 Répondre en justifiant :
 1. MA = 9,4 cm et MB = 6,4 cm. M est-il sur la médiatrice de [AB] ?
 2. MA = 4,1 cm et MB = 4,1 cm. M est-il sur la médiatrice de [AB] ?
@@ -290,7 +290,7 @@ Répondre en justifiant :
 5. Oui, car il est à égale distance de A et de B.
 :::
 
-#### Exercice Sur la médiatrice ? 2
+#### Exercice Sur la médiatrice ? (2)
 Répondre en justifiant :
 1. MA = 9,1 cm et MB = 9,1 cm. M est-il sur la médiatrice de [AB] ?
 2. MA = 9,7 cm et MB = 8,6 cm. M est-il sur la médiatrice de [AB] ?

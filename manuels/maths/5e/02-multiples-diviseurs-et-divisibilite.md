@@ -234,6 +234,7 @@ Les nombres suivants sont-ils premiers ? Justifier.
 2. Écrire la liste des nombres premiers inférieurs à $50$.
 
 ::: corrige
+1. On garde seulement les nombres qui ne sont pas barrés.
 2. $2$ ; $3$ ; $5$ ; $7$ ; $11$ ; $13$ ; $17$ ; $19$ ; $23$ ; $29$ ; $31$ ; $37$ ; $41$ ; $43$ ; $47$ (soit $15$ nombres).
 :::
 
@@ -335,7 +336,7 @@ Une pièce rectangulaire mesure $360$ cm sur $270$ cm. On veut la carreler avec 
 ### Niveau 7 · Entraînement intensif
 
 
-#### Exercice Multiple ou pas ? 1
+#### Exercice Multiple ou pas ? (1)
 Répondre en justifiant :
 1. $14$ est-il un multiple de $4$ ?
 2. $160$ est-il un multiple de $11$ ?
@@ -357,7 +358,7 @@ Répondre en justifiant :
 8. Non : $55 = 9 \times 6 + 1$, le reste n’est pas nul.
 :::
 
-#### Exercice Multiple ou pas ? 2
+#### Exercice Multiple ou pas ? (2)
 Répondre en justifiant :
 1. $120$ est-il un multiple de $3$ ?
 2. $513$ est-il un multiple de $15$ ?
@@ -379,7 +380,7 @@ Répondre en justifiant :
 8. Non : $357 = 13 \times 27 + 6$, le reste n’est pas nul.
 :::
 
-#### Exercice Multiple ou pas ? 3
+#### Exercice Multiple ou pas ? (3)
 Répondre en justifiant :
 1. $36$ est-il un multiple de $4$ ?
 2. $180$ est-il un multiple de $9$ ?
@@ -401,7 +402,7 @@ Répondre en justifiant :
 8. Non : $323 = 9 \times 35 + 8$, le reste n’est pas nul.
 :::
 
-#### Exercice Divisible par 3 ou par 9 ? 1
+#### Exercice Divisible par 3 ou par 9 ? (1)
 Répondre en justifiant :
 1. $10\,143$ est-il divisible par $3$ ? par $9$ ?
 2. $17\,617$ est-il divisible par $3$ ? par $9$ ?
@@ -413,17 +414,17 @@ Répondre en justifiant :
 8. $66\,225$ est-il divisible par $3$ ? par $9$ ?
 
 ::: corrige
-1. Somme des chiffres : $9$. Par $3$ : oui ; par $9$ : oui.
-2. Somme des chiffres : $22$. Par $3$ : non ; par $9$ : non.
-3. Somme des chiffres : $31$. Par $3$ : non ; par $9$ : non.
-4. Somme des chiffres : $40$. Par $3$ : non ; par $9$ : non.
-5. Somme des chiffres : $29$. Par $3$ : non ; par $9$ : non.
-6. Somme des chiffres : $24$. Par $3$ : oui ; par $9$ : non.
-7. Somme des chiffres : $31$. Par $3$ : non ; par $9$ : non.
-8. Somme des chiffres : $21$. Par $3$ : oui ; par $9$ : non.
+1. Somme : $9$. Par $3$ : oui ; par $9$ : oui.
+2. Somme : $22$. Par $3$ : non ; par $9$ : non.
+3. Somme : $31$. Par $3$ : non ; par $9$ : non.
+4. Somme : $40$. Par $3$ : non ; par $9$ : non.
+5. Somme : $29$. Par $3$ : non ; par $9$ : non.
+6. Somme : $24$. Par $3$ : oui ; par $9$ : non.
+7. Somme : $31$. Par $3$ : non ; par $9$ : non.
+8. Somme : $21$. Par $3$ : oui ; par $9$ : non.
 :::
 
-#### Exercice Divisible par 3 ou par 9 ? 2
+#### Exercice Divisible par 3 ou par 9 ? (2)
 Répondre en justifiant :
 1. $32\,217$ est-il divisible par $3$ ? par $9$ ?
 2. $18\,474$ est-il divisible par $3$ ? par $9$ ?
@@ -435,17 +436,17 @@ Répondre en justifiant :
 8. $48\,024$ est-il divisible par $3$ ? par $9$ ?
 
 ::: corrige
-1. Somme des chiffres : $15$. Par $3$ : oui ; par $9$ : non.
-2. Somme des chiffres : $24$. Par $3$ : oui ; par $9$ : non.
-3. Somme des chiffres : $23$. Par $3$ : non ; par $9$ : non.
-4. Somme des chiffres : $25$. Par $3$ : non ; par $9$ : non.
-5. Somme des chiffres : $33$. Par $3$ : oui ; par $9$ : non.
-6. Somme des chiffres : $22$. Par $3$ : non ; par $9$ : non.
-7. Somme des chiffres : $33$. Par $3$ : oui ; par $9$ : non.
-8. Somme des chiffres : $18$. Par $3$ : oui ; par $9$ : oui.
+1. Somme : $15$. Par $3$ : oui ; par $9$ : non.
+2. Somme : $24$. Par $3$ : oui ; par $9$ : non.
+3. Somme : $23$. Par $3$ : non ; par $9$ : non.
+4. Somme : $25$. Par $3$ : non ; par $9$ : non.
+5. Somme : $33$. Par $3$ : oui ; par $9$ : non.
+6. Somme : $22$. Par $3$ : non ; par $9$ : non.
+7. Somme : $33$. Par $3$ : oui ; par $9$ : non.
+8. Somme : $18$. Par $3$ : oui ; par $9$ : oui.
 :::
 
-#### Exercice Divisible par 3 ou par 9 ? 3
+#### Exercice Divisible par 3 ou par 9 ? (3)
 Répondre en justifiant :
 1. $3\,561$ est-il divisible par $3$ ? par $9$ ?
 2. $52\,459$ est-il divisible par $3$ ? par $9$ ?
@@ -457,55 +458,55 @@ Répondre en justifiant :
 8. $96\,072$ est-il divisible par $3$ ? par $9$ ?
 
 ::: corrige
-1. Somme des chiffres : $15$. Par $3$ : oui ; par $9$ : non.
-2. Somme des chiffres : $25$. Par $3$ : non ; par $9$ : non.
-3. Somme des chiffres : $21$. Par $3$ : oui ; par $9$ : non.
-4. Somme des chiffres : $15$. Par $3$ : oui ; par $9$ : non.
-5. Somme des chiffres : $26$. Par $3$ : non ; par $9$ : non.
-6. Somme des chiffres : $18$. Par $3$ : oui ; par $9$ : oui.
-7. Somme des chiffres : $29$. Par $3$ : non ; par $9$ : non.
-8. Somme des chiffres : $24$. Par $3$ : oui ; par $9$ : non.
+1. Somme : $15$. Par $3$ : oui ; par $9$ : non.
+2. Somme : $25$. Par $3$ : non ; par $9$ : non.
+3. Somme : $21$. Par $3$ : oui ; par $9$ : non.
+4. Somme : $15$. Par $3$ : oui ; par $9$ : non.
+5. Somme : $26$. Par $3$ : non ; par $9$ : non.
+6. Somme : $18$. Par $3$ : oui ; par $9$ : oui.
+7. Somme : $29$. Par $3$ : non ; par $9$ : non.
+8. Somme : $24$. Par $3$ : oui ; par $9$ : non.
 :::
 
 #### Exercice Tous les diviseurs 1
-Répondre :
-1. Liste des diviseurs de $84$.
-2. Liste des diviseurs de $84$.
-3. Liste des diviseurs de $37$.
-4. Liste des diviseurs de $42$.
+Écrire la liste de tous les diviseurs de chaque nombre :
+1. $84$
+2. $40$
+3. $37$
+4. $54$
 
 ::: corrige
 1. $1$ ; $2$ ; $3$ ; $4$ ; $6$ ; $7$ ; $12$ ; $14$ ; $21$ ; $28$ ; $42$ ; $84$.
-2. $1$ ; $2$ ; $3$ ; $4$ ; $6$ ; $7$ ; $12$ ; $14$ ; $21$ ; $28$ ; $42$ ; $84$.
+2. $1$ ; $2$ ; $4$ ; $5$ ; $8$ ; $10$ ; $20$ ; $40$.
 3. $1$ ; $37$ ($37$ est premier).
-4. $1$ ; $2$ ; $3$ ; $6$ ; $7$ ; $14$ ; $21$ ; $42$.
+4. $1$ ; $2$ ; $3$ ; $6$ ; $9$ ; $18$ ; $27$ ; $54$.
 :::
 
 #### Exercice Tous les diviseurs 2
-Répondre :
-1. Liste des diviseurs de $13$.
-2. Liste des diviseurs de $63$.
-3. Liste des diviseurs de $50$.
-4. Liste des diviseurs de $30$.
+Écrire la liste de tous les diviseurs de chaque nombre :
+1. $13$
+2. $63$
+3. $50$
+4. $32$
 
 ::: corrige
 1. $1$ ; $13$ ($13$ est premier).
 2. $1$ ; $3$ ; $7$ ; $9$ ; $21$ ; $63$.
 3. $1$ ; $2$ ; $5$ ; $10$ ; $25$ ; $50$.
-4. $1$ ; $2$ ; $3$ ; $5$ ; $6$ ; $10$ ; $15$ ; $30$.
+4. $1$ ; $2$ ; $4$ ; $8$ ; $16$ ; $32$.
 :::
 
 #### Exercice Tous les diviseurs 3
-Répondre :
-1. Liste des diviseurs de $60$.
-2. Liste des diviseurs de $30$.
-3. Liste des diviseurs de $64$.
-4. Liste des diviseurs de $17$.
+Écrire la liste de tous les diviseurs de chaque nombre :
+1. $72$
+2. $44$
+3. $75$
+4. $17$
 
 ::: corrige
-1. $1$ ; $2$ ; $3$ ; $4$ ; $5$ ; $6$ ; $10$ ; $12$ ; $15$ ; $20$ ; $30$ ; $60$.
-2. $1$ ; $2$ ; $3$ ; $5$ ; $6$ ; $10$ ; $15$ ; $30$.
-3. $1$ ; $2$ ; $4$ ; $8$ ; $16$ ; $32$ ; $64$.
+1. $1$ ; $2$ ; $3$ ; $4$ ; $6$ ; $8$ ; $9$ ; $12$ ; $18$ ; $24$ ; $36$ ; $72$.
+2. $1$ ; $2$ ; $4$ ; $11$ ; $22$ ; $44$.
+3. $1$ ; $3$ ; $5$ ; $15$ ; $25$ ; $75$.
 4. $1$ ; $17$ ($17$ est premier).
 :::
 

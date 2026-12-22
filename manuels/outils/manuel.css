@@ -82,3 +82,5 @@ p:has(.mfrac):has(br){line-height:2.75}
 .ombre{padding:0 4px 5px 0;margin:10px 0;break-inside:avoid}.ombre>.bloc{margin:0}
 /* Longues listes gardées sur une seule colonne */
 ol:has(>li:nth-child(8)):has(.une-colonne){columns:1}
+/* Tableau sans en-tête (carré magique) : pas de ligne vide au-dessus */
+thead:not(:has(th:not(:empty))){display:none}

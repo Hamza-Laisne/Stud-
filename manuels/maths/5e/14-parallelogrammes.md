@@ -338,9 +338,9 @@ Calculer l’aire :
 2. Parallélogramme : base $8{,}5$ cm, hauteur $7{,}5$ cm
 3. Parallélogramme : base $13$ cm, hauteur $8$ cm
 4. Triangle : base $2{,}5$ cm, hauteur $8$ cm
-5. Parallélogramme : base $8{,}5$ cm, hauteur $8{,}5$ cm
-6. Triangle : base $4{,}5$ cm, hauteur $8{,}5$ cm
-7. Triangle : base $12{,}5$ cm, hauteur $10{,}5$ cm
+5. Parallélogramme : base $8{,}5$ cm, hauteur $6$ cm
+6. Triangle : base $4{,}5$ cm, hauteur $6$ cm
+7. Triangle : base $12{,}5$ cm, hauteur $8$ cm
 8. Triangle : base $7{,}5$ cm, hauteur $8$ cm
 
 ::: corrige
@@ -348,9 +348,9 @@ Calculer l’aire :
 2. $8{,}5 \times 7{,}5 = 63{,}75$ cm²
 3. $13 \times 8 = 104$ cm²
 4. $2{,}5 \times 8 \div 2 = 10$ cm²
-5. $8{,}5 \times 8{,}5 = 72{,}25$ cm²
-6. $4{,}5 \times 8{,}5 \div 2 = 19{,}125$ cm²
-7. $12{,}5 \times 10{,}5 \div 2 = 65{,}625$ cm²
+5. $8{,}5 \times 6 = 51$ cm²
+6. $4{,}5 \times 6 \div 2 = 13{,}5$ cm²
+7. $12{,}5 \times 8 \div 2 = 50$ cm²
 8. $7{,}5 \times 8 \div 2 = 30$ cm²
 :::
 
@@ -359,7 +359,7 @@ Calculer l’aire :
 1. Parallélogramme : base $2$ cm, hauteur $12$ cm
 2. Parallélogramme : base $2$ cm, hauteur $2{,}5$ cm
 3. Triangle : base $13$ cm, hauteur $6{,}5$ cm
-4. Parallélogramme : base $10{,}5$ cm, hauteur $9{,}5$ cm
+4. Parallélogramme : base $10{,}5$ cm, hauteur $8$ cm
 5. Triangle : base $3{,}5$ cm, hauteur $2$ cm
 6. Parallélogramme : base $3$ cm, hauteur $4$ cm
 7. Triangle : base $11{,}5$ cm, hauteur $10$ cm
@@ -369,7 +369,7 @@ Calculer l’aire :
 1. $2 \times 12 = 24$ cm²
 2. $2 \times 2{,}5 = 5$ cm²
 3. $13 \times 6{,}5 \div 2 = 42{,}25$ cm²
-4. $10{,}5 \times 9{,}5 = 99{,}75$ cm²
+4. $10{,}5 \times 8 = 84$ cm²
 5. $3{,}5 \times 2 \div 2 = 3{,}5$ cm²
 6. $3 \times 4 = 12$ cm²
 7. $11{,}5 \times 10 \div 2 = 57{,}5$ cm²
@@ -379,9 +379,9 @@ Calculer l’aire :
 #### Exercice Aires de triangles et de parallélogrammes 3
 Calculer l’aire :
 1. Parallélogramme : base $7$ cm, hauteur $2$ cm
-2. Triangle : base $2{,}5$ cm, hauteur $8{,}5$ cm
-3. Triangle : base $5{,}5$ cm, hauteur $7{,}5$ cm
-4. Triangle : base $2{,}5$ cm, hauteur $3{,}5$ cm
+2. Triangle : base $2{,}5$ cm, hauteur $6$ cm
+3. Triangle : base $5{,}5$ cm, hauteur $8$ cm
+4. Triangle : base $6{,}5$ cm, hauteur $4$ cm
 5. Parallélogramme : base $3$ cm, hauteur $7{,}5$ cm
 6. Triangle : base $8$ cm, hauteur $3$ cm
 7. Triangle : base $11{,}5$ cm, hauteur $9$ cm
@@ -389,9 +389,9 @@ Calculer l’aire :
 
 ::: corrige
 1. $7 \times 2 = 14$ cm²
-2. $2{,}5 \times 8{,}5 \div 2 = 10{,}625$ cm²
-3. $5{,}5 \times 7{,}5 \div 2 = 20{,}625$ cm²
-4. $2{,}5 \times 3{,}5 \div 2 = 4{,}375$ cm²
+2. $2{,}5 \times 6 \div 2 = 7{,}5$ cm²
+3. $5{,}5 \times 8 \div 2 = 22$ cm²
+4. $6{,}5 \times 4 \div 2 = 13$ cm²
 5. $3 \times 7{,}5 = 22{,}5$ cm²
 6. $8 \times 3 \div 2 = 12$ cm²
 7. $11{,}5 \times 9 \div 2 = 51{,}75$ cm²
@@ -417,7 +417,7 @@ Convertir :
 5. 68 dm² = 680 000 mm²
 6. 91 cm² = 0,91 dm²
 7. 46,2 km² = 4 620 hm²
-8. 62,9 mm² = 0,00629 dm²
+8. 62,9 mm² = 0,006 29 dm²
 :::
 
 #### Exercice Conversions d’aires 2
@@ -435,7 +435,7 @@ Convertir :
 1. 35 dm² = 0,35 m²
 2. 57 m² = 0,0057 hm²
 3. 22 m² = 220 000 cm²
-4. 34,52 cm² = 0,003452 m²
+4. 34,52 cm² = 0,003 452 m²
 5. 20 cm² = 0,2 dm²
 6. 37 dam² = 0,0037 km²
 7. 29 m² = 0,29 dam²

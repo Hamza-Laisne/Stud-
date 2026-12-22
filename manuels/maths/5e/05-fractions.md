@@ -29,7 +29,7 @@ Un nombre **rationnel** est un nombre qui peut s’écrire comme le quotient de 
 ### 2. Fractions égales
 
 ::: prop
-On ne change pas une fraction quand on multiplie (ou quand on divise) son numérateur **et** son dénominateur par un **même nombre** différent de $0$.
+On obtient une fraction **égale** quand on multiplie (ou quand on divise) le numérateur **et** le dénominateur par un **même nombre** différent de $0$.
 $$\frac{2}{3} = \frac{2 \times 5}{3 \times 5} = \frac{10}{15} \qquad\qquad \frac{24}{36} = \frac{24 \div 12}{36 \div 12} = \frac{2}{3}$$
 :::
 
@@ -293,7 +293,7 @@ Par exemple :
 
 #### Exercice Simplifier 1
 Simplifier le plus possible :
-1. $\dfrac{45}{60}$
+1. $\dfrac{28}{70}$
 2. $\dfrac{5}{25}$
 3. $\dfrac{48}{64}$
 4. $\dfrac{36}{8}$
@@ -305,7 +305,7 @@ Simplifier le plus possible :
 10. $\dfrac{81}{108}$
 
 ::: corrige
-1. $\dfrac{3}{4}$
+1. $\dfrac{2}{5}$
 2. $\dfrac{1}{5}$
 3. $\dfrac{3}{4}$
 4. $\dfrac{9}{2}$
@@ -355,12 +355,12 @@ Compléter avec $<$ ou $>$ :
 8. $\dfrac{7}{5} \ \ldots\ \dfrac{11}{9}$
 
 ::: corrige
-1. $\dfrac{6}{5} > \dfrac{6}{7} \quad \text{car } \dfrac{42}{35} > \dfrac{30}{35}$
+1. $\dfrac{6}{5} > \dfrac{6}{7}$ (même numérateur)
 2. $\dfrac{13}{12} < \dfrac{10}{7} \quad \text{car } \dfrac{91}{84} < \dfrac{120}{84}$
 3. $\dfrac{3}{7} > \dfrac{1}{4} \quad \text{car } \dfrac{12}{28} > \dfrac{7}{28}$
 4. $\dfrac{1}{3} < \dfrac{3}{5} \quad \text{car } \dfrac{5}{15} < \dfrac{9}{15}$
-5. $\dfrac{2}{7} < \dfrac{2}{5} \quad \text{car } \dfrac{10}{35} < \dfrac{14}{35}$
-6. $\dfrac{5}{6} > \dfrac{5}{7} \quad \text{car } \dfrac{35}{42} > \dfrac{30}{42}$
+5. $\dfrac{2}{7} < \dfrac{2}{5}$ (même numérateur)
+6. $\dfrac{5}{6} > \dfrac{5}{7}$ (même numérateur)
 7. $\dfrac{3}{4} < \dfrac{4}{5} \quad \text{car } \dfrac{15}{20} < \dfrac{16}{20}$
 8. $\dfrac{7}{5} > \dfrac{11}{9} \quad \text{car } \dfrac{63}{45} > \dfrac{55}{45}$
 :::
@@ -378,57 +378,57 @@ Compléter avec $<$ ou $>$ :
 
 ::: corrige
 1. $\dfrac{11}{12} > \dfrac{4}{9} \quad \text{car } \dfrac{33}{36} > \dfrac{16}{36}$
-2. $\dfrac{1}{12} < \dfrac{1}{3} \quad \text{car } \dfrac{1}{12} < \dfrac{4}{12}$
-3. $\dfrac{4}{5} < \dfrac{5}{4} \quad \text{car } \dfrac{16}{20} < \dfrac{25}{20}$
-4. $\dfrac{1}{3} > \dfrac{1}{9} \quad \text{car } \dfrac{3}{9} > \dfrac{1}{9}$
+2. $\dfrac{1}{12} < \dfrac{1}{3}$ (même numérateur)
+3. $\dfrac{4}{5} < \dfrac{5}{4} \quad \text{car } \dfrac{4}{5} < 1 < \dfrac{5}{4}$
+4. $\dfrac{1}{3} > \dfrac{1}{9}$ (même numérateur)
 5. $\dfrac{3}{5} < \dfrac{5}{8} \quad \text{car } \dfrac{24}{40} < \dfrac{25}{40}$
 6. $\dfrac{3}{4} > \dfrac{4}{7} \quad \text{car } \dfrac{21}{28} > \dfrac{16}{28}$
-7. $\dfrac{1}{5} < \dfrac{1}{2} \quad \text{car } \dfrac{2}{10} < \dfrac{5}{10}$
+7. $\dfrac{1}{5} < \dfrac{1}{2}$ (même numérateur)
 8. $\dfrac{2}{3} > \dfrac{3}{7} \quad \text{car } \dfrac{14}{21} > \dfrac{9}{21}$
 :::
 
 #### Exercice Sommes et différences 1
 Calculer et simplifier si possible :
-1. $\dfrac{5}{4} + \dfrac{1}{9}$
+1. $\dfrac{5}{4} - \dfrac{1}{9}$
 2. $\dfrac{7}{4} + \dfrac{1}{3}$
 3. $\dfrac{8}{15} + \dfrac{9}{5}$
-4. $\dfrac{15}{8} + \dfrac{10}{9}$
+4. $\dfrac{15}{8} - \dfrac{5}{6}$
 5. $\dfrac{1}{2} + \dfrac{5}{3}$
-6. $\dfrac{28}{15} + \dfrac{2}{7}$
+6. $\dfrac{6}{7} - \dfrac{2}{5}$
 7. $\dfrac{1}{15} + \dfrac{1}{2}$
-8. $\dfrac{13}{9} + \dfrac{1}{10}$
+8. $\dfrac{8}{9} - \dfrac{3}{10}$
 
 ::: corrige
-1. $\dfrac{45}{36} + \dfrac{4}{36} = \dfrac{49}{36}$
+1. $\dfrac{45}{36} - \dfrac{4}{36} = \dfrac{41}{36}$
 2. $\dfrac{21}{12} + \dfrac{4}{12} = \dfrac{25}{12}$
 3. $\dfrac{8}{15} + \dfrac{27}{15} = \dfrac{35}{15} = \dfrac{7}{3}$
-4. $\dfrac{135}{72} + \dfrac{80}{72} = \dfrac{215}{72}$
+4. $\dfrac{45}{24} - \dfrac{20}{24} = \dfrac{25}{24}$
 5. $\dfrac{3}{6} + \dfrac{10}{6} = \dfrac{13}{6}$
-6. $\dfrac{196}{105} + \dfrac{30}{105} = \dfrac{226}{105}$
+6. $\dfrac{30}{35} - \dfrac{14}{35} = \dfrac{16}{35}$
 7. $\dfrac{2}{30} + \dfrac{15}{30} = \dfrac{17}{30}$
-8. $\dfrac{130}{90} + \dfrac{9}{90} = \dfrac{139}{90}$
+8. $\dfrac{80}{90} - \dfrac{27}{90} = \dfrac{53}{90}$
 :::
 
 #### Exercice Sommes et différences 2
 Calculer et simplifier si possible :
 1. $\dfrac{1}{5} + \dfrac{5}{9}$
-2. $\dfrac{5}{4} + \dfrac{4}{3}$
+2. $\dfrac{7}{3} - \dfrac{5}{4}$
 3. $\dfrac{1}{2} + \dfrac{13}{10}$
-4. $\dfrac{23}{15} + \dfrac{3}{4}$
+4. $\dfrac{11}{15} - \dfrac{1}{4}$
 5. $\dfrac{3}{5} + \dfrac{1}{6}$
-6. $\dfrac{1}{2} + \dfrac{13}{7}$
+6. $\dfrac{13}{7} - \dfrac{1}{2}$
 7. $\dfrac{7}{15} + \dfrac{16}{9}$
-8. $\dfrac{1}{8} + \dfrac{9}{10}$
+8. $\dfrac{9}{10} - \dfrac{1}{8}$
 
 ::: corrige
 1. $\dfrac{9}{45} + \dfrac{25}{45} = \dfrac{34}{45}$
-2. $\dfrac{15}{12} + \dfrac{16}{12} = \dfrac{31}{12}$
+2. $\dfrac{28}{12} - \dfrac{15}{12} = \dfrac{13}{12}$
 3. $\dfrac{5}{10} + \dfrac{13}{10} = \dfrac{18}{10} = \dfrac{9}{5}$
-4. $\dfrac{92}{60} + \dfrac{45}{60} = \dfrac{137}{60}$
+4. $\dfrac{44}{60} - \dfrac{15}{60} = \dfrac{29}{60}$
 5. $\dfrac{18}{30} + \dfrac{5}{30} = \dfrac{23}{30}$
-6. $\dfrac{7}{14} + \dfrac{26}{14} = \dfrac{33}{14}$
+6. $\dfrac{26}{14} - \dfrac{7}{14} = \dfrac{19}{14}$
 7. $\dfrac{21}{45} + \dfrac{80}{45} = \dfrac{101}{45}$
-8. $\dfrac{5}{40} + \dfrac{36}{40} = \dfrac{41}{40}$
+8. $\dfrac{36}{40} - \dfrac{5}{40} = \dfrac{31}{40}$
 :::
 
 #### Exercice Sommes et différences 3
