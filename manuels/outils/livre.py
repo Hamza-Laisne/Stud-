@@ -49,6 +49,7 @@ for corr in (False, True):
     w.add_outline_item('Sommaire', 1)
     for (n, t, *_), d, y in zip(L, debuts, ys):
         w.add_outline_item(f'{n}. {t}', d - 1); w.add_annotation(1, Link(rect=(55, H - y - 18, 545, H - y + 5), target_page_index=d - 1, fit=Fit.fit()))
+    for p in w.pages: p.compress_content_streams(level=9)
     w.compress_identical_objects(); w.add_metadata({'/Title': f'{NOM} {niveau}{" – corrigé" if corr else ""} · Stud+', '/Author': 'Stud+'})
     out = f'{R}/pdf/Stud+ {NOM} {niveau}{" (corrigé)" if corr else ""}.pdf'; w.write(out)
     print(f'{out} : {total} pages, {ex} exercices, {os.path.getsize(out) / 1e6:.1f} Mo')
