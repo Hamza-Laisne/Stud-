@@ -535,3 +535,49 @@ def arbre_cours():
     for x, y, x2, z, i, e in B: o += [L(x, y, x2, z, w=1.5), lab(x + .54 * (x2 - x), y + .54 * (z - y), i, e)]
     o += [nom(160, m[0], 'A'), nom(160, m[1], '~A')] + [nom(338, ys[j], '~B' if j % 2 else 'B') for j in range(4)]
     return svg(362, 172, o, '')
+
+# ---------- 1re ----------
+def nuage(vals, y0, y1, d=0, x1=None, **k):
+    """Représentation graphique d'une suite : points (d+i ; vals[i])."""
+    x1 = x1 if x1 is not None else d + len(vals)
+    return plan(0, x1, y0, y1, pts={' ' * (i + 1): (d + i, v) for i, v in enumerate(vals)}, **k)
+
+def allumettes(k, u=30, leg=''):
+    """Rangée de k carrés en allumettes."""
+    X = lambda i: 12 + i * u; o = []; e = 3
+    def al(x1, y1, x2, y2): return L(x1, y1, x2, y2, BLUE, 3) + f'<circle cx="{x2:.1f}" cy="{y2:.1f}" r="2.6" fill="{CORAL}"/>'
+    for i in range(k): o += [al(X(i) + e, 12, X(i + 1) - e, 12), al(X(i) + e, 12 + u, X(i + 1) - e, 12 + u)]
+    for i in range(k + 1): o.append(al(X(i), 12 + e, X(i), 12 + u - e))
+    return svg(X(k) + 12, u + 24, o, leg)
+
+def boules(lignes, u=20, leg=''):
+    """Points rangés : lignes = nombres de points de chaque rangée, centrées."""
+    W = max(lignes) * u + 16; o = []
+    for j, q in enumerate(lignes):
+        for i in range(q): o.append(f'<circle cx="{W/2 + (i - (q - 1) / 2) * u:.1f}" cy="{16 + j * u:.1f}" r="6.5" fill="{BLUE}"/>')
+    return svg(max(W, 70), len(lignes) * u + 14, o, leg)
+
+def trigo(pts=(), R=92, axes=True, arc=None, leg='', proj_=(), extra=(), reper=True):
+    """Cercle trigonométrique. pts : (angle en degrés, étiquette[, couleur[, rayon de l'étiquette]]) ; arc : (a, b) en degrés ;
+    proj_ : angles dont on trace le cosinus et le sinus ; extra : (x, y, texte, couleur) en unités du cercle."""
+    m = 46; C = m + R; X = lambda x: C + x * R; Y = lambda y: C + 8 - y * R; o = []
+    o += [fleche(X(-1.28), Y(0), X(1.36), Y(0)), fleche(X(0), Y(-1.28), X(0), Y(1.36)), f'<circle cx="{X(0):.1f}" cy="{Y(0):.1f}" r="{R}" fill="none" stroke="{INK}" stroke-width="1.7"/>']
+    ap = [_halo(T(X(0) - 10, Y(0) + 15, 'O', w=700, s=13))]
+    if reper: ap += [_halo(T(X(1) + 10, Y(0) + 15, 'I', w=700, s=13)), _halo(T(X(0) - 10, Y(1) - 6, 'J', w=700, s=13))]
+    if arc:
+        a, b = (math.radians(t) for t in arc)
+        o.append(f'<path d="M{X(math.cos(a)):.1f} {Y(math.sin(a)):.1f}A{R} {R} 0 {int(abs(b-a) > math.pi)} {0 if b > a else 1} {X(math.cos(b)):.1f} {Y(math.sin(b)):.1f}" fill="none" stroke="{CORAL}" stroke-width="3.6"/>')
+    for d in proj_:
+        c, s = math.cos(math.radians(d)), math.sin(math.radians(d))
+        o += [L(X(c), Y(s), X(c), Y(0), BLUE, 1.5, '5 4'), L(X(c), Y(s), X(0), Y(s), BLUE, 1.5, '5 4'), L(X(0), Y(0), X(c), Y(s), INK, 1.4)]
+    for p in pts:
+        d, t = p[0], p[1]; col = p[2] if len(p) > 2 else INK; r = p[3] if len(p) > 3 else 1.21; c, s = math.cos(math.radians(d)), math.sin(math.radians(d))
+        ap.append(f'<circle cx="{X(c):.1f}" cy="{Y(s):.1f}" r="3.6" fill="{col}"/>')
+        if t: ap.append(_halo(TX(X(c * r), Y(s * r) + 5, t, col, 13, w=700)))
+    for x, y, t, c in extra: ap.append(_halo(TX(X(x), Y(y) + 4, t, c, 13, w=700)))
+    return svg(2 * C + 8, 2 * C + 10, o + ap, leg)
+
+def esquisse(f, y0, y1, c=BLUE, x0=-3, x1=3, u=22, leg=''):
+    """Allure d'une courbe : axe des abscisses seul, sans graduation."""
+    X = lambda v: 10 + (v - x0) * u; Y = lambda v: 10 + (y1 - v) * u; P = [(x0 + (x1 - x0) * i / 300, f(x0 + (x1 - x0) * i / 300)) for i in range(301)]
+    return svg(X(x1) + 20, Y(y0) + 10, [fleche(4, Y(0), X(x1) + 14, Y(0)), T(X(x1) + 12, Y(0) + 15, 'x', i=True, s=13), f'<polyline points="{_q([(X(a), Y(b)) for a, b in P if y0 <= b <= y1])}" fill="none" stroke="{c}" stroke-width="2.4"/>'], leg)

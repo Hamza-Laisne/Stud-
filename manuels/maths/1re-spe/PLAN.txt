@@ -1,0 +1,11 @@
+Maths 1re spécialité : programme du BO n° 14 du 2 avril 2026 (en vigueur depuis la rentrée 2026).
+Texte annoté de l'académie de Bordeaux : programmes/1re-spe-maths-programme-2026.pdf (vert = nouveau, rouge barré = supprimé).
+01 suites : généralités · 02 suites arithmétiques · 03 suites géométriques
+04 fonctions du second degré · 05 équations et inéquations du second degré
+06 nombre dérivé et tangente · 07 fonction dérivée · 08 variations, parité et optimisation
+09 fonction exponentielle · 10 trigonométrie · 11 produit scalaire · 12 géométrie repérée
+13 probabilités conditionnelles et indépendance · 14 variables aléatoires
+15 ensembles, logique et raisonnement · 16 les listes en Python · 17 automatismes de l'épreuve anticipée
+Hors programme 2026 (supprimé) : fonctions cosinus et sinus et leurs courbes, dérivée de x -> g(ax + b), axe et sommet de la parabole en géométrie repérée.
+Gardé en rappel pour les années de transition : probabilité conditionnelle et arbres pondérés, courbe de la valeur absolue.
+Dérivée de t -> e^(at) : au programme. Répétition d'épreuves de Bernoulli : n au plus égal à 4, sans loi binomiale.

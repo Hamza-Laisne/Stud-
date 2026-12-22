@@ -33,6 +33,8 @@ const CHIFFRES = '₀₁₂₃₄₅₆₇₈₉';
 function protegerMaths(src) {
   // Dans les figures, l’indice de (d₁) est écrit assez grand pour être lu.
   src = src.replace(/(<text[^>]*>)([^<]*?)([₀-₉]+)([^<]*)(<\/text>)/g, (m, o, a, i, r, f) => `${o}${a}<tspan dy="3" font-size="78%">${[...i].map(c => CHIFFRES.indexOf(c)).join('')}</tspan>${r ? `<tspan dy="-3">${r}</tspan>` : ''}${f}`);
+  // Sous-questions « a. », « b. » : une vraie liste imbriquée.
+  src = src.replace(/^(\d+)\. a\. /gm, '$1. - <b class="sl">a.</b> ').replace(/^   ([a-h])\. /gm, '   - <b class="sl">$1.</b> ');
   const maths = [];
   // « 16 h $- 2$ h » : le signe suivi d’une espace est une opération, il garde son espace des deux côtés.
   // Une formule courte (« AB = 4 ») ne se coupe pas en fin de ligne.
