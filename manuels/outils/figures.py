@@ -412,6 +412,10 @@ def plan(x0, x1, y0, y1, f=(), pts=None, vec=(), seg=(), pointilles=(), textes=(
     seg/pointilles : (A, B, couleur) ; textes : (x, y, texte, couleur) ; noms : {point: (dx, dy)}."""
     px, py = kw.get('px', 1), kw.get('py', 1); ux, uy = kw.get('ux') or u, kw.get('uy') or u; G0 = 38 if x0 >= 0 else 14; top = 26 if kw.get('ly') else 12
     X = lambda v: G0 + (v - x0) / px * ux; Y = lambda v: top + (y1 - v) / py * uy; o = []; polys = []
+    for z in kw.pop('zones', ()):   # (fonction du haut, fonction du bas, a, b[, couleur]) : aire entre deux courbes
+        h, b_, a, b = z[:4]; xs_ = [a + (b - a) * i / 80 for i in range(81)]
+        o.append(f'<polygon points="{_q([(X(v), Y(h(v))) for v in xs_] + [(X(v), Y(b_(v))) for v in reversed(xs_)])}" fill="{z[4] if len(z) > 4 else "#C9D6FF"}" fill-opacity=".8"/>')
+    for a, b, h in kw.pop('rects', ()): o.append(f'<rect x="{X(a):.1f}" y="{Y(max(h, 0)):.1f}" width="{X(b)-X(a):.1f}" height="{abs(Y(0)-Y(h)):.1f}" fill="#FFE3A3" stroke="{INK}" stroke-width="1"/>')
     for c in f:
         g, col = c[0], c[1]; a, b = c[2] if len(c) > 2 else (x0, x1); lst = []; cur = []
         if callable(g):
@@ -586,6 +590,50 @@ def trigo(pts=(), R=92, axes=True, arc=None, leg='', proj_=(), extra=(), reper=T
         if t: ap.append(_halo(TX(X(c * r), Y(s * r) + 5, t, col, 13, w=700)))
     for x, y, t, c in extra: ap.append(_halo(TX(X(x), Y(y) + 4, t, c, 13, w=700)))
     return svg(2 * C + 8, 2 * C + 10, o + ap, leg)
+
+def esp(P, segs='', caches='', faces=(), vec=(), noms=None, points='', k=90, p=(.42, .32), leg='', textes=()):
+    """Figure de l'espace en perspective cavalière. P : {nom: (x, y, z)} avec x vers la droite, y vers le fond, z vers le haut.
+    segs / caches (pointillés) : 'AB BC' ou liste (A, B, couleur) ; faces : ('ABCD', couleur) ; vec : (A, B, nom, couleur) ; noms : {A: (dx, dy)}."""
+    R = {n_: (x + p[0] * y, z + p[1] * y) for n_, (x, y, z) in P.items()}; xm, ym = min(q[0] for q in R.values()), max(q[1] for q in R.values()); M = 26
+    Q = {n_: (M + (x - xm) * k, M + (ym - y) * k) for n_, (x, y) in R.items()}; o = []; ap = []
+    li = lambda s: [(w[0], w[1], INK) for w in s.split()] if isinstance(s, str) else s
+    for f_, c in faces: o.append(f'<polygon points="{_q([Q[a] for a in f_])}" fill="{c}" fill-opacity=".55"/>')
+    for a, b, c in li(caches): o.append(L(*Q[a], *Q[b], c, 1.4, '5 4'))
+    for a, b, c in li(segs): o.append(L(*Q[a], *Q[b], c, 1.8 if c == INK else 2.2))
+    for v in vec:
+        a, b, nom, c = v[:4]; o.append(fleche(*Q[a], *Q[b], c, 2.3, 9)); dx, dy = v[4:6] if len(v) > 5 else (0, -9)
+        if nom: ap.append(_halo(TX((Q[a][0] + Q[b][0]) / 2 + dx, (Q[a][1] + Q[b][1]) / 2 + dy + 5, 'vec:' + nom, c, 13)))
+    gx, gy = sum(q[0] for q in Q.values()) / len(Q), sum(q[1] for q in Q.values()) / len(Q)
+    for a, q in Q.items():
+        if a.startswith('_'): continue
+        l = math.hypot(q[0] - gx, q[1] - gy) or 1; dx, dy = (noms or {}).get(a, (13 * (q[0] - gx) / l, 13 * (q[1] - gy) / l))
+        ap.append(_halo(T(q[0] + dx, q[1] + dy + 5, a, w=700, s=14)))
+    for a in points: ap.insert(0, f'<circle cx="{Q[a][0]:.1f}" cy="{Q[a][1]:.1f}" r="3.2" fill="{CORAL}"/>')
+    for a, dx, dy, t, c in textes: ap.append(_halo(TX(Q[a][0] + dx, Q[a][1] + dy, t, c, 13, w=600)))
+    return svg(max(q[0] for q in Q.values()) + M, max(q[1] for q in Q.values()) + M, o + ap, leg)
+CUBE = {'A': (0, 0, 0), 'B': (1, 0, 0), 'C': (1, 1, 0), 'D': (0, 1, 0), 'E': (0, 0, 1), 'F': (1, 0, 1), 'G': (1, 1, 1), 'H': (0, 1, 1)}
+def cube(plus=None, dim=(1, 1, 1), segs=(), caches=(), k=105, **kw):
+    """Cube (ou pavé) ABCDEFGH, avec des points et des tracés en plus."""
+    P = {a: tuple(c * d for c, d in zip(q, dim)) for a, q in CUBE.items()}; P.update(plus or {}); kw['noms'] = {'F': (-9, -11), 'D': (-12, -8), **(kw.get('noms') or {})}; w = lambda s: [(x[0], x[1], INK) for x in s.split()]
+    return esp(P, w('AB BC EF FG GH HE AE BF CG') + list(segs), w('AD DC DH') + list(caches), k=k, **kw)
+
+def grille(nx, ny, chemin=(), pts=(), k=34, leg=''):
+    """Grille de carreaux avec un chemin (liste de points) ; pts : (nom, x, y, dx, dy)."""
+    m = 26; X = lambda x: m + x * k; Y = lambda y: m + (ny - y) * k; o = [L(X(i), Y(0), X(i), Y(ny), '#9AA6C0', 1.1) for i in range(nx + 1)] + [L(X(0), Y(j), X(nx), Y(j), '#9AA6C0', 1.1) for j in range(ny + 1)]
+    if chemin: o.append(f'<polyline points="{_q([(X(a), Y(b)) for a, b in chemin])}" fill="none" stroke="{CORAL}" stroke-width="3" stroke-linejoin="round"/>')
+    for n_, a, b, dx, dy in pts: o += [f'<circle cx="{X(a):.1f}" cy="{Y(b):.1f}" r="3.8" fill="{INK}"/>', _halo(T(X(a) + dx, Y(b) + dy + 5, n_, w=700, s=14))]
+    return svg(2 * m + nx * k, 2 * m + ny * k, o, leg)
+
+def galton(n_=5, r=5, leg=''):
+    """Planche de Galton : n_ rangées de clous, et n_ + 1 cases."""
+    d = 30; W = (n_ + 1) * d + 24; o = []; c = W / 2
+    for i in range(n_):
+        for j in range(i + 1): o.append(f'<circle cx="{c + (j - i / 2) * d:.1f}" cy="{34 + i * 24}" r="4" fill="{INK}"/>')
+    y = 34 + n_ * 24
+    for j in range(n_ + 2): o.append(L(c + (j - (n_ + 1) / 2) * d, y - 6, c + (j - (n_ + 1) / 2) * d, y + 26, w=1.6))
+    o += [L(c - (n_ + 1) / 2 * d, y + 26, c + (n_ + 1) / 2 * d, y + 26, w=1.8)] + [T(c + (j - n_ / 2) * d, y + 42, str(j), s=12, w=600) for j in range(n_ + 1)]
+    o.append(f'<circle cx="{c:.1f}" cy="14" r="6.5" fill="{CORAL}"/>')
+    return svg(W, y + 50, o, leg)
 
 def esquisse(f, y0, y1, c=BLUE, x0=-3, x1=3, u=22, leg=''):
     """Allure d'une courbe : axe des abscisses seul, sans graduation."""

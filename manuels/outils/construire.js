@@ -75,11 +75,22 @@ async function aerer(p, h) {
     for (const inter of ['2.6', '3', '3.4']) {
       const serre = new Set(), ks = [...document.querySelectorAll('.katex')].filter(k => !k.parentElement.closest('.katex'));
       const G = ks.map(k => [...k.querySelectorAll('.katex-html *')].filter(e => !e.children.length && e.textContent.trim()).map(e => e.getBoundingClientRect()).filter(r => r.width > 0));
-      ks.forEach((k, i) => { const z = k.closest('li,p'); if (!z || !z.querySelector('.mfrac') || k.closest('.katex-display')) return;
+      ks.forEach((k, i) => { const z = k.closest('li,p'); if (!z || !z.querySelector('.mfrac, .mtable') || k.closest('.katex-display')) return;
         for (let j = i + 1; j < Math.min(ks.length, i + 8); j++) { if (ks[j].closest('li,p') !== z) continue;
           for (const a of G[i]) for (const c of G[j]) if (a.left < c.right - 1 && c.left < a.right - 1 && Math.abs((a.top + a.bottom) / 2 - (c.top + c.bottom) / 2) > 8 && Math.max(c.top - a.bottom, a.top - c.bottom) < 0.5) serre.add(z); } });
       if (!serre.size) break;
       for (const z of serre) { z.style.setProperty('line-height', inter, 'important'); vus.add(z); }
+    }
+    // Deux questions qui se suivent, avec des formules hautes (intégrales, crochets) : on écarte la seconde.
+    for (let tour = 0; tour < 10; tour++) {
+      const ks = [...document.querySelectorAll('.katex')].filter(k => !k.parentElement.closest('.katex')), pousse = new Set();
+      const G = ks.map(k => [...k.querySelectorAll('.katex-html *')].filter(e => !e.children.length && e.textContent.trim()).map(e => e.getBoundingClientRect()).filter(r => r.width > 0));
+      for (let i = 0; i < ks.length; i++) for (let j = i + 1; j < Math.min(ks.length, i + 8); j++) {
+        const z = ks[j].closest('li'); if (!z || z === ks[i].closest('li') || z.contains(ks[i])) continue;
+        for (const a of G[i]) for (const c of G[j]) if (a.left < c.right - 1 && c.left < a.right - 1 && Math.abs((a.top + a.bottom) / 2 - (c.top + c.bottom) / 2) > 8 && Math.max(c.top - a.bottom, a.top - c.bottom) < (ks[j].querySelector('.op-symbol.large-op, .mtable') && ks[i].querySelector('.op-symbol.large-op, .mtable') ? 6 : 0.5)) pousse.add(z);
+      }
+      if (!pousse.size) break;
+      for (const z of pousse) { z.style.setProperty('margin-top', (parseFloat(z.style.marginTop || 0) + 7) + 'px', 'important'); vus.add(z); }
     }
     return vus.size;
   });

@@ -153,3 +153,135 @@ def _(r):
     a, y0 = r.choice([-5, -4, -3, -2, -1, 1, 2, 3, 4, 5]), nz(r, -6, 9); s = nz(r, -6, 8) if r.random() < .7 else 0; s = s + 1 if s == y0 else s; b = -a * s; C_ = y0 - s
     e = som((a, 'y'), (b, ''))
     return f"§$y' = {e}$ et $y(0) = {y0}$", f'y(x) = {som((C_, ex(a)), (s, ""))}'
+# ---------- Chapitres 9 à 16 ----------
+def sg_(c): return ('+ ' if c >= 0 else '- ') + str(abs(c))
+def I_(a, b, f): return f'\\displaystyle\\int_{{{a}}}^{{{b}}} {f} \\, \\mathrm{{d}}x'
+@gen('tle_int')
+def _(r):
+    k = r.randint(0, 7); a, b, c = nz(r, -4, 6), nz(r, -6, 8), nz(r, -5, 7)
+    if k in (0, 1):
+        u = r.randint(-2, 1); v = u + r.randint(1, 3); G = lambda x: F(a, 3) * x**3 + F(b, 2) * x**2 + c * x; return I_(u, v, f'({poly2(a, b, c)})'), q_(G(v) - G(u))
+    if k == 2:
+        m = r.choice([2, 3, 4, -1, -2, -3]); ans = f'\\dfrac{{{E_}^{{{m}}} - 1}}{{{m}}}' if m > 0 else (f'1 - {E_}^{{-1}}' if m == -1 else f'\\dfrac{{1 - {E_}^{{{m}}}}}{{{-m}}}'); return I_(0, 1, ex(m)), ans
+    if k == 3:
+        m = r.choice([2, 3, 5, 7]); d = r.randint(1, 6); return I_(1, m, f'\\dfrac{{{d}}}{{x}}'), ('' if d == 1 else str(d)) + f'\\ln {m}'
+    if k == 4: a, b = nz(r, -5, 5), nz(r, -5, 5); return I_(0, '\\frac{\\pi}{2}', f'({som((a, chr(92) + "cos x"), (b, chr(92) + "sin x"))})'), str(a + b)
+    if k == 5: d = r.randint(1, 6); q = F(d + 1, d); return I_(0, 1, f'\\dfrac{{2x}}{{{poly2(1, 0, d)}}}'), ('\\ln 2' if d == 1 else f'\\ln\\left({fr(q)}\\right)')
+    if k == 6: d, m = r.randint(2, 9), r.randint(2, 4); return I_(1, m, f'\\dfrac{{{d}}}{{x^2}}'), q_(F(d) - F(d, m))
+    m = r.randint(2, 4); return I_(0, 1, f'x(x^2 + 1)^{m}'), q_(F(2**(m + 1) - 1, 2 * (m + 1)))
+@gen('tle_ipp')
+def _(r):
+    k = r.randint(0, 4); b = nz(r, -4, 6)
+    if k == 0: return I_(0, 1, f'({aff(1, b)}){E_}^x'), som((b, E_), (1 - b, ''))
+    if k == 1: n_ = r.randint(1, 4); return I_(1, E_, f'{"x" if n_ == 1 else "x^" + str(n_)}\\ln x'), f'\\dfrac{{{"" if n_ == 1 else n_}{E_}^{n_+1} + 1}}{{{(n_+1)**2}}}'
+    if k == 2: return I_(0, '\\pi', f'({aff(1, b)})\\sin x'), f'\\pi {sg_(2 * b)}'
+    if k == 3: return I_(0, '\\frac{\\pi}{2}', f'({aff(1, b)})\\cos x'), '\\dfrac{\\pi}{2}' + (f' {sg_(b - 1)}' if b != 1 else '')
+    return I_(0, 1, f'({aff(1, b)}){E_}^{{-x}}'), som((-(b + 2), E_ + '^{-1}'), (b + 1, ''))
+@gen('tle_comb')
+def _(r):
+    k = r.randint(0, 4)
+    if k == 0: n_ = r.randint(4, 12); j = r.randint(0, min(4, n_)); return f'\\dbinom{{{n_}}}{{{j}}}', nb(math.comb(n_, j))
+    if k == 1: n_ = r.randint(9, 30); j = n_ - r.randint(1, 2); return f'\\dbinom{{{n_}}}{{{j}}}', f'\\dbinom{{{n_}}}{{{n_-j}}} = {nb(math.comb(n_, j))}'
+    if k == 2: n_ = r.randint(6, 40); j = r.randint(1, 2); return f'\\dfrac{{{n_}!}}{{{n_-j}!}}', (f'{n_}' if j == 1 else f'{n_} \\times {n_-1} = {nb(n_*(n_-1))}')
+    if k == 3: n_ = r.randint(7, 14); j = r.randint(2, 3); return f'\\dfrac{{{n_}!}}{{{j}! \\times {n_-j}!}}', f'\\dbinom{{{n_}}}{{{j}}} = {nb(math.comb(n_, j))}'
+    n_ = r.randint(5, 11); j = r.randint(2, 4); return f'\\dbinom{{{n_}}}{{{j-1}}} + \\dbinom{{{n_}}}{{{j}}}', f'\\dbinom{{{n_+1}}}{{{j}}} = {nb(math.comb(n_+1, j))}'
+@gen('tle_choix')
+def _(r):
+    k = r.randint(0, 6); n_, j = r.randint(6, 12), r.randint(2, 4)
+    if k == 0: return f'§On tire successivement et avec remise {j} boules dans une urne de {n_} boules numérotées. Combien y a-t-il de tirages ?', f'§${n_}^{j} = {nb(n_**j)}$'
+    if k == 1: return f'§On tire successivement et sans remise {j} boules dans une urne de {n_} boules numérotées. Combien y a-t-il de tirages ?', f'§${" \\times ".join(str(n_-i) for i in range(j))} = {nb(math.perm(n_, j))}$'
+    if k == 2: return f'§On tire simultanément {j} boules dans une urne de {n_} boules numérotées. Combien y a-t-il de tirages ?', f'§$\\dbinom{{{n_}}}{{{j}}} = {nb(math.comb(n_, j))}$'
+    if k == 3: m = r.randint(4, 7); return f'§De combien de façons peut-on ranger {m} livres différents sur une étagère ?', f'§${m}! = {nb(math.factorial(m))}$'
+    if k == 4: m = r.randint(4, 9); return f'§Combien de parties un ensemble de {m} éléments a-t-il ?', f'§$2^{m} = {2**m}$'
+    if k == 5: n_ = r.randint(15, 30); return f'§Une classe de {n_} élèves élit un délégué et un suppléant. Combien y a-t-il de résultats possibles ?', f'§${n_} \\times {n_-1} = {n_*(n_-1)}$'
+    n_ = r.randint(15, 30); return f'§On choisit 2 élèves dans une classe de {n_} pour distribuer des documents. Combien y a-t-il de choix ?', f'§$\\dbinom{{{n_}}}{{2}} = {math.comb(n_, 2)}$'
+def P_(n_, p, k): return math.comb(n_, k) * float(p)**k * (1 - float(p))**(n_ - k)
+def d3(x, k=3): return format(x + 0.0, f'.{k}f').replace('.', '{,}')
+def net(x, k=3): y = abs(x * 10**k - math.floor(x * 10**k) - .5); return y > .01 and x > 10**-k
+@gen('tle_bin')
+def _(r):
+    while True:
+        n_, p = r.randint(4, 12), F(r.choice([1, 2, 3, 4, 5, 6, 7, 8, 9]), 10); k = r.randint(1, n_ - 1); x = P_(n_, p, k)
+        if net(x) and x > .01: break
+    A = f'X \\sim \\mathcal{{B}}({n_} \\,;\\, {dec(p)})'; pw = lambda b, e: f'{dec(b)}^{{{e}}}' if e > 1 else dec(b)
+    return f'§$X$ suit la loi $\\mathcal{{B}}({n_} \\,;\\, {dec(p)})$. Calculer $P(X = {k})$.', f'§$\\dbinom{{{n_}}}{{{k}}} \\times {pw(p, k)} \\times {pw(1-p, n_-k)} \\approx {d3(x)}$'
+@gen('tle_binc')
+def _(r):
+    while True:
+        n_, p = r.choice([10, 12, 15, 20, 25, 30, 40, 50]), F(r.choice([10, 15, 20, 25, 30, 35, 40, 45, 50, 60, 70, 80]), 100); m = float(n_ * p); s = math.sqrt(m * (1 - float(p))); a = round(m + r.uniform(-1.3, .4) * s); b = a + r.randint(2, 5); c_ = lambda k: sum(P_(n_, p, i) for i in range(k + 1))
+        if a < 1 or b >= n_: continue
+        k = r.randint(0, 3); x = [c_(a), 1 - c_(a - 1), c_(b) - c_(a - 1), 1 - c_(a)][k]
+        if net(x) and .02 < x < .98: break
+    q = [f'X \\leqslant {a}', f'X \\geqslant {a}', f'{a} \\leqslant X \\leqslant {b}', f'X > {a}'][k]; t = ['', f'1 - P(X \\leqslant {a-1}) ', f'P(X \\leqslant {b}) - P(X \\leqslant {a-1}) ', f'1 - P(X \\leqslant {a}) '][k]
+    return f'§$X$ suit la loi $\\mathcal{{B}}({n_} \\,;\\, {dec(p)})$. Calculer $P({q})$.', f'§$P({q})$ ' + (f'$= {t.strip()}$ ' if t else '') + f'$\\approx {d3(x)}$'
+@gen('tle_ev')
+def _(r):
+    k = r.randint(0, 5); m1, v1, m2, v2 = nz(r, -4, 12), r.randint(1, 9), nz(r, -4, 12), r.randint(1, 9); a, b = r.choice([-3, -2, -1, 2, 3, 4, 5]), nz(r, -9, 9); d = f'$E(X) = {m1}$, $V(X) = {v1}$'
+    if k == 0: return f'§{d}. Calculer $E({som((a, "X"), (b, ""))})$ et $V({som((a, "X"), (b, ""))})$.', f'§${a*m1 + b}$ et ${a*a*v1}$'
+    if k in (1, 2): return f'§{d}, $E(Y) = {m2}$, $V(Y) = {v2}$, $X$ et $Y$ indépendantes. Calculer $E(X {"+" if k == 1 else "-"} Y)$ et $V(X {"+" if k == 1 else "-"} Y)$.', f'§${m1 + (m2 if k == 1 else -m2)}$ et ${v1 + v2}$'
+    if k == 3: n_ = r.randint(5, 40); return f'§{d}. $S$ est la somme d’un échantillon de taille {n_} de la loi de $X$. Calculer $E(S)$ et $V(S)$.', f'§${n_*m1}$ et ${n_*v1}$'
+    if k == 4: n_ = r.choice([10, 20, 25, 50, 100]); return f'§{d}. $M$ est la moyenne d’un échantillon de taille {n_} de la loi de $X$. Calculer $E(M)$ et $V(M)$.', f'§${m1}$ et ${dec(F(v1, n_))}$'
+    n_, p = r.choice([10, 20, 25, 40, 50, 100, 200]), F(r.randint(1, 9), 10); return f'§$X$ suit la loi $\\mathcal{{B}}({n_} \\,;\\, {dec(p)})$. Calculer $E(X)$ et $V(X)$.', f'§${dec(n_*p)}$ et ${dec(n_*p*(1-p))}$'
+def frs(x):
+    x = F(x); s = '-' if x < 0 else ''; x = abs(x)
+    return s + (nb(x.numerator) if x.denominator == 1 else f'\\dfrac{{{nb(x.numerator)}}}{{{nb(x.denominator)}}}')
+@gen('tle_conc')
+def _(r):
+    k = r.randint(0, 2); m, v = r.randint(5, 60), r.randint(1, 12)
+    if k == 0:
+        while True:
+            d = r.randint(2, 10); q = F(v, d*d)
+            if q < 1: break
+        return f'§$E(X) = {m}$ et $V(X) = {v}$. Majorer $P(|X - {m}| \\geqslant {d})$.', f'§$\\dfrac{{{v}}}{{{d}^2}} = {frs(q)}$' if q.numerator != v else f'§$\\dfrac{{{v}}}{{{d}^2}} = {frs(q)}$'
+    n_ = r.choice([50, 100, 200, 400, 500, 1000]); d = r.choice([F(1, 2), F(1), F(2)]); q = F(v) / (n_ * d * d); t = dec(d)
+    while q >= 1: n_ *= 2; q = F(v) / (n_ * d * d)
+    if k == 1: return f'§$E(X) = {m}$, $V(X) = {v}$. $M$ est la moyenne d’un échantillon de taille {nb(n_).replace(chr(92) + ",", " ")} de la loi de $X$. Majorer $P(|M - {m}| \\geqslant {t})$.', f'§$\\dfrac{{{v}}}{{{nb(n_)} \\times {t}^2}} = {frs(q)}$'
+    ri = F(r.choice([1, 2, 5, 10]), 100); N = F(v) / (d * d * ri); N = -(-N.numerator // N.denominator)
+    return f'§$E(X) = {m}$, $V(X) = {v}$. $M_n$ est la moyenne d’un échantillon de taille $n$. Donner une taille $n$ telle que $P(|M_n - {m}| \\geqslant {t}) \\leqslant {dec(ri)}$.', f'§$\\dfrac{{{v}}}{{n \\times {t}^2}} \\leqslant {dec(ri)}$ équivaut à $n \\geqslant {nb(N)}$ : $n = {nb(N)}$ convient.'
+def tri_(r, m=4):
+    while True:
+        u = [r.randint(-m, m) for _ in range(3)]
+        if sum(x != 0 for x in u) > 1 and math.gcd(*u) == 1: return u
+def co3(u): return f'({u[0]} \\,;\\, {u[1]} \\,;\\, {u[2]})'
+def ve3(u): return f'\\begin{{pmatrix}} {u[0]} \\\\ {u[1]} \\\\ {u[2]} \\end{{pmatrix}}'
+def dot(u, v): return sum(a * b for a, b in zip(u, v))
+def eqp(n_, d): return som((n_[0], 'x'), (n_[1], 'y'), (n_[2], 'z'), (d, '')) + ' = 0'
+def par3(A, u, t='t'):
+    f_ = lambda a, b: som((a, ''), (b, t)); return f'\\begin{{cases}} x = {f_(A[0], u[0])} \\\\ y = {f_(A[1], u[1])} \\\\ z = {f_(A[2], u[2])} \\end{{cases}}'
+@gen('tle_ps')
+def _(r):
+    u, v = tri_(r), tri_(r)
+    if r.random() < .4:   # orthogonaux
+        while dot(u, v): v = tri_(r)
+    p = dot(u, v); pr = lambda x: f'({x})' if x < 0 else str(x)
+    q = [a * b for a, b in zip(u, v)]; s = str(q[0]) + ''.join(f' - {-x}' if x < 0 else f' + {x}' for x in q[1:])
+    return f'§$\\vec{{u}} {ve3(u)}$ et $\\vec{{v}} {ve3(v)}$', f'§$\\vec{{u}} \\cdot \\vec{{v}} = {s} = {p}$ ; ' + ('orthogonaux' if not p else 'non\u00a0orthogonaux')
+@gen('tle_param')
+def _(r):
+    A, u = [r.randint(-5, 6) for _ in range(3)], tri_(r); B = [a + b for a, b in zip(A, u)]
+    return f'§$A{co3(A)}$ et $B{co3(B)}$', f'§$\\overrightarrow{{AB}} {ve3(u)}$ : ${par3(A, u)}$, $t \\in \\mathbb{{R}}$'
+@gen('tle_plan')
+def _(r):
+    A, n_ = [r.randint(-4, 5) for _ in range(3)], tri_(r); d = -dot(A, n_); return f'§$A{co3(A)}$ et $\\vec{{n}} {ve3(n_)}$', eqp(n_, d)
+@gen('tle_inter')
+def _(r):
+    while True:
+        A, u, n_ = [r.randint(-3, 5) for _ in range(3)], tri_(r, 3), tri_(r, 3); s = dot(u, n_); t = nz(r, -3, 3)
+        if s: break
+    M = [a + t * b for a, b in zip(A, u)]; d = -dot(M, n_)
+    return f'§$d$ : ${par3(A, u)}$ et $\\mathcal{{P}}$ : ${eqp(n_, d)}$', f'§En remplaçant : ${som((s, "t"), (-s*t, ""))} = 0$, donc $t = {t}$ et le point est ${co3(M)}$.'
+@gen('tle_coord')
+def _(r):
+    A, u = [r.randint(-6, 7) for _ in range(3)], tri_(r, 6); B = [a + b for a, b in zip(A, u)]
+    return f'§$A{co3(A)}$ et $B{co3(B)}$', f'§$\\overrightarrow{{AB}} {ve3(u)}$ ; milieu $\\left({" \\,;\\, ".join(frs(F(a + b, 2)) for a, b in zip(A, B))}\\right)$'
+@gen('tle_cop')
+def _(r):
+    while True:
+        u, v = tri_(r, 3), tri_(r, 3); a, b = nz(r, -3, 3), nz(r, -3, 3)
+        if any(u[i] * v[j] != u[j] * v[i] for i in range(3) for j in range(3)): break
+    w = [a * x + b * y for x, y in zip(u, v)]; cop = r.random() < .55
+    if not cop: i = r.randrange(3); w[i] += r.choice([-2, -1, 1, 2])
+    D = u[0] * (v[1] * w[2] - v[2] * w[1]) - u[1] * (v[0] * w[2] - v[2] * w[0]) + u[2] * (v[0] * w[1] - v[1] * w[0])
+    q = f'§$\\vec{{u}} {ve3(u)}$, $\\vec{{v}} {ve3(v)}$ et $\\vec{{w}} {ve3(w)}$'
+    if D == 0 and not cop: return _(r)
+    return q, '§' + (f'coplanaires : $\\vec{{w}} = {som((a, chr(92) + "vec{u}"), (b, chr(92) + "vec{v}"))}$' if D == 0 else 'non coplanaires')
