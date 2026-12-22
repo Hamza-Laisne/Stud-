@@ -85,3 +85,34 @@ p:has(.mfrac):has(br){line-height:2.75}
 ol:has(>li:nth-child(8)):has(.une-colonne){columns:1}
 /* Tableau sans en-tête (carré magique) : pas de ligne vide au-dessus */
 thead:not(:has(th:not(:empty))){display:none}
+
+/* Sujets de brevet : questions qui ne se coupent pas, figure à droite du texte, tableaux de réponses pleine largeur */
+.sujet .ex,.sujet .cor{break-inside:auto}
+.sujet .ex-t{break-after:avoid}
+.sujet li,.q{break-inside:avoid}
+.sujet ol{columns:auto!important}
+.sujet .ex-t+p{break-after:avoid}
+.sujet li>ol:first-child{margin-top:0}
+.sujet ol ol,.guide ol ol{list-style:lower-alpha}
+.sujet main>h2:nth-of-type(2){break-before:page}
+.q{margin:.7em 0 .9em}.q>p:first-child,.q>div>p:first-child{margin-top:0}
+.qf{display:flex;gap:18px;align-items:center}.qf>div{flex:1;min-width:0}.qf>.fig{margin:0;flex:none;max-width:56%}
+.sujet .fig{margin:8px 0}
+.qcm{width:100%;table-layout:fixed}.qcm td{height:30px}
+.tab{margin:.7em auto;break-inside:avoid}.tab td:first-child,.tab th:first-child{white-space:nowrap}
+.tab.mini{font-size:7.8pt;width:100%}.tab.mini td,.tab.mini th{padding:4px 2px}
+.tab .c{background:#E3E7F1;font-weight:600;color:var(--muted);font-size:.92em}
+.doc{border:2px solid var(--ink);border-radius:10px;padding:6px 14px;margin:.7em 0;break-inside:avoid}
+.docs{display:flex;gap:12px;align-items:stretch}.docs>.doc{flex:1;margin:.5em 0}
+.src{font-size:8.6pt;color:var(--muted);margin:-8px 0 10px}
+.qf,.docs{break-inside:avoid}.sujet .ex-t+.qf{break-before:avoid}
+.sujet .cor>p:last-child{break-before:avoid}
+.sujet .ex-t{break-inside:avoid}
+.sujet li:has(.mfrac)>ol>li:not(:has(.mfrac)){line-height:1.6;margin:.2em 0}
+.tab+.src{margin:4px 0 10px}
+.sujet p:has(+.fig){break-after:avoid}
+.idx{width:100%;font-size:9pt}.idx td{text-align:left;padding:5px 8px}.idx td:nth-child(2){white-space:nowrap}.idx tr{break-inside:avoid}
+.guide .tab:not(.idx) td{text-align:left}
+.sujet p:has(+.docs){break-after:avoid}.guide main>h2:last-of-type{break-before:page}
+.sujet p{orphans:3;widows:3}.sujet p:has(+.tab){break-after:avoid}
+.sujet p:has(+.fig),.sujet p:has(+.tab),.sujet p:has(+.docs){break-inside:avoid}

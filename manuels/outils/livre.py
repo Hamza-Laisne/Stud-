@@ -8,7 +8,8 @@ from pypdf.generic import Fit
 from reportlab.pdfgen import canvas
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); dossier = sys.argv[1].strip('/')
-matiere, niveau = dossier.split('/'); NOM = {'maths': 'Mathématiques', 'physique-chimie': 'Physique-chimie'}[matiere]
+matiere, niveau = dossier.split('/'); BREVET = niveau.endswith('-brevet'); NOM = {'maths': 'Mathématiques', 'physique-chimie': 'Physique-chimie'}[matiere]
+GROS, NIV, QUOI = ('Sujets de brevet', niveau[:-7], 'sujets') if BREVET else (NOM, niveau, 'chapitres')
 fiches = []
 for f in sorted(glob.glob(f'{R}/{dossier}/*.md')):
     t = open(f, encoding='utf-8').read()
@@ -24,7 +25,8 @@ for corr in (False, True):
     lec = [PdfReader(p) for *_, p, _ in L]; page = 3; debuts = []
     for r in lec: debuts.append(page); page += len(r.pages)
     total = page - 1; ex = sum(l[3] for l in L)
-    som = ''.join(f'<div class="li"><b>{n}</b><span>{t}</span><i></i><em>{d}</em></div>' for (n, t, _, _), d in zip(L, debuts))
+    som = ''.join(f'<div class="li"><b>{n or ""}</b><span>{t}</span><i></i><em>{d}</em></div>' for (n, t, _, _), d in zip(L, debuts))
+    sous = f'Mathématiques · {len(L) - 1} sujets complets, au format de la session 2027<br>{"Sujets et corrigés détaillés" if corr else "Sujets"}' if BREVET else f'{len(L)} chapitres · {ex} exercices<br>{"Cours, exercices et corrigés" if corr else "Cours et exercices"}'
     html = f'''<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">{styles}<style>
 @page{{size:A4;margin:0}}html,body{{margin:0!important;padding:0!important;background:#fff;max-width:none!important}}
 .p{{width:210mm;height:296.5mm;box-sizing:border-box;overflow:hidden;break-after:page;position:relative;font-family:Inter}}.p:last-child{{break-after:auto}}
@@ -33,7 +35,7 @@ for corr in (False, True):
 .c p{{font:600 15pt/1.5 Inter;margin:12mm 0 0}}.c footer{{position:absolute;left:20mm;bottom:20mm;font:700 13pt Inter}}
 .s{{padding:18mm 20mm}}.s h1{{font:800 32pt Bricolage;margin:0 0 8mm}}.s ol{{list-style:none;margin:0;padding:0}}
 .s .li{{display:flex;align-items:center;height:10mm;margin:0;padding:0;font:500 12pt Inter}}.s .li b{{width:12mm;color:#2F5BFF;font-weight:800}}.s .li i{{flex:1;border-bottom:1.5px dotted #9AA3BF;margin:0 4mm}}.s .li em{{font-style:normal;font-weight:700}}
-</style></head><body><div class="p c"><div class="lg">stud<b>+</b></div><h1>{NOM}</h1><h2>{niveau}</h2><p>{len(L)} chapitres · {ex} exercices<br>{"Cours, exercices et corrigés" if corr else "Cours et exercices"}</p><footer>07 82 92 38 89 · studplus.fr</footer></div><div class="p s"><h1>Sommaire</h1>{som}</div></body></html>'''
+</style></head><body><div class="p c"><div class="lg">stud<b>+</b></div><h1>{GROS}</h1><h2>{NIV}</h2><p>{sous}</p><footer>07 82 92 38 89 · studplus.fr</footer></div><div class="p s"><h1>Sommaire</h1>{som}</div></body></html>'''
     tmp = f'{R}/_build/{matiere}-{niveau}-couverture.pdf'; html_vers_pdf(html, tmp)
     w = PdfWriter(); tete = PdfReader(tmp); assert len(tete.pages) == 2, len(tete.pages); w.append(tete, import_outline=False)
     for r in lec: w.append(r, import_outline=False)
@@ -45,11 +47,11 @@ for corr in (False, True):
     H = 842.88; mm = 72 / 25.4; y0 = pos = None
     import subprocess as sp
     bb = sp.run(['pdftotext', '-bbox', '-f', '2', '-l', '2', tmp, '-'], capture_output=True, text=True).stdout
-    ys = [float(y) for y, x, m in re.findall(r'yMin="([\d.]+)" xMax="([\d.]+)" yMax="[\d.]+">(\d+)<', bb) if float(x) > 500]; assert len(ys) == len(L), (len(ys), len(L))
+    ys = [float(y) for y, x, m in re.findall(r'yMin="([\d.]+)" xMax="([\d.]+)" yMax="[\d.]+">(\d+)<', bb) if float(x) > 500 and float(y) > 100]; assert len(ys) == len(L), (len(ys), len(L))
     w.add_outline_item('Sommaire', 1)
     for (n, t, *_), d, y in zip(L, debuts, ys):
-        w.add_outline_item(f'{n}. {t}', d - 1); w.add_annotation(1, Link(rect=(55, H - y - 18, 545, H - y + 5), target_page_index=d - 1, fit=Fit.fit()))
+        w.add_outline_item(f'{n}. {t}' if n else t, d - 1); w.add_annotation(1, Link(rect=(55, H - y - 18, 545, H - y + 5), target_page_index=d - 1, fit=Fit.fit()))
     for p in w.pages: p.compress_content_streams(level=9)
-    w.compress_identical_objects(); w.add_metadata({'/Title': f'{NOM} {niveau}{" – corrigé" if corr else ""} · Stud+', '/Author': 'Stud+'})
-    out = f'{R}/pdf/Stud+ {NOM} {niveau}{" (corrigé)" if corr else ""}.pdf'; w.write(out)
-    print(f'{out} : {total} pages, {ex} exercices, {os.path.getsize(out) / 1e6:.1f} Mo')
+    w.compress_identical_objects(); w.add_metadata({'/Title': f'{GROS} {NIV}{" – corrigé" if corr else ""} · Stud+', '/Author': 'Stud+'})
+    out = f'{R}/pdf/Stud+ {GROS} {NIV}{" (corrigé)" if corr else ""}.pdf'; w.write(out)
+    print(f'{out} : {total} pages, {len(L)} {QUOI}, {ex} exercices, {os.path.getsize(out) / 1e6:.1f} Mo')

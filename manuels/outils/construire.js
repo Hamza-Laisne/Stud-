@@ -102,6 +102,8 @@ function construireChapitre(fichier) {
   let n = 0;
   const corriges = [];
   let section = '';
+  // Sujets de brevet : la partie 1 porte la lettre A, les exercices de la partie 2 gardent leur numéro officiel.
+  const sujet = meta.type === 'sujet', badge = k => sujet ? (k === 1 ? 'A' : k - 1) : k;
 
   // Découpe en lignes pour gérer les blocs ::: et la numérotation des exercices
   const lignes = corps.split('\n');
@@ -128,7 +130,7 @@ function construireChapitre(fichier) {
       }
       continue;
     }
-    const h3 = l.match(/^### (.*)$/);
+    const h3 = l.match(sujet ? /^## (.*)$/ : /^### (.*)$/);
     if (h3) section = h3[1];
     if (/^#{2,3} /.test(l)) { vider(); morceaux.push({ type: 'md', txt: l }); continue; }
     const ex = l.match(/^#### Exercice\s*(.*)$/);
@@ -136,7 +138,7 @@ function construireChapitre(fichier) {
       vider();
       n++;
       const tags = [];
-      let titre = ex[1].replace(/(?:^|\s)\{([A-ZÉÈÀ][^{}$]*)\}/g, (_, t) => { tags.push(t); return ''; }).trim();
+      let titre = ex[1].replace(/(?:^|\s)\{([A-ZÉÈÀ][^{}$]*|\d[\d,]* points?)\}/g, (_, t) => { tags.push(t); return ''; }).trim();
       titre = titre ? rendre(titre, true) : '';
       morceaux.push({ type: 'ex', n, titre, tags });
       continue;
@@ -159,7 +161,7 @@ function construireChapitre(fichier) {
     if (m.type === 'ex') {
       if (ouvert) html += '</div>';
       const tags = m.tags.map(t => `<span class="tag">${t}</span>`).join('');
-      html += `<div class="ex" id="ex${m.n}"><p class="ex-t"><b>${m.n}</b>${m.titre ? `<span>${m.titre}</span>` : ''}${tags}</p>`;
+      html += `<div class="ex" id="ex${m.n}"><p class="ex-t"><b>${badge(m.n)}</b>${m.titre ? `<span>${m.titre}</span>` : ''}${tags}</p>`;
       ouvert = true;
     } else {
       let morceau = m.type === 'md' ? rendre(m.txt) : `<aside class="bloc ${m.cls}"><p class="bloc-t">${m.titre}</p>${m.html}</aside>`;
@@ -174,7 +176,7 @@ function construireChapitre(fichier) {
   let sec = '';
   for (const c of corriges) {
     if (c.section !== sec) { sec = c.section; htmlCorr += `<h3>${sec}</h3>`; }
-    htmlCorr += `<div class="cor"><p class="ex-t"><b>${c.n}</b></p>${c.html}</div>`;
+    htmlCorr += `<div class="cor"><p class="ex-t"><b>${badge(c.n)}</b></p>${c.html}</div>`;
   }
   return { meta, html, htmlCorr, nbEx: n };
 }
@@ -195,16 +197,16 @@ function page({ meta, html, htmlCorr, nbEx }, avecCorriges, feuille) {
   const matiere = MATIERES[meta.matiere] || meta.matiere;
   return `<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
 <title>${meta.titre} · ${meta.niveau} · Stud+</title>
-<style>${feuille}</style></head><body class="${meta.matiere}">
+<style>${feuille}</style></head><body class="${meta.matiere} ${meta.type || ''}">
 <header class="couv">
   <p class="marque">stud<span>+</span></p>
   <p class="niv">${matiere} · ${meta.niveau}</p>
-  <h1><small>Chapitre ${meta.numero}</small>${meta.titre}</h1>
+  <h1><small>${meta.type === 'sujet' ? 'Sujet ' + meta.numero : meta.type === 'guide' ? 'Avant de commencer' : 'Chapitre ' + meta.numero}</small>${meta.titre}</h1>
   ${meta.objectifs ? `<ul class="obj">${meta.objectifs.split('|').map(o => `<li>${o.trim()}</li>`).join('')}</ul>` : ''}
-  <p class="compte">${nbEx} exercices${avecCorriges ? ', tous corrigés' : ''}</p>
+  <p class="compte">${meta.type === 'guide' ? meta.compte : meta.type === 'sujet' ? `2 heures · 20 points · ${nbEx - 1} exercices et une partie d’automatismes${avecCorriges ? ' · corrigé complet' : ''}` : `${nbEx} exercices${avecCorriges ? ', tous corrigés' : ''}`}</p>
 </header>
 <main>${html}</main>
-${avecCorriges ? `<section class="corriges"><h2>Corrigés</h2>${htmlCorr}</section>` : ''}
+${avecCorriges && htmlCorr ? `<section class="corriges"><h2>Corrigés</h2>${htmlCorr}</section>` : ''}
 </body></html>`;
 }
 
