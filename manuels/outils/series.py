@@ -1,0 +1,63 @@
+"""Génère des séries d'entraînement (énoncés + corrigés calculés) au format des fiches.
+Usage : python3 manuels/outils/series.py <type> <nb_series> <graine>  → affiche le Markdown."""
+import random, sys
+from decimal import Decimal as D
+
+def f(x):
+    s = format(D(x).normalize(), 'f')
+    if '.' in s: e, d = s.split('.')
+    else: e, d = s, ''
+    e = '{:,}'.format(int(e)).replace(',', '\\,') if e not in ('-0',) else e
+    return e + ('{,}' + d if d else '')
+
+def dec(r, a, b, nd):
+    return D(r.randint(a * 10**nd, b * 10**nd)) / D(10**nd)
+
+GEN = {}
+def gen(nom):
+    def w(fn): GEN[nom] = fn; return fn
+    return w
+
+@gen('addsub')
+def _(r):
+    a, b = dec(r, 1, 99, r.choice([1, 2])), dec(r, 1, 60, r.choice([0, 1, 2]))
+    if r.random() < .5: return f'{f(a)} + {f(b)}', a + b
+    a, b = max(a, b), min(a, b); return f'{f(a)} - {f(b)}', a - b
+
+@gen('puiss10')
+def _(r):
+    a = dec(r, 0, 99, r.choice([0, 1, 2])) or D(7)
+    k = r.choice(['10', '100', '1000', '0.1', '0.01', '0.001'])
+    return f'{f(a)} \\times {f(k)}', a * D(k)
+
+@gen('produit')
+def _(r):
+    a, b = dec(r, 1, 30, r.choice([1, 2])), dec(r, 1, 12, r.choice([0, 1]))
+    return f'{f(a)} \\times {f(b)}', a * b
+
+@gen('euclide')
+def _(r):
+    b = r.randint(3, 99); a = r.randint(b * 3, 9999)
+    q, rr = divmod(a, b)
+    return f'{f(a)} \\div {b}', f'q = {q},\\ r = {rr}\\quad ({f(a)} = {b} \\times {q} + {rr})'
+
+@gen('divdec')
+def _(r):
+    b = r.randint(2, 9)
+    while True:
+        q = dec(r, 0, 40, r.choice([1, 2, 3]))
+        a = q * b
+        if q and len(str(a.normalize()).split('.')[-1]) <= 3: break
+    return f'{f(a)} \\div {b}', q
+
+def serie(typ, n, graine, par=8, titre='Série'):
+    r = random.Random(graine); out = []
+    for i in range(n):
+        items = [GEN[typ](r) for _ in range(par)]
+        out.append(f'#### Exercice {titre} {i+1}\nCalculer :\n' + '\n'.join(f'{k+1}. ${q}$' for k, (q, _) in enumerate(items)))
+        out.append('::: corrige\n' + '\n'.join(f'{k+1}. ${a if isinstance(a, str) else f(a)}$' for k, (_, a) in enumerate(items)) + '\n:::')
+    return '\n\n'.join(out)
+
+if __name__ == '__main__':
+    t, n, g = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
+    print(serie(t, n, g, titre=sys.argv[4] if len(sys.argv) > 4 else 'Série'))
