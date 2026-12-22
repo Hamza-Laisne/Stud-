@@ -52,13 +52,17 @@ Corrigé détaillé…
 
 Chaque chapitre suit le même plan : le cours (définitions, propriétés, méthodes, exemples, erreurs fréquentes), puis 40 à 60 exercices du plus simple au type contrôle, tous corrigés pas à pas.
 
+## Programmes officiels
+
+Chaque niveau suit le programme officiel en vigueur. Les textes de référence utilisés sont rangés dans `programmes/`.
+
 ## Plan de la collection
 
 ✅ écrit · ⬜ à écrire
 
 ### Mathématiques
 
-**6ᵉ** ✅ Nombres entiers et décimaux · ⬜ Addition, soustraction, multiplication · ⬜ Division · ⬜ Fractions · ⬜ Proportionnalité · ⬜ Droites, segments, cercles · ⬜ Angles · ⬜ Symétrie axiale · ⬜ Figures usuelles · ⬜ Périmètres et aires · ⬜ Volumes et unités · ⬜ Repérage · ⬜ Données et graphiques · ⬜ Programmation
+**6ᵉ** (programme 2025) ✅ Nombres entiers et décimaux · ⬜ Addition, soustraction, multiplication · ⬜ Division · ⬜ Fractions : le sens · ⬜ Fractions : comparer et calculer · ⬜ Pourcentages · ⬜ Proportionnalité et échelles · ⬜ Problèmes et motifs · ⬜ Longueurs, périmètres et cercle · ⬜ Aires et volumes · ⬜ Durées et horaires · ⬜ Distances, cercles et disques · ⬜ Angles · ⬜ Médiatrice et bissectrice · ⬜ Triangles · ⬜ Symétrie axiale · ⬜ Vision dans l’espace · ⬜ Données et tableaux · ⬜ Probabilités · ⬜ Pensée informatique
 
 **5ᵉ** ⬜ Priorités opératoires · ⬜ Nombres relatifs (addition, soustraction) · ⬜ Fractions · ⬜ Calcul littéral · ⬜ Proportionnalité et pourcentages · ⬜ Triangles · ⬜ Parallélogrammes · ⬜ Symétrie centrale · ⬜ Aires et périmètres · ⬜ Prismes et cylindres · ⬜ Repérage dans le plan · ⬜ Statistiques · ⬜ Probabilités
 

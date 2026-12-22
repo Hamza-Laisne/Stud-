@@ -142,6 +142,33 @@ En pratique : on regarde le **chiffre juste après** celui qu’on garde. S’il
 $7{,}462$ arrondi à l’unité : $7$. Au dixième : $7{,}5$ (car le chiffre suivant est $6$). Au centième : $7{,}46$.
 :::
 
+### 6. Différentes écritures d’un même nombre
+
+::: def Pourcentage
+« $p$ pour cent », noté $p\,\%$, signifie $\dfrac{p}{100}$. Par exemple $25\,\% = \dfrac{25}{100} = 0{,}25$.
+:::
+
+::: def Nombre mixte
+Un **nombre mixte** s’écrit avec une partie entière et une fraction plus petite que $1$ : $2 + \dfrac{3}{4}$. On le lit « deux et trois quarts ».
+:::
+
+::: exemple Quatre écritures du même nombre
+$$1{,}5 = \frac{15}{10} = 1 + \frac{1}{2} = 150\,\%.$$
+:::
+
+### 7. Arrondir un nombre qui n’est pas décimal
+
+Certains nombres ne sont pas décimaux : leur écriture à virgule ne s’arrête jamais. On utilise alors une **valeur arrondie**.
+
+::: exemple
+- $\pi$ (le nombre du cercle) vaut $3{,}141\,592\ldots$ : arrondi au centième, $\pi \approx 3{,}14$.
+- $\dfrac{1}{3} = 1 \div 3 = 0{,}333\ldots$ : arrondi au centième, $\dfrac{1}{3} \approx 0{,}33$.
+:::
+
+::: attention
+$3{,}14$ n’est **pas** égal à $\pi$ : c’est seulement une valeur approchée. On écrit $\pi \approx 3{,}14$, avec le signe $\approx$.
+:::
+
 ## Exercices
 
 ### Niveau 1 · Les grands nombres
@@ -608,7 +635,77 @@ La population d’une ville est de $148\,627$ habitants. Arrondir ce nombre :
 4. $150\,000$
 :::
 
-### Niveau 6 · Problèmes et défis
+### Niveau 6 · Fractions, nombres mixtes et pourcentages
+
+#### Exercice {Échauffement}
+Écrire sous forme décimale :
+1. $50\,\%$
+2. $8\,\%$
+3. $1 + \dfrac{1}{2}$
+4. $3 + \dfrac{1}{4}$
+5. $\dfrac{3}{4}$
+6. $120\,\%$
+
+::: corrige
+1. $0{,}5$
+2. $0{,}08$
+3. $1{,}5$
+4. $3{,}25$
+5. $0{,}75$
+6. $1{,}2$
+:::
+
+#### Exercice
+Écrire chaque nombre sous forme d’un pourcentage :
+1. $0{,}5$
+2. $0{,}35$
+3. $\dfrac{1}{4}$
+4. $\dfrac{7}{100}$
+5. $1$
+
+::: corrige
+1. $50\,\%$
+2. $35\,\%$
+3. $\dfrac{1}{4} = 0{,}25 = 25\,\%$
+4. $7\,\%$
+5. $100\,\%$
+:::
+
+#### Exercice
+Écrire chaque nombre sous la forme d’un nombre mixte :
+1. $2{,}5$
+2. $4{,}75$
+3. $\dfrac{13}{10}$
+4. $\dfrac{9}{4}$
+
+::: corrige
+1. $2 + \dfrac{1}{2}$
+2. $4 + \dfrac{3}{4}$
+3. $1 + \dfrac{3}{10}$
+4. $\dfrac{9}{4} = \dfrac{8}{4} + \dfrac{1}{4} = 2 + \dfrac{1}{4}$
+:::
+
+#### Exercice Relier les écritures
+Regrouper les écritures qui représentent le même nombre :
+$0{,}2 \quad 25\,\% \quad \dfrac{1}{5} \quad 0{,}25 \quad 20\,\% \quad \dfrac{1}{4} \quad \dfrac{20}{100} \quad \dfrac{2}{8}$
+
+::: corrige
+- $0{,}2 = \dfrac{1}{5} = 20\,\% = \dfrac{20}{100}$
+- $0{,}25 = 25\,\% = \dfrac{1}{4} = \dfrac{2}{8}$
+:::
+
+#### Exercice Nombres non décimaux
+1. La calculatrice affiche $\pi = 3{,}141\,592\,65\ldots$ Donner la valeur arrondie de $\pi$ à l’unité, au dixième, au centième.
+2. Calculer $2 \div 3$ à la calculatrice et donner son arrondi au centième.
+3. Léa écrit « $\pi = 3{,}14$ ». Corriger son écriture.
+
+::: corrige
+1. À l’unité : $3$. Au dixième : $3{,}1$. Au centième : $3{,}14$.
+2. $2 \div 3 = 0{,}666\ldots$ ; arrondi au centième : $0{,}67$.
+3. $3{,}14$ n’est qu’une valeur approchée : il faut écrire $\pi \approx 3{,}14$.
+:::
+
+### Niveau 7 · Problèmes et défis
 
 #### Exercice Le plus grand, le plus petit
 Avec les chiffres $3$, $0$, $7$ et $5$ utilisés une seule fois chacun, et une virgule :
