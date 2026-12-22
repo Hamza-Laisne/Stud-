@@ -86,6 +86,16 @@ def _(r):
     b = r.choice([3, 4, 5, 6, 7, 8, 9, 10]); a = r.randint(1, b - 1); k = r.randint(2, 12)
     return f'{k} \\times {fr_raw(a, b)}', fr(k * F(a, b))
 
+@gen('pctde')
+def _(r):
+    p = r.choice([1, 5, 10, 15, 20, 25, 30, 40, 50, 60, 75, 80, 12, 35]); n = r.choice([20, 40, 50, 60, 80, 120, 150, 200, 240, 300, 360, 500, 1000, 45, 90])
+    return f'{p}\\,\\% \\text{{ de }} {f(n)}', D(n) * p / 100
+
+@gen('proportion')
+def _(r):
+    tout = r.choice([2, 4, 5, 10, 20, 25, 50]); part = r.randint(1, tout)
+    return f'{part} \\text{{ sur }} {tout}', f'{f(D(part) * 100 / tout)}\\,\\%'
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):

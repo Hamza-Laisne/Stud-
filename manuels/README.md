@@ -62,13 +62,13 @@ Chaque niveau suit le programme officiel en vigueur. Les textes de référence u
 
 ### Mathématiques
 
-**6ᵉ** (programme 2025) ✅ Nombres entiers et décimaux · ✅ Addition, soustraction, multiplication · ✅ Division · ✅ Fractions : le sens · ✅ Fractions : comparer et calculer · ⬜ Pourcentages · ⬜ Proportionnalité et échelles · ⬜ Problèmes et motifs · ⬜ Longueurs, périmètres et cercle · ⬜ Aires et volumes · ⬜ Durées et horaires · ⬜ Distances, cercles et disques · ⬜ Angles · ⬜ Médiatrice et bissectrice · ⬜ Triangles · ⬜ Symétrie axiale · ⬜ Vision dans l’espace · ⬜ Données et tableaux · ⬜ Probabilités · ⬜ Pensée informatique
+**6ᵉ** (programme 2025) ✅ Nombres entiers et décimaux · ✅ Addition, soustraction, multiplication · ✅ Division · ✅ Fractions : le sens · ✅ Fractions : comparer et calculer · ✅ Pourcentages · ⬜ Proportionnalité et échelles · ⬜ Problèmes et motifs · ⬜ Longueurs, périmètres et cercle · ⬜ Aires et volumes · ⬜ Durées et horaires · ⬜ Distances, cercles et disques · ⬜ Angles · ⬜ Médiatrice et bissectrice · ⬜ Triangles · ⬜ Symétrie axiale · ⬜ Vision dans l’espace · ⬜ Données et tableaux · ⬜ Probabilités · ⬜ Pensée informatique
 
 **5ᵉ** ⬜ Priorités opératoires · ⬜ Nombres relatifs (addition, soustraction) · ⬜ Fractions · ⬜ Calcul littéral · ⬜ Proportionnalité et pourcentages · ⬜ Triangles · ⬜ Parallélogrammes · ⬜ Symétrie centrale · ⬜ Aires et périmètres · ⬜ Prismes et cylindres · ⬜ Repérage dans le plan · ⬜ Statistiques · ⬜ Probabilités
 
 **4ᵉ** ⬜ Nombres relatifs (produit, quotient) · ⬜ Fractions (produit, quotient) · ⬜ Puissances · ⬜ Calcul littéral · ⬜ Équations · ⬜ Proportionnalité · ⬜ Théorème de Pythagore · ⬜ Théorème de Thalès (triangles) · ⬜ Cosinus · ⬜ Translations · ⬜ Pyramides et cônes · ⬜ Statistiques · ⬜ Probabilités · ⬜ Algorithmique
 
-**3ᵉ** ⬜ Arithmétique · ⬜ Calcul littéral et identités remarquables · ⬜ Équations et inéquations · ⬜ Notion de fonction · ⬜ Fonctions linéaires et affines · ⬜ Pourcentages · ⬜ Théorème de Thalès · ⬜ Trigonométrie · ⬜ Homothéties et rotations · ⬜ Agrandissement, réduction · ⬜ Sphère et boule · ⬜ Statistiques · ⬜ Probabilités · ⬜ Algorithmique · ⬜ Sujets type brevet
+**3ᵉ** ⬜ Arithmétique · ⬜ Calcul littéral et identités remarquables · ⬜ Équations et inéquations · ⬜ Notion de fonction · ⬜ Fonctions linéaires et affines · ✅ Pourcentages · ⬜ Théorème de Thalès · ⬜ Trigonométrie · ⬜ Homothéties et rotations · ⬜ Agrandissement, réduction · ⬜ Sphère et boule · ⬜ Statistiques · ⬜ Probabilités · ⬜ Algorithmique · ⬜ Sujets type brevet
 
 **2ⁿᵈᵉ** ⬜ Nombres et intervalles · ⬜ Calcul littéral · ⬜ Équations et inéquations · ⬜ Généralités sur les fonctions · ⬜ Fonctions de référence · ⬜ Variations et extremums · ⬜ Vecteurs · ⬜ Repérage · ⬜ Droites et systèmes · ⬜ Évolutions et pourcentages · ⬜ Statistiques · ⬜ Probabilités · ⬜ Échantillonnage · ⬜ Algorithmique en Python
 
