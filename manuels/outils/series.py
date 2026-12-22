@@ -284,6 +284,19 @@ def _(r):
     t3 = 'oui' if n % 3 == 0 else 'non'; t9 = 'oui' if n % 9 == 0 else 'non'
     return f'§${f(n)}$ est-il divisible par $3$ ? par $9$ ?', f'§Somme des chiffres : ${s}$. Par $3$ : {t3} ; par $9$ : {t9}.'
 
+@gen('diviseurs')
+def _(r):
+    n = r.choice([12, 18, 20, 24, 28, 30, 32, 36, 40, 42, 45, 48, 50, 54, 56, 60, 63, 64, 72, 75, 80, 84, 90, 96, 100, 13, 17, 29, 31, 37])
+    d = [k for k in range(1, n + 1) if n % k == 0]
+    return f'§Liste des diviseurs de ${n}$.', '§' + ' ; '.join(f'${k}$' for k in d) + (' ($' + str(n) + '$ est premier).' if len(d) == 2 else '.')
+
+@gen('multiple')
+def _(r):
+    b = r.choice([3, 4, 6, 7, 8, 9, 11, 12, 13, 15, 25]); a = b * r.randint(3, 40) + (0 if r.random() < .5 else r.randint(1, b - 1))
+    q, rr = divmod(a, b)
+    rep = f'oui : ${a} = {b} \\times {q}$.' if rr == 0 else f'non : ${a} = {b} \\times {q} + {rr}$, le reste n’est pas nul.'
+    return f'§${a}$ est-il un multiple de ${b}$ ?', '§' + rep[0].upper() + rep[1:]
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):
