@@ -62,7 +62,7 @@ Chaque niveau suit le programme officiel en vigueur. Les textes de référence u
 
 ### Mathématiques
 
-**6ᵉ** (programme 2025) ✅ Nombres entiers et décimaux · ✅ Addition, soustraction, multiplication · ✅ Division · ✅ Fractions : le sens · ✅ Fractions : comparer et calculer · ✅ Pourcentages · ✅ Proportionnalité et échelles · ✅ Problèmes et motifs · ⬜ Longueurs, périmètres et cercle · ⬜ Aires et volumes · ⬜ Durées et horaires · ⬜ Distances, cercles et disques · ⬜ Angles · ⬜ Médiatrice et bissectrice · ⬜ Triangles · ⬜ Symétrie axiale · ⬜ Vision dans l’espace · ⬜ Données et tableaux · ⬜ Probabilités · ⬜ Pensée informatique
+**6ᵉ** (programme 2025) ✅ Nombres entiers et décimaux · ✅ Addition, soustraction, multiplication · ✅ Division · ✅ Fractions : le sens · ✅ Fractions : comparer et calculer · ✅ Pourcentages · ✅ Proportionnalité et échelles · ✅ Problèmes et motifs · ✅ Longueurs, périmètres et cercle · ⬜ Aires et volumes · ⬜ Durées et horaires · ⬜ Distances, cercles et disques · ⬜ Angles · ⬜ Médiatrice et bissectrice · ⬜ Triangles · ⬜ Symétrie axiale · ⬜ Vision dans l’espace · ⬜ Données et tableaux · ⬜ Probabilités · ⬜ Pensée informatique
 
 **5ᵉ** ⬜ Priorités opératoires · ⬜ Nombres relatifs (addition, soustraction) · ⬜ Fractions · ⬜ Calcul littéral · ⬜ Proportionnalité et pourcentages · ⬜ Triangles · ⬜ Parallélogrammes · ⬜ Symétrie centrale · ⬜ Aires et périmètres · ⬜ Prismes et cylindres · ⬜ Repérage dans le plan · ⬜ Statistiques · ⬜ Probabilités
 

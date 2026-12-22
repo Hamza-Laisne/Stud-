@@ -120,6 +120,21 @@ def _(r):
              (f'{a} \\times ({b + c} - {c})', a * b)]
     q, v = r.choice(forms); return q, D(v)
 
+UL = ['km', 'hm', 'dam', 'm', 'dm', 'cm', 'mm']
+@gen('convlong')
+def _(r):
+    i, j = r.sample(range(7), 2); x = dec(r, 0, 99, r.choice([0, 1, 2])) or D(4)
+    y = x * D(10) ** (j - i)
+    return f'§{tf(x)} {UL[i]} = … {UL[j]}', f'§{tf(x)} {UL[i]} = {tf(y)} {UL[j]}'
+
+@gen('cercle')
+def _(r):
+    import math
+    v = r.randint(1, 40) if r.random() < .7 else dec(r, 1, 20, 1)
+    if r.random() < .5:
+        return f'§Rayon {tf(v)} cm', f'§2 × π × {tf(v)} = {tf(2 * v)}π cm ≈ {tf(D(str(round(2 * float(v) * math.pi, 1))))} cm'
+    return f'§Diamètre {tf(v)} cm', f'§π × {tf(v)} = {tf(v)}π cm ≈ {tf(D(str(round(float(v) * math.pi, 1))))} cm'
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):
