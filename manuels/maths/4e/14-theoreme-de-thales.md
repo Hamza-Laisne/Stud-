@@ -207,7 +207,7 @@ $h = \dfrac{35 \times 3}{4{,}2} = 25$. L’immeuble mesure $25$ m de haut.
 :::
 
 #### Exercice La table à repasser {Contrôle}
-Les pieds d’une table se croisent en $O$. Quand on la déplie, on obtient un triangle $OCD$ au sol. On fixe une barre $[EF]$ entre les pieds, avec $E$ sur $[OC]$ et $F$ sur $[OD]$. On donne $OE = 36$ cm, $OC = 60$ cm, $OF = 33$ cm et $OD = 55$ cm.
+Les pieds d’une table à repasser se croisent en $O$ et sont posés sur le sol en $C$ et en $D$. On fixe une barre $[EF]$ entre les pieds, avec $E$ sur $[OC]$ et $F$ sur $[OD]$. On donne $OE = 36$ cm, $OC = 60$ cm, $OF = 33$ cm et $OD = 55$ cm.
 1. La barre est-elle parallèle au sol ?
 2. Au sol, $CD = 80$ cm. Calculer la longueur de la barre.
 

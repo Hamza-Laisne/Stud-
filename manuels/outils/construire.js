@@ -51,13 +51,20 @@ function lireFiche(fichier) {
 // Espaces insécables de la typographie française et ponctuation collée aux formules
 const typo = src => src.split(/(```[\s\S]*?```|`[^`\n]*`)/).map((m, i) => i % 2 ? m : m.replace(/ ([:;?!»])/g, '\u202F$1').replace(/« /g, '«\u202F')).join('');
 const coller = html => html.replace(/(⟦M\d+⟧)([.,;:!?)\u202F]*[.,;:!?)]+)/g, '<span class="nw">$1$2</span>');
+// L'unité (ou le « e » de 14e) reste sur la même ligne que le nombre : on la place dans le dernier morceau insécable de la formule.
+const UNITE = /⟦M(\d+)⟧(e|[ \u00a0](?:[kcdm]?m[²³]?(?:\/[hs])?|[km]?g(?:\/\S*?[a-zL³])?|[mcd]?L(?:\/\S*?[a-z³])?|h|min|s|€|°C|kWh?|t))(?![\p{L}\p{N}’'\/])([\u202F]?[.,;:!?)]*)/gu;
+const FIN = '</span></span></span>';
+const collerUnite = (html, maths) => html.replace(UNITE, (tout, i, u, p) => {
+  if (!maths[+i].startsWith('<span class="katex">') || !maths[+i].endsWith(FIN)) return tout;
+  maths.push(maths[+i].slice(0, -FIN.length) + `<span class="unite">${u.replace(' ', '\u00a0')}${p}</span>` + FIN); return `⟦M${maths.length - 1}⟧`;
+});
 function rendre(md, enLigne = false) {
   const p = protegerMaths(md); const src = typo(p.src), maths = p.maths;
   const html = enLigne ? marked.parseInline(src) : marked.parse(src, { mangle: false, headerIds: false, breaks: true });
   // Une ligne écrite = une ligne imprimée, sauf autour des formules centrées (déjà seules sur leur ligne).
   const centree = i => maths[+i].startsWith('<span class="katex-display');
   const net = html.replace(/<br>\s*⟦M(\d+)⟧/g, (m, i) => centree(i) ? `⟦M${i}⟧` : m).replace(/⟦M(\d+)⟧\s*<br>/g, (m, i) => centree(i) ? `⟦M${i}⟧` : m);
-  return restaurerMaths(coller(net), maths);
+  return restaurerMaths(coller(collerUnite(net, maths)), maths);
 }
 
 function construireChapitre(fichier) {

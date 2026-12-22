@@ -300,7 +300,7 @@ Calculer la longueur demandée.
 1. Triangle $DFM$ rectangle en $D$, $FM = 6$ cm et $DF = 5$ cm. Calculer $DM$. Arrondir au millimètre.
 2. Triangle $RAB$ rectangle en $R$, $AB = 17$ cm et $RA = 8$ cm. Calculer $RB$.
 3. Triangle $MSE$ rectangle en $M$, $MS = 2$ cm et $ME = 7$ cm. Calculer $SE$. Arrondir au millimètre.
-4. Triangle $LAR$ rectangle en $L$, $AR = 6$ cm et $LA = 5$ cm. Calculer $LR$. Arrondir au millimètre.
+4. Triangle $LAR$ rectangle en $L$, $AR = 10$ cm et $LA = 4$ cm. Calculer $LR$. Arrondir au millimètre.
 5. Triangle $LBC$ rectangle en $L$, $BC = 8$ cm et $LB = 2$ cm. Calculer $LC$. Arrondir au millimètre.
 6. Triangle $ECT$ rectangle en $E$, $EC = 0{,}3$ cm et $ET = 0{,}4$ cm. Calculer $CT$.
 
@@ -308,7 +308,7 @@ Calculer la longueur demandée.
 1. $DM^2 = 6^2 - 5^2 = 11$, donc $DM = \sqrt{11} \approx 3{,}3$ cm.
 2. $RB^2 = 17^2 - 8^2 = 225$, donc $RB = 15$ cm.
 3. $SE^2 = 2^2 + 7^2 = 53$, donc $SE = \sqrt{53} \approx 7{,}3$ cm.
-4. $LR^2 = 6^2 - 5^2 = 11$, donc $LR = \sqrt{11} \approx 3{,}3$ cm.
+4. $LR^2 = 10^2 - 4^2 = 84$, donc $LR = \sqrt{84} \approx 9{,}2$ cm.
 5. $LC^2 = 8^2 - 2^2 = 60$, donc $LC = \sqrt{60} \approx 7{,}7$ cm.
 6. $CT^2 = 0{,}3^2 + 0{,}4^2 = 0{,}25$, donc $CT = 0{,}5$ cm.
 :::
@@ -337,7 +337,7 @@ Calculer la longueur demandée.
 2. Triangle $BLM$ rectangle en $B$, $LM = 0{,}5$ cm et $BL = 0{,}3$ cm. Calculer $BM$.
 3. Triangle $DBT$ rectangle en $D$, $BT = 8$ cm et $DB = 7$ cm. Calculer $DT$. Arrondir au millimètre.
 4. Triangle $ERK$ rectangle en $E$, $ER = 16$ cm et $EK = 30$ cm. Calculer $RK$.
-5. Triangle $KDM$ rectangle en $K$, $DM = 8$ cm et $KD = 7$ cm. Calculer $KM$. Arrondir au millimètre.
+5. Triangle $KDM$ rectangle en $K$, $DM = 12$ cm et $KD = 5$ cm. Calculer $KM$. Arrondir au millimètre.
 6. Triangle $ELA$ rectangle en $E$, $LA = 8{,}5$ cm et $EL = 4$ cm. Calculer $EA$.
 
 ::: corrige
@@ -345,7 +345,7 @@ Calculer la longueur demandée.
 2. $BM^2 = 0{,}5^2 - 0{,}3^2 = 0{,}16$, donc $BM = 0{,}4$ cm.
 3. $DT^2 = 8^2 - 7^2 = 15$, donc $DT = \sqrt{15} \approx 3{,}9$ cm.
 4. $RK^2 = 16^2 + 30^2 = 1\,156$, donc $RK = 34$ cm.
-5. $KM^2 = 8^2 - 7^2 = 15$, donc $KM = \sqrt{15} \approx 3{,}9$ cm.
+5. $KM^2 = 12^2 - 5^2 = 119$, donc $KM = \sqrt{119} \approx 10{,}9$ cm.
 6. $EA^2 = 8{,}5^2 - 4^2 = 56{,}25$, donc $EA = 7{,}5$ cm.
 :::
 

@@ -242,7 +242,7 @@ Calculer chaque volume.
 2. Pyramide à base rectangulaire de $10$ cm sur $8$ cm, hauteur $18$ cm
 3. Pyramide à base rectangulaire de $12$ cm sur $9$ cm, hauteur $12$ cm
 4. Pyramide à base rectangulaire de $11$ cm sur $12$ cm, hauteur $15$ cm
-5. Pyramide à base rectangulaire de $12$ cm sur $12$ cm, hauteur $15$ cm
+5. Pyramide à base carrée de côté $12$ cm, hauteur $15$ cm
 6. Pyramide : aire de la base $102$ cm², hauteur $10$ cm
 
 ::: corrige
@@ -260,7 +260,7 @@ Calculer chaque volume.
 2. Pyramide à base carrée de côté $6$ cm, hauteur $3$ cm
 3. Pyramide : aire de la base $72$ cm², hauteur $15$ cm
 4. Pyramide : aire de la base $24$ cm², hauteur $2$ cm
-5. Pyramide à base rectangulaire de $4$ cm sur $4$ cm, hauteur $12$ cm
+5. Pyramide à base carrée de côté $4$ cm, hauteur $12$ cm
 6. Pyramide à base carrée de côté $9$ cm, hauteur $18$ cm
 
 ::: corrige
@@ -276,7 +276,7 @@ Calculer chaque volume.
 Calculer chaque volume.
 1. Pyramide à base carrée de côté $3$ cm, hauteur $6$ cm
 2. Pyramide à base carrée de côté $6$ cm, hauteur $12$ cm
-3. Pyramide à base rectangulaire de $11$ cm sur $11$ cm, hauteur $3$ cm
+3. Pyramide à base carrée de côté $11$ cm, hauteur $3$ cm
 4. Pyramide à base carrée de côté $12$ cm, hauteur $18$ cm
 5. Pyramide à base rectangulaire de $3$ cm sur $11$ cm, hauteur $12$ cm
 6. Pyramide à base carrée de côté $9$ cm, hauteur $6$ cm
@@ -311,7 +311,7 @@ Donner la valeur exacte, puis une valeur approchée au cm³ près.
 #### Exercice Volumes de cônes 2
 Donner la valeur exacte, puis une valeur approchée au cm³ près.
 1. Cône de rayon $2$ cm et de hauteur $18$ cm
-2. Cône de rayon $3$ cm et de hauteur $15$ cm
+2. Cône de rayon $6$ cm et de hauteur $5$ cm
 3. Cône de rayon $5$ cm et de hauteur $9$ cm
 4. Cône de rayon $8$ cm et de hauteur $9$ cm
 5. Cône de rayon $4$ cm et de hauteur $9$ cm
@@ -319,7 +319,7 @@ Donner la valeur exacte, puis une valeur approchée au cm³ près.
 
 ::: corrige
 1. $\dfrac{\pi \times 2^2 \times 18}{3} = 24\pi \approx 75$ cm³
-2. $\dfrac{\pi \times 3^2 \times 15}{3} = 45\pi \approx 141$ cm³
+2. $\dfrac{\pi \times 6^2 \times 5}{3} = 60\pi \approx 188$ cm³
 3. $\dfrac{\pi \times 5^2 \times 9}{3} = 75\pi \approx 236$ cm³
 4. $\dfrac{\pi \times 8^2 \times 9}{3} = 192\pi \approx 603$ cm³
 5. $\dfrac{\pi \times 4^2 \times 9}{3} = 48\pi \approx 151$ cm³

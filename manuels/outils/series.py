@@ -414,9 +414,9 @@ def _(r):
 def _(r):
     v = r.choice([4, 5, 12, 15, 18, 20, 24, 30, 50, 60, 70, 80, 90, 100, 110]); h2 = r.randint(1, 7); h = D(h2) / 2
     hh = f'{h2 // 2} h' + (' 30 min' if h2 % 2 else '') if h2 > 1 else '30 min'; d = v * h; t = r.randint(0, 2)
-    if t == 0: return f'§Distance parcourue en {hh} à la vitesse moyenne de ${v}$ km/h ?', f'§${f(h)} \\times {v} = {f(d)}$ km'
-    if t == 1: return f'§Vitesse moyenne si on parcourt ${f(d)}$ km en {hh} ?', f'§${f(d)} \\div {f(h)} = {v}$ km/h'
-    return f'§Durée pour parcourir ${f(d)}$ km à la vitesse moyenne de ${v}$ km/h ?', f'§${f(d)} \\div {v} = {f(h)}$ h, soit {hh}'
+    if t == 0: return f'§Quelle distance parcourt-on en {hh} à la vitesse moyenne de ${v}$ km/h ?', f'§${f(h)} \\times {v} = {f(d)}$ km'
+    if t == 1: return f'§Quelle est la vitesse moyenne si on parcourt ${f(d)}$ km en {hh} ?', f'§${f(d)} \\div {f(h)} = {v}$ km/h'
+    return f'§Combien de temps faut-il pour parcourir ${f(d)}$ km à la vitesse moyenne de ${v}$ km/h ?', f'§${f(d)} \\div {v} = {f(h)}$ h' + (f', soit {hh}' if h2 % 2 else '')
 
 @gen('tabval')
 def _(r):
@@ -707,7 +707,7 @@ def _(r):
     t = r.randint(0, 2); h = r.randint(2, 15)
     if t == 0: B = r.randint(4, 40) * 3; return f'§Pyramide : aire de la base ${B}$ cm², hauteur ${h}$ cm', f'§$\\dfrac{{{B} \\times {h}}}{{3}} = {f(D(B * h) / 3)}$ cm³'
     if t == 1: a, h = r.randint(2, 12), r.randint(1, 6) * 3; return f'§Pyramide à base carrée de côté ${a}$ cm, hauteur ${h}$ cm', f'§$\\dfrac{{{a}^2 \\times {h}}}{{3}} = {f(D(a * a * h) / 3)}$ cm³'
-    a, b, h = r.randint(2, 12), r.randint(2, 12), r.randint(1, 6) * 3; return f'§Pyramide à base rectangulaire de ${a}$ cm sur ${b}$ cm, hauteur ${h}$ cm', f'§$\\dfrac{{{a} \\times {b} \\times {h}}}{{3}} = {f(D(a * b * h) / 3)}$ cm³'
+    a, b, h = r.randint(2, 12), r.randint(2, 12), r.randint(1, 6) * 3; b += (a == b); return f'§Pyramide à base rectangulaire de ${a}$ cm sur ${b}$ cm, hauteur ${h}$ cm', f'§$\\dfrac{{{a} \\times {b} \\times {h}}}{{3}} = {f(D(a * b * h) / 3)}$ cm³'
 
 @gen('volcone')
 def _(r):

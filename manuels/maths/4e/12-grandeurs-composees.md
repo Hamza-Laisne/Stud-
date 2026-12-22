@@ -62,7 +62,7 @@ Le débit est $1\,200$ L/min.
 
 ::: exemple
 - **Énergie** : un radiateur de $1{,}5$ kW qui fonctionne $4$ h consomme $1{,}5 \times 4 = 6$ kWh.
-- **Masse volumique** : $20$ cm³ d’aluminium pèsent $54$ g. $\dfrac{54}{20} = 2{,}7$, donc sa masse volumique est $2{,}7$ g/cm³.
+- **Masse volumique** : $20$ cm³ d’aluminium ont une masse de $54$ g. $\dfrac{54}{20} = 2{,}7$, donc sa masse volumique est $2{,}7$ g/cm³.
 - **Densité de population** : une ville de $12\,000$ habitants s’étend sur $8$ km². $\dfrac{12\,000}{8} = 1\,500$, donc sa densité est $1\,500$ habitants/km².
 :::
 
@@ -159,7 +159,7 @@ $340 \times 6 = 2\,040$. L’éclair est tombé à environ $2\,040$ m, soit un p
 #### Exercice La baignoire
 Une baignoire contient $180$ L. Le robinet a un débit de $15$ L/min.
 1. Combien de temps faut-il pour la remplir ?
-2. Une douche de $6$ min avec le même débit consomme combien d’eau ?
+2. Avec le même débit, combien d’eau consomme une douche de $6$ min ?
 3. Quel pourcentage d’eau économise-t-on en prenant cette douche plutôt qu’un bain ?
 
 ::: corrige
@@ -233,30 +233,30 @@ $120 \times 1{,}5 = 180$ : ils se croisent à $180$ km du départ du premier tra
 
 #### Exercice Vitesse, distance, durée 1
 Répondre à chaque question.
-1. Durée pour parcourir $240$ km à la vitesse moyenne de $80$ km/h ?
-2. Durée pour parcourir $50$ km à la vitesse moyenne de $20$ km/h ?
-3. Vitesse moyenne si on parcourt $110$ km en 1 h ?
-4. Distance parcourue en 2 h à la vitesse moyenne de $60$ km/h ?
-5. Durée pour parcourir $24$ km à la vitesse moyenne de $12$ km/h ?
-6. Durée pour parcourir $10$ km à la vitesse moyenne de $20$ km/h ?
+1. Combien de temps faut-il pour parcourir $240$ km à la vitesse moyenne de $80$ km/h ?
+2. Combien de temps faut-il pour parcourir $50$ km à la vitesse moyenne de $20$ km/h ?
+3. Quelle est la vitesse moyenne si on parcourt $110$ km en 1 h ?
+4. Quelle distance parcourt-on en 2 h à la vitesse moyenne de $60$ km/h ?
+5. Combien de temps faut-il pour parcourir $24$ km à la vitesse moyenne de $12$ km/h ?
+6. Combien de temps faut-il pour parcourir $10$ km à la vitesse moyenne de $20$ km/h ?
 
 ::: corrige
-1. $240 \div 80 = 3$ h, soit 3 h
+1. $240 \div 80 = 3$ h
 2. $50 \div 20 = 2{,}5$ h, soit 2 h 30 min
 3. $110 \div 1 = 110$ km/h
 4. $2 \times 60 = 120$ km
-5. $24 \div 12 = 2$ h, soit 2 h
+5. $24 \div 12 = 2$ h
 6. $10 \div 20 = 0{,}5$ h, soit 30 min
 :::
 
 #### Exercice Vitesse, distance, durée 2
 Répondre à chaque question.
-1. Distance parcourue en 2 h 30 min à la vitesse moyenne de $24$ km/h ?
-2. Distance parcourue en 30 min à la vitesse moyenne de $20$ km/h ?
-3. Distance parcourue en 1 h 30 min à la vitesse moyenne de $30$ km/h ?
-4. Distance parcourue en 2 h 30 min à la vitesse moyenne de $100$ km/h ?
-5. Distance parcourue en 2 h 30 min à la vitesse moyenne de $60$ km/h ?
-6. Vitesse moyenne si on parcourt $220$ km en 2 h ?
+1. Quelle distance parcourt-on en 2 h 30 min à la vitesse moyenne de $24$ km/h ?
+2. Quelle distance parcourt-on en 30 min à la vitesse moyenne de $20$ km/h ?
+3. Quelle distance parcourt-on en 1 h 30 min à la vitesse moyenne de $30$ km/h ?
+4. Quelle distance parcourt-on en 2 h 30 min à la vitesse moyenne de $100$ km/h ?
+5. Quelle distance parcourt-on en 2 h 30 min à la vitesse moyenne de $60$ km/h ?
+6. Quelle est la vitesse moyenne si on parcourt $220$ km en 2 h ?
 
 ::: corrige
 1. $2{,}5 \times 24 = 60$ km
@@ -269,12 +269,12 @@ Répondre à chaque question.
 
 #### Exercice Vitesse, distance, durée 3
 Répondre à chaque question.
-1. Distance parcourue en 2 h 30 min à la vitesse moyenne de $15$ km/h ?
-2. Distance parcourue en 3 h à la vitesse moyenne de $70$ km/h ?
-3. Distance parcourue en 1 h 30 min à la vitesse moyenne de $4$ km/h ?
-4. Vitesse moyenne si on parcourt $160$ km en 2 h ?
-5. Durée pour parcourir $55$ km à la vitesse moyenne de $110$ km/h ?
-6. Vitesse moyenne si on parcourt $120$ km en 2 h ?
+1. Quelle distance parcourt-on en 2 h 30 min à la vitesse moyenne de $15$ km/h ?
+2. Quelle distance parcourt-on en 3 h à la vitesse moyenne de $70$ km/h ?
+3. Quelle distance parcourt-on en 1 h 30 min à la vitesse moyenne de $4$ km/h ?
+4. Quelle est la vitesse moyenne si on parcourt $160$ km en 2 h ?
+5. Combien de temps faut-il pour parcourir $55$ km à la vitesse moyenne de $110$ km/h ?
+6. Quelle est la vitesse moyenne si on parcourt $120$ km en 2 h ?
 
 ::: corrige
 1. $2{,}5 \times 15 = 37{,}5$ km

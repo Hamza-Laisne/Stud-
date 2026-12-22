@@ -28,8 +28,8 @@ $10^{-3}$ n’est pas un nombre négatif : c’est un nombre positif, très peti
 :::
 
 ::: prop Multiplier par une puissance de 10
-- Multiplier par $10^n$, c’est multiplier $n$ fois par $10$ : le nombre devient plus grand.
-- Multiplier par $10^{-n}$, c’est diviser $n$ fois par $10$ : le nombre devient plus petit.
+- Multiplier par $10^n$, c’est multiplier $n$ fois par $10$ : un nombre positif devient plus grand.
+- Multiplier par $10^{-n}$, c’est diviser $n$ fois par $10$ : un nombre positif devient plus petit.
 :::
 
 ::: exemple

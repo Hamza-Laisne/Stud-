@@ -348,10 +348,10 @@ Calculer.
 6. Quel pourcentage représentent $29$ sur $40$ ?
 
 ::: corrige
-1. $\dfrac{5}{100} \times 30 = 1{,}5$ et $30 - 1{,}5 = 28{,}5$, soit $28{,}5$ €
+1. $\dfrac{5}{100} \times 30 = 1{,}5$ et $30 - 1{,}5 = 28{,}5$, soit $28{,}50$ €
 2. $\dfrac{12}{100} \times 210 = 25{,}2$
 3. $\dfrac{40}{100} \times 120 = 48$ et $120 - 48 = 72$, soit $72$ €
-4. $\dfrac{15}{100} \times 50 = 7{,}5$ et $50 - 7{,}5 = 42{,}5$, soit $42{,}5$ €
+4. $\dfrac{15}{100} \times 50 = 7{,}5$ et $50 - 7{,}5 = 42{,}5$, soit $42{,}50$ €
 5. $\dfrac{3}{40} \times 100 = 7{,}5$, soit $7{,}5\,\%$
 6. $\dfrac{29}{40} \times 100 = 72{,}5$, soit $72{,}5\,\%$
 :::

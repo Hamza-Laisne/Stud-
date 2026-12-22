@@ -301,13 +301,13 @@ Dire si chaque affirmation est vraie ou fausse. Justifier.
 :::
 
 #### Exercice Le carrelage
-Le sol d’une pièce rectangulaire mesure $540$ cm sur $360$ cm. On veut le recouvrir avec des dalles carrées entières, toutes identiques, les plus grandes possible.
+Le sol d’une pièce rectangulaire mesure $315$ cm sur $270$ cm. On veut le recouvrir avec des dalles carrées entières, toutes identiques, les plus grandes possible.
 1. Quelle est la mesure du côté d’une dalle ?
 2. Combien faut-il de dalles ?
 
 ::: corrige
-1. $540 = 2^2 \times 3^3 \times 5$ et $360 = 2^3 \times 3^2 \times 5$. Le plus grand diviseur commun est $2^2 \times 3^2 \times 5 = 180$. Une dalle mesure $180$ cm de côté.
-2. $540 \div 180 = 3$ et $360 \div 180 = 2$. Il faut $3 \times 2 = 6$ dalles.
+1. $315 = 3^2 \times 5 \times 7$ et $270 = 2 \times 3^3 \times 5$. Le plus grand diviseur commun est $3^2 \times 5 = 45$. Une dalle mesure $45$ cm de côté.
+2. $315 \div 45 = 7$ et $270 \div 45 = 6$. Il faut $7 \times 6 = 42$ dalles.
 :::
 
 #### Exercice Défi

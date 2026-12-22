@@ -14,6 +14,7 @@ th,td{border:1.5px solid var(--ink);padding:4px 10px;text-align:center}
 th{background:var(--paper)}
 code{font-size:9.5pt;background:var(--paper);padding:1px 4px;border-radius:4px}
 .katex{font-size:1.06em}
+.katex .unite{font-family:Inter,sans-serif;font-size:.9434em;white-space:nowrap}
 .katex-display{margin:.6em 0;overflow-x:auto;overflow-y:hidden}
 
 /* Couverture */

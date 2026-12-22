@@ -225,17 +225,17 @@ Calculer la nouvelle mesure.
 Calculer la nouvelle mesure.
 1. Un volume de $60$ cm³ ; agrandissement de rapport $4$
 2. Un volume de $36$ cm³ ; réduction de rapport $0{,}2$
-3. Une aire de $68$ cm² ; réduction de rapport $0{,}2$
+3. Une aire de $50$ cm² ; réduction de rapport $0{,}4$
 4. Une longueur de $10$ cm ; agrandissement de rapport $3$
-5. Une aire de $64$ cm² ; réduction de rapport $0{,}2$
+5. Une aire de $45$ cm² ; agrandissement de rapport $2$
 6. Une longueur de $14$ cm ; réduction de rapport $0{,}5$
 
 ::: corrige
 1. $60 \times 4^3 = 3\,840$ cm³
 2. $36 \times 0{,}2^3 = 0{,}288$ cm³
-3. $68 \times 0{,}2^2 = 2{,}72$ cm²
+3. $50 \times 0{,}4^2 = 8$ cm²
 4. $10 \times 3 = 30$ cm
-5. $64 \times 0{,}2^2 = 2{,}56$ cm²
+5. $45 \times 2^2 = 180$ cm²
 6. $14 \times 0{,}5 = 7$ cm
 :::
 

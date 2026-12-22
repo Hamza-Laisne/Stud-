@@ -26,6 +26,10 @@ const files = [];
         if (worst < -0.5) out.push('TROP SERRÉ : [' + ks[i].textContent.slice(0,25) + '] / [' + ks[j].textContent.slice(0,25) + '] écart=' + worst.toFixed(1));
       }
       for (const k of ks) if (!k.closest('.katex-display') && k.getClientRects().length > 1 && k.querySelector('.mfrac')) out.push('FRACTION COUPÉE EN FIN DE LIGNE : [' + k.textContent.slice(0,40) + ']');
+      for (const k of ks) { let s = k.nextSibling || (k.parentElement.classList.contains('nw') && k.parentElement.nextSibling); if (!s || s.nodeType !== 3) continue;
+        const m = s.textContent.match(/^(e|\s(?:[kcdm]?m[²³]?(?:\/[hs])?|[km]?g(?:\/\S+)?|[mcd]?L(?:\/\S+)?|h|min|s|€|°C|kWh?|t))(?![\p{L}\p{N}’'\/])/u); if (!m) continue;
+        const r = document.createRange(); r.setStart(s, m[0].length - 1); r.setEnd(s, m[0].length); const u = r.getBoundingClientRect(), g = [...k.getClientRects()].pop(), bs = k.querySelectorAll('.base'), q = bs.length ? bs[bs.length-1].getBoundingClientRect() : g;
+        if (u.left < q.left) out.push('UNITÉ SÉPARÉE : [' + k.textContent.slice(-15) + m[0] + '] ' + txt(k)); }
       for (const d of document.querySelectorAll('.katex-display')) if (d.scrollWidth > d.clientWidth + 2) out.push('FORMULE COUPÉE : ' + txt(d));
       for (const t of document.querySelectorAll('table')) { const p = t.parentElement; if (t.getBoundingClientRect().right > p.getBoundingClientRect().right + 2) out.push('TABLEAU TROP LARGE : ' + t.textContent.slice(0,60)); }
       for (const s of document.querySelectorAll('svg')) { const p = s.parentElement; if (s.getBoundingClientRect().right > document.body.getBoundingClientRect().right + 2) out.push('FIGURE TROP LARGE'); }
