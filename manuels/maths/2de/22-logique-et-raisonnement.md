@@ -275,7 +275,7 @@ Dans un tableur, une ligne est sélectionnée si la condition suivante est vraie
 3. Les trois : Nour a moins de $26$ ans, Paul habite à Paris, et Inès vérifie les deux critères.
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice Contrôle, sujet 1 {Contrôle}
 1. $A = \{1 \,;\, 3 \,;\, 5 \,;\, 7\}$ et $B = \{3 \,;\, 4 \,;\, 5\}$. Écrire $A \cap B$ et $A \cup B$. Combien d’éléments a $A \times B$ ?
 2. Écrire la négation de : « Pour tout réel $x$, $x + 1 > 0$. » Laquelle des deux propositions est vraie ?
 3. Écrire la réciproque et la contraposée de : « Si $ABCD$ est un losange, alors ses diagonales sont perpendiculaires. » La réciproque est-elle vraie ?
@@ -286,6 +286,21 @@ Dans un tableur, une ligne est sélectionnée si la condition suivante est vraie
 2. « Il existe un réel $x$ tel que $x + 1 \leqslant 0$. » C’est cette négation qui est vraie : par exemple $x = -2$.
 3. Réciproque : « Si les diagonales de $ABCD$ sont perpendiculaires, alors $ABCD$ est un losange. » Contraposée : « Si les diagonales de $ABCD$ ne sont pas perpendiculaires, alors $ABCD$ n’est pas un losange. » La réciproque est fausse : un cerf-volant a des diagonales perpendiculaires sans être toujours un losange.
 4. $(2a + 1)(2b + 1) = 4ab + 2a + 2b + 1 = 2(2ab + a + b) + 1$, avec $a$ et $b$ entiers : le produit est impair.
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+1. $E$ est l’ensemble des entiers de $1$ à $12$. $A$ est l’ensemble des multiples de $3$ qui sont dans $E$, et $B$ est l’ensemble des diviseurs positifs de $12$. Écrire $A$, $B$, $A \cap B$, $A \cup B$ et $\overline{B}$.
+2. Écrire la négation de : « $x < -1$ ou $x \geqslant 4$ ».
+3. Écrire la négation de : « Tous les nombres premiers sont impairs. » Laquelle des deux propositions est vraie ?
+4. Écrire la réciproque et la contraposée de : « Si un quadrilatère est un rectangle, alors ses diagonales ont la même longueur. » La réciproque est-elle vraie ?
+5. $n$ est un entier. Démontrer par contraposée : « Si $5n + 2$ est impair, alors $n$ est impair. »
+
+::: corrige
+1. $A = \{3 \,;\, 6 \,;\, 9 \,;\, 12\}$ ; $B = \{1 \,;\, 2 \,;\, 3 \,;\, 4 \,;\, 6 \,;\, 12\}$ ; $A \cap B = \{3 \,;\, 6 \,;\, 12\}$ ; $A \cup B = \{1 \,;\, 2 \,;\, 3 \,;\, 4 \,;\, 6 \,;\, 9 \,;\, 12\}$ ; $\overline{B} = \{5 \,;\, 7 \,;\, 8 \,;\, 9 \,;\, 10 \,;\, 11\}$.
+2. « $x \geqslant -1$ et $x < 4$ », c’est-à-dire $x \in [-1 \,;\, 4[$.
+3. « Au moins un nombre premier n’est pas impair. » C’est cette négation qui est vraie : $2$ est premier et pair.
+4. Réciproque : « Si les diagonales d’un quadrilatère ont la même longueur, alors c’est un rectangle. » Contraposée : « Si les diagonales d’un quadrilatère n’ont pas la même longueur, alors ce n’est pas un rectangle. » La réciproque est fausse : un trapèze isocèle a des diagonales de même longueur sans être toujours un rectangle.
+5. On démontre : « si $n$ est pair, alors $5n + 2$ est pair ». Si $n$ est pair, $n = 2k$ avec $k$ entier, et $5n + 2 = 10k + 2 = 2(5k + 1)$. Donc $5n + 2$ est pair.
 :::
 
 #### Exercice Défi {Approfondissement}

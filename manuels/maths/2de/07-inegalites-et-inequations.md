@@ -276,7 +276,7 @@ Un artisan fabrique des bougies. Il a $180$ € de frais fixes par mois, et chaq
 3. $4{,}5n \geqslant 680$, donc $n \geqslant 151{,}1\ldots$ : au minimum $152$ bougies.
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice Contrôle, sujet 1 {Contrôle}
 1. Comparer $\dfrac{9}{13}$ et $\dfrac{7}{10}$.
 2. On sait que $-2 < x \leqslant 3$. Encadrer $1 - 4x$.
 3. Résoudre $5 - 3x \geqslant 11$, puis $4x + 1 < 6x - 8$.
@@ -287,6 +287,21 @@ Un artisan fabrique des bougies. Il a $180$ € de frais fixes par mois, et chaq
 2. $-12 \leqslant -4x < 8$, donc $-11 \leqslant 1 - 4x < 9$.
 3. $-3x \geqslant 6$, donc $x \leqslant -2$ : $S = ]-\infty \,;\, -2]$. $-2x < -9$, donc $x > \dfrac{9}{2}$ : $S = \left]\dfrac{9}{2} \,;\, +\infty\right[$.
 4. $24 + 6{,}5n < 9{,}5n$, donc $24 < 3n$ et $n > 8$ : à partir de $9$ places.
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+1. Comparer $\dfrac{5}{8}$ et $\dfrac{7}{11}$.
+2. $a$ et $b$ sont deux réels tels que $a < b$. Comparer $-3a + 2$ et $-3b + 2$.
+3. On sait que $-1 \leqslant x < 4$. Encadrer $2x - 5$, puis $3 - x$.
+4. Résoudre $7x - 4 > 10$, puis $2 - 5x \leqslant 3x + 10$.
+5. Pour des flyers, l’imprimeur A demande $45$ € de frais, puis $0{,}08$ € par flyer. L’imprimeur B demande $0{,}14$ € par flyer, sans frais. À partir de combien de flyers l’imprimeur A est-il moins cher ?
+
+::: corrige
+1. $\dfrac{55}{88} - \dfrac{56}{88} = -\dfrac{1}{88} < 0$, donc $\dfrac{5}{8} < \dfrac{7}{11}$.
+2. On multiplie par $-3$, qui est négatif : $-3a > -3b$, donc $-3a + 2 > -3b + 2$.
+3. $-2 \leqslant 2x < 8$, donc $-7 \leqslant 2x - 5 < 3$. $-4 < -x \leqslant 1$, donc $-1 < 3 - x \leqslant 4$.
+4. $7x > 14$, donc $x > 2$ : $S = ]2 \,;\, +\infty[$. $-8x \leqslant 8$, donc $x \geqslant -1$ : $S = [-1 \,;\, +\infty[$.
+5. $45 + 0{,}08n < 0{,}14n$, donc $45 < 0{,}06n$ et $n > 750$ : à partir de $751$ flyers.
 :::
 
 #### Exercice Défi {Approfondissement}

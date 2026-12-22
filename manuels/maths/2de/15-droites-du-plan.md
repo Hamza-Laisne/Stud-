@@ -265,7 +265,7 @@ Un panneau indique une pente de $8$ % : la route monte de $8$ m quand on avance 
 3. D’après le théorème de Pythagore : $\sqrt{350^2 + 28^2} = \sqrt{123\,284} \approx 351{,}1$ m.
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice Contrôle, sujet 1 {Contrôle}
 On donne $A(-2 \,;\, 3)$, $B(4 \,;\, 0)$ et la droite $d$ d’équation $x - y - 1 = 0$.
 1. Déterminer une équation cartésienne de $(AB)$.
 2. Donner l’équation réduite de $(AB)$ et celle de $d$.
@@ -277,6 +277,20 @@ On donne $A(-2 \,;\, 3)$, $B(4 \,;\, 0)$ et la droite $d$ d’équation $x - y -
 2. $(AB)$ : $y = -\dfrac{1}{2}x + 2$. $d$ : $y = x - 1$.
 3. Les pentes $-\dfrac{1}{2}$ et $1$ sont différentes : les droites sont sécantes. $-\dfrac{1}{2}x + 2 = x - 1$ donne $\dfrac{3}{2}x = 3$, donc $x = 2$ et $y = 1$ : $(2 \,;\, 1)$.
 4. $y = x + p$ et $3 = -2 + p$, donc $p = 5$ : $y = x + 5$.
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+On donne $A(1 \,;\, 5)$, $B(3 \,;\, -1)$ et la droite $d$ d’équation $2x - y - 2 = 0$.
+1. Déterminer l’équation réduite de $(AB)$.
+2. Le point $C(-1 \,;\, -4)$ est-il sur $d$ ? Donner un vecteur directeur et la pente de $d$.
+3. Calculer les coordonnées du point d’intersection de $(AB)$ et de $d$.
+4. Déterminer l’équation réduite de la parallèle à $(AB)$ qui passe par $E(2 \,;\, -4)$.
+
+::: corrige
+1. $m = \dfrac{-1 - 5}{3 - 1} = -3$. $5 = -3 \times 1 + p$, donc $p = 8$ : $y = -3x + 8$.
+2. $2 \times (-1) - (-4) - 2 = -2 + 4 - 2 = 0$ : oui, $C$ est sur $d$. Un vecteur directeur de $d$ est $\vec{u}\dbinom{1}{2}$, et la pente est $2$ (équation réduite : $y = 2x - 2$).
+3. $-3x + 8 = 2x - 2$ donne $-5x = -10$, donc $x = 2$ et $y = 2$ : $(2 \,;\, 2)$.
+4. $y = -3x + p$ et $-4 = -6 + p$, donc $p = 2$ : $y = -3x + 2$.
 :::
 
 #### Exercice Défi {Approfondissement}

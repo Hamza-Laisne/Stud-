@@ -138,6 +138,18 @@ Lina a $12$ de moyenne après $4$ contrôles de même coefficient.
 2. $\dfrac{48 + x}{5} = 14$ donne $x = 22$ : ce n’est pas possible.
 :::
 
+#### Exercice La moyenne de deux groupes
+Dans un lycée, deux classes ont fait le même devoir. Les $24$ élèves de la 2de A ont $11$ de moyenne. Les $26$ élèves de la 2de B ont $13$ de moyenne.
+1. Calculer la moyenne de l’ensemble des $50$ élèves.
+2. Pourquoi cette moyenne n’est-elle pas égale à $12$ ?
+3. Un élève absent de la 2de A rattrape le devoir et obtient $16$. Quelle est la nouvelle moyenne de la 2de A ?
+
+::: corrige
+1. $\dfrac{24 \times 11 + 26 \times 13}{50} = \dfrac{602}{50} = 12{,}04$
+2. Les deux classes n’ont pas le même effectif. La 2de B, plus nombreuse, compte un peu plus dans la moyenne.
+3. $\dfrac{24 \times 11 + 16}{25} = \dfrac{280}{25} = 11{,}2$
+:::
+
 ### Niveau 2 · Quartiles et boîtes à moustaches
 
 #### Exercice {Échauffement}
@@ -174,6 +186,49 @@ Les boîtes à moustaches résument les notes de deux classes à un même devoir
 4. Vrai : au moins $50$ % des valeurs sont comprises entre $Q_1 = 10$ et $Q_3 = 12$.
 :::
 
+#### Exercice Les livres lus
+On a demandé à $40$ élèves combien de livres ils ont lus pendant l’année.
+
+| Livres lus | $0$ | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Nombre d’élèves | $4$ | $7$ | $9$ | $8$ | $6$ | $4$ | $2$ |
+
+1. Calculer les effectifs cumulés croissants.
+2. Déterminer la médiane.
+3. Déterminer $Q_1$, $Q_3$ et l’écart interquartile.
+4. Calculer la moyenne, arrondie au dixième.
+5. Recopier et compléter : « Au moins $75$ % des élèves ont lu … livres ou moins. »
+
+::: corrige
+1. $4$ ; $11$ ; $20$ ; $28$ ; $34$ ; $38$ ; $40$
+2. La médiane est la moyenne des 20e et 21e valeurs. La 20e est $2$ et la 21e est $3$ : $Me = 2{,}5$.
+3. $40 \times 0{,}25 = 10$ : $Q_1$ est la 10e valeur, $1$. $40 \times 0{,}75 = 30$ : $Q_3$ est la 30e valeur, $4$. Écart interquartile : $4 - 1 = 3$.
+4. $\dfrac{0 \times 4 + 1 \times 7 + 2 \times 9 + 3 \times 8 + 4 \times 6 + 5 \times 4 + 6 \times 2}{40} = \dfrac{105}{40} \approx 2{,}6$ livres
+5. $Q_3 = 4$ : au moins $75$ % des élèves ont lu $4$ livres ou moins.
+:::
+
+#### Exercice Quel bus choisir ?
+Nadia peut prendre deux lignes de bus pour aller au lycée. Elle a relevé les durées de trajet, en minutes.
+
+| | Minimum | $Q_1$ | Médiane | $Q_3$ | Maximum |
+|:-:|:-:|:-:|:-:|:-:|:-:|
+| Ligne A | $12$ | $18$ | $22$ | $26$ | $40$ |
+| Ligne B | $15$ | $20$ | $21$ | $23$ | $28$ |
+
+1. Construire les deux boîtes à moustaches sur le même axe gradué.
+2. Comparer les deux lignes avec la médiane et l’écart interquartile.
+3. Nadia arrive en retard si le trajet dure plus de $25$ min. Quelle ligne lui conseiller ? Justifier avec les quartiles.
+
+::: corrige
+1. Les boîtes :
+
+<figure class="fig"><svg viewBox="0 0 464 128" width="464" height="128" font-family="Inter"><line x1="90.0" y1="10.0" x2="90.0" y2="106.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="90.0" y="121.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">10</text><line x1="112.0" y1="10.0" x2="112.0" y2="106.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="112.0" y="121.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">12</text><line x1="134.0" y1="10.0" x2="134.0" y2="106.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="134.0" y="121.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">14</text><line x1="156.0" y1="10.0" x2="156.0" y2="106.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="156.0" y="121.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">16</text><line x1="178.0" y1="10.0" x2="178.0" y2="106.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="178.0" y="121.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">18</text><line x1="200.0" y1="10.0" x2="200.0" y2="106.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="200.0" y="121.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">20</text><line x1="222.0" y1="10.0" x2="222.0" y2="106.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="222.0" y="121.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">22</text><line x1="244.0" y1="10.0" x2="244.0" y2="106.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="244.0" y="121.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">24</text><line x1="266.0" y1="10.0" x2="266.0" y2="106.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="266.0" y="121.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">26</text><line x1="288.0" y1="10.0" x2="288.0" y2="106.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="288.0" y="121.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">28</text><line x1="310.0" y1="10.0" x2="310.0" y2="106.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="310.0" y="121.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">30</text><line x1="332.0" y1="10.0" x2="332.0" y2="106.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="332.0" y="121.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">32</text><line x1="354.0" y1="10.0" x2="354.0" y2="106.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="354.0" y="121.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">34</text><line x1="376.0" y1="10.0" x2="376.0" y2="106.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="376.0" y="121.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">36</text><line x1="398.0" y1="10.0" x2="398.0" y2="106.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="398.0" y="121.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">38</text><line x1="420.0" y1="10.0" x2="420.0" y2="106.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="420.0" y="121.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">40</text><line x1="442.0" y1="10.0" x2="442.0" y2="106.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="442.0" y="121.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">42</text><text x="76.0" y="39.0" fill="#0A0F1F" font-size="12" text-anchor="end" font-weight="600">Ligne A</text><line x1="112.0" y1="34.0" x2="178.0" y2="34.0" stroke="#0A0F1F" stroke-width="1.7"/><line x1="266.0" y1="34.0" x2="420.0" y2="34.0" stroke="#0A0F1F" stroke-width="1.7"/><line x1="112.0" y1="26.0" x2="112.0" y2="42.0" stroke="#0A0F1F" stroke-width="1.7"/><line x1="420.0" y1="26.0" x2="420.0" y2="42.0" stroke="#0A0F1F" stroke-width="1.7"/><rect x="178.0" y="21" width="88.0" height="26" fill="#C9D6FF" stroke="#0A0F1F" stroke-width="1.7"/><line x1="222.0" y1="21.0" x2="222.0" y2="47.0" stroke="#FF5A4E" stroke-width="2.6"/><text x="76.0" y="85.0" fill="#0A0F1F" font-size="12" text-anchor="end" font-weight="600">Ligne B</text><line x1="145.0" y1="80.0" x2="200.0" y2="80.0" stroke="#0A0F1F" stroke-width="1.7"/><line x1="233.0" y1="80.0" x2="288.0" y2="80.0" stroke="#0A0F1F" stroke-width="1.7"/><line x1="145.0" y1="72.0" x2="145.0" y2="88.0" stroke="#0A0F1F" stroke-width="1.7"/><line x1="288.0" y1="72.0" x2="288.0" y2="88.0" stroke="#0A0F1F" stroke-width="1.7"/><rect x="200.0" y="67" width="33.0" height="26" fill="#C9D6FF" stroke="#0A0F1F" stroke-width="1.7"/><line x1="211.0" y1="67.0" x2="211.0" y2="93.0" stroke="#FF5A4E" stroke-width="2.6"/><line x1="90.0" y1="106.0" x2="442.0" y2="106.0" stroke="#0A0F1F" stroke-width="1.6"/></svg></figure>
+
+
+2. Les médianes sont proches : $22$ min et $21$ min. L’écart interquartile est de $26 - 18 = 8$ min pour la ligne A et de $23 - 20 = 3$ min pour la ligne B. Les durées de la ligne B sont beaucoup plus régulières.
+3. La ligne B : $Q_3 = 23$, donc au moins $75$ % des trajets durent $23$ min ou moins. Avec la ligne A, $Q_3 = 26$, donc au moins un quart des trajets durent $26$ min ou plus : Nadia serait en retard au moins une fois sur quatre.
+:::
+
 ### Niveau 3 · Écart type et classes
 
 #### Exercice Sans calculatrice {Échauffement}
@@ -190,6 +245,25 @@ Voici trois séries de $5$ valeurs.
 1. Les trois moyennes sont égales à $10$.
 2. A, puis B, puis C. L’écart type de la série A est $0$ : toutes les valeurs sont égales à la moyenne.
 3. $s = \sqrt{\dfrac{(-2)^2 + (-1)^2 + 0^2 + 1^2 + 2^2}{5}} = \sqrt{\dfrac{10}{5}} = \sqrt{2} \approx 1{,}41$
+:::
+
+#### Exercice Le saut en longueur
+Voici les cinq sauts de deux athlètes, en mètres.
+- Kenza : $6{,}1$ ; $6{,}3$ ; $6{,}4$ ; $6{,}5$ ; $6{,}7$
+- Maël : $5{,}8$ ; $6{,}2$ ; $6{,}4$ ; $6{,}6$ ; $7{,}0$
+
+1. Calculer la moyenne de chaque série.
+2. Calculer l’écart type de chaque série.
+3. Qui est le plus régulier des deux ?
+4. Dans un concours, seul le meilleur saut compte. Qui aurait gagné avec ces sauts ?
+
+::: corrige
+1. Kenza : $\dfrac{32}{5} = 6{,}4$ m. Maël : $\dfrac{32}{5} = 6{,}4$ m. Les moyennes sont égales.
+2. Kenza : $s = \sqrt{\dfrac{(-0{,}3)^2 + (-0{,}1)^2 + 0^2 + 0{,}1^2 + 0{,}3^2}{5}} = \sqrt{\dfrac{0{,}2}{5}} = \sqrt{0{,}04} = 0{,}2$ m.
+
+   Maël : $s = \sqrt{\dfrac{(-0{,}6)^2 + (-0{,}2)^2 + 0^2 + 0{,}2^2 + 0{,}6^2}{5}} = \sqrt{\dfrac{0{,}8}{5}} = \sqrt{0{,}16} = 0{,}4$ m.
+3. Kenza : son écart type est deux fois plus petit.
+4. Maël, avec un saut de $7{,}0$ m contre $6{,}7$ m.
 :::
 
 #### Exercice Deux machines
@@ -265,6 +339,31 @@ On a mesuré la masse de $200$ pommes, en grammes.
 4. $\dfrac{20 \times 110 + 50 \times 130 + 80 \times 150 + 40 \times 170 + 10 \times 190}{200} = \dfrac{29\,400}{200} = 147$ g
 :::
 
+#### Exercice Le contrôle de vitesse
+Un radar mesure la vitesse de $50$ véhicules sur une route limitée à $50$ km/h.
+
+| Vitesse (km/h) | $[30 \,;\, 40[$ | $[40 \,;\, 50[$ | $[50 \,;\, 60[$ | $[60 \,;\, 70[$ |
+|:-:|:-:|:-:|:-:|:-:|
+| Effectif | $8$ | $22$ | $14$ | $6$ |
+
+1. Représenter cette série par un histogramme.
+2. Quel est le pourcentage de véhicules dont la vitesse est de $50$ km/h ou plus ?
+3. Calculer une valeur approchée de la vitesse moyenne.
+4. Quelle est la classe médiane ?
+5. Un journaliste écrit : « La vitesse moyenne est inférieure à $50$ km/h, donc tout le monde respecte la limite. » Que faut-il en penser ?
+
+::: corrige
+1. L’histogramme :
+
+<figure class="fig"><svg viewBox="0 0 286 196" width="286" height="196" font-family="Inter"><line x1="44.0" y1="158.0" x2="268.0" y2="158.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="38.0" y="162.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">0</text><line x1="44.0" y1="136.0" x2="268.0" y2="136.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="38.0" y="140.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">4</text><line x1="44.0" y1="114.0" x2="268.0" y2="114.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="38.0" y="118.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">8</text><line x1="44.0" y1="92.0" x2="268.0" y2="92.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="38.0" y="96.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">12</text><line x1="44.0" y1="70.0" x2="268.0" y2="70.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="38.0" y="74.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">16</text><line x1="44.0" y1="48.0" x2="268.0" y2="48.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="38.0" y="52.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">20</text><line x1="44.0" y1="26.0" x2="268.0" y2="26.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="38.0" y="30.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="400">24</text><rect x="44" y="114.0" width="54" height="44.0" fill="#C9D6FF" stroke="#0A0F1F" stroke-width="1.5"/><rect x="98" y="37.0" width="54" height="121.0" fill="#C9D6FF" stroke="#0A0F1F" stroke-width="1.5"/><rect x="152" y="81.0" width="54" height="77.0" fill="#C9D6FF" stroke="#0A0F1F" stroke-width="1.5"/><rect x="206" y="125.0" width="54" height="33.0" fill="#C9D6FF" stroke="#0A0F1F" stroke-width="1.5"/><text x="44.0" y="173.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">30</text><text x="98.0" y="173.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">40</text><text x="152.0" y="173.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">50</text><text x="206.0" y="173.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">60</text><text x="260.0" y="173.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">70</text><line x1="44.0" y1="158.0" x2="272.0" y2="158.0" stroke="#0A0F1F" stroke-width="1.7"/><line x1="44.0" y1="158.0" x2="44.0" y2="18.0" stroke="#0A0F1F" stroke-width="1.7"/><text x="6.0" y="11.0" fill="#0A0F1F" font-size="11" text-anchor="start" font-weight="600">Effectif</text><text x="152.0" y="189.0" fill="#0A0F1F" font-size="11" text-anchor="middle" font-weight="600">Vitesse (km/h)</text></svg></figure>
+
+
+2. $\dfrac{14 + 6}{50} = 0{,}4$, soit $40$ %.
+3. Les centres sont $35$ ; $45$ ; $55$ ; $65$. $\dfrac{8 \times 35 + 22 \times 45 + 14 \times 55 + 6 \times 65}{50} = \dfrac{2\,430}{50} = 48{,}6$ km/h.
+4. Fréquences cumulées : $16$ % ; $60$ % ; $88$ % ; $100$ %. On atteint $50$ % dans la classe $[40 \,;\, 50[$.
+5. C’est faux : la moyenne est bien inférieure à $50$ km/h, mais $20$ véhicules sur $50$ roulent à $50$ km/h ou plus, dont $6$ à au moins $60$ km/h. La moyenne ne dit rien de chaque véhicule.
+:::
+
 #### Exercice Une fonction Python {Algorithmique}
 La fonction suivante reçoit une liste de nombres.
 
@@ -285,7 +384,7 @@ def mystere(liste):
 2. Elle calcule la moyenne de la liste.
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice Contrôle, sujet 1 {Contrôle}
 Voici les températures maximales relevées pendant $20$ jours, en °C.
 
 | Température | $14$ | $15$ | $16$ | $17$ | $18$ | $20$ | $24$ |
@@ -302,6 +401,33 @@ Voici les températures maximales relevées pendant $20$ jours, en °C.
 2. Médiane : moyenne des 10e et 11e valeurs. Effectifs cumulés : $2$ ; $5$ ; $10$ ; $14$ ; $17$ ; $19$ ; $20$. La 10e est $16$ et la 11e est $17$ : $Me = 16{,}5$ °C. $20 \times 0{,}25 = 5$ : $Q_1$ est la 5e valeur, $15$ °C. $20 \times 0{,}75 = 15$ : $Q_3$ est la 15e valeur, $18$ °C. Écart interquartile : $3$ °C.
 3. $s \approx 2{,}3$ °C
 4. On remplace une valeur par une valeur plus petite : la somme diminue, donc la moyenne diminue.
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+Voici les notes des $25$ élèves d’une classe à un devoir.
+
+| Note | $6$ | $8$ | $10$ | $12$ | $14$ | $15$ |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Effectif | $2$ | $4$ | $6$ | $5$ | $4$ | $4$ |
+
+1. Calculer la moyenne de la classe.
+2. Déterminer la médiane, $Q_1$, $Q_3$ et l’écart interquartile.
+3. Construire la boîte à moustaches de cette série.
+4. Avec la calculatrice, donner l’écart type.
+5. Le professeur ajoute $1$ point à toutes les notes. Quelle est la nouvelle moyenne ?
+6. Dans une autre classe, la moyenne de départ est aussi $11{,}2$, mais l’écart type est $4{,}1$. Comparer les deux classes.
+
+::: corrige
+1. $\dfrac{2 \times 6 + 4 \times 8 + 6 \times 10 + 5 \times 12 + 4 \times 14 + 4 \times 15}{25} = \dfrac{280}{25} = 11{,}2$
+2. Effectifs cumulés : $2$ ; $6$ ; $12$ ; $17$ ; $21$ ; $25$. La médiane est la 13e valeur : $Me = 12$. $25 \times 0{,}25 = 6{,}25$ : $Q_1$ est la 7e valeur, $10$. $25 \times 0{,}75 = 18{,}75$ : $Q_3$ est la 19e valeur, $14$. Écart interquartile : $14 - 10 = 4$.
+3. La boîte :
+
+<figure class="fig"><svg viewBox="0 0 448 82" width="448" height="82" font-family="Inter"><line x1="90.0" y1="10.0" x2="90.0" y2="60.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="90.0" y="75.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">4</text><line x1="114.0" y1="10.0" x2="114.0" y2="60.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="114.0" y="75.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">5</text><line x1="138.0" y1="10.0" x2="138.0" y2="60.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="138.0" y="75.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">6</text><line x1="162.0" y1="10.0" x2="162.0" y2="60.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="162.0" y="75.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">7</text><line x1="186.0" y1="10.0" x2="186.0" y2="60.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="186.0" y="75.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">8</text><line x1="210.0" y1="10.0" x2="210.0" y2="60.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="210.0" y="75.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">9</text><line x1="234.0" y1="10.0" x2="234.0" y2="60.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="234.0" y="75.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">10</text><line x1="258.0" y1="10.0" x2="258.0" y2="60.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="258.0" y="75.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">11</text><line x1="282.0" y1="10.0" x2="282.0" y2="60.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="282.0" y="75.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">12</text><line x1="306.0" y1="10.0" x2="306.0" y2="60.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="306.0" y="75.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">13</text><line x1="330.0" y1="10.0" x2="330.0" y2="60.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="330.0" y="75.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">14</text><line x1="354.0" y1="10.0" x2="354.0" y2="60.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="354.0" y="75.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">15</text><line x1="378.0" y1="10.0" x2="378.0" y2="60.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="378.0" y="75.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">16</text><line x1="402.0" y1="10.0" x2="402.0" y2="60.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="402.0" y="75.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">17</text><line x1="426.0" y1="10.0" x2="426.0" y2="60.0" stroke="#C9CFDF" stroke-width="0.8"/><text x="426.0" y="75.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="400">18</text><text x="76.0" y="39.0" fill="#0A0F1F" font-size="12" text-anchor="end" font-weight="600">Notes</text><line x1="138.0" y1="34.0" x2="234.0" y2="34.0" stroke="#0A0F1F" stroke-width="1.7"/><line x1="330.0" y1="34.0" x2="354.0" y2="34.0" stroke="#0A0F1F" stroke-width="1.7"/><line x1="138.0" y1="26.0" x2="138.0" y2="42.0" stroke="#0A0F1F" stroke-width="1.7"/><line x1="354.0" y1="26.0" x2="354.0" y2="42.0" stroke="#0A0F1F" stroke-width="1.7"/><rect x="234.0" y="21" width="96.0" height="26" fill="#C9D6FF" stroke="#0A0F1F" stroke-width="1.7"/><line x1="282.0" y1="21.0" x2="282.0" y2="47.0" stroke="#FF5A4E" stroke-width="2.6"/><line x1="90.0" y1="60.0" x2="426.0" y2="60.0" stroke="#0A0F1F" stroke-width="1.6"/></svg></figure>
+
+
+4. $s = 2{,}8$
+5. $11{,}2 + 1 = 12{,}2$
+6. Les moyennes sont égales, mais l’écart type est plus petit dans la première classe : ses notes sont plus regroupées autour de la moyenne.
 :::
 
 #### Exercice Défi {Approfondissement}

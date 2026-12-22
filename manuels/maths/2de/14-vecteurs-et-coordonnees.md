@@ -274,7 +274,7 @@ On calcule les coordonnées de $\overrightarrow{AB}$ et de $\overrightarrow{AC}$
 - `det = x1 * y2 - x2 * y1`
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice Contrôle, sujet 1 {Contrôle}
 On donne $A(-3 \,;\, 2)$, $B(1 \,;\, 4)$, $C(3 \,;\, 0)$ et $D(-1 \,;\, -2)$.
 1. Calculer les coordonnées de $\overrightarrow{AB}$ et de $\overrightarrow{DC}$. Que peut-on en déduire pour $ABCD$ ?
 2. Calculer $AB$, $BC$ et $AC$. Démontrer que $ABCD$ est un carré.
@@ -284,6 +284,20 @@ On donne $A(-3 \,;\, 2)$, $B(1 \,;\, 4)$, $C(3 \,;\, 0)$ et $D(-1 \,;\, -2)$.
 1. $\overrightarrow{AB}\dbinom{4}{2}$ et $\overrightarrow{DC}\dbinom{4}{2}$. Les vecteurs sont égaux : $ABCD$ est un parallélogramme.
 2. $AB = \sqrt{16 + 4} = \sqrt{20}$ ; $BC = \sqrt{2^2 + (-4)^2} = \sqrt{20}$ ; $AC = \sqrt{6^2 + (-2)^2} = \sqrt{40}$. $AB = BC$ : $ABCD$ est un losange. $AB^2 + BC^2 = 40 = AC^2$ : l’angle en $B$ est droit. Un losange qui a un angle droit est un carré.
 3. $\overrightarrow{AE}\dbinom{12}{6}$. $\det\left(\overrightarrow{AB} \,,\, \overrightarrow{AE}\right) = 4 \times 6 - 12 \times 2 = 0$ : oui, ils sont alignés.
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+On donne $A(-2 \,;\, -1)$, $B(4 \,;\, 1)$ et $C(-4 \,;\, 5)$.
+1. Calculer les coordonnées de $\overrightarrow{AB}$ et du milieu $M$ de $[AB]$.
+2. Calculer les coordonnées du point $D$ tel que $ABCD$ soit un parallélogramme.
+3. Calculer $AB$, $AC$ et $BC$ (valeurs exactes). Quelle est la nature du triangle $ABC$ ?
+4. Les vecteurs $\vec{u}\dbinom{3}{-2}$ et $\vec{v}\dbinom{-4{,}5}{3}$ sont-ils colinéaires ?
+
+::: corrige
+1. $\overrightarrow{AB}\dbinom{6}{2}$. $M\left(\dfrac{-2 + 4}{2} \,;\, \dfrac{-1 + 1}{2}\right)$, soit $M(1 \,;\, 0)$.
+2. $ABCD$ est un parallélogramme quand $\overrightarrow{AD} = \overrightarrow{BC}$. $\overrightarrow{BC}\dbinom{-8}{4}$, donc $x_D + 2 = -8$ et $y_D + 1 = 4$ : $D(-10 \,;\, 3)$.
+3. $AB = \sqrt{6^2 + 2^2} = \sqrt{40}$ ; $AC = \sqrt{(-2)^2 + 6^2} = \sqrt{40}$ ; $BC = \sqrt{(-8)^2 + 4^2} = \sqrt{80}$. $AB = AC$ et $AB^2 + AC^2 = 80 = BC^2$ : d’après la réciproque du théorème de Pythagore, $ABC$ est rectangle et isocèle en $A$.
+4. $\det\left(\vec{u} \,,\, \vec{v}\right) = 3 \times 3 - (-4{,}5) \times (-2) = 9 - 9 = 0$ : oui, ils sont colinéaires.
 :::
 
 #### Exercice Défi {Approfondissement}

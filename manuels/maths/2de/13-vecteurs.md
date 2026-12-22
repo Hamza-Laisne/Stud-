@@ -310,7 +310,7 @@ Un nageur traverse une rivière. Sa vitesse par rapport à l’eau est représen
 3. Il traverse à la vitesse de $1{,}2$ m/s dans la direction perpendiculaire aux rives : $60 \div 1{,}2 = 50$ s. Pendant ce temps, le courant le déporte de $0{,}5 \times 50 = 25$ m.
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice Contrôle, sujet 1 {Contrôle}
 1. Écrire sous la forme d’un seul vecteur : $\overrightarrow{BC} + \overrightarrow{AB}$, puis $\overrightarrow{MN} - \overrightarrow{PN}$.
 2. $ABCD$ est un parallélogramme. Démontrer que $\overrightarrow{AB} + \overrightarrow{AD} = \overrightarrow{AC}$.
 3. $I$ est le point tel que $\overrightarrow{IA} + \overrightarrow{IB} = \vec{0}$. Que représente $I$ pour le segment $[AB]$ ?
@@ -321,6 +321,19 @@ Un nageur traverse une rivière. Sa vitesse par rapport à l’eau est représen
 2. $ABCD$ est un parallélogramme, donc $\overrightarrow{AD} = \overrightarrow{BC}$. $\overrightarrow{AB} + \overrightarrow{AD} = \overrightarrow{AB} + \overrightarrow{BC} = \overrightarrow{AC}$.
 3. $\overrightarrow{IB} = -\overrightarrow{IA} = \overrightarrow{AI}$ : $I$ est le milieu de $[AB]$.
 4. $\overrightarrow{EF}$ et $\overrightarrow{EG}$ sont colinéaires et ont le point $E$ en commun : $E$, $F$ et $G$ sont alignés. $\overrightarrow{EG} = \dfrac{1}{4}\overrightarrow{EF}$ : $G$ est entre $E$ et $F$.
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+1. Écrire sous la forme d’un seul vecteur : $\overrightarrow{AB} + \overrightarrow{CA}$, puis $\overrightarrow{EF} - \overrightarrow{GF} + \overrightarrow{GH}$.
+2. $ABC$ est un triangle et $D$ est le point tel que $\overrightarrow{BD} = \overrightarrow{AC}$. Quelle est la nature du quadrilatère $ABDC$ ? Justifier.
+3. $I$ est le milieu de $[BC]$. Démontrer que $\overrightarrow{AB} + \overrightarrow{AC} = 2\overrightarrow{AI}$.
+4. $M$ est le point tel que $\overrightarrow{AM} = -2\overrightarrow{AB}$. Démontrer que $A$, $B$ et $M$ sont alignés. Lequel est entre les deux autres ?
+
+::: corrige
+1. $\overrightarrow{CA} + \overrightarrow{AB} = \overrightarrow{CB}$. $\overrightarrow{EF} + \overrightarrow{FG} + \overrightarrow{GH} = \overrightarrow{EH}$.
+2. $\overrightarrow{AC} = \overrightarrow{BD}$, donc $ABDC$ est un parallélogramme.
+3. $\overrightarrow{AB} + \overrightarrow{AC} = \overrightarrow{AI} + \overrightarrow{IB} + \overrightarrow{AI} + \overrightarrow{IC} = 2\overrightarrow{AI} + \overrightarrow{IB} + \overrightarrow{IC}$. $I$ est le milieu de $[BC]$, donc $\overrightarrow{IB} + \overrightarrow{IC} = \vec{0}$. On obtient $\overrightarrow{AB} + \overrightarrow{AC} = 2\overrightarrow{AI}$.
+4. $\overrightarrow{AM}$ et $\overrightarrow{AB}$ sont colinéaires et ont le point $A$ en commun : $A$, $B$ et $M$ sont alignés. Les deux vecteurs sont de sens contraires : $A$ est entre $B$ et $M$.
 :::
 
 #### Exercice Défi {Approfondissement}

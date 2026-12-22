@@ -492,7 +492,7 @@ def longueur(n):
 4. On prend une valeur de $n$ plus grande : les segments sont plus proches de la courbe.
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice Contrôle, sujet 1 {Contrôle}
 1. Que renvoie `h(3)`, puis `h(-2)` ?
 
 ```
@@ -529,6 +529,46 @@ def duree(objectif):
         n = n + 1
     return n
 ```
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+1. Que renvoient `prix(8)`, `prix(10)` et `prix(12)` ?
+
+```
+def prix(n):
+    if n < 10:
+        return 5 * n
+    else:
+        return 4 * n
+```
+
+2. Que renvoie `mystere(23, 5)` ? Que calcule cette fonction pour deux entiers strictement positifs ?
+
+```
+def mystere(a, b):
+    q = 0
+    while a >= b:
+        a = a - b
+        q = q + 1
+    return q, a
+```
+
+3. Écrire une fonction `somme3(n)` qui renvoie la somme $3 + 6 + 9 + \ldots + 3n$. Que renvoie `somme3(4)` ?
+
+::: corrige
+1. `prix(8)` renvoie $40$ ; `prix(10)` renvoie $40$, car $10$ n’est pas strictement inférieur à $10$ ; `prix(12)` renvoie $48$.
+2. `a` prend les valeurs $23$, $18$, $13$, $8$, $3$, et `q` prend les valeurs $0$, $1$, $2$, $3$, $4$. La fonction renvoie `(4, 3)`. Elle calcule le quotient et le reste de la division euclidienne de `a` par `b`.
+3. Une solution :
+
+```
+def somme3(n):
+    s = 0
+    for i in range(1, n + 1):
+        s = s + 3 * i
+    return s
+```
+
+   `somme3(4)` renvoie $3 + 6 + 9 + 12 = 30$.
 :::
 
 #### Exercice Défi : la suite de Syracuse {Approfondissement}

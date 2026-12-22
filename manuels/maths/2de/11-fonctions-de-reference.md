@@ -302,7 +302,7 @@ On veut trouver les points communs à la parabole d’équation $y = x^2$ et à 
 3. $x^2 = x + 2$ équivaut à $x^2 - x - 2 = 0$, donc à $(x - 2)(x + 1) = 0$. Les solutions sont $2$ et $-1$. Les points communs sont $(2 \,;\, 4)$ et $(-1 \,;\, 1)$.
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice Contrôle, sujet 1 {Contrôle}
 1. Comparer $(-2{,}7)^2$ et $(-2{,}6)^2$, puis $\dfrac{1}{0{,}7}$ et $\dfrac{1}{0{,}8}$. Justifier.
 2. Résoudre $x^2 \leqslant 16$, puis $|x| \geqslant 5$.
 3. On sait que $-1 \leqslant x \leqslant 3$. Donner le meilleur encadrement possible de $x^2$.
@@ -313,6 +313,21 @@ On veut trouver les points communs à la parabole d’équation $y = x^2$ et à 
 2. $S = [-4 \,;\, 4]$, puis $S = ]-\infty \,;\, -5] \,\cup\, [5 \,;\, +\infty[$.
 3. $0 \leqslant x^2 \leqslant 9$
 4. $a^2 < a < 1 < \dfrac{1}{a}$
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+1. Comparer $3{,}1^2$ et $3{,}2^2$, puis $\dfrac{1}{-5}$ et $\dfrac{1}{-3}$. Justifier avec les variations des fonctions de référence.
+2. Résoudre $x^2 > 9$, puis $|x| \leqslant 2$.
+3. Résoudre $\dfrac{1}{x} \geqslant \dfrac{1}{2}$ en s’aidant de la courbe de la fonction inverse.
+4. On sait que $2 \leqslant x \leqslant 5$. Encadrer $x^2$, puis $\dfrac{1}{x}$.
+5. Factoriser $x^2 - x$. En déduire les réels $x$ tels que $x^2 = x$.
+
+::: corrige
+1. La fonction carré est strictement croissante sur $[0 \,;\, +\infty[$ et $3{,}1 < 3{,}2$, donc $3{,}1^2 < 3{,}2^2$. La fonction inverse est strictement décroissante sur $]-\infty \,;\, 0[$ et $-5 < -3$, donc $\dfrac{1}{-5} > \dfrac{1}{-3}$.
+2. $S = ]-\infty \,;\, -3[ \,\cup\, ]3 \,;\, +\infty[$, puis $S = [-2 \,;\, 2]$.
+3. $\dfrac{1}{x} = \dfrac{1}{2}$ pour $x = 2$. La courbe est au-dessus de la droite d’équation $y = \dfrac{1}{2}$, ou la coupe, pour $0 < x \leqslant 2$ : $S = ]0 \,;\, 2]$.
+4. La fonction carré est croissante sur $[2 \,;\, 5]$ : $4 \leqslant x^2 \leqslant 25$. La fonction inverse est décroissante sur $[2 \,;\, 5]$ : $\dfrac{1}{5} \leqslant \dfrac{1}{x} \leqslant \dfrac{1}{2}$.
+5. $x^2 - x = x(x - 1)$. $x^2 = x$ équivaut à $x(x - 1) = 0$ : $x = 0$ ou $x = 1$.
 :::
 
 #### Exercice Défi {Approfondissement}

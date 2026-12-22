@@ -337,7 +337,7 @@ def seuil(s):
 3. $3^{12} = 531\,441$ et $3^{13} = 1\,594\,323$ : la fonction renvoie $13$.
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice Contrôle, sujet 1 {Contrôle}
 1. Calculer $\dfrac{5}{6} - \dfrac{2}{3} \times \dfrac{9}{8}$. Donner le résultat sous forme irréductible.
 2. Écrire $\dfrac{5^7 \times 5^{-2}}{(5^2)^4}$ sous la forme $5^n$.
 3. Écrire $\sqrt{48} - \sqrt{12} + 5\sqrt{3}$ sous la forme $a\sqrt{3}$.
@@ -350,6 +350,23 @@ def seuil(s):
 3. $4\sqrt{3} - 2\sqrt{3} + 5\sqrt{3} = 7\sqrt{3}$
 4. $\dfrac{14\sqrt{7}}{7} = 2\sqrt{7}$
 5. $\sqrt{8} = 2\sqrt{2}$. Périmètre : $2\left(3\sqrt{2} + 2\sqrt{2}\right) = 10\sqrt{2}$ cm. Aire : $3\sqrt{2} \times 2\sqrt{2} = 6 \times 2 = 12$ cm².
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+1. Calculer $\dfrac{7}{12} \div \dfrac{14}{9} + \dfrac{1}{4}$. Donner le résultat sous forme irréductible.
+2. Écrire $\dfrac{(3^4)^2 \times 3^{-3}}{3^7}$ sous la forme $3^n$.
+3. Donner l’écriture scientifique de $4{,}5 \times 10^3 \times 6 \times 10^{-8}$.
+4. Écrire $\sqrt{75} + \sqrt{27} - 2\sqrt{3}$ sous la forme $a\sqrt{3}$, puis $\dfrac{15}{\sqrt{5}}$ sans racine carrée au dénominateur.
+5. $ABC$ est un triangle rectangle en $A$, avec $AB = \sqrt{6}$ cm et $AC = \sqrt{10}$ cm. Calculer $BC$, puis l’aire du triangle (valeurs exactes).
+
+::: corrige
+1. $\dfrac{7}{12} \times \dfrac{9}{14} + \dfrac{1}{4} = \dfrac{63}{168} + \dfrac{1}{4} = \dfrac{3}{8} + \dfrac{2}{8} = \dfrac{5}{8}$
+2. $\dfrac{3^8 \times 3^{-3}}{3^7} = \dfrac{3^5}{3^7} = 3^{-2}$
+3. $27 \times 10^{-5} = 2{,}7 \times 10^{-4}$
+4. $5\sqrt{3} + 3\sqrt{3} - 2\sqrt{3} = 6\sqrt{3}$ et $\dfrac{15}{\sqrt{5}} = \dfrac{15\sqrt{5}}{5} = 3\sqrt{5}$.
+5. D’après le théorème de Pythagore, $BC^2 = 6 + 10 = 16$, donc $BC = 4$ cm.
+
+   Aire : $\dfrac{\sqrt{6} \times \sqrt{10}}{2} = \dfrac{\sqrt{60}}{2} = \dfrac{2\sqrt{15}}{2} = \sqrt{15}$ cm².
 :::
 
 #### Exercice Défi {Approfondissement}

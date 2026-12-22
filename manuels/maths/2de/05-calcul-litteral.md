@@ -305,7 +305,7 @@ Choisir un nombre, lui ajouter $3$, élever le résultat au carré, puis soustra
 2. $a^2 + 2ab + b^2 - (a^2 - 2ab + b^2) = 4ab$
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice Contrôle, sujet 1 {Contrôle}
 1. Développer et réduire $B = (3x + 4)^2$ et $C = (x - 2)(5 - 3x)$.
 2. Factoriser $D = 49x^2 - 1$, $E = x^2 - 14x + 49$ et $F = (x + 2)(4x - 1) - (x + 2)^2$.
 3. Écrire $\dfrac{4}{x + 3} + \dfrac{1}{x}$ sous la forme d’une seule fraction. Préciser les valeurs interdites.
@@ -315,6 +315,20 @@ Choisir un nombre, lui ajouter $3$, élever le résultat au carré, puis soustra
 2. $D = (7x - 1)(7x + 1)$ et $E = (x - 7)^2$.
    $F = (x + 2)\left[(4x - 1) - (x + 2)\right] = (x + 2)(3x - 3) = 3(x + 2)(x - 1)$
 3. Valeurs interdites : $-3$ et $0$. $\dfrac{4x + (x + 3)}{x(x + 3)} = \dfrac{5x + 3}{x(x + 3)}$
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+1. Développer et réduire $A = (5x - 2)^2$ et $B = (2x + 3)(4 - x)$.
+2. Factoriser $C = 64 - x^2$, $D = 9x^2 + 30x + 25$ et $E = (x - 3)(2x + 5) + (x - 3)^2$.
+3. Écrire $\dfrac{3}{x - 2} - \dfrac{1}{x}$ sous la forme d’une seule fraction. Préciser les valeurs interdites.
+4. Démontrer que, pour tout réel $x$, $(x + 4)^2 - (x - 4)^2 = 16x$. En déduire, sans calculatrice, $104^2 - 96^2$.
+
+::: corrige
+1. $A = 25x^2 - 20x + 4$ et $B = 8x - 2x^2 + 12 - 3x = -2x^2 + 5x + 12$.
+2. $C = (8 - x)(8 + x)$ et $D = (3x + 5)^2$.
+   $E = (x - 3)\left[(2x + 5) + (x - 3)\right] = (x - 3)(3x + 2)$
+3. Valeurs interdites : $0$ et $2$. $\dfrac{3x - (x - 2)}{x(x - 2)} = \dfrac{2x + 2}{x(x - 2)}$
+4. $(x + 4)^2 - (x - 4)^2 = (x^2 + 8x + 16) - (x^2 - 8x + 16) = 16x$. Avec $x = 100$ : $104^2 - 96^2 = 16 \times 100 = 1\,600$.
 :::
 
 #### Exercice Défi {Approfondissement}

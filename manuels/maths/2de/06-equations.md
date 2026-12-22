@@ -280,7 +280,7 @@ Un cycliste parcourt $30$ km à la vitesse de $20$ km/h, puis revient par le mê
 2. L’aller dure $30 \div 20 = 1{,}5$ h, donc le retour dure $1$ h. $v = 30 \div 1 = 30$ km/h.
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice Contrôle, sujet 1 {Contrôle}
 Résoudre dans $\mathbb{R}$.
 1. $6x + 5 = 2x - 9$
 2. $(3x + 4)(x - 8) = 0$
@@ -294,6 +294,23 @@ Résoudre dans $\mathbb{R}$.
 3. $\sqrt{45} = 3\sqrt{5}$ : $S = \left\{-3\sqrt{5} \,;\, 3\sqrt{5}\right\}$
 4. $(x + 1 - 3)(x + 1 + 3) = 0$, donc $(x - 2)(x + 4) = 0$ : $S = \{-4 \,;\, 2\}$
 5. Valeur interdite : $-3$. $2x - 5 = x + 3$ donne $x = 8$ : $S = \{8\}$
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+1. Résoudre dans $\mathbb{R}$ : $4(x - 3) = 7x + 6$.
+2. Résoudre dans $\mathbb{R}$ : $(5x - 1)(2x + 9) = 0$.
+3. Résoudre dans $\mathbb{R}$ : $x^2 = 28$, puis $x^2 = -4$.
+4. Résoudre dans $\mathbb{R}$ : $x^2 = 6x$.
+5. Résoudre dans $\mathbb{R}$ : $\dfrac{3x + 1}{x - 2} = 5$.
+6. Un père a $38$ ans et sa fille a $10$ ans. Dans combien d’années l’âge du père sera-t-il le double de l’âge de sa fille ?
+
+::: corrige
+1. $4x - 12 = 7x + 6$ donne $-3x = 18$ : $S = \{-6\}$
+2. $S = \left\{-\dfrac{9}{2} \,;\, \dfrac{1}{5}\right\}$
+3. $\sqrt{28} = 2\sqrt{7}$ : $S = \left\{-2\sqrt{7} \,;\, 2\sqrt{7}\right\}$. Un carré n’est jamais strictement négatif : $x^2 = -4$ n’a pas de solution, $S = \varnothing$.
+4. $x^2 - 6x = 0$, donc $x(x - 6) = 0$ : $S = \{0 \,;\, 6\}$
+5. Valeur interdite : $2$. $3x + 1 = 5x - 10$ donne $-2x = -11$ : $S = \left\{\dfrac{11}{2}\right\}$
+6. On note $x$ le nombre d’années : $38 + x = 2(10 + x)$ donne $38 + x = 20 + 2x$, donc $x = 18$. Dans $18$ ans, ils auront $56$ ans et $28$ ans.
 :::
 
 #### Exercice Défi {Approfondissement}

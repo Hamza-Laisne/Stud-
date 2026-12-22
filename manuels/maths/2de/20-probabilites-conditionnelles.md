@@ -312,7 +312,7 @@ def deux_rouges(n):
 3. De la probabilité de tirer deux boules rouges, $\dfrac{3}{10} = 0{,}3$ (loi des grands nombres).
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice Contrôle, sujet 1 {Contrôle}
 Un club compte $120$ membres. $45$ sont des adultes et les autres sont des jeunes. $27$ adultes et $30$ jeunes participent à des compétitions. On choisit un membre au hasard. $A$ : « c’est un adulte » ; $C$ : « il participe à des compétitions ».
 1. Construire un tableau croisé d’effectifs.
 2. Calculer $P(A)$, $P_A(C)$ et $P_{\overline{A}}(C)$.
@@ -337,6 +337,33 @@ Un club compte $120$ membres. $45$ sont des adultes et les autres sont des jeune
 
 4. Avec le tableau : $\dfrac{27}{120} = 0{,}225$. Avec l’arbre : $0{,}375 \times 0{,}6 = 0{,}225$.
 5. $P_C(A) = \dfrac{27}{57} \approx 0{,}47$. Parmi les membres qui participent à des compétitions, environ $47$ % sont des adultes.
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+Un primeur reçoit ses pêches de deux producteurs. $70$ % des pêches viennent du producteur 1, et $5$ % d’entre elles sont abîmées. Les autres viennent du producteur 2, et $10$ % d’entre elles sont abîmées. On choisit une pêche au hasard. $A$ : « elle vient du producteur 1 » ; $D$ : « elle est abîmée ».
+1. Construire l’arbre pondéré.
+2. Calculer $P(A \cap D)$ et $P\left(\overline{A} \cap D\right)$.
+3. Construire le tableau croisé d’effectifs pour $1\,000$ pêches.
+4. On choisit une pêche abîmée. Quelle est la probabilité qu’elle vienne du producteur 1 ? Arrondir au centième.
+5. Les pêches du producteur 1 sont moins souvent abîmées. Comment expliquer le résultat de la question 4 ?
+
+::: corrige
+1. L’arbre :
+
+<figure class="fig"><svg viewBox="0 0 280 146" width="280" height="146" font-family="Inter"><text x="245.0" y="27.0" fill="#0A0F1F" font-size="14" text-anchor="start" font-weight="700">D</text><text x="245.0" y="61.0" fill="#0A0F1F" font-size="14" text-anchor="start" font-weight="700">D</text><line x1="245.0" y1="47.0" x2="254.6" y2="47.0" stroke="#0A0F1F" stroke-width="1.4"/><text x="119.0" y="44.0" fill="#0A0F1F" font-size="14" text-anchor="start" font-weight="700">A</text><text x="245.0" y="95.0" fill="#0A0F1F" font-size="14" text-anchor="start" font-weight="700">D</text><text x="245.0" y="129.0" fill="#0A0F1F" font-size="14" text-anchor="start" font-weight="700">D</text><line x1="245.0" y1="115.0" x2="254.6" y2="115.0" stroke="#0A0F1F" stroke-width="1.4"/><text x="119.0" y="112.0" fill="#0A0F1F" font-size="14" text-anchor="start" font-weight="700">A</text><line x1="119.0" y1="98.0" x2="128.6" y2="98.0" stroke="#0A0F1F" stroke-width="1.4"/><line x1="14.0" y1="73.0" x2="113.0" y2="39.0" stroke="#0A0F1F" stroke-width="1.5"/><text paint-order="stroke" stroke="#fff" stroke-width="7" stroke-linejoin="round" x="70.0" y="58.0" fill="#2F5BFF" font-size="12.5" text-anchor="middle" font-weight="700">0,7</text><line x1="14.0" y1="73.0" x2="113.0" y2="107.0" stroke="#0A0F1F" stroke-width="1.5"/><text paint-order="stroke" stroke="#fff" stroke-width="7" stroke-linejoin="round" x="70.0" y="96.0" fill="#2F5BFF" font-size="12.5" text-anchor="middle" font-weight="700">0,3</text><line x1="140.0" y1="39.0" x2="239.0" y2="22.0" stroke="#0A0F1F" stroke-width="1.5"/><text paint-order="stroke" stroke="#fff" stroke-width="7" stroke-linejoin="round" x="196.0" y="33.5" fill="#2F5BFF" font-size="12.5" text-anchor="middle" font-weight="700">0,05</text><line x1="140.0" y1="39.0" x2="239.0" y2="56.0" stroke="#0A0F1F" stroke-width="1.5"/><text paint-order="stroke" stroke="#fff" stroke-width="7" stroke-linejoin="round" x="196.0" y="52.5" fill="#2F5BFF" font-size="12.5" text-anchor="middle" font-weight="700">0,95</text><line x1="140.0" y1="107.0" x2="239.0" y2="90.0" stroke="#0A0F1F" stroke-width="1.5"/><text paint-order="stroke" stroke="#fff" stroke-width="7" stroke-linejoin="round" x="196.0" y="101.5" fill="#2F5BFF" font-size="12.5" text-anchor="middle" font-weight="700">0,1</text><line x1="140.0" y1="107.0" x2="239.0" y2="124.0" stroke="#0A0F1F" stroke-width="1.5"/><text paint-order="stroke" stroke="#fff" stroke-width="7" stroke-linejoin="round" x="196.0" y="120.5" fill="#2F5BFF" font-size="12.5" text-anchor="middle" font-weight="700">0,9</text></svg></figure>
+
+
+2. $P(A \cap D) = 0{,}7 \times 0{,}05 = 0{,}035$ et $P\left(\overline{A} \cap D\right) = 0{,}3 \times 0{,}1 = 0{,}03$.
+3. Le tableau :
+
+| | $D$ | $\overline{D}$ | Total |
+|:-:|:-:|:-:|:-:|
+| $A$ | $35$ | $665$ | $700$ |
+| $\overline{A}$ | $30$ | $270$ | $300$ |
+| Total | $65$ | $935$ | $1\,000$ |
+
+4. $P_D(A) = \dfrac{35}{65} \approx 0{,}54$
+5. Le producteur 1 fournit beaucoup plus de pêches que le producteur 2. Même avec un pourcentage plus faible, il fournit donc un peu plus de la moitié des pêches abîmées.
 :::
 
 #### Exercice Défi {Approfondissement}

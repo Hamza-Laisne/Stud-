@@ -313,7 +313,7 @@ def encadrer(pas):
 3. $3{,}1^2 = 9{,}61 \leqslant 10$, donc `x` passe de $3$ à $3{,}1$. $3{,}2^2 = 10{,}24 > 10$ : la boucle s’arrête. On obtient $3{,}1 \leqslant \sqrt{10} \leqslant 3{,}2$. À l’écran, les nombres peuvent s’afficher avec une toute petite erreur d’arrondi.
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice Contrôle, sujet 1 {Contrôle}
 1. Calculer $|3 - 11|$ et $|-6| - |2|$.
 2. Donner l’ensemble des solutions de $|x - 7| \leqslant 3$ et de $|x + 5| \leqslant 1$.
 3. Écrire $x \in [-3 \,;\, 9]$ avec une valeur absolue.
@@ -324,6 +324,21 @@ def encadrer(pas):
 2. $[4 \,;\, 10]$ et $[-6 \,;\, -4]$.
 3. Centre $3$ et rayon $6$ : $|x - 3| \leqslant 6$.
 4. $6^2 = 36$ et $7^2 = 49$, donc $6 < \sqrt{45} < 7$. $6{,}7^2 = 44{,}89$ et $6{,}8^2 = 46{,}24$, donc $6{,}7 < \sqrt{45} < 6{,}8$.
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+1. Calculer $|5 - 12|$ et $|-9| + |4|$. Écrire $|2 - \sqrt{5}|$ sans valeur absolue.
+2. Donner l’ensemble des solutions de $|x - 2| \leqslant 5$ et de $|x + 4| \leqslant 2$.
+3. Écrire $x \in [5 \,;\, 11]$ avec une valeur absolue.
+4. Quels sont les nombres dont la distance à $3$ est égale à $4$ ?
+5. Avec la calculatrice, donner un encadrement décimal de $\sqrt{30}$ d’amplitude $0{,}01$, puis l’arrondi de $\sqrt{30}$ à $0{,}1$.
+
+::: corrige
+1. $|5 - 12| = |-7| = 7$ et $|-9| + |4| = 9 + 4 = 13$. $\sqrt{5} > 2$, donc $2 - \sqrt{5}$ est négatif et $|2 - \sqrt{5}| = \sqrt{5} - 2$.
+2. $[-3 \,;\, 7]$ et $[-6 \,;\, -2]$.
+3. Centre $8$ et rayon $3$ : $|x - 8| \leqslant 3$.
+4. $3 - 4 = -1$ et $3 + 4 = 7$.
+5. $\sqrt{30} \approx 5{,}477$, donc $5{,}47 \leqslant \sqrt{30} \leqslant 5{,}48$. L’arrondi à $0{,}1$ est $5{,}5$.
 :::
 
 #### Exercice Défi {Approfondissement}

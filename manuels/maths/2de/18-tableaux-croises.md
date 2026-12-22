@@ -121,6 +121,25 @@ Une boulangerie a vendu $80$ gâteaux dans la journée. $50$ sont au chocolat, l
 2. $18$
 :::
 
+#### Exercice Des filles et des garçons internes
+Un lycée compte $240$ élèves de 2de. $55$ % sont des filles. Un quart des filles et un tiers des garçons sont internes. Les autres élèves sont externes.
+1. Construire un tableau croisé d’effectifs.
+2. Calculer la fréquence des internes parmi tous les élèves de 2de.
+3. Y a-t-il plus de filles ou plus de garçons parmi les internes ?
+
+::: corrige
+1. Filles : $0{,}55 \times 240 = 132$. Garçons : $240 - 132 = 108$. Filles internes : $132 \div 4 = 33$. Garçons internes : $108 \div 3 = 36$.
+
+| | Interne | Externe | Total |
+|:-:|:-:|:-:|:-:|
+| Fille | $33$ | $99$ | $132$ |
+| Garçon | $36$ | $72$ | $108$ |
+| Total | $69$ | $171$ | $240$ |
+
+2. $\dfrac{69}{240} = 28{,}75$ %
+3. Il y a plus de garçons ($36$) que de filles ($33$), alors que les garçons sont moins nombreux en 2de.
+:::
+
 ### Niveau 2 · Fréquences
 
 #### Exercice {Échauffement}
@@ -169,6 +188,53 @@ On a demandé à $400$ personnes si elles lisent le journal sur papier ou sur é
 3. Les moins de $40$ ans lisent surtout sur écran et très peu sur papier. Les $40$ ans ou plus lisent plus souvent le journal, et d’abord sur papier.
 :::
 
+#### Exercice Des effectifs aux fréquences
+On a demandé à $200$ personnes leur moyen de transport principal.
+
+| | Bus | Voiture | Vélo | Total |
+|:-:|:-:|:-:|:-:|:-:|
+| Moins de $30$ ans | $46$ | $24$ | $10$ | $80$ |
+| $30$ ans ou plus | $34$ | $70$ | $16$ | $120$ |
+| Total | $80$ | $94$ | $26$ | $200$ |
+
+1. Construire le tableau des fréquences par rapport à l’effectif total, en pourcentage.
+2. Que signifie le nombre écrit dans la case « Moins de $30$ ans – Voiture » du nouveau tableau ?
+3. Lire la fréquence marginale des personnes qui utilisent la voiture.
+4. « $46$ des $80$ personnes de moins de $30$ ans prennent le bus. » Calculer la fréquence correspondante. Est-elle dans le tableau construit à la question 1 ? Expliquer.
+
+::: corrige
+1. On divise chaque effectif par $200$.
+
+| | Bus | Voiture | Vélo | Total |
+|:-:|:-:|:-:|:-:|:-:|
+| Moins de $30$ ans | $23$ % | $12$ % | $5$ % | $40$ % |
+| $30$ ans ou plus | $17$ % | $35$ % | $8$ % | $60$ % |
+| Total | $40$ % | $47$ % | $13$ % | $100$ % |
+
+2. $12$ % des personnes interrogées ont moins de $30$ ans et utilisent la voiture.
+3. $47$ %
+4. $\dfrac{46}{80} = 57{,}5$ %. Elle n’est pas dans le tableau : c’est une fréquence conditionnelle, calculée parmi les moins de $30$ ans et non parmi les $200$ personnes.
+:::
+
+#### Exercice Attention à la conclusion
+Dans un lycée, on demande à $200$ élèves s’ils font du sport en club.
+
+| | Sport en club | Pas de sport en club | Total |
+|:-:|:-:|:-:|:-:|
+| Filles | $54$ | $36$ | $90$ |
+| Garçons | $66$ | $44$ | $110$ |
+| Total | $120$ | $80$ | $200$ |
+
+1. Un élève affirme : « $66$ est plus grand que $54$, donc les garçons font plus souvent du sport en club que les filles. » Calculer deux fréquences conditionnelles pour vérifier.
+2. Que faut-il penser de cette affirmation ?
+3. Calculer la fréquence des filles parmi les élèves qui font du sport en club, puis parmi tous les élèves. Que remarque-t-on ?
+
+::: corrige
+1. Filles : $\dfrac{54}{90} = 60$ %. Garçons : $\dfrac{66}{110} = 60$ %.
+2. Elle est fausse : les filles et les garçons font du sport en club avec la même fréquence. Il y a plus de garçons sportifs seulement parce qu’il y a plus de garçons interrogés.
+3. $\dfrac{54}{120} = 45$ % et $\dfrac{90}{200} = 45$ %. Les deux fréquences sont égales : la part des filles est la même parmi les sportifs que dans l’ensemble du groupe.
+:::
+
 ### Niveau 3 · Filtres
 
 #### Exercice ET, OU, NON {Échauffement}
@@ -191,6 +257,29 @@ Combien de logements obtient-on avec chaque filtre ?
 2. $36 + 65 - 10 = 91$
 3. $120 - 36 = 84$
 4. $18 + 11 = 29$
+:::
+
+#### Exercice Écrire le filtre
+Une médiathèque classe ses $200$ films.
+
+| | Français | Étranger | Total |
+|:-:|:-:|:-:|:-:|
+| Avant $2000$ | $34$ | $46$ | $80$ |
+| $2000$ ou après | $58$ | $62$ | $120$ |
+| Total | $92$ | $108$ | $200$ |
+
+Pour chaque recherche, écrire un filtre avec « Français », « Avant $2000$ » et les mots ET, OU, NON. Donner ensuite le nombre de films obtenus.
+1. Les films français sortis avant $2000$
+2. Les films qui sont français, ou sortis avant $2000$, ou les deux
+3. Les films étrangers sortis avant $2000$
+4. Les films qui ne sont ni français, ni sortis avant $2000$
+
+::: corrige
+D’autres écritures sont possibles.
+1. Français ET Avant $2000$ : $34$ films.
+2. Français OU Avant $2000$ : $92 + 80 - 34 = 138$ films.
+3. (NON Français) ET Avant $2000$ : $46$ films.
+4. (NON Français) ET (NON Avant $2000$) : $62$ films. On vérifie : $200 - 138 = 62$.
 :::
 
 #### Exercice Le tableur
@@ -255,7 +344,28 @@ Un cinéma a accueilli $600$ spectateurs un samedi. $35$ % ont vu une comédie, 
 3. $\dfrac{84}{318} \approx 26{,}4$ %
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice L’enquête de satisfaction
+Une marque interroge $320$ clients. $200$ ont acheté en magasin, les autres sur Internet. $85$ % des clients du magasin et $90$ % des clients d’Internet sont satisfaits.
+1. Construire le tableau croisé d’effectifs.
+2. Calculer la fréquence des clients satisfaits parmi tous les clients. Arrondir à $0{,}1$ %.
+3. Le directeur calcule $\dfrac{85 + 90}{2} = 87{,}5$ et annonce « $87{,}5$ % de clients satisfaits ». Quelle est son erreur ?
+4. Parmi les clients non satisfaits, quelle est la fréquence de ceux qui ont acheté en magasin ? Arrondir à $0{,}1$ %.
+
+::: corrige
+1. Magasin : $0{,}85 \times 200 = 170$ satisfaits. Internet : $320 - 200 = 120$ clients, dont $0{,}9 \times 120 = 108$ satisfaits.
+
+| | Satisfait | Non satisfait | Total |
+|:-:|:-:|:-:|:-:|
+| Magasin | $170$ | $30$ | $200$ |
+| Internet | $108$ | $12$ | $120$ |
+| Total | $278$ | $42$ | $320$ |
+
+2. $\dfrac{278}{320} \approx 86{,}9$ %
+3. Les deux groupes n’ont pas le même effectif : on ne peut pas faire la moyenne simple des deux pourcentages. Les clients du magasin, plus nombreux, comptent davantage.
+4. $\dfrac{30}{42} \approx 71{,}4$ %
+:::
+
+#### Exercice Contrôle, sujet 1 {Contrôle}
 Une entreprise de $250$ salariés propose le télétravail.
 
 | | Télétravail | Pas de télétravail | Total |
@@ -281,6 +391,36 @@ Une entreprise de $250$ salariés propose le télétravail.
 2. $\dfrac{128}{250} = 51{,}2$ %
 3. Cadres : $\dfrac{56}{70} = 80$ %. Non-cadres : $\dfrac{72}{180} = 40$ %. Le télétravail est deux fois plus fréquent chez les cadres.
 4. $70 + 128 - 56 = 142$ salariés
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+Un théâtre étudie le public d’une soirée.
+
+| | Abonné | Non abonné | Total |
+|:-:|:-:|:-:|:-:|
+| Moins de $26$ ans | $45$ | | $120$ |
+| $26$ ans ou plus | | $145$ | |
+| Total | | | $400$ |
+
+1. Recopier et compléter le tableau.
+2. Calculer la fréquence marginale des abonnés.
+3. Calculer la fréquence des abonnés parmi les moins de $26$ ans, puis parmi les $26$ ans ou plus. Arrondir à $0{,}1$ % et comparer.
+4. Calculer la fréquence des moins de $26$ ans parmi les abonnés.
+5. Combien de spectateurs obtient-on avec le filtre « Moins de $26$ ans OU Abonné » ?
+
+::: corrige
+1. Le tableau :
+
+| | Abonné | Non abonné | Total |
+|:-:|:-:|:-:|:-:|
+| Moins de $26$ ans | $45$ | $75$ | $120$ |
+| $26$ ans ou plus | $135$ | $145$ | $280$ |
+| Total | $180$ | $220$ | $400$ |
+
+2. $\dfrac{180}{400} = 45$ %
+3. Moins de $26$ ans : $\dfrac{45}{120} = 37{,}5$ %. $26$ ans ou plus : $\dfrac{135}{280} \approx 48{,}2$ %. Les spectateurs de $26$ ans ou plus sont plus souvent abonnés.
+4. $\dfrac{45}{180} = 25$ %
+5. $120 + 180 - 45 = 255$ spectateurs
 :::
 
 #### Exercice Défi : un paradoxe {Approfondissement}

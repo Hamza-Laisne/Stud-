@@ -327,7 +327,7 @@ On pose $x = 0{,}272727\ldots$, où les chiffres $27$ se répètent sans fin.
 3. Si $y = 0{,}444\ldots$, alors $10y - y = 4$, donc $9y = 4$ et $y = \dfrac{4}{9}$.
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice Contrôle, sujet 1 {Contrôle}
 1. Donner le plus petit ensemble de nombres qui contient : $\dfrac{21}{7}$ ; $-\dfrac{3}{8}$ ; $\dfrac{4}{11}$ ; $\sqrt{25}$ ; $2\pi$.
 2. Traduire par un intervalle : $-4 \leqslant x < 9$, puis $x > -2$.
 3. $I = [-4 \,;\, 9[$ et $J = ]-2 \,;\, +\infty[$. Déterminer $I \cap J$ et $I \cup J$.
@@ -338,6 +338,21 @@ On pose $x = 0{,}272727\ldots$, où les chiffres $27$ se répètent sans fin.
 2. $[-4 \,;\, 9[$ et $]-2 \,;\, +\infty[$.
 3. $I \cap J = ]-2 \,;\, 9[$ et $I \cup J = [-4 \,;\, +\infty[$.
 4. $0$ ; $1$ ; $2$ ; $3$ ; $4$ ; $5$ ; $6$ ; $7$ ; $8$
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+1. Donner le plus petit ensemble de nombres qui contient : $-\dfrac{18}{6}$ ; $\dfrac{7}{20}$ ; $\sqrt{49}$ ; $\dfrac{5}{3}$ ; $\sqrt{3}$.
+2. Traduire par un intervalle : $-1 < x \leqslant 6$, puis $x \leqslant 4$.
+3. $I = ]-1 \,;\, 6]$ et $J = ]-\infty \,;\, 4]$. Déterminer $I \cap J$ et $I \cup J$.
+4. Vrai ou faux ? $6 \in I$ ; $-1 \in I$ ; $[0 \,;\, 4] \subset I$.
+5. Écrire la liste des entiers relatifs qui appartiennent à $I \cap J$.
+
+::: corrige
+1. $-\dfrac{18}{6} = -3$ : $\mathbb{Z}$. $\dfrac{7}{20} = 0{,}35$ : $\mathbb{D}$. $\sqrt{49} = 7$ : $\mathbb{N}$. $\dfrac{5}{3} = 1{,}666\ldots$ : $\mathbb{Q}$. $\sqrt{3}$ : $\mathbb{R}$.
+2. $]-1 \,;\, 6]$ et $]-\infty \,;\, 4]$.
+3. $I \cap J = ]-1 \,;\, 4]$ et $I \cup J = ]-\infty \,;\, 6]$.
+4. $6 \in I$ : vrai. $-1 \in I$ : faux, car le crochet est ouvert en $-1$. $[0 \,;\, 4] \subset I$ : vrai, tous les nombres de $[0 \,;\, 4]$ sont dans $I$.
+5. $0$ ; $1$ ; $2$ ; $3$ ; $4$
 :::
 
 ### Niveau 5 · Entraînement intensif

@@ -281,7 +281,7 @@ Pour participer à un jeu, on mise $2$ €. On lance ensuite deux dés équilibr
 3. Non : en moyenne, on perd de l’argent.
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice Contrôle, sujet 1 {Contrôle}
 Un sac contient $24$ jetons. Chaque jeton a une couleur et une forme.
 
 | | Rond | Carré | Total |
@@ -301,6 +301,31 @@ On tire un jeton au hasard. $J$ : « le jeton est jaune » ; $R$ : « le jeton e
 2. « Le jeton est jaune et rond » : $P(J \cap R) = \dfrac{6}{24} = \dfrac{1}{4}$.
 3. Avec la formule : $\dfrac{10}{24} + \dfrac{11}{24} - \dfrac{6}{24} = \dfrac{15}{24} = \dfrac{5}{8}$. En comptant : $6 + 4 + 5 = 15$ jetons, soit $\dfrac{15}{24}$.
 4. « Le jeton n’est ni jaune ni rond », c’est-à-dire « le jeton est noir et carré » : $\dfrac{9}{24} = \dfrac{3}{8}$.
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+1. Un dé à quatre faces, numérotées de $1$ à $4$, est équilibré. On le lance deux fois et on note la somme des deux numéros. Construire un tableau à double entrée des sommes.
+2. Calculer la probabilité d’obtenir une somme égale à $5$, puis une somme supérieure ou égale à $7$.
+3. $A$ et $B$ sont deux évènements tels que $P(A) = 0{,}4$, $P(B) = 0{,}5$ et $P(A \cap B) = 0{,}15$. Calculer $P(A \cup B)$, puis $P\left(\overline{A \cup B}\right)$.
+4. Un dé truqué à six faces donne les probabilités suivantes. Calculer $P(6)$, puis la probabilité d’obtenir un nombre pair.
+
+| Issue | $1$ | $2$ | $3$ | $4$ | $5$ | $6$ |
+|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+| Probabilité | $0{,}1$ | $0{,}15$ | $0{,}2$ | $0{,}15$ | $0{,}1$ | |
+
+::: corrige
+1. Le tableau :
+
+| $+$ | $1$ | $2$ | $3$ | $4$ |
+|:-:|:-:|:-:|:-:|:-:|
+| $1$ | $2$ | $3$ | $4$ | $5$ |
+| $2$ | $3$ | $4$ | $5$ | $6$ |
+| $3$ | $4$ | $5$ | $6$ | $7$ |
+| $4$ | $5$ | $6$ | $7$ | $8$ |
+
+2. Il y a $16$ cases équiprobables. La somme $5$ apparaît $4$ fois : $\dfrac{4}{16} = \dfrac{1}{4}$. Une somme supérieure ou égale à $7$ apparaît $3$ fois : $\dfrac{3}{16}$.
+3. $P(A \cup B) = 0{,}4 + 0{,}5 - 0{,}15 = 0{,}75$ et $P\left(\overline{A \cup B}\right) = 1 - 0{,}75 = 0{,}25$.
+4. La somme des probabilités est $1$ : $P(6) = 1 - (0{,}1 + 0{,}15 + 0{,}2 + 0{,}15 + 0{,}1) = 0{,}3$. Nombre pair : $0{,}15 + 0{,}15 + 0{,}3 = 0{,}6$.
 :::
 
 #### Exercice Défi {Approfondissement}

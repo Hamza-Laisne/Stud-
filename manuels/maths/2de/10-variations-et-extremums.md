@@ -134,6 +134,48 @@ La courbe passe par $(-3 \,;\, 2)$, $(1 \,;\, -1)$ et $(4 \,;\, 4)$. Elle descen
 
 :::
 
+#### Exercice Des phrases au tableau
+On connaît les informations suivantes sur une fonction $f$ définie sur $[-5 \,;\, 7]$.
+- $f$ est croissante sur $[-5 \,;\, -1]$, décroissante sur $[-1 \,;\, 4]$ et croissante sur $[4 \,;\, 7]$.
+- $f(-5) = -2$ et $f(7) = 3$.
+- Le maximum de $f$ sur $[-5 \,;\, 7]$ est $6$ et son minimum est $-4$.
+
+1. Pour quelle valeur de $x$ le maximum est-il atteint ? et le minimum ?
+2. Dresser le tableau de variations de $f$.
+3. Quel est le maximum de $f$ sur $[4 \,;\, 7]$ ?
+
+::: corrige
+1. Le maximum est l’une des valeurs $f(-1)$ et $f(7)$, qui sont au bout des flèches qui montent. $f(7) = 3$, donc il est atteint pour $x = -1$ : $f(-1) = 6$. Le minimum est l’une des valeurs $f(-5)$ et $f(4)$. $f(-5) = -2$, donc il est atteint pour $x = 4$ : $f(4) = -4$.
+2. Le tableau :
+
+<figure class="fig"><svg viewBox="0 0 370 132" width="370" height="132" font-family="Inter"><rect x="4" y="4" width="362" height="124" fill="#fff" stroke="#0A0F1F" stroke-width="1.6"/><line x1="70.0" y1="4.0" x2="70.0" y2="128.0" stroke="#0A0F1F" stroke-width="1.4"/><line x1="4.0" y1="36.0" x2="366.0" y2="36.0" stroke="#0A0F1F" stroke-width="1.4"/><text x="37.0" y="25.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="400" font-style="italic">x</text><text x="37.0" y="88.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="400" font-style="italic">f</text><text x="92.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">−5</text><text x="176.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">−1</text><text x="260.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">4</text><text x="344.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">7</text><text x="92.0" y="110.6" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">−2</text><text x="176.0" y="61.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">6</text><text x="260.0" y="123.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">−4</text><text x="344.0" y="79.6" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">3</text><line x1="108.5" y1="95.8" x2="160.0" y2="65.5" stroke="#2F5BFF" stroke-width="1.7"/><polygon points="162.6,63.9 155.6,64.7 158.5,69.6" fill="#2F5BFF"/><line x1="188.6" y1="65.3" x2="242.1" y2="104.8" stroke="#2F5BFF" stroke-width="1.7"/><polygon points="244.6,106.6 241.1,100.5 237.7,105.1" fill="#2F5BFF"/><line x1="277.1" y1="109.2" x2="327.5" y2="83.1" stroke="#2F5BFF" stroke-width="1.7"/><polygon points="330.1,81.8 323.2,82.2 325.8,87.2" fill="#2F5BFF"/></svg></figure>
+
+
+3. Sur $[4 \,;\, 7]$, $f$ est croissante : le maximum est $f(7) = 3$.
+:::
+
+#### Exercice Une journée de mars
+La courbe donne la température, en °C, relevée dans un jardin pendant $24$ heures. $t$ est l’heure de la journée.
+
+<figure class="fig"><svg viewBox="0 0 328 218" width="328" height="218" font-family="Inter"><line x1="38.0" y1="26.0" x2="38.0" y2="194.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="72.0" y1="26.0" x2="72.0" y2="194.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="106.0" y1="26.0" x2="106.0" y2="194.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="140.0" y1="26.0" x2="140.0" y2="194.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="174.0" y1="26.0" x2="174.0" y2="194.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="208.0" y1="26.0" x2="208.0" y2="194.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="242.0" y1="26.0" x2="242.0" y2="194.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="276.0" y1="26.0" x2="276.0" y2="194.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="310.0" y1="26.0" x2="310.0" y2="194.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="194.0" x2="310.0" y2="194.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="170.0" x2="310.0" y2="170.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="146.0" x2="310.0" y2="146.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="122.0" x2="310.0" y2="122.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="98.0" x2="310.0" y2="98.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="74.0" x2="310.0" y2="74.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="50.0" x2="310.0" y2="50.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="26.0" x2="310.0" y2="26.0" stroke="#C9CFDF" stroke-width="0.8"/><line x1="38.0" y1="194.0" x2="319.0" y2="194.0" stroke="#0A0F1F" stroke-width="1.8"/><line x1="38.0" y1="194.0" x2="38.0" y2="17.0" stroke="#0A0F1F" stroke-width="1.8"/><path d="M314.0 190.0L320.0 194.0L314.0 198.0M34.0 22.0L38.0 16.0L42.0 22.0" fill="none" stroke="#0A0F1F" stroke-width="1.6"/><polyline points="38.0,134.0 39.1,134.0 40.3,134.1 41.4,134.2 42.5,134.4 43.7,134.6 44.8,134.9 45.9,135.2 47.1,135.6 48.2,136.0 49.3,136.4 50.5,136.9 51.6,137.4 52.7,138.0 53.9,138.6 55.0,139.3 56.1,140.0 57.3,140.7 58.4,141.4 59.5,142.2 60.7,143.0 61.8,143.8 62.9,144.7 64.1,145.5 65.2,146.4 66.3,147.3 67.5,148.3 68.6,149.2 69.7,150.1 70.9,151.1 72.0,152.0 73.1,152.9 74.3,153.9 75.4,154.8 76.5,155.7 77.7,156.7 78.8,157.6 79.9,158.5 81.1,159.3 82.2,160.2 83.3,161.0 84.5,161.8 85.6,162.6 86.7,163.3 87.9,164.0 89.0,164.7 90.1,165.4 91.3,166.0 92.4,166.6 93.5,167.1 94.7,167.6 95.8,168.0 96.9,168.4 98.1,168.8 99.2,169.1 100.3,169.4 101.5,169.6 102.6,169.8 103.7,169.9 104.9,170.0 106.0,170.0 106.0,170.0 107.7,169.9 109.4,169.7 111.1,169.3 112.8,168.7 114.5,168.0 116.2,167.1 117.9,166.0 119.6,164.8 121.3,163.5 123.0,162.0 124.7,160.3 126.4,158.5 128.1,156.6 129.8,154.6 131.5,152.4 133.2,150.1 134.9,147.8 136.6,145.3 138.3,142.7 140.0,140.0 141.7,137.2 143.4,134.4 145.1,131.5 146.8,128.5 148.5,125.5 150.2,122.5 151.9,119.4 153.6,116.3 155.3,113.1 157.0,110.0 158.7,106.9 160.4,103.7 162.1,100.6 163.8,97.5 165.5,94.5 167.2,91.5 168.9,88.5 170.6,85.6 172.3,82.8 174.0,80.0 175.7,77.3 177.4,74.7 179.1,72.2 180.8,69.9 182.5,67.6 184.2,65.4 185.9,63.4 187.6,61.5 189.3,59.7 191.0,58.0 192.7,56.5 194.4,55.2 196.1,54.0 197.8,52.9 199.5,52.0 201.2,51.3 202.9,50.7 204.6,50.3 206.3,50.1 208.0,50.0 208.0,50.0 209.7,50.0 211.4,50.2 213.1,50.4 214.8,50.8 216.5,51.2 218.2,51.8 219.9,52.4 221.6,53.1 223.3,53.9 225.0,54.8 226.7,55.8 228.4,56.9 230.1,58.0 231.8,59.2 233.5,60.5 235.2,61.9 236.9,63.3 238.6,64.8 240.3,66.4 242.0,68.0 243.7,69.7 245.4,71.4 247.1,73.1 248.8,74.9 250.5,76.7 252.2,78.5 253.9,80.4 255.6,82.2 257.3,84.1 259.0,86.0 260.7,87.9 262.4,89.8 264.1,91.6 265.8,93.5 267.5,95.3 269.2,97.1 270.9,98.9 272.6,100.6 274.3,102.3 276.0,104.0 277.7,105.6 279.4,107.2 281.1,108.7 282.8,110.1 284.5,111.5 286.2,112.8 287.9,114.0 289.6,115.1 291.3,116.2 293.0,117.2 294.7,118.1 296.4,118.9 298.1,119.6 299.8,120.2 301.5,120.8 303.2,121.2 304.9,121.6 306.6,121.8 308.3,122.0 310.0,122.0" fill="none" stroke="#2F5BFF" stroke-width="2.3" stroke-linejoin="round"/><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="38.0" y="208.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="500">0</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="72.0" y="208.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="500">3</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="106.0" y="208.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="500">6</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="140.0" y="208.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="500">9</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="174.0" y="208.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="500">12</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="208.0" y="208.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="500">15</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="242.0" y="208.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="500">18</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="276.0" y="208.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="500">21</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="310.0" y="208.0" fill="#0A0F1F" font-size="10.5" text-anchor="middle" font-weight="500">24</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="174.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="500">2</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="150.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="500">4</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="126.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="500">6</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="102.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="500">8</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="78.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="500">10</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="54.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="500">12</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="32.0" y="30.0" fill="#0A0F1F" font-size="10.5" text-anchor="end" font-weight="500">14</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="326.0" y="187.0" fill="#0A0F1F" font-size="11" text-anchor="end" font-weight="600">t (h)</text><text paint-order="stroke" stroke="#fff" stroke-width="2.4" stroke-linejoin="round" x="46.0" y="12.0" fill="#0A0F1F" font-size="11" text-anchor="start" font-weight="600">T (°C)</text><circle cx="38.0" cy="134.0" r="3.4" fill="#0A0F1F"/><circle cx="106.0" cy="170.0" r="3.4" fill="#0A0F1F"/><circle cx="208.0" cy="50.0" r="3.4" fill="#0A0F1F"/><circle cx="310.0" cy="122.0" r="3.4" fill="#0A0F1F"/></svg></figure>
+
+
+1. Quelle est la température la plus basse de la journée ? À quelle heure est-elle atteinte ?
+2. Quelle est la température la plus haute ? À quelle heure est-elle atteinte ?
+3. Entre quelles heures la température augmente-t-elle ?
+4. Dresser le tableau de variations de la fonction $T$ sur $[0 \,;\, 24]$.
+
+::: corrige
+1. $2$ °C, à $6$ h.
+2. $12$ °C, à $15$ h.
+3. Entre $6$ h et $15$ h.
+4. Le tableau :
+
+<figure class="fig"><svg viewBox="0 0 370 132" width="370" height="132" font-family="Inter"><rect x="4" y="4" width="362" height="124" fill="#fff" stroke="#0A0F1F" stroke-width="1.6"/><line x1="70.0" y1="4.0" x2="70.0" y2="128.0" stroke="#0A0F1F" stroke-width="1.4"/><line x1="4.0" y1="36.0" x2="366.0" y2="36.0" stroke="#0A0F1F" stroke-width="1.4"/><text x="37.0" y="25.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="400" font-style="italic">t</text><text x="37.0" y="88.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="400" font-style="italic">T</text><text x="92.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">0</text><text x="176.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">6</text><text x="260.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">15</text><text x="344.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">24</text><text x="92.0" y="104.4" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">5</text><text x="176.0" y="123.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">2</text><text x="260.0" y="61.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">12</text><text x="344.0" y="98.2" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">6</text><line x1="107.2" y1="102.8" x2="157.8" y2="114.0" stroke="#2F5BFF" stroke-width="1.7"/><polygon points="160.8,114.6 155.1,110.5 153.9,116.0" fill="#2F5BFF"/><line x1="188.6" y1="108.7" x2="242.1" y2="69.2" stroke="#2F5BFF" stroke-width="1.7"/><polygon points="244.6,67.4 237.7,68.9 241.1,73.5" fill="#2F5BFF"/><line x1="277.6" y1="63.8" x2="327.0" y2="85.7" stroke="#2F5BFF" stroke-width="1.7"/><polygon points="329.7,86.9 325.0,81.7 322.7,86.9" fill="#2F5BFF"/></svg></figure>
+
+
+:::
+
 ### Niveau 2 · Utiliser les variations
 
 #### Exercice Comparer {Échauffement}
@@ -185,6 +227,24 @@ $f$ est la fonction de l’exercice précédent. Elle est strictement monotone s
 4. Le maximum de $f$ est $6$ : aucune solution.
 :::
 
+#### Exercice Encadrer des images
+Voici le tableau de variations d’une fonction $f$, strictement monotone sur chaque intervalle.
+
+<figure class="fig"><svg viewBox="0 0 370 132" width="370" height="132" font-family="Inter"><rect x="4" y="4" width="362" height="124" fill="#fff" stroke="#0A0F1F" stroke-width="1.6"/><line x1="70.0" y1="4.0" x2="70.0" y2="128.0" stroke="#0A0F1F" stroke-width="1.4"/><line x1="4.0" y1="36.0" x2="366.0" y2="36.0" stroke="#0A0F1F" stroke-width="1.4"/><text x="37.0" y="25.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="400" font-style="italic">x</text><text x="37.0" y="88.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="400" font-style="italic">f</text><text x="92.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">−2</text><text x="176.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">1</text><text x="260.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">4</text><text x="344.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">6</text><text x="92.0" y="61.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">3</text><text x="176.0" y="123.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">−4</text><text x="260.0" y="87.7" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">0</text><text x="344.0" y="96.3" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">−1</text><line x1="104.6" y1="65.3" x2="158.1" y2="104.8" stroke="#2F5BFF" stroke-width="1.7"/><polygon points="160.6,106.6 157.1,100.5 153.7,105.1" fill="#2F5BFF"/><line x1="193.7" y1="110.6" x2="242.9" y2="89.9" stroke="#2F5BFF" stroke-width="1.7"/><polygon points="245.6,88.7 238.6,88.6 240.8,93.8" fill="#2F5BFF"/><line x1="275.5" y1="84.3" x2="321.9" y2="89.1" stroke="#2F5BFF" stroke-width="1.7"/><polygon points="324.9,89.4 318.8,85.9 318.3,91.5" fill="#2F5BFF"/></svg></figure>
+
+
+1. Donner le meilleur encadrement possible de $f(x)$ quand $x \in [-2 \,;\, 1]$, puis quand $x \in [1 \,;\, 6]$.
+2. Que peut-on dire du signe de $f(x)$ sur $[1 \,;\, 6]$ ?
+3. Comparer $f(2)$ et $f(3)$. Justifier.
+4. Comparer $f(-1)$ et $f(0)$. Justifier.
+
+::: corrige
+1. Pour $x \in [-2 \,;\, 1]$ : $-4 \leqslant f(x) \leqslant 3$. Pour $x \in [1 \,;\, 6]$ : $-4 \leqslant f(x) \leqslant 0$.
+2. Sur $[1 \,;\, 6]$, le maximum de $f$ est $0$, donc $f(x)$ est négatif ou nul. Il est nul seulement pour $x = 4$.
+3. $f$ est strictement croissante sur $[1 \,;\, 4]$ et $2 < 3$, donc $f(2) < f(3)$.
+4. $f$ est strictement décroissante sur $[-2 \,;\, 1]$ et $-1 < 0$, donc $f(-1) > f(0)$.
+:::
+
 ### Niveau 3 · Par le calcul
 
 #### Exercice Démontrer un extremum {Échauffement}
@@ -194,6 +254,21 @@ $f$ est la fonction de l’exercice précédent. Elle est strictement monotone s
 ::: corrige
 1. $(x + 2)^2 + 3 = x^2 + 4x + 4 + 3 = x^2 + 4x + 7$. Comme $(x + 2)^2 \geqslant 0$, $f(x) \geqslant 3$. De plus, $f(-2) = 3$. Le minimum est $3$, atteint pour $x = -2$.
 2. $7 - (x^2 - 10x + 25) = -x^2 + 10x - 18$. Comme $(x - 5)^2 \geqslant 0$, $g(x) \leqslant 7$. De plus, $g(5) = 7$. Le maximum est $7$, atteint pour $x = 5$.
+:::
+
+#### Exercice Sans développer
+Chaque fonction est définie sur $\mathbb{R}$. Dire si elle a un maximum ou un minimum. Donner sa valeur et le réel où il est atteint.
+1. $f(x) = 5 - (x + 1)^2$
+2. $g(x) = 3(x - 4)^2 - 2$
+3. $h(x) = x^2 + 9$
+4. $k(x) = -2x^2 - 7$
+
+::: corrige
+On utilise le fait qu’un carré est toujours positif ou nul.
+1. $(x + 1)^2 \geqslant 0$, donc $f(x) \leqslant 5$, et $f(-1) = 5$ : le maximum est $5$, atteint pour $x = -1$.
+2. $3(x - 4)^2 \geqslant 0$, donc $g(x) \geqslant -2$, et $g(4) = -2$ : le minimum est $-2$, atteint pour $x = 4$.
+3. $x^2 \geqslant 0$, donc $h(x) \geqslant 9$, et $h(0) = 9$ : le minimum est $9$, atteint pour $x = 0$.
+4. $-2x^2 \leqslant 0$, donc $k(x) \leqslant -7$, et $k(0) = -7$ : le maximum est $-7$, atteint pour $x = 0$.
 :::
 
 #### Exercice Étudier des variations {Approfondissement}
@@ -224,6 +299,24 @@ Avec $40$ m de grillage, on veut fermer un enclos rectangulaire le long d’un m
 2. Le troisième côté mesure $40 - 2x$. $A(x) = x(40 - 2x) = 40x - 2x^2$.
 3. $A(9) = 198$ ; $A(10) = 200$ ; $A(11) = 198$. Le maximum semble être $200$, pour $x = 10$.
 4. $200 - 2(x^2 - 20x + 100) = 200 - 2x^2 + 40x - 200 = 40x - 2x^2$. Comme $2(x - 10)^2 \geqslant 0$, $A(x) \leqslant 200$, et $A(10) = 200$. L’aire maximale est $200$ m², avec un enclos de $10$ m sur $20$ m.
+:::
+
+#### Exercice Un carré dans un carré
+$ABCD$ est un carré de côté $10$ cm. On place les points $M$, $N$, $P$ et $Q$ sur ses côtés de sorte que $AM = BN = CP = DQ = x$. On admet que $MNPQ$ est un carré.
+
+<figure class="fig"><svg viewBox="0 0 236 226" width="236" height="226" font-family="Inter"><polygon points="28.0,198.0 208.0,198.0 208.0,18.0 28.0,18.0" fill="#fff" stroke="#0A0F1F" stroke-width="1.7" stroke-linejoin="round"/><polygon points="82.0,198.0 208.0,144.0 154.0,18.0 28.0,72.0" fill="#DDE6FF" stroke="#0A0F1F" stroke-width="1.7" stroke-linejoin="round"/><text x="18.0" y="212.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="700">A</text><text x="219.0" y="212.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="700">B</text><text x="219.0" y="16.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="700">C</text><text x="18.0" y="16.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="700">D</text><text x="84.0" y="216.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="700">M</text><text x="222.0" y="148.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="700">N</text><text x="154.0" y="12.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="700">P</text><text x="15.0" y="77.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="700">Q</text><text x="55.0" y="214.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="400" font-style="italic">x</text><text x="220.0" y="176.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="400" font-style="italic">x</text><text x="181.0" y="13.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="400" font-style="italic">x</text><text x="17.0" y="48.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="400" font-style="italic">x</text></svg></figure>
+
+
+1. Quelles valeurs $x$ peut-il prendre ?
+2. Exprimer en fonction de $x$ l’aire du triangle $MBN$.
+3. En déduire que l’aire de $MNPQ$, en cm², est $S(x) = 2x^2 - 20x + 100$.
+4. Vérifier que $S(x) = 2(x - 5)^2 + 50$. Où faut-il placer $M$ pour que l’aire de $MNPQ$ soit la plus petite possible ? Quelle est cette aire ?
+
+::: corrige
+1. $M$ est sur le segment $[AB]$, de longueur $10$ cm : $x \in [0 \,;\, 10]$.
+2. $MBN$ est rectangle en $B$, avec $MB = 10 - x$ et $BN = x$ : son aire est $\dfrac{x(10 - x)}{2}$ cm².
+3. On enlève au grand carré quatre triangles rectangles de même aire : $S(x) = 100 - 4 \times \dfrac{x(10 - x)}{2} = 100 - 2x(10 - x) = 2x^2 - 20x + 100$.
+4. $2(x - 5)^2 + 50 = 2(x^2 - 10x + 25) + 50 = 2x^2 - 20x + 100$. Comme $2(x - 5)^2 \geqslant 0$, $S(x) \geqslant 50$, et $S(5) = 50$. Il faut placer $M$ au milieu de $[AB]$. L’aire est alors $50$ cm².
 :::
 
 #### Exercice Retour sur la boîte
@@ -288,7 +381,7 @@ def maximum():
 4. Non : le programme ne teste que certaines valeurs. On obtient seulement une valeur approchée.
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice Contrôle, sujet 1 {Contrôle}
 Voici le tableau de variations d’une fonction $f$, strictement monotone sur chaque intervalle.
 
 <figure class="fig"><svg viewBox="0 0 370 132" width="370" height="132" font-family="Inter"><rect x="4" y="4" width="362" height="124" fill="#fff" stroke="#0A0F1F" stroke-width="1.6"/><line x1="70.0" y1="4.0" x2="70.0" y2="128.0" stroke="#0A0F1F" stroke-width="1.4"/><line x1="4.0" y1="36.0" x2="366.0" y2="36.0" stroke="#0A0F1F" stroke-width="1.4"/><text x="37.0" y="25.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="400" font-style="italic">x</text><text x="37.0" y="88.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="400" font-style="italic">f</text><text x="92.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">−4</text><text x="176.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">−1</text><text x="260.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">3</text><text x="344.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">7</text><text x="92.0" y="85.8" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">2</text><text x="176.0" y="123.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">−3</text><text x="260.0" y="61.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">5</text><text x="344.0" y="107.5" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">−1</text><line x1="106.3" y1="87.1" x2="155.7" y2="109.0" stroke="#2F5BFF" stroke-width="1.7"/><polygon points="158.4,110.2 153.8,105.0 151.4,110.2" fill="#2F5BFF"/><line x1="191.4" y1="106.6" x2="245.0" y2="67.0" stroke="#2F5BFF" stroke-width="1.7"/><polygon points="247.4,65.3 240.6,66.8 244.0,71.4" fill="#2F5BFF"/><line x1="273.6" y1="63.6" x2="324.6" y2="91.7" stroke="#2F5BFF" stroke-width="1.7"/><polygon points="327.2,93.2 323.0,87.6 320.2,92.6" fill="#2F5BFF"/></svg></figure>
@@ -304,6 +397,26 @@ Voici le tableau de variations d’une fonction $f$, strictement monotone sur ch
 2. $f$ est strictement croissante sur $[-1 \,;\, 3]$ et $0 < 2$, donc $f(0) < f(2)$.
 3. $-3 \leqslant f(x) \leqslant 2$
 4. $(x - 1)^2 + 5 = x^2 - 2x + 1 + 5 = x^2 - 2x + 6$. $(x - 1)^2 \geqslant 0$, donc $g(x) \geqslant 5$, et $g(1) = 5$. Le minimum est $5$, atteint pour $x = 1$.
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+Voici le tableau de variations d’une fonction $f$. Elle est strictement monotone sur chaque intervalle et sa courbe se trace sans lever le crayon.
+
+<figure class="fig"><svg viewBox="0 0 370 132" width="370" height="132" font-family="Inter"><rect x="4" y="4" width="362" height="124" fill="#fff" stroke="#0A0F1F" stroke-width="1.6"/><line x1="70.0" y1="4.0" x2="70.0" y2="128.0" stroke="#0A0F1F" stroke-width="1.4"/><line x1="4.0" y1="36.0" x2="366.0" y2="36.0" stroke="#0A0F1F" stroke-width="1.4"/><text x="37.0" y="25.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="400" font-style="italic">x</text><text x="37.0" y="88.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="400" font-style="italic">f</text><text x="92.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">−6</text><text x="176.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">−2</text><text x="260.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">2</text><text x="344.0" y="25.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="500">5</text><text x="92.0" y="61.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">4</text><text x="176.0" y="95.7" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">−1</text><text x="260.0" y="67.8" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">3</text><text x="344.0" y="123.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="600">−5</text><line x1="106.4" y1="62.0" x2="155.5" y2="82.2" stroke="#2F5BFF" stroke-width="1.7"/><polygon points="158.3,83.4 153.4,78.3 151.3,83.6" fill="#2F5BFF"/><line x1="194.2" y1="84.7" x2="242.3" y2="68.7" stroke="#2F5BFF" stroke-width="1.7"/><polygon points="245.2,67.7 238.2,67.0 240.0,72.5" fill="#2F5BFF"/><line x1="273.0" y1="71.4" x2="325.4" y2="105.8" stroke="#2F5BFF" stroke-width="1.7"/><polygon points="328.0,107.5 324.2,101.6 321.0,106.3" fill="#2F5BFF"/></svg></figure>
+
+
+1. Sur quels intervalles $f$ est-elle décroissante ?
+2. Donner le maximum et le minimum de $f$ sur $[-6 \,;\, 5]$, et les valeurs de $x$ où ils sont atteints.
+3. Comparer $f(-5)$ et $f(-3)$. Justifier.
+4. Combien l’équation $f(x) = 0$ a-t-elle de solutions ? Justifier.
+5. On considère $g(x) = -x^2 + 8x - 9$. Vérifier que $g(x) = 7 - (x - 4)^2$ et en déduire le maximum de $g$ sur $\mathbb{R}$.
+
+::: corrige
+1. Sur $[-6 \,;\, -2]$ et sur $[2 \,;\, 5]$.
+2. Le maximum est $4$, atteint pour $x = -6$. Le minimum est $-5$, atteint pour $x = 5$.
+3. $f$ est strictement décroissante sur $[-6 \,;\, -2]$ et $-5 < -3$, donc $f(-5) > f(-3)$.
+4. $f$ passe de $4$ à $-1$, puis de $-1$ à $3$, puis de $3$ à $-5$ : la valeur $0$ est prise une fois dans chaque intervalle. Il y a $3$ solutions.
+5. $7 - (x^2 - 8x + 16) = -x^2 + 8x - 9$. Comme $(x - 4)^2 \geqslant 0$, $g(x) \leqslant 7$, et $g(4) = 7$. Le maximum est $7$, atteint pour $x = 4$.
 :::
 
 #### Exercice Défi {Approfondissement}

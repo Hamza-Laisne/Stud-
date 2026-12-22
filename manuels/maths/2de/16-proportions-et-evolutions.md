@@ -256,7 +256,7 @@ Le taux de réussite à un concours était de $40$ % en $2024$ et de $46$ % en $
 3. $2024$ : $0{,}40 \times 500 = 200$ reçus. $2025$ : $0{,}46 \times 400 = 184$ reçus. Non, il a baissé.
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice Contrôle, sujet 1 {Contrôle}
 1. $70$ % des élèves d’un lycée déjeunent à la cantine. Parmi eux, $20$ % sont végétariens. Quel pourcentage des élèves du lycée représentent les végétariens de la cantine ?
 2. Le prix d’un billet de train passe de $64$ € à $72$ €. Calculer le taux d’évolution.
 3. Il baisse ensuite de $10$ %. Calculer le nouveau prix et le taux d’évolution global depuis le prix de $64$ €.
@@ -267,6 +267,21 @@ Le taux de réussite à un concours était de $40$ % en $2024$ et de $46$ % en $
 2. $\dfrac{8}{64} = 0{,}125$, soit $+12{,}5$ %.
 3. $72 \times 0{,}9 = 64{,}80$ €. $\dfrac{64{,}80}{64} = 1{,}012\,5$, soit $+1{,}25$ %.
 4. $\dfrac{1}{1{,}012\,5} \approx 0{,}988$ : une baisse d’environ $1{,}2$ %.
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+1. Parmi les $1\,200$ spectateurs d’un concert, $420$ ont un tarif réduit. Quel pourcentage des spectateurs cela représente-t-il ?
+2. Le chiffre d’affaires d’un magasin passe de $80\,000$ € à $74\,000$ €. Calculer la variation absolue et le taux d’évolution.
+3. Un loyer de $600$ € augmente de $4$ %, puis de $2{,}5$ %. Calculer le taux d’évolution global et le loyer final.
+4. Après une baisse de $20$ %, une veste coûte $68$ €. Quel était son prix avant la baisse ?
+5. Le nombre d’abonnés d’une chaîne baisse de $20$ %. Quel taux d’évolution permettrait de revenir au nombre de départ ?
+
+::: corrige
+1. $\dfrac{420}{1\,200} = 0{,}35$, soit $35$ %.
+2. Variation absolue : $74\,000 - 80\,000 = -6\,000$ €. Taux d’évolution : $\dfrac{-6\,000}{80\,000} = -0{,}075$, soit $-7{,}5$ %.
+3. $1{,}04 \times 1{,}025 = 1{,}066$ : une hausse globale de $6{,}6$ %. Le loyer final est $600 \times 1{,}066 = 639{,}60$ €.
+4. $\dfrac{68}{0{,}8} = 85$ : la veste coûtait $85$ €.
+5. $\dfrac{1}{0{,}8} = 1{,}25$ : une hausse de $25$ %.
 :::
 
 #### Exercice Défi {Approfondissement}

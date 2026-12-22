@@ -320,7 +320,7 @@ def mystere(a, b):
 3. Elle calcule le plus grand multiple de $a$ inférieur ou égal à $b$.
 :::
 
-#### Exercice Contrôle {Contrôle}
+#### Exercice Contrôle, sujet 1 {Contrôle}
 1. Décomposer $252$ et $198$ en produits de facteurs premiers.
 2. En déduire la forme irréductible de $\dfrac{198}{252}$.
 3. $n$ est un nombre impair. Démontrer que $n^2 - 1$ est un multiple de $4$.
@@ -331,6 +331,21 @@ def mystere(a, b):
 2. $\dfrac{198}{252} = \dfrac{2 \times 3^2 \times 11}{2^2 \times 3^2 \times 7} = \dfrac{11}{14}$
 3. $n = 2k + 1$, avec $k$ entier. $n^2 - 1 = 4k^2 + 4k + 1 - 1 = 4(k^2 + k)$. $k^2 + k$ est un entier, donc $n^2 - 1$ est un multiple de $4$.
 4. Le plus grand diviseur commun de $252$ et $198$ est $2 \times 3^2 = 18$ : il peut faire $18$ bouquets. $252 \div 18 = 14$ et $198 \div 18 = 11$ : chaque bouquet contient $14$ roses et $11$ tulipes.
+:::
+
+#### Exercice Contrôle, sujet 2 {Contrôle}
+1. Décomposer $540$ et $504$ en produits de facteurs premiers.
+2. En déduire la forme irréductible de $\dfrac{540}{504}$.
+3. Le nombre $221$ est-il premier ? Justifier.
+4. $n$ est un entier. Démontrer que $(n + 3)^2 - n^2$ est un multiple de $3$.
+5. Vrai ou faux ? « Si un entier est multiple de $6$ et de $9$, alors il est multiple de $54$. » Justifier.
+
+::: corrige
+1. $540 = 2^2 \times 3^3 \times 5$ et $504 = 2^3 \times 3^2 \times 7$.
+2. $\dfrac{540}{504} = \dfrac{2^2 \times 3^3 \times 5}{2^3 \times 3^2 \times 7} = \dfrac{3 \times 5}{2 \times 7} = \dfrac{15}{14}$
+3. Non : $221 = 13 \times 17$.
+4. $(n + 3)^2 - n^2 = n^2 + 6n + 9 - n^2 = 6n + 9 = 3(2n + 3)$. $2n + 3$ est un entier, donc $(n + 3)^2 - n^2$ est un multiple de $3$.
+5. Faux : $18$ est multiple de $6$ et de $9$, mais pas de $54$.
 :::
 
 #### Exercice Défi {Approfondissement}
