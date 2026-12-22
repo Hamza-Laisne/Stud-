@@ -502,3 +502,14 @@ def venn(a='A', b='B', na='', nab='', nb='', hors='', noms=('E',), leg=''):
     for x, c, t, d in ((112, BLUE, a, -44), (168, CORAL, b, 44)): o += [f'<circle cx="{x}" cy="84" r="52" fill="{c}" fill-opacity=".13" stroke="{c}" stroke-width="1.8"/>', T(x + d, 38, t, c, 15, w=700)]
     for x, y, t in ((86, 89, na), (140, 89, nab), (194, 89, nb), (252, 142, hors)): o.append(T(x, y, n(t), s=14, w=600))
     return svg(280, 158, o, leg)
+
+def quadri(nx, ny, vec=(), pts=None, seg=(), u=26, leg='', noms=None):
+    """Quadrillage sans axes, origine en bas à gauche. vec : (A, B, nom, couleur, dx, dy) ; pts : {nom: (x, y)} ; noms : {nom: (dx, dy)}."""
+    X = lambda v: 10 + v * u; Y = lambda v: 10 + (ny - v) * u; o = [L(X(i), Y(0), X(i), Y(ny), GRIS, .8) for i in range(nx + 1)] + [L(X(0), Y(j), X(nx), Y(j), GRIS, .8) for j in range(ny + 1)]; ap = []
+    for a, b, c in seg: o.append(L(X(a[0]), Y(a[1]), X(b[0]), Y(b[1]), c, 1.7))
+    for a, b, nom, c, dx, dy in vec:
+        o.append(fleche(X(a[0]), Y(a[1]), X(b[0]), Y(b[1]), c, 2.2, 9))
+        if nom: ap.append(_halo(TX((X(a[0]) + X(b[0])) / 2 + dx, (Y(a[1]) + Y(b[1])) / 2 + dy + 5, 'vec:' + nom, c, 13)))
+    for nom, (a, b) in (pts or {}).items():
+        dx, dy = (noms or {}).get(nom, (8, -7)); ap += [f'<circle cx="{X(a):.1f}" cy="{Y(b):.1f}" r="3.2" fill="{INK}"/>', _halo(T(X(a) + dx, Y(b) + dy + (4 if dy > 0 else 0), nom, INK, 13, 'middle', 700))]
+    return svg(20 + nx * u, 20 + ny * u, o + ap, leg)

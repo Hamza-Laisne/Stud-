@@ -16,6 +16,8 @@ def num(expr):
 
 def verifier(chemin):
     txt = open(chemin, encoding='utf-8').read()
+    # « $\dfrac{2}{5} = 40$ % » : la dernière valeur est un pourcentage
+    txt = re.sub(r'(=\s*)\+?(-?\d[\d\\,]*(?:\{,\}[\d\\,]+)?)\$ ?%', r'\1(\2)/100$', txt)
     maths = re.findall(r'\$\$(.+?)\$\$|\$([^$]+)\$', txt, re.S)
     n = err = 0
     for a, b in maths:

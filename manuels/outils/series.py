@@ -895,6 +895,96 @@ def _(r): return _sg(r, False)
 @gen('signquot')
 def _(r): return _sg(r, True)
 
+def _v(a, b=''): return f'\\overrightarrow{{{a}{b}}}'
+def _dv(n_, x, y): return f'{n_}\\dbinom{{{x}}}{{{y}}}'
+def _pt(n_, x, y): return f'{n_}({x} \\,;\\, {y})'
+def sq(m):
+    a = max(k for k in range(1, int(m ** .5) + 1) if m % (k * k) == 0); b = m // (a * a); return str(a) if b == 1 else ('' if a == 1 else str(a)) + f'\\sqrt{{{b}}}'
+
+@gen('chasles')
+def _(r):
+    P = r.sample('ABCDEFGHKMNPRST', 4); q = r.randint(0, 3)
+    if q == 0: return f'{_v(P[1], P[2])} + {_v(P[0], P[1])}', _v(P[0], P[2])
+    if q == 1: return f'{_v(P[0], P[1])} - {_v(P[2], P[1])}', f'{_v(P[0], P[1])} + {_v(P[1], P[2])} = {_v(P[0], P[2])}'
+    t = [_v(P[0], P[1]), _v(P[1], P[2]), _v(P[2], P[3])]; r.shuffle(t)
+    if q == 2: return ' + '.join(t), _v(P[0], P[3])
+    return f'{_v(P[0], P[1])} - {_v(P[0], P[2])}', f'{_v(P[2], P[0])} + {_v(P[0], P[1])} = {_v(P[2], P[1])}'
+
+@gen('coordvec')
+def _(r):
+    while True:
+        a, b, c, d = [r.randint(-8, 8) for _ in range(4)]
+        if a != c and b != d: break
+    x, y = c - a, d - b
+    return f'§${_pt("A", a, b)}$ et ${_pt("B", c, d)}$', f'§${_dv(_v("AB"), x, y)}$ ; milieu $\\left({_sol(a + c, 2)} \\,;\\, {_sol(b + d, 2)}\\right)$ ; $AB = \\sqrt{{{x*x+y*y}}}' + ('' if sq(x*x+y*y) == f'\\sqrt{{{x*x+y*y}}}' else f' = {sq(x*x+y*y)}') + '$'
+
+@gen('coli')
+def _(r):
+    z = lambda m: r.choice([-1, 1]) * r.randint(1, m); a, b = z(5), z(5); k, l = r.choice([-3, -2, 2, 3, 4]), r.choice([1, 2])
+    if r.random() < .5: u, v = (a * l, b * l), (a * k, b * k)
+    else: u, v = (a, b), (z(9), z(9))
+    d = u[0] * v[1] - v[0] * u[1]; q = lambda n_: f'({n_})' if n_ < 0 else str(n_)
+    return f'§${_dv(chr(92)+"vec{u}", *u)}$ et ${_dv(chr(92)+"vec{v}", *v)}$', f'§${u[0]} \\times {q(v[1])} - {q(v[0])} \\times {q(u[1])} = {d}$ : ' + ('colinéaires' if d == 0 else 'non colinéaires')
+
+@gen('droite2')
+def _(r):
+    while True:
+        m = r.choice([F(k) for k in range(-5, 6) if k] + [F(1, 2), F(-1, 2), F(3, 2), F(1, 3), F(-2, 3)]); p = r.randint(-8, 8); a, c = sorted(r.sample(range(-6, 7), 2))
+        if all((m * t).denominator == 1 for t in (a, c)): break
+    f = lambda x: int(m * x + p); k = '' if m == 1 else '-' if m == -1 else _sol(m.numerator, m.denominator)
+    return f'§${_pt("A", a, f(a))}$ et ${_pt("B", c, f(c))}$', f"y = {k}x{_s(p, '')}"
+
+@gen('inter2')
+def _(r):
+    while True:
+        m, n_ = r.sample([k for k in range(-5, 6) if k], 2); x, y = r.randint(-5, 5), r.randint(-9, 9); p, q = y - m * x, y - n_ * x
+        if abs(p) < 16 and abs(q) < 16: break
+    return f'§$y = {aff(m, p)}$ et $y = {aff(n_, q)}$', f'({x} \\,;\\, {y})'
+
+def de(x):
+    x = F(x); return f(D(x.numerator) / D(x.denominator))
+def _pc(x): return ('+' if x > 0 else '-') + de(abs(x))
+@gen('evolsucc')
+def _(r):
+    while True:
+        a, b = [r.choice([5, 10, 15, 20, 25, 30, 40, 50, 60]) * r.choice([1, -1]) for _ in range(2)]; m = (100 + a) * (100 + b)
+        if m != 10000: break
+    h = lambda t, d: f"{'Une' if d else 'une'} {'hausse' if t > 0 else 'baisse'} de ${abs(t)}$ %"
+    c = lambda t: de(F(100 + t, 100)); return f'§{h(a, 1)}, puis {h(b, 0)}', f'§${c(a)} \\times {c(b)} = {de(F(m, 10000))}$ : ${_pc(F(m, 100) - 100)}$ %'
+
+@gen('evolprix')
+def _(r):
+    while True:
+        p = r.choice([20, 25, 40, 50, 60, 75, 80, 120, 150, 200, 240, 300, 400]); t = r.choice([5, 10, 15, 20, 25, 30, 40]) * r.choice([1, -1]); f = F(p * (100 + t), 100)
+        if (f * 2).denominator == 1: break
+    e = lambda x: de(x) if F(x).denominator == 1 else de(x) + '0'; c = de(F(100 + t, 100)); h = 'augmente' if t > 0 else 'baisse'
+    if r.random() < .5: return f'§Un prix de ${p}$ € {h} de ${abs(t)}$ %. Prix final ?', f'§${p} \\times {c} = {e(f)}$ €'
+    return f"§Après une {'hausse' if t > 0 else 'baisse'} de ${abs(t)}$ %, un prix est de ${e(f)}$ €. Prix initial ?", f'§$\\dfrac{{{e(f)}}}{{{c}}} = {p}$ €'
+
+@gen('statserie')
+def _(r):
+    while True:
+        n_ = r.choice([7, 8, 9, 10, 11, 12]); v = sorted(r.randint(2, 20) for _ in range(n_)); m = F(sum(v), n_)
+        if (m * 10).denominator == 1: break
+    c = lambda k: v[-(-k * n_ // 4) - 1]; me = F(v[(n_ - 1) // 2] + v[n_ // 2], 2)
+    return '§' + ' ; '.join(f'${x}$' for x in v), f'§Moyenne ${de(m)}$ ; $Me = {de(me)}$ ; $Q_1 = {c(1)}$ ; $Q_3 = {c(3)}$'
+
+@gen('probaf')
+def _(r):
+    while True:
+        a, b, i_ = [F(r.randint(1, 80), 100) for _ in range(3)]; u = a + b - i_
+        if i_ < min(a, b) and u < 1 and F(5, 100) < i_: break
+    q = r.randint(0, 3); d = {'A': a, 'B': b, 'A \\cap B': i_, 'A \\cup B': u}; k = list(d)[q]; e = [f'$P({x}) = {de(y)}$' for x, y in d.items() if x != k]
+    c = [f'{de(u)} + {de(i_)} - {de(b)}', f'{de(u)} + {de(i_)} - {de(a)}', f'{de(a)} + {de(b)} - {de(u)}', f'{de(a)} + {de(b)} - {de(i_)}'][q]
+    return f'§{e[0]}, {e[1]} et {e[2]}. $P({k})$ ?', f'P({k}) = {c} = {de(d[k])}'
+
+@gen('pourcpourc')
+def _(r):
+    while True:
+        a, b, n_ = r.choice([20, 25, 30, 40, 50, 60, 75, 80]), r.choice([10, 15, 20, 25, 30, 40, 45, 50, 60, 70]), r.choice([200, 300, 400, 500, 600, 800, 1000]); x = F(a * n_, 100); y = x * b / 100
+        if x.denominator == y.denominator == 1: break
+    return f'§Sur ${de(n_)}$ élèves, ${a}$ % sont internes et, parmi eux, ${b}$ % font du sport.', f'§${int(x)}$ internes, dont ${int(y)}$ font du sport : ${de(y / n_ * 100)}$ % des élèves'
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):
