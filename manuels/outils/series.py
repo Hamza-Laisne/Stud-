@@ -169,6 +169,19 @@ def _(r):
     if r.random() < .5: return f'§Début {hm(a)}, durée {hm(d, False)} : fin ?', f'§{hm(a + d)}'
     return f'§Fin {hm(a + d)}, durée {hm(d, False)} : début ?', f'§{hm(a)}'
 
+@gen('natangle')
+def _(r):
+    a = r.choice([r.randint(1, 89), r.randint(91, 179), 90, 180, r.randint(1, 179)])
+    n = 'droit' if a == 90 else 'plat' if a == 180 else 'aigu' if a < 90 else 'obtus'
+    s = 180 - a
+    return f'§{a}°', f'§{n} ; supplémentaire : {s}°'
+
+@gen('secantes')
+def _(r):
+    a = r.randint(5, 175)
+    if a == 90: a = 91
+    return f'§Un des angles mesure {a}°.', f'§{a}° (opposé par le sommet), {180 - a}° et {180 - a}° (supplémentaires).'
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):
