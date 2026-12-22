@@ -137,7 +137,7 @@ Pour $4$ personnes, une recette de crêpes demande $250$ g de farine, $3$ œufs 
 
 ::: corrige
 Pour $12$ personnes (trois fois plus) : $750$ g de farine, $9$ œufs, $1{,}5$ L de lait.
-Pour $2$ personnes (deux fois moins) : $125$ g de farine, $1{,}5$ œuf, $0{,}25$ L de lait.
+Pour $2$ personnes (deux fois moins) : $125$ g de farine, $1{,}5$ œuf (en pratique, $1$ gros œuf ou $2$ petits), $0{,}25$ L de lait.
 :::
 
 #### Exercice Passer par l’unité

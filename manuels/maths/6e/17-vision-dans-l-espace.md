@@ -25,7 +25,7 @@ La **perspective cavalière** permet de dessiner un solide sur une feuille plane
 - les arêtes **cachées** sont dessinées en **pointillés**.
 :::
 
-<figure class="fig"><div style="display:inline-block;margin:0 14px;vertical-align:bottom;text-align:center"><svg viewBox="0 0 129 97" width="129" height="97"><g stroke="#0A0F1F" stroke-width="1.5" stroke-linejoin="round"><polygon points="16.3,48.3 48.3,48.3 59.6,37.0 27.6,37.0" fill="#FFE08A"/><polygon points="48.3,80.3 59.6,69.0 59.6,37.0 48.3,48.3" fill="#E0A800"/><polygon points="5.0,91.6 37.0,91.6 37.0,59.6 5.0,59.6" fill="#FFC531"/><polygon points="37.0,91.6 69.0,91.6 69.0,59.6 37.0,59.6" fill="#FFC531"/><polygon points="37.0,59.6 69.0,59.6 80.3,48.3 48.3,48.3" fill="#FFE08A"/><polygon points="69.0,91.6 101.0,91.6 101.0,59.6 69.0,59.6" fill="#FFC531"/><polygon points="69.0,59.6 101.0,59.6 112.3,48.3 80.3,48.3" fill="#FFE08A"/><polygon points="101.0,91.6 112.3,80.3 112.3,48.3 101.0,59.6" fill="#E0A800"/><polygon points="5.0,59.6 37.0,59.6 37.0,27.6 5.0,27.6" fill="#FFC531"/><polygon points="5.0,27.6 37.0,27.6 48.3,16.3 16.3,16.3" fill="#FFE08A"/><polygon points="37.0,59.6 48.3,48.3 48.3,16.3 37.0,27.6" fill="#E0A800"/></g></svg><div style="font-size:9pt">un assemblage de 5 cubes</div></div><figcaption>Un cube est caché en partie derrière les autres : on voit seulement sa face du dessus.</figcaption></figure>
+<figure class="fig"><div style="display:inline-block;margin:0 14px;vertical-align:bottom;text-align:center"><svg viewBox="0 0 129 97" width="129" height="97"><g stroke="#0A0F1F" stroke-width="1.5" stroke-linejoin="round"><polygon points="16.3,48.3 48.3,48.3 59.6,37.0 27.6,37.0" fill="#FFE08A"/><polygon points="48.3,80.3 59.6,69.0 59.6,37.0 48.3,48.3" fill="#E0A800"/><polygon points="5.0,91.6 37.0,91.6 37.0,59.6 5.0,59.6" fill="#FFC531"/><polygon points="37.0,91.6 69.0,91.6 69.0,59.6 37.0,59.6" fill="#FFC531"/><polygon points="37.0,59.6 69.0,59.6 80.3,48.3 48.3,48.3" fill="#FFE08A"/><polygon points="69.0,91.6 101.0,91.6 101.0,59.6 69.0,59.6" fill="#FFC531"/><polygon points="69.0,59.6 101.0,59.6 112.3,48.3 80.3,48.3" fill="#FFE08A"/><polygon points="101.0,91.6 112.3,80.3 112.3,48.3 101.0,59.6" fill="#E0A800"/><polygon points="5.0,59.6 37.0,59.6 37.0,27.6 5.0,27.6" fill="#FFC531"/><polygon points="5.0,27.6 37.0,27.6 48.3,16.3 16.3,16.3" fill="#FFE08A"/><polygon points="37.0,59.6 48.3,48.3 48.3,16.3 37.0,27.6" fill="#E0A800"/></g></svg><div style="font-size:9pt">un assemblage de 5 cubes</div></div><figcaption>Un des cubes est placé derrière les autres : on n’en voit qu’une petite partie.</figcaption></figure>
 
 ### 3. Les vues d’un assemblage
 
@@ -190,7 +190,7 @@ Parmi ces figures formées de $6$ carrés, lesquelles sont des patrons de cube ?
 Sur le patron A de l’exercice précédent, on numérote les carrés de $1$ à $6$ en lisant de gauche à droite et de haut en bas. Quelles faces seront opposées une fois le cube plié ?
 
 ::: corrige
-Les carrés sont : $1$ en haut ; $2$, $3$, $4$, $5$ sur la rangée du milieu ; $6$ en bas. La face $3$ (sous le $1$) est le fond ; $1$ et $6$ sont opposées, $2$ et $4$ sont opposées, $3$ et $5$ sont opposées.
+Les carrés sont : $1$ en haut ; $2$, $3$, $4$, $5$ sur la rangée du milieu ; $6$ en bas. Si la face $3$ est le fond du cube, les faces $1$, $2$, $4$ et $6$ se relèvent autour, et la face $5$ se rabat par-dessus comme un couvercle. Donc $3$ et $5$ sont opposées, $2$ et $4$ sont opposées, $1$ et $6$ sont opposées.
 :::
 
 #### Exercice Le patron du pavé

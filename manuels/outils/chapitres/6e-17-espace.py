@@ -58,7 +58,7 @@ La **perspective cavalière** permet de dessiner un solide sur une feuille plane
 - les arêtes **cachées** sont dessinées en **pointillés**.
 :::
 
-{C.figure([(EX(A1), 'un assemblage de 5 cubes')], 'Un cube est caché en partie derrière les autres : on voit seulement sa face du dessus.')}
+{C.figure([(EX(A1), 'un assemblage de 5 cubes')], 'Un des cubes est placé derrière les autres : on n’en voit qu’une petite partie.')}
 
 ### 3. Les vues d’un assemblage
 
@@ -223,7 +223,7 @@ Parmi ces figures formées de $6$ carrés, lesquelles sont des patrons de cube ?
 Sur le patron A de l’exercice précédent, on numérote les carrés de $1$ à $6$ en lisant de gauche à droite et de haut en bas. Quelles faces seront opposées une fois le cube plié ?
 
 ::: corrige
-Les carrés sont : $1$ en haut ; $2$, $3$, $4$, $5$ sur la rangée du milieu ; $6$ en bas. La face $3$ (sous le $1$) est le fond ; $1$ et $6$ sont opposées, $2$ et $4$ sont opposées, $3$ et $5$ sont opposées.
+Les carrés sont : $1$ en haut ; $2$, $3$, $4$, $5$ sur la rangée du milieu ; $6$ en bas. Si la face $3$ est le fond du cube, les faces $1$, $2$, $4$ et $6$ se relèvent autour, et la face $5$ se rabat par-dessus comme un couvercle. Donc $3$ et $5$ sont opposées, $2$ et $4$ sont opposées, $1$ et $6$ sont opposées.
 :::
 
 #### Exercice Le patron du pavé

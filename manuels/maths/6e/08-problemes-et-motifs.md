@@ -236,7 +236,7 @@ Au restaurant, on met des tables carrées bout à bout. Une table seule accueill
 
 ::: corrige
 1. $4$ tables : $10$ ; $5$ tables : $12$ ; $10$ tables : $22$.
-2. Personnes $= 2 \times \text{tables} + 2$ (deux personnes de chaque côté par table, plus une à chaque bout).
+2. Personnes $= 2 \times \text{tables} + 2$ (chaque table ajoute deux personnes, une de chaque côté, et on ajoute une personne à chaque bout).
 3. $2 \times \text{tables} + 2 = 30$, donc $2 \times \text{tables} = 28$ : $14$ tables.
 :::
 
@@ -271,7 +271,7 @@ Une classe de $26$ élèves et $3$ adultes va au musée. L’entrée coûte $6$ 
 
 ::: corrige
 1. $26 \times 6 + 3 \times 9 + 250 = 156 + 27 + 250 = 433$ €.
-2. $433 \div 26 \approx 16{,}65$ €. Chaque élève paie environ $16{,}65$ € (en pratique, on arrondit à $16{,}70$ €).
+2. $433 \div 26 \approx 16{,}65$ €. Chaque élève paie environ $16{,}65$ € (en pratique, on arrondit un peu au-dessus, par exemple $16{,}70$ €, pour être sûr de tout payer).
 :::
 
 #### Exercice Les jetons {Contrôle}

@@ -154,7 +154,7 @@ $1{,}2$ m $= 120$ cm. Périmètre : $2 \times (120 + 45) = 330$ cm $= 3{,}3$ m.
 
 ::: corrige
 1. $36 \div 4 = 9$ cm.
-2. $L + \ell = 30 \div 2 = 15$ cm, donc $\ell = 15 - 9 = 6$ cm.
+2. Longueur $+$ largeur $= 30 \div 2 = 15$ cm, donc la largeur mesure $15 - 9 = 6$ cm.
 :::
 
 #### Exercice La clôture
@@ -263,7 +263,7 @@ Nappe ronde : $2 \times \pi \times 60 = 120\pi \approx 377$ cm. Nappe carrée : 
 Un carré et un cercle ont le même « diamètre » : le côté du carré est égal au diamètre du cercle. Expliquer, sans calculatrice, pourquoi le périmètre du carré est toujours plus grand que la longueur du cercle.
 
 ::: corrige
-Avec un côté et un diamètre $d$ : périmètre du carré $= 4 \times d$ ; longueur du cercle $= \pi \times d$. Comme $\pi \approx 3{,}14 < 4$, le périmètre du carré est toujours plus grand. (Sur un dessin, le cercle est à l’intérieur du carré.)
+Périmètre du carré $= 4 \times$ côté ; longueur du cercle $= \pi \times$ diamètre. Le côté et le diamètre sont égaux, et $\pi \approx 3{,}14$ est plus petit que $4$ : le périmètre du carré est donc toujours plus grand. (Sur un dessin, le cercle est à l’intérieur du carré.)
 :::
 
 ### Niveau 5 · Entraînement intensif

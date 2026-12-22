@@ -713,8 +713,8 @@ Avec les chiffres $3$, $0$, $7$ et $5$ utilisés une seule fois chacun, et une v
 2. écrire le plus petit nombre possible avec deux chiffres après la virgule (sans zéro inutile).
 
 ::: corrige
-1. On met les plus grands chiffres à gauche : $75{,}30$. (C’est bien $75{,}3$, mais on a utilisé les quatre chiffres.)
-2. On veut la plus petite partie entière à deux chiffres sans zéro devant : $30{,}57$.
+1. On place les plus grands chiffres à gauche : $75{,}30$. (Ce nombre est égal à $75{,}3$ ; on garde le $0$ pour utiliser les quatre chiffres.)
+2. La partie entière a deux chiffres et ne peut pas commencer par $0$ : la plus petite possible est $30$. Le nombre est $30{,}57$.
 :::
 
 #### Exercice Nombre mystère décimal

@@ -450,7 +450,7 @@ Un jardin rectangulaire mesure $12{,}5$ m de long et $8{,}4$ m de large. On veut
 ::: corrige
 1. $56{,}05$ et $36{,}52$.
 2. $380$ et $5{,}12$.
-3. $725 \times 48 = 34\,800$, avec $2 + 1 = 3$ chiffres après la virgule : $34{,}8$. Ordre de grandeur : $7 \times 5 = 35$. Cohérent.
+3. $725 \times 48 = 34\,800$, avec $2 + 1 = 3$ chiffres après la virgule : $34{,}800$, soit $34{,}8$. Ordre de grandeur : $7 \times 5 = 35$. Cohérent.
 4. $(0{,}25 \times 4) \times 17{,}3 = 1 \times 17{,}3 = 17{,}3$.
 :::
 

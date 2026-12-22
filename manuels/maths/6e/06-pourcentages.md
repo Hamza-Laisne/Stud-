@@ -231,7 +231,7 @@ Un sweat coûte $40$ €. Il est soldé à $30\,\%$.
 Au restaurant, l’addition est de $64$ €. Paul veut laisser $10\,\%$ de pourboire. Combien laisse-t-il ? Combien paie-t-il en tout ?
 
 ::: corrige
-$10\,\%$ de $64 = 6{,}4$ €. Il paie $64 + 6{,}4 = 70{,}40$ €.
+$10\,\%$ de $64$ € $= 6{,}40$ €. Il paie $64 + 6{,}40 = 70{,}40$ €.
 :::
 
 #### Exercice Le sondage

@@ -112,15 +112,14 @@ Poser et effectuer les divisions euclidiennes, puis vérifier avec une égalité
 :::
 
 #### Exercice Vrai ou faux
-L’égalité $87 = 9 \times 9 + 6$ traduit-elle :
-1. la division euclidienne de $87$ par $9$ ?
-2. la division euclidienne de $87$ par $9$ avec quotient $9$ ?
-3. L’égalité $87 = 8 \times 9 + 15$ traduit-elle la division euclidienne de $87$ par $8$ ?
+1. L’égalité $87 = 9 \times 9 + 6$ traduit la division euclidienne de $87$ par $9$.
+2. L’égalité $87 = 9 \times 8 + 15$ traduit la division euclidienne de $87$ par $8$.
+3. L’égalité $87 = 8 \times 10 + 7$ traduit la division euclidienne de $87$ par $10$.
 
 ::: corrige
-1. **Vrai** : $87 = 9 \times 9 + 6$ et $6 < 9$.
-2. **Vrai** : le quotient est $9$ et le reste $6$.
-3. **Faux** : le reste $15$ n’est pas plus petit que le diviseur $8$. La bonne égalité est $87 = 8 \times 10 + 7$.
+1. **Vrai** : le reste $6$ est plus petit que le diviseur $9$. Le quotient est $9$, le reste $6$.
+2. **Faux** : le reste $15$ n’est pas plus petit que le diviseur $8$. La bonne égalité est $87 = 8 \times 10 + 7$.
+3. **Vrai** : le reste $7$ est plus petit que le diviseur $10$. (Cette égalité traduit aussi la division de $87$ par $8$, car $7 < 8$.)
 :::
 
 #### Exercice Retrouver le nombre

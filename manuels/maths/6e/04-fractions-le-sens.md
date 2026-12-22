@@ -422,7 +422,7 @@ Nathan reçoit $60$ € d’argent de poche. Il dépense $\dfrac{1}{3}$ de cette
 Dans un sac, il y a des billes : $\dfrac{1}{2}$ sont rouges, $\dfrac{1}{3}$ sont bleues et les $5$ autres sont vertes. Combien y a-t-il de billes en tout ?
 
 ::: corrige
-Si on prend un nombre de billes divisible par $2$ et par $3$, par exemple $6$ parts : rouges $3$ parts, bleues $2$ parts, il reste $1$ part. Cette part correspond aux $5$ billes vertes. Il y a donc $6 \times 5 = 30$ billes ($15$ rouges, $10$ bleues, $5$ vertes).
+On partage les billes en $6$ parts égales, car $6$ se partage à la fois en moitiés et en tiers. Les rouges font $3$ parts, les bleues $2$ parts : il reste $1$ part, qui correspond aux $5$ billes vertes. Il y a donc $6 \times 5 = 30$ billes ($15$ rouges, $10$ bleues, $5$ vertes).
 :::
 
 ### Niveau 7 · Entraînement intensif

@@ -259,7 +259,7 @@ On considère le cercle de centre $O$ et de rayon $2{,}5$ cm.
 :::
 
 #### Exercice Défi
-Trois villes $A$, $B$ et $C$ veulent construire une piscine à moins de $10$ km de chacune d’elles. $AB = 12$ km, $BC = 14$ km, $AC = 16$ km. Décrire, avec des disques, la zone où l’on peut construire la piscine, puis la dessiner à l’échelle $1$ cm pour $2$ km.
+Trois villes $A$, $B$ et $C$ veulent construire une piscine à $10$ km au plus de chacune d’elles. $AB = 12$ km, $BC = 14$ km, $AC = 16$ km. Décrire, avec des disques, la zone où l’on peut construire la piscine, puis la dessiner à l’échelle $1$ cm pour $2$ km.
 
 ::: corrige
 La piscine doit être dans le disque de centre $A$ de rayon $10$ km, dans celui de centre $B$ et dans celui de centre $C$ : c’est la zone commune aux trois disques. À l’échelle, on trace un triangle de côtés $6$ cm, $7$ cm et $8$ cm, puis trois cercles de rayon $5$ cm : la zone hachurée est l’intersection des trois disques (elle n’est pas vide).

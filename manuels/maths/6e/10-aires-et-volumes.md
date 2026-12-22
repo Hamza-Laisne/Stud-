@@ -116,7 +116,7 @@ On trace sur papier quadrillé (carreaux de $1$ cm) un rectangle de $6$ carreaux
 
 ::: corrige
 1. **Faux** (voir la figure du cours).
-2. **Vrai** : $4 \times (2c) = 2 \times (4c)$.
+2. **Vrai** : par exemple, un carré de $3$ cm de côté a un périmètre de $12$ cm, et un carré de $6$ cm de côté a un périmètre de $24$ cm.
 3. **Faux** : l’aire est multipliée par $4$. Côté $1$ : aire $1$ ; côté $2$ : aire $4$.
 :::
 
@@ -285,7 +285,7 @@ On range des cubes de $5$ cm d’arête dans un carton de $30$ cm × $20$ cm × 
 Un rectangle a un périmètre de $20$ cm. Ses côtés sont des nombres entiers de cm. Quel est le rectangle de plus grande aire ?
 
 ::: corrige
-$L + \ell = 10$. Possibilités : $9 \times 1 = 9$ ; $8 \times 2 = 16$ ; $7 \times 3 = 21$ ; $6 \times 4 = 24$ ; $5 \times 5 = 25$. Le plus grand est le carré de $5$ cm de côté : $25$ cm².
+Longueur $+$ largeur $= 20 \div 2 = 10$ cm. Possibilités : $9 \times 1 = 9$ ; $8 \times 2 = 16$ ; $7 \times 3 = 21$ ; $6 \times 4 = 24$ ; $5 \times 5 = 25$. Le plus grand est le carré de $5$ cm de côté : $25$ cm².
 :::
 
 ### Niveau 6 · Entraînement intensif
