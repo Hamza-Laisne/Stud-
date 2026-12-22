@@ -221,6 +221,21 @@ def _(r):
     n = r.randint(1, 9); c = r.choice(['gauche', 'droite']); o = 'droite' if c == 'gauche' else 'gauche'
     return f'§A est à {n} carreau{"x" if n > 1 else ""} à {c} de l’axe vertical. Où est A′ ?', f'§À {n} carreau{"x" if n > 1 else ""} à {o} de l’axe, sur la même ligne.'
 
+@gen('effectifs')
+def _(r):
+    vals = r.choice([['A', 'B', 'C', 'D'], ['rouge', 'bleu', 'vert'], ['1', '2', '3', '4', '5']])
+    n = r.randint(10, 18); L = [r.choice(vals) for _ in range(n)]
+    cnt = ' ; '.join(f'{v} : {L.count(v)}' for v in vals)
+    m = max(vals, key=L.count)
+    return f'§Valeurs relevées : {" ; ".join(L)}.', f'§{cnt}. Effectif total : {n}.'
+
+@gen('urne')
+def _(r):
+    cols = r.sample(['rouges', 'bleues', 'vertes', 'jaunes', 'noires'], 3)
+    nb = [r.randint(1, 9) for _ in cols]; tot = sum(nb); i = r.randrange(3)
+    p = F(nb[i], tot)
+    return f'§Sac : {nb[0]} boules {cols[0]}, {nb[1]} {cols[1]}, {nb[2]} {cols[2]}. Probabilité de tirer une boule {cols[i][:-1]} ?', f'\\dfrac{{{nb[i]}}}{{{tot}}}' + (f' = {fr(p)}' if p.denominator != tot else '')
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):
