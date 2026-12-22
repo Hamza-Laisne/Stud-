@@ -207,6 +207,20 @@ def _(r):
     b = r.randint(10, 89)
     return f'§Triangle isocèle, un angle à la base mesure {b}°. Angle au sommet ?', f'§180 − 2 × {b} = {180 - 2 * b}°'
 
+@gen('symconserv')
+def _(r):
+    k = r.random()
+    if k < .35:
+        x = dec(r, 1, 15, 1); return f'§[AB] mesure {tf(x)} cm. Longueur de [A′B′] ?', f'§{tf(x)} cm (la symétrie conserve les longueurs).'
+    if k < .7:
+        a = r.randint(5, 175); return f'§L’angle ABC mesure {a}°. Mesure de l’angle A′B′C′ ?', f'§{a}° (la symétrie conserve les angles).'
+    x = dec(r, 1, 9, 1); return f'§Un cercle a un rayon de {tf(x)} cm. Rayon de son symétrique ?', f'§{tf(x)} cm (un cercle de même rayon).'
+
+@gen('symcarreaux')
+def _(r):
+    n = r.randint(1, 9); c = r.choice(['gauche', 'droite']); o = 'droite' if c == 'gauche' else 'gauche'
+    return f'§A est à {n} carreau{"x" if n > 1 else ""} à {c} de l’axe vertical. Où est A′ ?', f'§À {n} carreau{"x" if n > 1 else ""} à {o} de l’axe, sur la même ligne.'
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):
