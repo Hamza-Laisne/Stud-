@@ -195,6 +195,18 @@ def _(r):
     rep = 'oui, car il est à égale distance de A et de B' if x == y else 'non, car il n’est pas à égale distance de A et de B'
     return f'§MA = {tf(x)} cm et MB = {tf(y)} cm. M est-il sur la médiatrice de [AB] ?', f'§{rep.capitalize()}.'
 
+@gen('angtri')
+def _(r):
+    k = r.random()
+    if k < .5:
+        a = r.randint(10, 120); b = r.randint(10, 170 - a)
+        return f'§Deux angles mesurent {a}° et {b}°. Troisième angle ?', f'§180 − ({a} + {b}) = {180 - a - b}°'
+    if k < .75:
+        s = r.choice(range(20, 170, 2))
+        return f'§Triangle isocèle, angle au sommet principal {s}°. Angles à la base ?', f'§(180 − {s}) ÷ 2 = {(180 - s) // 2}° chacun'
+    b = r.randint(10, 89)
+    return f'§Triangle isocèle, un angle à la base mesure {b}°. Angle au sommet ?', f'§180 − 2 × {b} = {180 - 2 * b}°'
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):
