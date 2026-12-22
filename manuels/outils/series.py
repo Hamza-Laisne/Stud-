@@ -773,6 +773,128 @@ def refaire(fichier, titres, typ, graine, exclus=()):
         s = s[:m.start()] + m[1] + num(0) + m[3] + num(1) + m[5] + s[m.end():]
     open(fichier, 'w', encoding='utf-8').write(s)
 
+# ---------- 2de ----------
+def _iv(a, b, t): return f"{'[' if t[0]=='f' else ']'}{a if a is not None else '-' + chr(92) + 'infty'} \\,;\\, {b if b is not None else '+' + chr(92) + 'infty'}{']' if t[1]=='f' else '['}"
+def iv(a, b, t): return _iv(a, b, ('o' if a is None else t[0]) + ('o' if b is None else t[1]))
+
+@gen('ineqint')
+def _(r):
+    a = r.randint(-12, 9); b = a + r.randint(1, 12); s = r.choice(['ff', 'oo', 'fo', 'of']); q = r.randint(0, 3); i = lambda c: '\\leqslant' if c == 'f' else '<'; g = lambda c: '\\geqslant' if c == 'f' else '>'
+    if q < 2: return f'{a} {i(s[0])} x {i(s[1])} {b}', iv(a, b, s)
+    if q == 2: return f'x {g(s[0])} {a}', iv(a, None, s)
+    return f'x {i(s[1])} {b}', iv(None, b, s)
+
+@gen('capcup')
+def _(r):
+    while True:
+        a, c = r.randint(-9, 5), r.randint(-9, 5); b, d = a + r.randint(2, 9), c + r.randint(2, 9)
+        if len({a, b, c, d}) == 4 and max(a, c) < min(b, d): break
+    s, t = r.choice(['ff', 'oo', 'fo', 'of']), r.choice(['ff', 'oo', 'fo', 'of'])
+    lo, hi = max((a, s[0]), (c, t[0])), min((b, s[1]), (d, t[1])); l2, h2 = min((a, s[0]), (c, t[0])), max((b, s[1]), (d, t[1]))
+    return f'§$I = {iv(a, b, s)}$ et $J = {iv(c, d, t)}$', f'§$I \\cap J = {iv(lo[0], hi[0], lo[1] + hi[1])}$ et $I \\cup J = {iv(l2[0], h2[0], l2[1] + h2[1])}$'
+
+def _xa(a): return '|x|' if a == 0 else f'|x - {a}|' if a > 0 else f'|x + {-a}|'
+@gen('absint')
+def _(r):
+    a, k = r.randint(-12, 12), r.randint(1, 9); return f'{_xa(a)} \\leqslant {k}', iv(a - k, a + k, 'ff')
+@gen('intabs')
+def _(r):
+    a, k = r.randint(-12, 12), r.randint(1, 9); return f'x \\in {iv(a - k, a + k, "ff")}', f'{_xa(a)} \\leqslant {k}'
+
+@gen('puisreg')
+def _(r):
+    a = r.choice([2, 3, 5, 7, 10, 11]); m, n_ = r.randint(-9, 9), r.randint(-9, 9); m, n_ = m or 4, n_ or -3; q = r.randint(0, 2)
+    if q == 0: v = m + n_; e = f'{a}^{{{m}}} \\times {a}^{{{n_}}}'
+    elif q == 1: v = m - n_; e = f'\\dfrac{{{a}^{{{m}}}}}{{{a}^{{{n_}}}}}'
+    else: m = r.randint(2, 6); n_ = r.choice([-4, -3, -2, 2, 3, 4]); v = m * n_; e = f'\\left({a}^{{{m}}}\\right)^{{{n_}}}'
+    return e, f'{a}^{{{v}}}'
+
+@gen('racsimp')
+def _(r):
+    a, b = r.randint(2, 12), r.choice([2, 3, 5, 6, 7, 10, 11]); return f'\\sqrt{{{a*a*b}}}', f'\\sqrt{{{a*a} \\times {b}}} = {a}\\sqrt{{{b}}}'
+
+@gen('racsom')
+def _(r):
+    b = r.choice([2, 3, 5, 7]); p, q = r.sample(range(2, 9), 2); k = r.choice([1, 1, 2, 3]); s = r.choice([1, -1]); v = p + s * k * q
+    if v in (0, 1, -1): v = p + k * q; s = 1
+    kq = '' if k == 1 else str(k)
+    return f"\\sqrt{{{p*p*b}}} {'+' if s > 0 else '-'} {kq}\\sqrt{{{q*q*b}}}", f"{p}\\sqrt{{{b}}} {'+' if s > 0 else '-'} {k*q}\\sqrt{{{b}}} = {v}\\sqrt{{{b}}}"
+
+def _s(c, t, first=False):
+    """monôme signé"""
+    if c == 0: return ''
+    k = '' if abs(c) == 1 and t else str(abs(c)); return ('-' if c < 0 else '') + k + t if first else (' - ' if c < 0 else ' + ') + k + t
+def poly2(a, b, c, x='x'):
+    o = ''
+    for k, t in ((a, x + '^2'), (b, x), (c, '')): o += _s(k, t, not o)
+    return o or '0'
+def aff(a, b, x='x'): return poly2(0, a, b, x)
+
+@gen('idrdev')
+def _(r):
+    a, b = r.choice([1, 1, 1, 2, 3, 4, 5]), r.randint(1, 9); q = r.randint(0, 2)
+    if a > 1 and b % a == 0: b += 1
+    if q == 0: return f'({aff(a, b)})^2', poly2(a*a, 2*a*b, b*b)
+    if q == 1: return f'({aff(a, -b)})^2', poly2(a*a, -2*a*b, b*b)
+    return f'({aff(a, b)})({aff(a, -b)})', poly2(a*a, 0, -b*b)
+@gen('idrfac')
+def _(r):
+    q, rep = GEN['idrdev'](r); return rep, q
+@gen('dbldist')
+def _(r):
+    z = lambda m: r.choice([-1, 1]) * r.randint(1, m); a, b, c, d = r.choice([1, 2, 3, 4]), z(7), r.choice([1, 1, 2, 3, -1, -2]), z(7)
+    return f'({aff(a, b)})({aff(c, d)})', poly2(a*c, a*d + b*c, b*d)
+
+def _sol(n_, d): v = F(n_, d); return fr(v) if v >= 0 else '-' + fr(-v)
+@gen('equcd')
+def _(r):
+    while True:
+        a, c, b, d = r.randint(-7, 9), r.randint(-7, 9), r.randint(-12, 12), r.randint(-12, 12)
+        if a and c and b and d and abs(a - c) > 1 and F(d - b, a - c).denominator <= 6: return f'{aff(a, b)} = {aff(c, d)}', f'x = {_sol(d - b, a - c)}'
+@gen('prodnul')
+def _(r):
+    while True:
+        a, b, c, d = r.randint(1, 5), r.randint(-9, 9), r.choice([-1, 1, 2, 3, 4]), r.randint(-9, 9); u, v = F(-b, a), F(-d, c)
+        if b and d and u != v: break
+    return f'({aff(a, b)})({aff(c, d)}) = 0', f'§$x = {_sol(-b, a)}$ ou $x = {_sol(-d, c)}$'
+@gen('ineq1')
+def _(r):
+    while True:
+        a, c, b, d = r.randint(-7, 9), r.choice([0, 0, r.randint(-6, 6)]), r.randint(-12, 12), r.randint(-12, 12)
+        if a and b and d and abs(a - c) > 1 and F(d - b, a - c).denominator <= 5: break
+    s = r.choice(['<', '>', '\\leqslant', '\\geqslant']); f_ = 'f' if 'q' in s else 'o'; v = _sol(d - b, a - c); inf = (s in ('<', '\\leqslant')) == (a - c > 0)
+    I = iv(None, v, 'o' + f_) if inf else iv(v, None, f_ + 'o')
+    if 'dfrac' in v: I = '\\left' + I[0] + I[1:-1] + '\\right' + I[-1]
+    return f'{aff(a, b)} {s} {aff(c, d)}', I
+
+@gen('affdeux')
+def _(r):
+    while True:
+        a, b = r.choice([F(k) for k in range(-6, 7) if k] + [F(1, 2), F(-1, 2), F(3, 2)]), r.randint(-9, 9); u, v = r.sample(range(-6, 8), 2)
+        if a.denominator == 1 or (u % 2 == 0 and v % 2 == 0): break
+    u, v = sorted((u, v)); f = lambda x: int(a * x + b); k = '' if a == 1 else '-' if a == -1 else str(a) if a.denominator == 1 else fr(a) if a > 0 else '-' + fr(-a)
+    return f'§$f({u}) = {f(u)}$ et $f({v}) = {f(v)}$', f"f(x) = {k}x{_s(b, '')}"
+
+@gen('carineq')
+def _(r):
+    k = r.choice([4, 9, 16, 25, 36, 49, 64, 81, 100, 2, 3, 5, 6, 7, 10]); c = int(k ** .5 + 1e-9); v = str(c) if c * c == k else f'\\sqrt{{{k}}}'; q = r.choice(['=', '<', '>', '\\leqslant', '\\geqslant'])
+    if q == '=': return f'x^2 = {k}', f'S = \\{{-{v} \\,;\\, {v}\\}}'
+    if q in ('<', '\\leqslant'): return f'x^2 {q} {k}', 'S = ' + iv('-' + v, v, 'oo' if q == '<' else 'ff')
+    o = 'o' if q == '>' else 'f'; return f'x^2 {q} {k}', 'S = ' + iv(None, '-' + v, 'o' + o) + ' \\,\\cup\\, ' + iv(v, None, o + 'o')
+
+def _sg(r, quot):
+    while True:
+        a, c = r.choice([1, 1, 2, 3, -1, -2]), r.choice([1, 1, 2, -1]); p, q = r.sample(range(-9, 10), 2)
+        if p and q: break
+    b, d = -a * p, -c * q; s = r.choice(['<', '>', '\\leqslant', '\\geqslant']); e = f'\\dfrac{{{aff(a, b)}}}{{{aff(c, d)}}}' if quot else f'({aff(a, b)})({aff(c, d)})'
+    lo, hi = min(p, q), max(p, q); f_ = 'f' if 'q' in s else 'o'; t = lambda v: 'o' if quot and v == q else f_
+    dehors = (a * c > 0) == (s in ('>', '\\geqslant'))
+    return f'{e} {s} 0', 'S = ' + (iv(None, lo, 'o' + t(lo)) + ' \\,\\cup\\, ' + iv(hi, None, t(hi) + 'o') if dehors else iv(lo, hi, t(lo) + t(hi)))
+@gen('signprod')
+def _(r): return _sg(r, False)
+@gen('signquot')
+def _(r): return _sg(r, True)
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):
@@ -781,7 +903,7 @@ def serie(typ, n, graine, par=8, titre='Série'):
             it = GEN[typ](r)
             if it[0] not in vus: vus.add(it[0]); items.append(it)
             if len(items) == par: break
-        out.append(f'#### Exercice {titre} {i+1}\nCalculer :\n' + '\n'.join(f'{k+1}. ' + (q[1:] if q.startswith('§') else f'${q}$') for k, (q, _) in enumerate(items)))
+        out.append(f'#### Exercice {titre}{f" {i+1}" if n > 1 else ""}\nCalculer :\n' + '\n'.join(f'{k+1}. ' + (q[1:] if q.startswith('§') else f'${q}$') for k, (q, _) in enumerate(items)))
         out.append('::: corrige\n' + '\n'.join(f'{k+1}. ' + (a[1:] if isinstance(a, str) and a.startswith('§') else f'${a if isinstance(a, str) else f(a)}$') for k, (_, a) in enumerate(items)) + '\n:::')
     return '\n\n'.join(out)
 

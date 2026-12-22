@@ -328,3 +328,177 @@ def emboite(am, mb, haut=2.6, bc=4.2, ap=1.1, noms='AMBNC', textes=(), leg='', k
     t = am / (am + mb); a, m_, b, n_, c = noms; P = {a: (ap, haut), b: (0, 0), c: (bc, 0)}
     P[m_] = tuple(P[a][i] + t * (P[b][i] - P[a][i]) for i in (0, 1)); P[n_] = tuple(P[a][i] + t * (P[c][i] - P[a][i]) for i in (0, 1))
     return geo(P, pol=[(a, b, c)], segs=[(m_, n_)], noms={a: (a, 0, -13), m_: (m_, -14, -4), b: (b, -12, 6), n_: (n_, 14, -4), c: (c, 12, 6)}, textes=textes, k=k, leg=leg)
+
+# ---------- Lycée ----------
+def TX(x, y, t, c=INK, s=13, a='middle', w=500):
+    """Texte où « p/q » (nombres) devient une fraction superposée, « vec:AB » une flèche au-dessus des lettres."""
+    t = str(t).replace('-', '−')
+    m = re.fullmatch(r'(−?)(\w+)/(\w+)', t)
+    if m:
+        l = max(len(m[2]), len(m[3])) * 7.4 + 3; g = 9 if m[1] else 0; x0 = x + (0 if a == 'middle' else (l + g) / 2 if a == 'start' else -(l + g) / 2) + g / 2
+        return (T(x0 - l / 2 - 5, y, '−', c, s, w=w) if g else '') + T(x0, y - 7, m[2], c, s - 1, w=w) + L(x0 - l / 2, y - 4, x0 + l / 2, y - 4, c, 1.1) + T(x0, y + 8.5, m[3], c, s - 1, w=w)
+    if t.startswith('vec:'):
+        t = t[4:]; l = len(t) * 8.2 + 3
+        return T(x, y, t, c, s, w=700) + f'<path d="M{x-l/2:.1f} {y-13.5:.1f}H{x+l/2:.1f}M{x+l/2-4:.1f} {y-16.5:.1f}L{x+l/2:.1f} {y-13.5:.1f}L{x+l/2-4:.1f} {y-10.5:.1f}" fill="none" stroke="{c}" stroke-width="1.2"/>'
+    return T(x, y, t, c, s, a, w)
+
+def fleche(x1, y1, x2, y2, c=INK, w=1.6, t=7):
+    d = math.atan2(y2 - y1, x2 - x1); p = [(x2 - t * math.cos(d + s), y2 - t * math.sin(d + s)) for s in (.42, -.42)]
+    return L(x1, y1, x2 - 3 * math.cos(d), y2 - 3 * math.sin(d), c, w) + f'<polygon points="{x2:.1f},{y2:.1f} {p[0][0]:.1f},{p[0][1]:.1f} {p[1][0]:.1f},{p[1][1]:.1f}" fill="{c}"/>'
+
+def interv(lignes, x0=0, x1=10, pas=1, u=30, leg='', lab=None):
+    """Droites graduées portant des intervalles. lignes : liste de listes de (a, b, 'ff') ; a ou b = None pour l'infini ;
+    f = crochet fermé, o = ouvert. lab : abscisses écrites {valeur: texte}."""
+    o = []; X = lambda v: 26 + (v - x0) / pas * u; W = X(x1) + 34; h = 56
+    for i, li in enumerate(lignes):
+        y = 26 + i * h; o += [L(8, y, W - 10, y), f'<path d="M{W-16:.1f} {y-5}L{W-7:.1f} {y}L{W-16:.1f} {y+5}" fill="none" stroke="{INK}" stroke-width="1.6"/>']
+        for k in range(round((x1 - x0) / pas) + 1): o.append(L(X(x0 + k * pas), y - 4, X(x0 + k * pas), y + 4, w=1.2))
+        for a, b, t in li:
+            xa, xb = (8 if a is None else X(a)), (W - 10 if b is None else X(b)); o.append(L(xa, y, xb, y, BLUE, 4.5))
+            for v, q, s in ((a, t[0], 1), (b, t[1], -1)):
+                if v is not None: e = 6 * s * (1 if q == 'f' else -1); o.append(f'<path d="M{X(v)+e:.1f} {y-11}H{X(v):.1f}V{y+11}H{X(v)+e:.1f}" fill="none" stroke="{CORAL}" stroke-width="2.6"/>')
+        L_ = lab if lab is not None else {x0 + k * pas: n(x0 + k * pas) for k in range(round((x1 - x0) / pas) + 1)}
+        for v, t in L_.items(): o.append(TX(X(v), y + 27, t, s=11.5))
+    return svg(W, 26 + len(lignes) * h - 14, o, leg)
+
+def _cadre(W, hs, G):
+    H = sum(hs); o = [f'<rect x="4" y="4" width="{W-8}" height="{H}" fill="#fff" stroke="{INK}" stroke-width="1.6"/>', L(G, 4, G, 4 + H, w=1.4)]; y = 4
+    for h in hs[:-1]: y += h; o.append(L(4, y, W - 4, y, w=1.4))
+    return o
+
+def tsigne(xs, lignes, G=100, pas=74, leg=''):
+    """Tableau de signes. xs : valeurs de la ligne x ('-∞', …) ; lignes : (nom, 'signes') où signes alterne
+    signe d'intervalle et marque sous chaque valeur intérieure : '+0-|+' → 0 (zéro), | (trait), " (double barre)."""
+    W = G + pas * (len(xs) - 1) + 44; X = lambda i: G + 20 + i * pas; hs = [32] + [32] * len(lignes); o = _cadre(W, hs, G); o.append(T(G / 2 + 2, 25, 'x', i=True, s=14))
+    for i, v in enumerate(xs): o.append(TX(X(i), 25, v))
+    for j, (nom, sg) in enumerate(lignes):
+        y = 36 + 32 * j; o.append(T(G / 2 + 2, y + 21, nom.replace('-', '−'), s=13)); assert len(sg) == 2 * len(xs) - 3, (nom, sg)
+        for k, c in enumerate(sg):
+            x = X(k / 2 + .5)
+            if k % 2 == 0: o.append(T(x, y + 22, {'+': '+', '-': '−', '/': ''}[c], s=17, w=600))
+            elif c == '"': o += [L(x - 2, y, x - 2, y + 32, w=1.2), L(x + 2, y, x + 2, y + 32, w=1.2)]
+            else:
+                o.append(L(x, y, x, y + 32, GRIS if c == '|' else GRIS, 1.2))
+                if c == '0': o.append(T(x, y + 21, '0', s=13, w=600).replace('<text ', '<text paint-order="stroke" stroke="#fff" stroke-width="5" '))
+    return svg(W, sum(hs) + 8, o, leg)
+
+def tvar(xs, vals, nom='f', G=70, pas=84, leg='', barres=()):
+    """Tableau de variations. vals : (texte, niveau 0 bas … 1 haut) pour chaque x, texte '' si rien ; barres : indices des doubles barres
+    (la valeur est alors un couple (niveau à gauche, niveau à droite))."""
+    W = G + pas * (len(xs) - 1) + 48; X = lambda i: G + 22 + i * pas; o = _cadre(W, [32, 92], G); o += [T(G / 2 + 2, 25, 'x', i=True, s=14), T(G / 2 + 2, 88, nom, s=14, i=True)]; Y = lambda q: 118 - 62 * q
+    for i, v in enumerate(xs): o.append(TX(X(i), 25, v))
+    P = []
+    for i, v in enumerate(vals):
+        if i in barres: o += [L(X(i) - 2, 36, X(i) - 2, 128, w=1.2), L(X(i) + 2, 36, X(i) + 2, 128, w=1.2)]; P.append((X(i), Y(v[0]), Y(v[1]), 9)); continue
+        t, q = v; P.append((X(i), Y(q), Y(q), 7 + 3.6 * len(str(t).split('/')[0]) if t != '' else 3))
+        if t != '': o.append(TX(X(i), Y(q) + 5, t, w=600))
+    for (xa, _, ya, ra), (xb, yb, _, rb) in zip(P, P[1:]):
+        d = math.hypot(xb - xa, yb - ya); ux, uy = (xb - xa) / d, (yb - ya) / d; ra += 5; rb += 5
+        o.append(fleche(xa + ra * ux, ya + ra * uy, xb - rb * ux, yb - rb * uy, BLUE, 1.7))
+    return svg(W, 132, o, leg)
+
+def plan(x0, x1, y0, y1, f=(), pts=None, vec=(), seg=(), pointilles=(), textes=(), u=22, leg='', noms=None, base='', **kw):
+    """Repère avec plusieurs courbes. f : (fonction ou liste de points, couleur[, (a, b)]) ; vec : (A, B, nom, couleur[, dx, dy]) ;
+    seg/pointilles : (A, B, couleur) ; textes : (x, y, texte, couleur) ; noms : {point: (dx, dy)}."""
+    px, py = kw.get('px', 1), kw.get('py', 1); ux, uy = kw.get('ux') or u, kw.get('uy') or u; G0 = 38 if x0 >= 0 else 14; top = 26 if kw.get('ly') else 12
+    X = lambda v: G0 + (v - x0) / px * ux; Y = lambda v: top + (y1 - v) / py * uy; o = []; polys = []
+    for c in f:
+        g, col = c[0], c[1]; a, b = c[2] if len(c) > 2 else (x0, x1); lst = []; cur = []
+        if callable(g):
+            N = 240
+            for i in range(N + 1):
+                v = a + (b - a) * i / N
+                try: w = g(v)
+                except ZeroDivisionError: w = None
+                if w is None or not (y0 - 1e-9 <= w <= y1 + 1e-9):
+                    if cur and w is not None:   # prolonge jusqu'au bord
+                        s, t = v - (b - a) / N, v; bord = y1 if w > y1 else y0
+                        for _ in range(30):
+                            m_ = (s + t) / 2
+                            if y0 <= g(m_) <= y1: s = m_
+                            else: t = m_
+                        if abs(g(s) - bord) < .2 * py: cur.append((s, bord))
+                    if len(cur) > 1: lst.append(cur)
+                    cur = []
+                else:
+                    if not cur and i:
+                        s, t = v - (b - a) / N, v
+                        for _ in range(30):
+                            m_ = (s + t) / 2
+                            try: ok = y0 <= g(m_) <= y1
+                            except ZeroDivisionError: ok = False
+                            if ok: t = m_
+                            else: s = m_
+                        cur.append((t, g(t)))
+                    cur.append((v, w))
+            if len(cur) > 1: lst.append(cur)
+        else: lst = [list(g)]
+        for q in lst:
+            P = [(X(p[0]), Y(p[1])) for p in q]; polys.append(P); o.append(f'<polyline points="{_q(P)}" fill="none" stroke="{col}" stroke-width="2.3" stroke-linejoin="round"/>')
+    for a, b, col in seg: polys.append([(X(a[0]), Y(a[1])), (X(b[0]), Y(b[1]))]); o.append(L(*polys[-1][0], *polys[-1][1], col, 1.9))
+    for a, b, col in pointilles: polys.append([(X(a[0]), Y(a[1])), (X(b[0]), Y(b[1]))]); o.append(L(*polys[-1][0], *polys[-1][1], col, 1.6, '5 4'))
+    ap = []
+    for v in vec:
+        a, b, nom, col = v[:4]; P = [(X(a[0]), Y(a[1])), (X(b[0]), Y(b[1]))]; polys.append(P); o.append(fleche(*P[0], *P[1], col, 2.2, 9))
+        if nom:
+            l = math.hypot(P[1][0] - P[0][0], P[1][1] - P[0][1]) or 1; dx, dy = v[4:6] if len(v) > 5 else (-(P[1][1] - P[0][1]) / l * -13, -(P[1][0] - P[0][0]) / l * 13)
+            x, y = (P[0][0] + P[1][0]) / 2 + dx, (P[0][1] + P[1][1]) / 2 + dy + 5; ap.append(_halo(TX(x, y, 'vec:' + nom, col, 13))); pr = boite(x, y - 3, nom, 13); kw.setdefault('pris', []).append(pr)
+    for nom, (a, b) in (pts or {}).items():
+        dx, dy = (noms or {}).get(nom, (8, -7)); ap += [f'<circle cx="{X(a):.1f}" cy="{Y(b):.1f}" r="3.4" fill="{INK}"/>']
+        lib = nom.strip()
+        if lib: ap.append(_halo(T(X(a) + dx, Y(b) + dy + (4 if dy > 0 else 0), lib, INK, 13, 'middle', 700))); kw.setdefault('pris', []).append(boite(X(a) + dx, Y(b) + dy, lib, 13))
+        polys.append([(X(a) - 3, Y(b)), (X(a) + 3, Y(b))])
+    for x, y, t, c in textes: ap.append(_halo(TX(X(x), Y(y) + 4, t, c, 13, w=700))); kw.setdefault('pris', []).append(boite(X(x), Y(y) + 4, str(t), 13))
+    s = repere(x0, x1, y0, y1, u=u, polys=polys, leg=leg, **kw); i = s.index('<text'); s = s[:i] + ''.join(o) + s[i:]
+    return s.replace('</svg>', ''.join(ap) + '</svg>')
+
+def arbre(noeuds, L_=100, h=34, leg='', titre=None):
+    """Arbre pondéré. noeuds : [(nom, proba, [enfants…]), …]. Les noms « ~A » sont surmontés d'une barre."""
+    o = []; F = [0]
+    def nm(x, y, t):
+        b = t.startswith('~'); t = t.lstrip('~'); return T(x, y + 5, t, w=700, s=14, a='start') + (L(x, y - 9, x + 9.6 * len(t), y - 9, w=1.4) if b else '')
+    prof = lambda N: 1 + max((prof(k[2]) if len(k) > 2 and k[2] else 0) for k in N)
+    def pose(N, d):
+        ys = []
+        for k in N:
+            if len(k) > 2 and k[2]: e = pose(k[2], d + 1); y = (e[0] + e[-1]) / 2
+            else: e = []; y = 22 + F[0] * h; F[0] += 1
+            x = 14 + (d + 1) * L_ + d * 26; o.append(nm(x + 5, y, k[0]))
+            for z in e: branche(x + 26, y, z)
+            ys.append(y if True else 0); lab[(d, y)] = k[1]; dep[(d, y)] = x
+        return ys
+    lab, dep = {}, {}; br = []
+    def branche(x, y, z): br.append((x, y, z))
+    r = pose(noeuds, 0); y0 = (r[0] + r[-1]) / 2
+    B = [(14, y0, z, 0) for z in r] + [(x, y, z, round((x - 26 - 14 + 26) / (L_ + 26))) for x, y, z in br]
+    for x, y, z, d in B:
+        x2 = x + L_; o.append(L(x, y, x2 - 1, z, w=1.5)); t = lab[(d, z)]
+        if t != '':
+            q = .56; mx, my = x + q * L_, y + q * (z - y); o.append(TX(mx, my + 4, t, BLUE, 12.5, w=700).replace('<text ', '<text paint-order="stroke" stroke="#fff" stroke-width="7" stroke-linejoin="round" ') if '/' not in str(t) else f'<rect x="{mx-9:.1f}" y="{my-15:.1f}" width="18" height="30" fill="#fff"/>' + TX(mx, my + 4, t, BLUE, 12.5, w=700))
+    p = prof(noeuds); W = 14 + p * L_ + p * 26 + 14
+    return svg(W, 22 + F[0] * h - h + 22, o, leg)
+
+def histo(classes, vals, lx='', ly='', py=1, uy=18, u=46, leg='', pas=1):
+    """Histogramme à classes de même amplitude. classes : bornes ; vals : hauteurs."""
+    ym = math.ceil(max(vals) / py) * py; G = 44; top = 26; Y = lambda v: top + (ym - v) / py * uy; W = G + u * len(vals) + 26 + 4 * len(lx) * 0; o = []
+    for j in range(round(ym / py) + 1): o += [L(G, Y(j * py), G + u * len(vals) + 8, Y(j * py), GRIS, .8), T(G - 6, Y(j * py) + 4, n(j * py), s=10.5, a='end')]
+    for i, v in enumerate(vals): o.append(f'<rect x="{G+u*i}" y="{Y(v):.1f}" width="{u}" height="{Y(0)-Y(v):.1f}" fill="#C9D6FF" stroke="{INK}" stroke-width="1.5"/>')
+    for i, c in enumerate(classes): o.append(T(G + u * i, Y(0) + 15, n(c), s=10.5))
+    o += [L(G, Y(0), G + u * len(vals) + 12, Y(0), w=1.7), L(G, Y(0), G, 18, w=1.7), T(6, 11, ly, s=11, a='start', w=600), T(G + u * len(vals) / 2, Y(0) + 31, lx, s=11, w=600)]
+    return svg(max(W, 12 + 6.4 * len(ly)), Y(0) + 38, o, leg)
+
+def boites(series, x0, x1, pas=1, u=30, leg='', G=90):
+    """Boîtes à moustaches : series = [(nom, (min, Q1, Me, Q3, max)), …]."""
+    X = lambda v: G + (v - x0) / pas * u; o = []; H = 14 + 46 * len(series)
+    for i in range(round((x1 - x0) / pas) + 1): v = x0 + i * pas; o += [L(X(v), 10, X(v), H, GRIS, .8), T(X(v), H + 15, n(v), s=10.5)]
+    for j, (nom, (a, q1, m, q3, b)) in enumerate(series):
+        y = 34 + 46 * j; o += [T(G - 14, y + 5, nom, s=12, a='end', w=600), L(X(a), y, X(q1), y, w=1.7), L(X(q3), y, X(b), y, w=1.7)] + [L(X(v), y - 8, X(v), y + 8, w=1.7) for v in (a, b)]
+        o += [f'<rect x="{X(q1):.1f}" y="{y-13}" width="{X(q3)-X(q1):.1f}" height="26" fill="#C9D6FF" stroke="{INK}" stroke-width="1.7"/>', L(X(m), y - 13, X(m), y + 13, CORAL, 2.6)]
+    o.append(L(G, H, X(x1), H, w=1.6))
+    return svg(X(x1) + 22, H + 22, o, leg)
+
+def venn(a='A', b='B', na='', nab='', nb='', hors='', noms=('E',), leg=''):
+    o = [f'<rect x="4" y="4" width="272" height="150" rx="10" fill="#fff" stroke="{INK}" stroke-width="1.6"/>', T(20, 24, noms[0], w=700)]
+    for x, c, t, d in ((112, BLUE, a, -44), (168, CORAL, b, 44)): o += [f'<circle cx="{x}" cy="84" r="52" fill="{c}" fill-opacity=".13" stroke="{c}" stroke-width="1.8"/>', T(x + d, 38, t, c, 15, w=700)]
+    for x, y, t in ((86, 89, na), (140, 89, nab), (194, 89, nb), (252, 142, hors)): o.append(T(x, y, n(t), s=14, w=600))
+    return svg(280, 158, o, leg)

@@ -9,7 +9,7 @@ for p in sys.argv[1:]:
     s = open(p, encoding='utf-8').read()
     s = re.sub(r'\[\[fig: (.*?)\]\]\n', lambda m: eval(m[1].replace('\n', ' '), dict(vars(figures))) + '\n\n', s, flags=re.S)
     def ser(m):
-        t, nb, g, par, ti, co = [x.strip() for x in m[1].split('|')]
+        t, nb, g, par, ti, co = [x.strip() for x in m[1].split('|', 5)]
         return series.serie(t, int(nb), int(g), par=int(par), titre=ti).replace('Calculer :', co)
     s = re.sub(r'\[\[serie: (.*?)\]\]', ser, s)
     assert '[[' not in re.sub(r'\$[^$]*\$', '', s), 'balise restante dans ' + p

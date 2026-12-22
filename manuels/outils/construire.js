@@ -37,7 +37,10 @@ function protegerMaths(src) {
   // « 16 h $- 2$ h » : le signe suivi d’une espace est une opération, il garde son espace des deux côtés.
   // Une formule courte (« AB = 4 ») ne se coupe pas en fin de ligne.
   const court = (html, tex, display) => !display && tex.length <= 24 ? html.replace('class="katex"', 'class="katex court"') : html;
-  const garde = (tex, display) => { maths.push(court(katex.renderToString(tex.trim().replace(/^([+-]) /, '{$1}\\: '), { displayMode: display, throwOnError: true, strict: 'ignore', output: 'html' }), tex, display)); return `⟦M${maths.length - 1}⟧`; };
+  // Crochets d’intervalle et barres de valeur absolue : ce sont des délimiteurs, pas des opérations (« ]−∞ ; 1] », « |−4| »).
+  const delim = t => { t = t.replace(/(\\(?:left|right))?([\[\]])((?:(?!\\right)[^\[\]])*?\\,;\\,(?:(?!\\right)[^\[\]])*?)([\[\]])/g, (m, l, a, c, b) => l ? m : `\\mathopen{${a}}${c}\\mathclose{${b}}`);
+    const b = t.match(/(^|[^\\t])\|/g); if (!b || b.length % 2 || /\\(left|right)\s*\|/.test(t)) return t; let k = 0; return t.replace(/\|/g, () => k++ % 2 ? '\\rvert ' : '\\lvert '); };
+  const garde = (tex, display) => { tex = delim(tex); maths.push(court(katex.renderToString(tex.trim().replace(/^([+-]) /, '{$1}\\: '), { displayMode: display, throwOnError: true, strict: 'ignore', output: 'html' }), tex, display)); return `⟦M${maths.length - 1}⟧`; };
   src = src.replace(/\$\$([\s\S]+?)\$\$/g, (_, t) => garde(t, true));
   src = src.replace(/(^|[^\\$])\$([^\n$]+?)\$/g, (_, a, t) => a + garde(t, false));
   return { src, maths };

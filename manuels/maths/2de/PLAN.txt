@@ -1,0 +1,11 @@
+Maths 2de : programme du BO n° 14 du 2 avril 2026 (en vigueur depuis la rentrée 2026).
+Texte annoté de l'académie de Bordeaux : programmes/2de-maths-programme-2026-annote.pdf (vert = nouveau, rouge barré = supprimé).
+01 arithmétique · 02 ensembles de nombres et intervalles · 03 valeur absolue et encadrements · 04 fractions, puissances et racines carrées
+05 calcul littéral et identités remarquables · 06 équations · 07 inégalités et inéquations
+08 notion de fonction · 09 fonctions affines · 10 variations et extremums · 11 fonctions de référence · 12 tableaux de signes
+13 vecteurs · 14 vecteurs et coordonnées · 15 droites du plan
+16 proportions et évolutions · 17 statistiques · 18 tableaux croisés et fréquences conditionnelles · 19 probabilités · 20 probabilités conditionnelles
+21 programmer en Python · 22 logique et raisonnement
+Gardés pour les années de transition (2026 à 2029), car non vus au collège : identités remarquables, inéquations, translation et somme de vecteurs, quartiles et boîtes à moustaches, réunion et intersection d'évènements, systèmes sur des exemples.
+Hors programme : fonctions paires et impaires, fonctions cube et racine carrée (sauf lien avec la fonction carré), échantillonnage, projeté orthogonal, probabilités totales, symboles « pour tout » et « il existe ».
+Valeur absolue : seulement distance, intervalle centré et courbe.
