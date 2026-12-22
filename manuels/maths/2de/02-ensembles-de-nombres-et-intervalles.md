@@ -186,7 +186,7 @@ Justifier chaque réponse.
 :::
 
 #### Exercice Des intervalles aux inégalités
-Traduire chaque phrase par une inégalité ou un encadrement.
+Traduire chaque appartenance par une inégalité ou un encadrement.
 1. $x \in [-5 \,;\, 3[$
 2. $x \in ]-\infty \,;\, 8]$
 3. $x \in ]10 \,;\, +\infty[$

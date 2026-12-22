@@ -244,7 +244,7 @@ On mesure la concentration d’un médicament dans le sang, en mg/L, pendant les
 ::: corrige
 1. On lit environ $3{,}4$ mg/L au bout de $1$ h et environ $3{,}4$ mg/L au bout de $4$ h.
 2. Au bout d’environ $2$ h.
-3. La concentration dépasse $3$ mg/L entre environ $0{,}8$ h et $4{,}8$ h : le médicament est efficace pendant environ $4$ heures.
+3. La concentration dépasse $3$ mg/L entre environ $0{,}8$ h et $5$ h : le médicament est efficace pendant un peu plus de $4$ heures.
 :::
 
 #### Exercice Une fonction en Python {Algorithmique}

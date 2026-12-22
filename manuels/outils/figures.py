@@ -513,3 +513,25 @@ def quadri(nx, ny, vec=(), pts=None, seg=(), u=26, leg='', noms=None):
     for nom, (a, b) in (pts or {}).items():
         dx, dy = (noms or {}).get(nom, (8, -7)); ap += [f'<circle cx="{X(a):.1f}" cy="{Y(b):.1f}" r="3.2" fill="{INK}"/>', _halo(T(X(a) + dx, Y(b) + dy + (4 if dy > 0 else 0), nom, INK, 13, 'middle', 700))]
     return svg(20 + nx * u, 20 + ny * u, o + ap, leg)
+
+def arbre_cours():
+    """Arbre pondéré du cours : toutes les branches portent P(A), P(Ā), P_A(B)…"""
+    def lab(cx, y, ind, ev):
+        """P, indice éventuel, (évènement) ; « ~ » = évènement contraire."""
+        o = []; bi, i = ind.startswith('~'), ind.lstrip('~'); be, e = ev.startswith('~'), ev.lstrip('~')
+        w = 9 + (8 if i else 0) + 5 + 9.5 + 5; x = cx - w / 2; o.append(f'<rect x="{x-4:.1f}" y="{y-13:.1f}" width="{w+8:.1f}" height="21" fill="#fff"/>')
+        o.append(T(x, y + 4, 'P', BLUE, 13, 'start', 700)); x += 9
+        if i:
+            o.append(T(x, y + 7.5, i, BLUE, 9.5, 'start', 700))
+            if bi: o.append(L(x, y - 2, x + 6.8, y - 2, BLUE, 1.1))
+            x += 8
+        o.append(T(x, y + 4, '(', BLUE, 13, 'start', 700)); x += 5; o.append(T(x, y + 4, e, BLUE, 13, 'start', 700))
+        if be: o.append(L(x, y - 8, x + 9, y - 8, BLUE, 1.2))
+        o.append(T(x + 9.5, y + 4, ')', BLUE, 13, 'start', 700)); return ''.join(o)
+    def nom(x, y, t):
+        b = t.startswith('~'); t = t.lstrip('~'); return T(x, y + 5, t, w=700, s=14, a='start') + (L(x, y - 9, x + 9.6, y - 9, w=1.4) if b else '')
+    o = []; ys = [20, 64, 108, 152]; m = [42, 130]
+    B = [(14, 86, 154, m[0], '', 'A'), (14, 86, 154, m[1], '', '~A')] + [(182, m[j // 2], 332, ys[j], '~A' if j > 1 else 'A', '~B' if j % 2 else 'B') for j in range(4)]
+    for x, y, x2, z, i, e in B: o += [L(x, y, x2, z, w=1.5), lab(x + .54 * (x2 - x), y + .54 * (z - y), i, e)]
+    o += [nom(160, m[0], 'A'), nom(160, m[1], '~A')] + [nom(338, ys[j], '~B' if j % 2 else 'B') for j in range(4)]
+    return svg(362, 172, o, '')

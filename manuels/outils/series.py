@@ -985,6 +985,37 @@ def _(r):
         if x.denominator == y.denominator == 1: break
     return f'§Sur ${de(n_)}$ élèves, ${a}$ % sont internes et, parmi eux, ${b}$ % font du sport.', f'§${int(x)}$ internes, dont ${int(y)}$ font du sport : ${de(y / n_ * 100)}$ % des élèves'
 
+def _fi(a, b): x = F(a, b); return str(x.numerator) if x.denominator == 1 else f'\\dfrac{{{x.numerator}}}{{{x.denominator}}}'
+@gen('condtab')
+def _(r):
+    while True:
+        i_ = r.randint(4, 40); a, b = i_ + r.randint(3, 40), i_ + r.randint(3, 40)
+        if a != b and max(F(i_, a).denominator, F(i_, b).denominator) < 13: break
+    return f'§$A$ a ${a}$ éléments, $B$ a ${b}$ éléments et $A \\cap B$ a ${i_}$ éléments.', f'§$P_A(B) = {_fi(i_, a)}$ et $P_B(A) = {_fi(i_, b)}$'
+
+@gen('arbprod')
+def _(r):
+    a, b, c = [F(r.choice([1, 2, 3, 4, 5, 6, 7, 8, 9, 5, 15, 35]), 10) for _ in range(3)]; a, b, c = [x if x < 1 else x / 10 for x in (a, b, c)]
+    return f'§$P(A) = {de(a)}$, $P_A(B) = {de(b)}$ et $P_{{\\overline{{A}}}}(B) = {de(c)}$', f'§${de(a)} \\times {de(b)} = {de(a*b)}$ et ${de(1-a)} \\times {de(c)} = {de((1-a)*c)}$'
+
+@gen('pyth')
+def _(r):
+    a, b, c = r.randint(2, 12), r.randint(2, 5), r.randint(1, 9); q = r.randint(0, 5); C = lambda *l: '§' + ' puis '.join(f'`{x}`' for x in l); R = lambda v: f'§`x` vaut ${v}$'
+    if q == 0: return C(f'x = {a}', f'x = {b} * x', f'x = x - {c}'), R(a * b - c)
+    if q == 1: a += 20; return C(f'x = {a} % {b + 1}', f'x = x + {c}'), R(a % (b + 1) + c)
+    if q == 2: a += 20; return C(f'x = {a} // {b + 1}', 'x = x ** 2'), R((a // (b + 1)) ** 2)
+    if q == 3: return C(f'a = {a}', f'x = a + {c}', f'a = {b}', 'x = x + a'), R(a + b + c)
+    if q == 4: return C(f'x = {b}', f'x = x ** 2 + {c}'), R(b * b + c)
+    return C(f'x = {a}', f'y = x + {b}', 'x = x * y'), R(a * (a + b))
+
+@gen('ensemb')
+def _(r):
+    while True:
+        A, B = [sorted(r.sample(range(1, 11), r.randint(4, 5))) for _ in range(2)]
+        if A != B: break
+    s = lambda X: '\\{' + ' \\,;\\, '.join(map(str, X)) + '\\}' if X else '\\varnothing'
+    return f'§$A = {s(A)}$ et $B = {s(B)}$', f'§$A \\cap B = {s(sorted(set(A) & set(B)))}$ et $A \\cup B = {s(sorted(set(A) | set(B)))}$'
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):

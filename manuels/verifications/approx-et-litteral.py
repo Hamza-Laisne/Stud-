@@ -27,7 +27,7 @@ for p in sorted(glob.glob(sys.argv[1] + '/*.md')):
             a, b = Q[k].strip(), R.get(k, '').strip()
             if not (a.startswith('$') and a.endswith('$') and a.count('$') == 2): continue
             a = a[1:-1]
-            if '=' in a and 'x' in a and 'dfrac' not in a:
+            if a.count('=') == 1 and 'x' in a and 'dfrac' not in a:
                 sol = re.findall(r'x = (-?[\d{},]+|-?\\dfrac\{\d+\}\{\d+\})(?=[.$, ]|$)', b)
                 g, d = a.split('=')
                 if sol and 'quation' in q:

@@ -213,7 +213,10 @@ Le tableau donne le nombre de visiteurs d’un musée.
 3. Vérifier ce résultat avec les coefficients multiplicateurs de la question 1.
 
 ::: corrige
-1. De $2022$ à $2023$ : $\dfrac{5\,000}{25\,000} = +20$ %. De $2023$ à $2024$ : $\dfrac{-1\,500}{30\,000} = -5$ %. De $2024$ à $2025$ : $\dfrac{5\,700}{28\,500} = +20$ %.
+1. On calcule trois taux :
+   - de $2022$ à $2023$ : $\dfrac{5\,000}{25\,000} = +20$ % ;
+   - de $2023$ à $2024$ : $\dfrac{-1\,500}{30\,000} = -5$ % ;
+   - de $2024$ à $2025$ : $\dfrac{5\,700}{28\,500} = +20$ %.
 2. $\dfrac{34\,200 - 25\,000}{25\,000} = 0{,}368$, soit $+36{,}8$ %.
 3. $1{,}2 \times 0{,}95 \times 1{,}2 = 1{,}368$ : c’est bien $+36{,}8$ %.
 :::

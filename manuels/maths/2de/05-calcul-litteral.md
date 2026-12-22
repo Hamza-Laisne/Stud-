@@ -59,7 +59,7 @@ Quand $a$ et $b$ sont positifs, on peut le voir avec des aires. Le grand carré 
 
 ::: exemple Avec un facteur commun
 - $6x^2 - 9x = 3x(2x - 3)$
-- $(x + 1)(2x - 5) + (x + 1)(x + 2) = (x + 1)\left[(2x - 5) + (x + 2)\right] = (x + 1)(3x - 3)$
+- $(x + 1)(2x - 5) + (x + 1)(x + 2) = (x + 1)\left[(2x - 5) + (x + 2)\right] = (x + 1)(3x - 3) = 3(x + 1)(x - 1)$
 :::
 
 ::: exemple Avec une identité remarquable

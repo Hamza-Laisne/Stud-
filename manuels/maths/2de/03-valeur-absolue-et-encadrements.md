@@ -261,7 +261,7 @@ Un terrain rectangulaire mesure $18{,}4$ m sur $7{,}6$ m. Ces longueurs ont ét�
 3. Donner l’aire avec un nombre de chiffres significatifs adapté.
 
 ::: corrige
-1. $18{,}4 \times 7{,}6 = 139{,}84$, soit environ $139{,}84$ m².
+1. Avec ces mesures : $18{,}4 \times 7{,}6 = 139{,}84$ m².
 2. La longueur est comprise entre $18{,}35$ m et $18{,}45$ m, la largeur entre $7{,}55$ m et $7{,}65$ m. L’aire est comprise entre $18{,}35 \times 7{,}55 \approx 138{,}5$ m² et $18{,}45 \times 7{,}65 \approx 141{,}1$ m². On ne connaît donc même pas le chiffre des unités avec certitude.
 3. La largeur a $2$ chiffres significatifs. On donne l’aire avec $2$ chiffres significatifs : environ $1{,}4 \times 10^2$ m², soit $140$ m².
 :::
