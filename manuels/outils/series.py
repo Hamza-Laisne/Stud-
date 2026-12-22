@@ -135,6 +135,24 @@ def _(r):
         return f'§Rayon {tf(v)} cm', f'§2 × π × {tf(v)} = {tf(2 * v)}π cm ≈ {tf(D(str(round(2 * float(v) * math.pi, 1))))} cm'
     return f'§Diamètre {tf(v)} cm', f'§π × {tf(v)} = {tf(v)}π cm ≈ {tf(D(str(round(float(v) * math.pi, 1))))} cm'
 
+UA = ['km²', 'hm²', 'dam²', 'm²', 'dm²', 'cm²', 'mm²']
+@gen('convaire')
+def _(r):
+    i = r.randint(0, 6); j = r.choice([k for k in (i - 2, i - 1, i + 1, i + 2) if 0 <= k <= 6]); x = dec(r, 0, 99, r.choice([0, 1, 2])) or D(3)
+    y = x * D(100) ** (j - i)
+    return f'§{tf(x)} {UA[i]} = … {UA[j]}', f'§{tf(x)} {UA[i]} = {tf(y)} {UA[j]}'
+
+@gen('airerect')
+def _(r):
+    L, l = dec(r, 1, 20, r.choice([0, 1])), dec(r, 1, 12, r.choice([0, 1]))
+    if r.random() < .3: return f'§Carré de côté {tf(L)} cm', f'§{tf(L)} × {tf(L)} = {tf(L * L)} cm²'
+    return f'§Rectangle de {tf(L)} cm sur {tf(l)} cm', f'§{tf(L)} × {tf(l)} = {tf(L * l)} cm²'
+
+@gen('volpave')
+def _(r):
+    a, b, c = r.randint(2, 15), r.randint(2, 12), dec(r, 1, 10, r.choice([0, 0, 1]))
+    return f'§Pavé de {a} cm × {b} cm × {tf(c)} cm', f'§{a} × {b} × {tf(c)} = {tf(a * b * c)} cm³'
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):
