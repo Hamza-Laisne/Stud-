@@ -145,7 +145,7 @@ $7{,}462$ arrondi à l’unité : $7$. Au dixième : $7{,}5$ (car le chiffre sui
 ### 6. Différentes écritures d’un même nombre
 
 ::: def Pourcentage
-« $p$ pour cent », noté $p\,\%$, signifie $\dfrac{p}{100}$. Par exemple $25\,\% = \dfrac{25}{100} = 0{,}25$.
+« $25$ pour cent », noté $25\,\%$, signifie « $25$ sur $100$ ». Par exemple $25\,\% = \dfrac{25}{100} = 0{,}25$.
 :::
 
 ::: def Nombre mixte

@@ -39,7 +39,7 @@ def _(r):
 def _(r):
     b = r.randint(3, 99); a = r.randint(b * 3, 9999)
     q, rr = divmod(a, b)
-    return f'{f(a)} \\div {b}', f'q = {q},\\ r = {rr}\\quad ({f(a)} = {b} \\times {q} + {rr})'
+    return f'{f(a)} \\div {b}', f'\\text{{quotient }} {q},\\ \\text{{reste }} {rr}\\quad ({f(a)} = {b} \\times {q} + {rr})'
 
 @gen('divdec')
 def _(r):

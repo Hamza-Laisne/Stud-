@@ -11,9 +11,11 @@ objectifs: Lire et représenter une fraction | Comprendre la fraction comme un q
 ### 1. La fraction comme partage
 
 ::: def Fraction
-Une **fraction** s’écrit $\dfrac{a}{b}$ avec $a$ et $b$ entiers et $b \neq 0$.
-- $b$ est le **dénominateur** : en combien de parts égales on partage l’unité.
-- $a$ est le **numérateur** : combien de ces parts on prend.
+Une **fraction** s’écrit avec deux nombres entiers séparés par une barre, par exemple $\dfrac{3}{5}$.
+- Le nombre du **bas** ($5$) est le **dénominateur** : il dit en combien de parts égales on partage l’unité.
+- Le nombre du **haut** ($3$) est le **numérateur** : il dit combien de ces parts on prend.
+
+Le dénominateur ne peut jamais être $0$ : on ne peut pas partager en $0$ part !
 :::
 
 <figure class="fig"><svg viewBox="0 0 260 60" width="260" height="60"><g stroke="#0A0F1F" stroke-width="2"><rect x="2" y="2" width="50" height="50" fill="#FFC531"/><rect x="52" y="2" width="50" height="50" fill="#FFC531"/><rect x="102" y="2" width="50" height="50" fill="#FFC531"/><rect x="152" y="2" width="50" height="50" fill="#fff"/><rect x="202" y="2" width="50" height="50" fill="#fff"/></g></svg><figcaption>L’unité est partagée en $5$ parts égales ; on en colorie $3$ : c’est $\frac{3}{5}$.</figcaption></figure>
@@ -24,10 +26,10 @@ $\dfrac{1}{2}$ « un demi » ; $\dfrac{2}{3}$ « deux tiers » ; $\dfrac{3}{4}$ 
 
 ### 2. La fraction comme quotient
 
-::: def Le quotient de $a$ par $b$
-Le **quotient** de $a$ par $b$ ($b \neq 0$) est le nombre qui, multiplié par $b$, donne $a$. On le note $\dfrac{a}{b}$ :
-$$b \times \frac{a}{b} = a.$$
-La fraction $\dfrac{a}{b}$ est donc le **résultat exact** de la division $a \div b$.
+::: def Le quotient
+Le **quotient** de $3$ par $4$, c’est le nombre qui, multiplié par $4$, donne $3$. On le note $\dfrac{3}{4}$ :
+$$4 \times \frac{3}{4} = 3.$$
+Une fraction est donc le **résultat exact** d’une division : $\dfrac{3}{4} = 3 \div 4$.
 :::
 
 ::: exemple
@@ -56,7 +58,7 @@ On fait la division euclidienne du numérateur par le dénominateur : $7 = 3 \ti
 ### 4. Placer une fraction sur une demi-droite graduée
 
 ::: methode
-Pour placer $\dfrac{a}{b}$ : on partage l’unité en $b$ parts égales, puis on compte $a$ parts depuis $0$.
+Pour placer $\dfrac{5}{4}$ : on partage chaque unité en $4$ parts égales (le dénominateur), puis on compte $5$ parts depuis $0$ (le numérateur).
 :::
 
 <figure class="fig"><svg viewBox="0 0 330 50" width="330" height="50"><line x1="10" y1="20" x2="320" y2="20" stroke="#0A0F1F" stroke-width="2"/><g stroke="#0A0F1F" stroke-width="2"><line x1="10" y1="12" x2="10" y2="28"/><line x1="130" y1="12" x2="130" y2="28"/><line x1="250" y1="12" x2="250" y2="28"/></g><g stroke="#0A0F1F" stroke-width="1"><line x1="40" y1="15" x2="40" y2="25"/><line x1="70" y1="15" x2="70" y2="25"/><line x1="100" y1="15" x2="100" y2="25"/><line x1="160" y1="15" x2="160" y2="25"/><line x1="190" y1="15" x2="190" y2="25"/><line x1="220" y1="15" x2="220" y2="25"/><line x1="280" y1="15" x2="280" y2="25"/><line x1="310" y1="15" x2="310" y2="25"/></g><circle cx="160" cy="20" r="5" fill="#2F5BFF"/><g font-family="Inter" font-size="13"><text x="6" y="45">0</text><text x="126" y="45">1</text><text x="246" y="45">2</text><text x="152" y="10" fill="#2F5BFF">A</text></g></svg><figcaption>L’unité est partagée en $4$. Le point $A$ est à $5$ quarts de $0$ : son abscisse est $\frac{5}{4}$.</figcaption></figure>
@@ -68,9 +70,9 @@ Pour partager un segment de $12$ cm en $5$ parts égales : $12 \div 5 = 2{,}4$. 
 ### 5. Prendre une fraction d’une quantité
 
 ::: prop La fraction comme opérateur
-Prendre $\dfrac{a}{b}$ d’une quantité, c’est la **multiplier** par $\dfrac{a}{b}$. On peut :
-- diviser par $b$, puis multiplier par $a$ ;
-- ou multiplier par $a$, puis diviser par $b$.
+Prendre $\dfrac{3}{4}$ d’une quantité, c’est la **multiplier** par $\dfrac{3}{4}$. On peut :
+- diviser par $4$ (le dénominateur), puis multiplier par $3$ (le numérateur) ;
+- ou multiplier par $3$, puis diviser par $4$.
 :::
 
 ::: exemple

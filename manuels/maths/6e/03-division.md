@@ -11,8 +11,14 @@ objectifs: Effectuer une division euclidienne | Interpréter le quotient et le r
 ### 1. La division euclidienne
 
 ::: def Division euclidienne
-Effectuer la **division euclidienne** d’un nombre entier $a$ (le **dividende**) par un nombre entier $b$ non nul (le **diviseur**), c’est trouver deux nombres entiers $q$ (le **quotient**) et $r$ (le **reste**) tels que
-$$a = b \times q + r \quad \text{avec} \quad r < b.$$
+Faire la **division euclidienne** de $47$ par $5$, c’est chercher combien de fois on peut mettre $5$ dans $47$, et ce qui reste :
+$$47 = 5 \times 9 + 2.$$
+- $47$ est le **dividende** (le nombre qu’on partage) ;
+- $5$ est le **diviseur** (le nombre de parts, ou la taille d’un groupe) ;
+- $9$ est le **quotient** (le résultat) ;
+- $2$ est le **reste** (ce qui reste à la fin).
+
+Le reste est **toujours plus petit que le diviseur** ($2 < 5$).
 :::
 
 ::: exemple
@@ -36,7 +42,7 @@ Résultat : quotient $131$, reste $1$. Vérification : $12 \times 131 + 1 = 1\,5
 :::
 
 ::: def Divisible
-Quand le reste est **nul**, on dit que $a$ est **divisible** par $b$ (ou que $b$ est un **diviseur** de $a$, ou que $a$ est un **multiple** de $b$). Par exemple, $45 = 9 \times 5 + 0$ : $45$ est divisible par $9$.
+Quand le reste est **nul**, la division « tombe juste ». Par exemple, $45 = 9 \times 5 + 0$ : on dit que $45$ est **divisible** par $9$, que $9$ est un **diviseur** de $45$, et que $45$ est un **multiple** de $9$.
 :::
 
 ### 2. Diviser un nombre décimal par un nombre entier
@@ -90,7 +96,7 @@ Donner le quotient et le reste, de tête :
 :::
 
 #### Exercice
-Poser et effectuer les divisions euclidiennes, puis vérifier avec l’égalité $a = b \times q + r$.
+Poser et effectuer les divisions euclidiennes, puis vérifier avec une égalité du type $47 = 5 \times 9 + 2$.
 1. $758 \div 6$
 2. $2\,345 \div 9$
 3. $1\,573 \div 12$
@@ -336,7 +342,7 @@ Restes dans la division par $5$ : $51 \to 1$, $59 \to 4$, $67 \to 2$. Le nombre 
 ### Niveau 5 · Entraînement intensif
 
 #### Exercice Divisions euclidiennes 1
-Effectuer la division euclidienne et donner le quotient $q$ et le reste $r$ :
+Effectuer la division euclidienne et donner le quotient et le reste :
 1. $7\,705 \div 4$
 2. $6\,487 \div 17$
 3. $771 \div 21$
@@ -347,18 +353,18 @@ Effectuer la division euclidienne et donner le quotient $q$ et le reste $r$ :
 8. $1\,254 \div 87$
 
 ::: corrige
-1. $q = 1926,\ r = 1\quad (7\,705 = 4 \times 1926 + 1)$
-2. $q = 381,\ r = 10\quad (6\,487 = 17 \times 381 + 10)$
-3. $q = 36,\ r = 15\quad (771 = 21 \times 36 + 15)$
-4. $q = 95,\ r = 2\quad (1\,902 = 20 \times 95 + 2)$
-5. $q = 56,\ r = 34\quad (4\,010 = 71 \times 56 + 34)$
-6. $q = 27,\ r = 31\quad (2\,569 = 94 \times 27 + 31)$
-7. $q = 28,\ r = 17\quad (605 = 21 \times 28 + 17)$
-8. $q = 14,\ r = 36\quad (1\,254 = 87 \times 14 + 36)$
+1. $\text{quotient } 1926,\ \text{reste } 1\quad (7\,705 = 4 \times 1926 + 1)$
+2. $\text{quotient } 381,\ \text{reste } 10\quad (6\,487 = 17 \times 381 + 10)$
+3. $\text{quotient } 36,\ \text{reste } 15\quad (771 = 21 \times 36 + 15)$
+4. $\text{quotient } 95,\ \text{reste } 2\quad (1\,902 = 20 \times 95 + 2)$
+5. $\text{quotient } 56,\ \text{reste } 34\quad (4\,010 = 71 \times 56 + 34)$
+6. $\text{quotient } 27,\ \text{reste } 31\quad (2\,569 = 94 \times 27 + 31)$
+7. $\text{quotient } 28,\ \text{reste } 17\quad (605 = 21 \times 28 + 17)$
+8. $\text{quotient } 14,\ \text{reste } 36\quad (1\,254 = 87 \times 14 + 36)$
 :::
 
 #### Exercice Divisions euclidiennes 2
-Effectuer la division euclidienne et donner le quotient $q$ et le reste $r$ :
+Effectuer la division euclidienne et donner le quotient et le reste :
 1. $3\,847 \div 20$
 2. $7\,548 \div 71$
 3. $6\,969 \div 70$
@@ -369,18 +375,18 @@ Effectuer la division euclidienne et donner le quotient $q$ et le reste $r$ :
 8. $5\,498 \div 29$
 
 ::: corrige
-1. $q = 192,\ r = 7\quad (3\,847 = 20 \times 192 + 7)$
-2. $q = 106,\ r = 22\quad (7\,548 = 71 \times 106 + 22)$
-3. $q = 99,\ r = 39\quad (6\,969 = 70 \times 99 + 39)$
-4. $q = 338,\ r = 2\quad (9\,804 = 29 \times 338 + 2)$
-5. $q = 141,\ r = 3\quad (1\,977 = 14 \times 141 + 3)$
-6. $q = 1323,\ r = 1\quad (6\,616 = 5 \times 1323 + 1)$
-7. $q = 73,\ r = 32\quad (3\,390 = 46 \times 73 + 32)$
-8. $q = 189,\ r = 17\quad (5\,498 = 29 \times 189 + 17)$
+1. $\text{quotient } 192,\ \text{reste } 7\quad (3\,847 = 20 \times 192 + 7)$
+2. $\text{quotient } 106,\ \text{reste } 22\quad (7\,548 = 71 \times 106 + 22)$
+3. $\text{quotient } 99,\ \text{reste } 39\quad (6\,969 = 70 \times 99 + 39)$
+4. $\text{quotient } 338,\ \text{reste } 2\quad (9\,804 = 29 \times 338 + 2)$
+5. $\text{quotient } 141,\ \text{reste } 3\quad (1\,977 = 14 \times 141 + 3)$
+6. $\text{quotient } 1323,\ \text{reste } 1\quad (6\,616 = 5 \times 1323 + 1)$
+7. $\text{quotient } 73,\ \text{reste } 32\quad (3\,390 = 46 \times 73 + 32)$
+8. $\text{quotient } 189,\ \text{reste } 17\quad (5\,498 = 29 \times 189 + 17)$
 :::
 
 #### Exercice Divisions euclidiennes 3
-Effectuer la division euclidienne et donner le quotient $q$ et le reste $r$ :
+Effectuer la division euclidienne et donner le quotient et le reste :
 1. $6\,137 \div 53$
 2. $4\,276 \div 79$
 3. $3\,641 \div 29$
@@ -391,18 +397,18 @@ Effectuer la division euclidienne et donner le quotient $q$ et le reste $r$ :
 8. $3\,400 \div 20$
 
 ::: corrige
-1. $q = 115,\ r = 42\quad (6\,137 = 53 \times 115 + 42)$
-2. $q = 54,\ r = 10\quad (4\,276 = 79 \times 54 + 10)$
-3. $q = 125,\ r = 16\quad (3\,641 = 29 \times 125 + 16)$
-4. $q = 174,\ r = 7\quad (9\,751 = 56 \times 174 + 7)$
-5. $q = 106,\ r = 7\quad (9\,229 = 87 \times 106 + 7)$
-6. $q = 87,\ r = 4\quad (874 = 10 \times 87 + 4)$
-7. $q = 227,\ r = 0\quad (5\,902 = 26 \times 227 + 0)$
-8. $q = 170,\ r = 0\quad (3\,400 = 20 \times 170 + 0)$
+1. $\text{quotient } 115,\ \text{reste } 42\quad (6\,137 = 53 \times 115 + 42)$
+2. $\text{quotient } 54,\ \text{reste } 10\quad (4\,276 = 79 \times 54 + 10)$
+3. $\text{quotient } 125,\ \text{reste } 16\quad (3\,641 = 29 \times 125 + 16)$
+4. $\text{quotient } 174,\ \text{reste } 7\quad (9\,751 = 56 \times 174 + 7)$
+5. $\text{quotient } 106,\ \text{reste } 7\quad (9\,229 = 87 \times 106 + 7)$
+6. $\text{quotient } 87,\ \text{reste } 4\quad (874 = 10 \times 87 + 4)$
+7. $\text{quotient } 227,\ \text{reste } 0\quad (5\,902 = 26 \times 227 + 0)$
+8. $\text{quotient } 170,\ \text{reste } 0\quad (3\,400 = 20 \times 170 + 0)$
 :::
 
 #### Exercice Divisions euclidiennes 4
-Effectuer la division euclidienne et donner le quotient $q$ et le reste $r$ :
+Effectuer la division euclidienne et donner le quotient et le reste :
 1. $6\,230 \div 21$
 2. $1\,428 \div 6$
 3. $8\,994 \div 97$
@@ -413,18 +419,18 @@ Effectuer la division euclidienne et donner le quotient $q$ et le reste $r$ :
 8. $3\,846 \div 85$
 
 ::: corrige
-1. $q = 296,\ r = 14\quad (6\,230 = 21 \times 296 + 14)$
-2. $q = 238,\ r = 0\quad (1\,428 = 6 \times 238 + 0)$
-3. $q = 92,\ r = 70\quad (8\,994 = 97 \times 92 + 70)$
-4. $q = 63,\ r = 37\quad (3\,754 = 59 \times 63 + 37)$
-5. $q = 247,\ r = 8\quad (7\,171 = 29 \times 247 + 8)$
-6. $q = 65,\ r = 68\quad (6\,308 = 96 \times 65 + 68)$
-7. $q = 203,\ r = 17\quad (5\,498 = 27 \times 203 + 17)$
-8. $q = 45,\ r = 21\quad (3\,846 = 85 \times 45 + 21)$
+1. $\text{quotient } 296,\ \text{reste } 14\quad (6\,230 = 21 \times 296 + 14)$
+2. $\text{quotient } 238,\ \text{reste } 0\quad (1\,428 = 6 \times 238 + 0)$
+3. $\text{quotient } 92,\ \text{reste } 70\quad (8\,994 = 97 \times 92 + 70)$
+4. $\text{quotient } 63,\ \text{reste } 37\quad (3\,754 = 59 \times 63 + 37)$
+5. $\text{quotient } 247,\ \text{reste } 8\quad (7\,171 = 29 \times 247 + 8)$
+6. $\text{quotient } 65,\ \text{reste } 68\quad (6\,308 = 96 \times 65 + 68)$
+7. $\text{quotient } 203,\ \text{reste } 17\quad (5\,498 = 27 \times 203 + 17)$
+8. $\text{quotient } 45,\ \text{reste } 21\quad (3\,846 = 85 \times 45 + 21)$
 :::
 
 #### Exercice Divisions euclidiennes 5
-Effectuer la division euclidienne et donner le quotient $q$ et le reste $r$ :
+Effectuer la division euclidienne et donner le quotient et le reste :
 1. $870 \div 64$
 2. $5\,613 \div 36$
 3. $5\,597 \div 40$
@@ -435,14 +441,14 @@ Effectuer la division euclidienne et donner le quotient $q$ et le reste $r$ :
 8. $9\,164 \div 74$
 
 ::: corrige
-1. $q = 13,\ r = 38\quad (870 = 64 \times 13 + 38)$
-2. $q = 155,\ r = 33\quad (5\,613 = 36 \times 155 + 33)$
-3. $q = 139,\ r = 37\quad (5\,597 = 40 \times 139 + 37)$
-4. $q = 88,\ r = 30\quad (6\,718 = 76 \times 88 + 30)$
-5. $q = 83,\ r = 63\quad (5\,375 = 64 \times 83 + 63)$
-6. $q = 55,\ r = 1\quad (1\,651 = 30 \times 55 + 1)$
-7. $q = 71,\ r = 32\quad (3\,014 = 42 \times 71 + 32)$
-8. $q = 123,\ r = 62\quad (9\,164 = 74 \times 123 + 62)$
+1. $\text{quotient } 13,\ \text{reste } 38\quad (870 = 64 \times 13 + 38)$
+2. $\text{quotient } 155,\ \text{reste } 33\quad (5\,613 = 36 \times 155 + 33)$
+3. $\text{quotient } 139,\ \text{reste } 37\quad (5\,597 = 40 \times 139 + 37)$
+4. $\text{quotient } 88,\ \text{reste } 30\quad (6\,718 = 76 \times 88 + 30)$
+5. $\text{quotient } 83,\ \text{reste } 63\quad (5\,375 = 64 \times 83 + 63)$
+6. $\text{quotient } 55,\ \text{reste } 1\quad (1\,651 = 30 \times 55 + 1)$
+7. $\text{quotient } 71,\ \text{reste } 32\quad (3\,014 = 42 \times 71 + 32)$
+8. $\text{quotient } 123,\ \text{reste } 62\quad (9\,164 = 74 \times 123 + 62)$
 :::
 
 #### Exercice Diviser un décimal par un entier 1

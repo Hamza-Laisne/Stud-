@@ -11,12 +11,13 @@ objectifs: Trouver des fractions égales | Comparer et ranger des fractions | Ad
 ### 1. Fractions égales
 
 ::: prop
-On ne change pas une fraction en **multipliant** (ou en **divisant**) son numérateur et son dénominateur par un **même** nombre non nul :
-$$\frac{a}{b} = \frac{a \times k}{b \times k}.$$
+On ne change pas une fraction en **multipliant** (ou en **divisant**) le nombre du haut et le nombre du bas par un **même** nombre (pas par $0$) :
+$$\frac{2}{3} = \frac{2 \times 4}{3 \times 4} = \frac{8}{12}.$$
+Couper chaque part en $4$ donne $4$ fois plus de parts, $4$ fois plus petites : on a toujours la même quantité.
 :::
 
 ::: exemple
-$\dfrac{2}{3} = \dfrac{2 \times 4}{3 \times 4} = \dfrac{8}{12}$ et $\dfrac{15}{20} = \dfrac{15 \div 5}{20 \div 5} = \dfrac{3}{4}$.
+$\dfrac{15}{20} = \dfrac{15 \div 5}{20 \div 5} = \dfrac{3}{4}$.
 :::
 
 ::: def Simplifier
@@ -49,8 +50,7 @@ Une fraction plus petite que $1$ est toujours plus petite qu’une fraction plus
 ### 3. Additionner et soustraire
 
 ::: prop Même dénominateur
-Pour additionner (ou soustraire) deux fractions de **même dénominateur**, on additionne (ou on soustrait) les numérateurs et on **garde** le dénominateur :
-$$\frac{a}{d} + \frac{b}{d} = \frac{a+b}{d} \qquad \frac{a}{d} - \frac{b}{d} = \frac{a-b}{d}.$$
+Pour additionner (ou soustraire) deux fractions de **même dénominateur**, on additionne (ou on soustrait) les numérateurs et on **garde** le dénominateur. $2$ septièmes $+ 3$ septièmes $= 5$ septièmes, comme $2$ pommes $+ 3$ pommes $= 5$ pommes.
 :::
 
 ::: exemple
@@ -69,8 +69,7 @@ On n’additionne **jamais** les dénominateurs : $\dfrac{1}{2} + \dfrac{1}{2} =
 ### 4. Multiplier une fraction par un entier
 
 ::: prop
-Pour multiplier une fraction par un nombre entier, on multiplie le **numérateur** par cet entier :
-$$k \times \frac{a}{b} = \frac{k \times a}{b}.$$
+Pour multiplier une fraction par un nombre entier, on multiplie **seulement le numérateur** par cet entier, et on garde le dénominateur.
 :::
 
 ::: exemple

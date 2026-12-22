@@ -39,7 +39,8 @@ Dans un calcul sans parenthèses, on effectue **d’abord** les multiplications 
 
 ::: methode Traduire un problème par un calcul en ligne
 « J’achète $3$ cahiers à $2$ € et un stylo à $1{,}50$ €. Je paie avec $10$ €. Combien me rend-on ? »
-$$10 - (3 \times 2 + 1{,}5) = 10 - 7{,}5 = 2{,}5 \text{ €}.$$
+$$10 - (3 \times 2 + 1{,}5) = 10 - 7{,}5 = 2{,}5.$$
+On me rend $2{,}50$ €.
 :::
 
 ### 3. Les motifs qui évoluent

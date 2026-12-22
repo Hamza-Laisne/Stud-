@@ -11,8 +11,8 @@ objectifs: Comprendre ce que signifie un pourcentage | Calculer une proportion e
 ### 1. Ce que veut dire « pour cent »
 
 ::: def Pourcentage
-Un **pourcentage** exprime une proportion sur $100$. « $p\,\%$ » se lit « $p$ pour cent » et signifie « $p$ sur $100$ » :
-$$p\,\% = \frac{p}{100}.$$
+Un **pourcentage** exprime une proportion sur $100$. « $30\,\%$ » se lit « $30$ pour cent » et signifie « $30$ sur $100$ » :
+$$30\,\% = \frac{30}{100}.$$
 :::
 
 ::: exemple
@@ -46,8 +46,8 @@ Dans une classe de $25$ élèves, $8$ portent des lunettes : $\dfrac{8}{25} = \d
 
 ### 3. Appliquer un pourcentage
 
-::: methode Prendre $p\,\%$ d’une quantité
-Prendre $p\,\%$ d’une quantité, c’est la multiplier par $\dfrac{p}{100}$ : on divise par $100$, puis on multiplie par $p$.
+::: methode Prendre un pourcentage d’une quantité
+Prendre $15\,\%$ d’une quantité, c’est en prendre $15$ centièmes : on divise par $100$, puis on multiplie par $15$.
 :::
 
 ::: exemple
