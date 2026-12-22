@@ -60,6 +60,7 @@ h2.saut,.corriges{break-before:page}
 .corriges h2{background:var(--blue)}
 .corriges h2 small{font-size:.68em;font-weight:600;letter-spacing:0;margin-left:.7em}
 .cor{margin:8px 0 12px;padding-left:12px;border-left:3px solid var(--mint);break-inside:avoid-page}
+.corriges>.cor:last-child{margin-bottom:0;overflow:clip}.corriges>.cor:last-child>:last-child{margin-bottom:0}
 .cor .ex-t b{background:var(--mint)}
 
 .fig{margin:10px 0 12px;text-align:center;break-inside:avoid}
