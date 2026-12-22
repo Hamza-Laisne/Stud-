@@ -50,6 +50,16 @@ def _(r):
         if q and len(str(a.normalize()).split('.')[-1]) <= 3: break
     return f'{f(a)} \\div {b}', q
 
+@gen('fracde')
+def _(r):
+    b = r.choice([2, 3, 4, 5, 6, 8, 10]); a = r.randint(1, b - 1); n = b * r.randint(2, 15)
+    return f'\\dfrac{{{a}}}{{{b}}} \\text{{ de }} {n}', D(n) / b * a
+
+@gen('fracdec')
+def _(r):
+    b = r.choice([2, 4, 5, 8, 10, 20, 25]); a = r.randint(1, 3 * b)
+    return f'\\dfrac{{{a}}}{{{b}}}', D(a) / b
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):

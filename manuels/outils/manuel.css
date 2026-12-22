@@ -60,3 +60,6 @@ h2.saut,.corriges{break-before:page}
 .cor .ex-t b{background:var(--mint)}
 
 .pied{margin-top:28px;padding-top:10px;border-top:2px solid var(--ink);font-size:8.5pt;color:var(--muted);text-align:center}
+.fig{margin:10px 0 12px;text-align:center;break-inside:avoid}
+.fig svg{max-width:100%;height:auto}
+.fig figcaption{font-size:9pt;color:var(--muted);margin-top:4px}
