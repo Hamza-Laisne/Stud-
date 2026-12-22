@@ -247,6 +247,43 @@ def _(r):
         v = v + k if o == 'ajouter' else v * k if o.startswith('mult') else v - k
     return f'§Choisir {x} ; ' + ' ; '.join(etapes) + '.', f'§{tf(v)}'
 
+# ---------- 5e ----------
+@gen('priorites5')
+def _(r):
+    a, b, c, d = r.randint(2, 12), r.randint(2, 9), r.randint(2, 9), r.randint(2, 6)
+    forms = [(f'{a} + {b} \\times ({c} + {d})', a + b * (c + d)),
+             (f'({a} + {b}) \\times ({c} + {d})', (a + b) * (c + d)),
+             (f'{a * b} \\div {b} - {c} + {d}', a - c + d if a - c + d >= 0 else None),
+             (f'{b} \\times [{a} + {c} \\times ({d} + 1)]', b * (a + c * (d + 1))),
+             (f'{(a + c) * d} \\div {d} \\times {b}', (a + c) * b),
+             (f'{a * 10} - {b} \\times {c} - {d}', a * 10 - b * c - d),
+             (f'\\dfrac{{{a * b + c * b}}}{{{a} + {c}}}', b),
+             (f'{a} \\times {b} + {c} \\times {d}', a * b + c * d),
+             (f'({a * d + 10} - {d} \\times {a}) \\times {b}', 10 * b)]
+    q, v = r.choice([x for x in forms if x[1] is not None]); return q, D(v)
+
+@gen('distrib')
+def _(r):
+    k = r.choice([3, 4, 5, 6, 7, 8, 9, 11, 12, 15, 25]); n = r.choice([99, 101, 102, 98, 21, 19, 1001, 999, 49, 51])
+    if r.random() < .5: return f'{k} \\times {n}', D(k * n)
+    a = r.choice([7, 13, 17, 23, 36, 47]); b, c = r.choice([(8, 2), (6, 4), (93, 7), (75, 25), (12, 8), (35, 65)])
+    if r.random() < .5: return f'{a} \\times {b} + {a} \\times {c}', D(a * (b + c))
+    return f'{a} \\times {b + c + 10} - {a} \\times {c + 10}', D(a * b)
+
+@gen('divpardec')
+def _(r):
+    b = r.choice(['0.5', '0.2', '0.25', '1.5', '2.5', '0.4', '1.2', '0.8', '0.05', '0.3', '0.6'])
+    q = D(r.randint(2, 40)); a = q * D(b)
+    return f'{f(a)} \\div {f(b)}', q
+
+@gen('div39')
+def _(r):
+    n = r.randint(100, 99999)
+    if r.random() < .5: n = n - n % 9 + r.choice([0, 0, 3, 6])
+    s = sum(map(int, str(n)))
+    t3 = 'oui' if n % 3 == 0 else 'non'; t9 = 'oui' if n % 9 == 0 else 'non'
+    return f'§${f(n)}$ est-il divisible par $3$ ? par $9$ ?', f'§Somme des chiffres : ${s}$. Par $3$ : {t3} ; par $9$ : {t9}.'
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):
