@@ -446,7 +446,7 @@ La suite $(u_n)$ est géométrique de raison $q$. Exprimer $u_n$ en fonction de 
 3. $u_n = 3 \times 2^n$ et $u_4 = 48$
 4. $u_n = -4 \times (-3)^n$ et $u_4 = -324$
 5. $u_n = -3 \times (-2)^n$ et $u_4 = -48$
-6. $u_n = 1 \times 2^n$ et $u_4 = 16$
+6. $u_n = 2^n$ et $u_4 = 16$
 7. $u_n = -9 \times 5^n$ et $u_4 = -5\,625$
 8. $u_n = 243 \times \left(\dfrac{1}{3}\right)^n$ et $u_4 = 3$
 :::

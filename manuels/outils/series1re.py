@@ -115,3 +115,65 @@ def _(r):
             a, b, c = r.choice([1, -1, 2]), nz(r, -5, 5), nz(r, -9, 9); D = b*b - 4*a*c
             if D < 0: vrai = ('>' in s or 'geq' in s) == (a > 0); return f'{poly2(a, b, c)} {s} 0', f'§$\\Delta = {D} < 0$ ; $S = {"" + chr(92) + "mathbb{R}" if vrai else chr(92) + "varnothing"}$'
     a, b, c, u, v = tri2(r); return f'{poly2(a, b, c)} {s} 0', f'§Racines ${q_(u)}$ et ${q_(v)}$ ; $S = {solens(u, v, a, s)}$'
+def fa(a): return f'({a})' if a < 0 else str(a)
+def dte(m, p): return 'y = ' + (aff(m, p) if m else str(p) if not isinstance(p, F) else q_(p))
+@gen('nb_derive')
+def _(r):
+    A, B, C, a = r.choice([1, 1, 1, 2, 3, -1]), r.randint(-6, 6), r.randint(-5, 9), nz(r, -3, 5); d = 2*A*a + B
+    return f'§$f(x) = {poly2(A, B, C)}$ et $a = {a}$', f'§Taux : ${(str(d) if d else "") + _s(A, "h", not d)}$ ; $f\'({a}) = {d}$'
+@gen('eq_tangente')
+def _(r):
+    a, y, m = r.randint(-5, 6), r.randint(-9, 9), nz(r, -5, 6)
+    return f'§$a = {a}$, $f({a}) = {y}$ et $f\'({a}) = {m}$', dte(m, y - m*a)
+def pol(c, v='x'):
+    """c : coefficients par degré décroissant"""
+    s, d = '', len(c) - 1
+    for i, a in enumerate(c):
+        k = d - i; s += _s(a, f'{v}^{k}' if k > 1 else v if k else '', not s)
+    return s or '0'
+def dpol(c): return [a * (len(c) - 1 - i) for i, a in enumerate(c[:-1])]
+def mpol(a, b):
+    o = [0] * (len(a) + len(b) - 1)
+    for i, x in enumerate(a):
+        for j, y in enumerate(b): o[i + j] += x * y
+    return o
+@gen('der_poly')
+def _(r):
+    n_ = r.choice([2, 3, 3, 4]); c = [nz(r, -5, 6)] + [r.randint(-9, 9) for _ in range(n_)]; return f'f(x) = {pol(c)}', f"f'(x) = {pol(dpol(c))}"
+@gen('der_prod')
+def _(r):
+    a = [nz(r, -4, 5), nz(r, -7, 7)]; b = r.choice([[nz(r, 1, 4), nz(r, -7, 7)], [1, 0, nz(r, -6, 6)], [nz(r, 1, 3), nz(r, -5, 5), 0]])
+    return f'f(x) = ({pol(a)})({pol(b)})', f"f'(x) = {pol(dpol(mpol(a, b)))}"
+@gen('der_quot')
+def _(r):
+    while True:
+        u = r.choice([[0, nz(r, -5, 7), r.randint(-7, 7)], [1, 0, r.randint(-5, 5)]]); v = [nz(r, 1, 4), nz(r, -7, 7)]
+        while u[0] == 0: u = u[1:]
+        p, q = mpol(dpol(u), v), mpol(u, dpol(v)); L = max(len(p), len(q)); N = [a - b for a, b in zip([0]*(L-len(p)) + p, [0]*(L-len(q)) + q)]
+        while len(N) > 1 and N[0] == 0: N = N[1:]
+        if any(N) and (len(u) > 2 or u[0]*v[1] - u[1]*v[0]):
+            t = pol(N); neg = len(N) == 1 and N[0] < 0
+            return f'f(x) = \\dfrac{{{pol(u)}}}{{{pol(v)}}}', f"f'(x) = {'-' if neg else ''}\\dfrac{{{str(-N[0]) if neg else t}}}{{({pol(v)})^2}}"
+@gen('der_tan')
+def _(r):
+    c = r.choice([[1, r.randint(-6, 6), r.randint(-5, 9)], [nz(r, -3, 3), r.randint(-6, 6), r.randint(-5, 5)], [1, 0, r.randint(-6, 6), r.randint(-4, 4)]]); a = r.choice([-2, -1, 0, 1, 2, 3])
+    ev = lambda c: sum(k * a**(len(c)-1-i) for i, k in enumerate(c)); y, m = ev(c), ev(dpol(c))
+    return f'§$f(x) = {pol(c)}$ et $a = {a}$', f"§$f({a}) = {y}$ et $f'({a}) = {m}$ : ${dte(m, y - m*a)}$"
+@gen('var_cub')
+def _(r):
+    while True:
+        s, u, v, d = r.choice([1, 1, -1]), r.randint(-4, 3), r.randint(-2, 5), r.randint(-5, 9)
+        if u < v and (u + v) % 2 == 0: break
+    c = [s, -3*s*(u+v)//2, 3*s*u*v, d]; ev = lambda x: ((c[0]*x + c[1])*x + c[2])*x + c[3]
+    A, B = (ev(u), ev(v)); m = lambda a: 'maximum' if a else 'minimum'; k = '3' if s > 0 else '-3'; w = ('croissante', 'décroissante') if s > 0 else ('décroissante', 'croissante')
+    return f'f(x) = {pol(c)}', f"§$f'(x) = {fac(3*s, u, v)}$. $f$ est {w[0]} sur $]-\\infty \\,;\\, {u}]$, {w[1]} sur $[{u} \\,;\\, {v}]$ et {w[0]} sur $[{v} \\,;\\, +\\infty[$. {m(s>0).capitalize()} local : $f({u}) = {A}$ ; {m(s<0)} local : $f({v}) = {B}$."
+@gen('parite')
+def _(r):
+    k = r.randint(0, 6); a, b, c = nz(r, -5, 6), nz(r, -7, 7), nz(r, -9, 9)
+    if k == 0: return f'f(x) = {pol([a, 0, b, 0, c])}', '§Paire.'
+    if k == 1: return f'f(x) = {pol([a, 0, b, 0])}', '§Impaire.'
+    if k == 2: return f'f(x) = {pol([a, 0, c])}', '§Paire.'
+    if k == 3: return f'f(x) = \\dfrac{{{pol([abs(a), 0])}}}{{x^2 + {abs(b)}}}', '§Impaire.'
+    if k == 4: return f'f(x) = \\dfrac{{{abs(a)}}}{{x^2 + {abs(b)}}}', '§Paire.'
+    if k == 5: return f'f(x) = {pol([a, b, 0])}', f'§Ni l’une ni l’autre : $f(1) = {a+b}$ et $f(-1) = {a-b}$.'
+    return f'f(x) = {pol([a, 0, 0, c])}', f'§Ni l’une ni l’autre : $f(1) = {a+c}$ et $f(-1) = {c-a}$.'
