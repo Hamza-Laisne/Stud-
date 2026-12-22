@@ -1,6 +1,6 @@
 """Planche de contrôle : chaque figure à côté du titre et du texte qui l'entoure. planche-figures.py maths/1re-spe sortie.html"""
 import re, glob, sys, html
-o = ['<!doctype html><meta charset=utf8><style>body{font:11px Arial;width:1500px;columns:4}div{break-inside:avoid;border:1px solid #999;margin:0 0 8px;padding:5px}svg{max-width:340px;height:auto}b{color:#c00}</style>']; n = 0
+o = ['<!doctype html><meta charset=utf8><style>body{font:11px Arial;width:1500px;columns:4}div{break-inside:avoid;border:1px solid #999;margin:0 0 8px;padding:5px}svg{max-width:330px!important;width:auto;height:auto;max-height:330px}b{color:#c00}</style>']; n = 0
 net = lambda t: html.escape(re.sub(r'<[^>]*>', '', re.sub(r'<svg.*?</svg>', '', t, flags=re.S)))
 for f in sorted(glob.glob(sys.argv[1] + '/*.md')):
     s = open(f).read()
