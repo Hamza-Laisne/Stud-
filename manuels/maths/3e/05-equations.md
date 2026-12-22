@@ -22,6 +22,7 @@ $7x - 3x = 9 + 5$
 $4x = 14$
 
 $x = \dfrac{14}{4} = \dfrac{7}{2}$
+
 La solution est $\dfrac{7}{2}$.
 :::
 
@@ -45,6 +46,7 @@ Un produit est nul si l’un de ses facteurs est nul.
 $2x + 3 = 0$ ou $x - 5 = 0$
 
 $x = -\dfrac{3}{2}$ ou $x = 5$
+
 Les solutions sont $-\dfrac{3}{2}$ et $5$.
 :::
 

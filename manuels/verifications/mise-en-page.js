@@ -32,7 +32,7 @@ const files = [];
         while (t = w.nextNode()) { if (!t.data.trim() || t.parentElement.closest('.katex-html')) continue; const r = document.createRange(); r.selectNodeContents(t);
           for (const c of r.getClientRects()) for (const a of gl) if (a.left < c.right && c.left < a.right && Math.abs((a.top+a.bottom)/2 - (c.top+c.bottom)/2) > 14) pire = Math.min(pire, Math.max(c.top - a.bottom, a.top - c.bottom)); }
         if (pire < -0.5) out.push('FRACTION CONTRE LE TEXTE écart=' + pire.toFixed(1) + ' : ' + txt(z)); }
-      for (const k of ks) if (!k.closest('.katex-display') && k.getClientRects().length > 1 && k.querySelector('.mfrac')) out.push('FRACTION COUPÉE EN FIN DE LIGNE : [' + k.textContent.slice(0,40) + ']');
+      for (const k of ks) if (!k.closest('.katex-display') && new Set([...k.getClientRects()].map(r => Math.round(r.top))).size > 1 && k.querySelector('.mfrac')) out.push('FRACTION COUPÉE EN FIN DE LIGNE : [' + k.textContent.slice(0,40) + ']');
       for (const k of ks) { let s = k.nextSibling || (k.parentElement.classList.contains('nw') && k.parentElement.nextSibling); if (!s || s.nodeType !== 3) continue;
         const m = s.textContent.match(/^(e|\s(?:[kcdm]?m[²³]?(?:\/[hs])?|[km]?g(?:\/\S+)?|[mcd]?L(?:\/\S+)?|h|min|s|€|°C|kWh?|t))(?![\p{L}\p{N}’'\/])/u); if (!m) continue;
         const r = document.createRange(); r.setStart(s, m[0].length - 1); r.setEnd(s, m[0].length); const u = r.getBoundingClientRect(), g = [...k.getClientRects()].pop(), bs = k.querySelectorAll('.base'), q = bs.length ? bs[bs.length-1].getBoundingClientRect() : g;

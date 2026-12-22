@@ -342,7 +342,7 @@ $ABC$ est rectangle en $A$. Arrondir au dixième.
 
 ::: corrige
 1. $\cos \widehat{ABC} = \dfrac{AB}{BC}$, donc $AB = 7 \times \cos 53° \approx 4{,}2$ cm.
-2. $\sin \widehat{ABC} = \dfrac{AC}{BC}$, donc $AC = 8{,}2 \times \sin 58° \approx 7$ cm.
+2. $\sin \widehat{ABC} = \dfrac{AC}{BC}$, donc $AC = 8{,}2 \times \sin 58° \approx 7{,}0$ cm.
 3. $\tan \widehat{ABC} = \dfrac{AC}{AB}$, donc $AB = \dfrac{4{,}3}{\tan 49°} \approx 3{,}7$ cm.
 4. $\sin \widehat{ABC} = \dfrac{AC}{BC}$, donc $AC = 8{,}8 \times \sin 26° \approx 3{,}9$ cm.
 5. $\cos \widehat{ABC} = \dfrac{AB}{BC}$, donc $AB = 14{,}2 \times \cos 42° \approx 10{,}6$ cm.

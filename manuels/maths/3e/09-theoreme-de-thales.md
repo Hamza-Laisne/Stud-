@@ -123,6 +123,7 @@ La figure n’est pas à l’échelle. $(BM)$ et $(CN)$ se coupent en $A$. $(MN)
 Les droites $(BM)$ et $(CN)$ sont sécantes en $A$, et $(MN) \mathrel{//} (BC)$. D’après le théorème de Thalès :
 
 $\dfrac{AM}{AB} = \dfrac{AN}{AC} = \dfrac{MN}{BC}$, soit $\dfrac{4}{6} = \dfrac{AN}{9} = \dfrac{5}{BC}$.
+
 $BC = \dfrac{6 \times 5}{4} = 7{,}5$ cm et $AN = \dfrac{9 \times 4}{6} = 6$ cm.
 :::
 
@@ -136,6 +137,7 @@ On donne $AM = 6$ cm, $MB = 3$ cm, $AC = 12$ cm et $BC = 10{,}5$ cm.
 ::: corrige
 1. $AB = 6 + 3 = 9$ cm
 2. $(BM)$ et $(CN)$ sont sécantes en $A$, et $(MN) \mathrel{//} (BC)$. D’après le théorème de Thalès : $\dfrac{6}{9} = \dfrac{AN}{12} = \dfrac{MN}{10{,}5}$.
+
    $AN = \dfrac{12 \times 6}{9} = 8$ cm et $MN = \dfrac{10{,}5 \times 6}{9} = 7$ cm.
 3. $NC = 12 - 8 = 4$ cm
 :::
@@ -152,6 +154,7 @@ Calculer $OG$ et $HG$.
 $(EG)$ et $(FH)$ sont sécantes en $O$, et $(EF) \mathrel{//} (HG)$. D’après le théorème de Thalès :
 
 $\dfrac{OE}{OG} = \dfrac{OF}{OH} = \dfrac{EF}{HG}$, soit $\dfrac{2{,}8}{OG} = \dfrac{2}{5} = \dfrac{3{,}2}{HG}$.
+
 $OG = \dfrac{2{,}8 \times 5}{2} = 7$ cm et $HG = \dfrac{3{,}2 \times 5}{2} = 8$ cm.
 :::
 
@@ -208,6 +211,7 @@ On donne $BC = 40$ m, $CD = 16$ m et $DE = 18$ m.
 ::: corrige
 1. $(AB)$ et $(DE)$ sont perpendiculaires à la même droite $(BD)$ : elles sont parallèles.
 2. $(AE)$ et $(BD)$ sont sécantes en $C$, et $(AB) \mathrel{//} (DE)$. D’après le théorème de Thalès : $\dfrac{CB}{CD} = \dfrac{CA}{CE} = \dfrac{AB}{DE}$, soit $\dfrac{40}{16} = \dfrac{AB}{18}$.
+
    $AB = \dfrac{18 \times 40}{16} = 45$ : la rivière mesure $45$ m de large.
 :::
 
@@ -243,6 +247,7 @@ On donne $AB = 6$ cm, $BC = 8$ cm, $AC = 10$ cm et $CE = 5$ cm.
 ::: corrige
 1. $AC^2 = 100$ et $AB^2 + BC^2 = 36 + 64 = 100$. Donc $AC^2 = AB^2 + BC^2$. D’après la réciproque du théorème de Pythagore, $ABC$ est rectangle en $B$.
 2. $(AD)$ et $(BE)$ sont sécantes en $C$, et $(AB) \mathrel{//} (DE)$. D’après le théorème de Thalès : $\dfrac{CE}{CB} = \dfrac{CD}{CA} = \dfrac{DE}{AB}$, soit $\dfrac{5}{8} = \dfrac{CD}{10} = \dfrac{DE}{6}$.
+
    $CD = \dfrac{10 \times 5}{8} = 6{,}25$ cm et $DE = \dfrac{6 \times 5}{8} = 3{,}75$ cm.
 3. Première façon : $(AB) \perp (BE)$ et $(AB) \mathrel{//} (DE)$, donc $(DE) \perp (BE)$.
    Deuxième façon : $CD^2 = 39{,}0625$ et $CE^2 + DE^2 = 25 + 14{,}0625 = 39{,}0625$. D’après la réciproque du théorème de Pythagore, $CDE$ est rectangle en $E$.

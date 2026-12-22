@@ -13,7 +13,7 @@ objectifs: Calculer avec des fractions en respectant les priorités | Calculer a
 ::: rappel
 - Pour **additionner** ou **soustraire**, on met au même dénominateur.
 - Pour **multiplier**, on multiplie les numérateurs entre eux et les dénominateurs entre eux, en simplifiant avant de calculer.
-- Pour **diviser**, on multiplie par l’inverse : $\dfrac{a}{b} \div \dfrac{c}{d} = \dfrac{a}{b} \times \dfrac{d}{c}$ (avec $b$, $c$ et $d$ non nuls).
+- Pour **diviser** par une fraction (non nulle), on multiplie par son inverse :<br>$\dfrac{a}{b} \div \dfrac{c}{d} = \dfrac{a}{b} \times \dfrac{d}{c}$
 :::
 
 ::: attention Les priorités
@@ -22,7 +22,9 @@ On calcule d’abord les parenthèses, puis les puissances, puis les multiplicat
 
 ::: exemple
 $A = \dfrac{3}{4} - \dfrac{5}{4} \times \dfrac{2}{15}$
+
 $A = \dfrac{3}{4} - \dfrac{1}{6}$
+
 $A = \dfrac{9}{12} - \dfrac{2}{12} = \dfrac{7}{12}$
 :::
 
