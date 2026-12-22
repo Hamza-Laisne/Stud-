@@ -241,7 +241,7 @@ def _(r):
 @gen('progcalc')
 def _(r):
     ops = r.sample([('ajouter', 2, 9), ('multiplier par', 2, 5), ('soustraire', 1, 3)], 3)
-    x = r.randint(2, 12); v = D(x); etapes = []
+    x = r.randint(4, 12); v = D(x); etapes = []  # jamais de nombre négatif en 6e
     for o, a, b in ops:
         k = r.randint(a, b); etapes.append(f'{o} {k}')
         v = v + k if o == 'ajouter' else v * k if o.startswith('mult') else v - k

@@ -227,64 +227,64 @@ Il a tracé trois côtés d’un carré : il est $2$ cases à droite de son dép
 
 #### Exercice Programmes de calcul 1
 Exécuter le programme de calcul et donner le résultat :
-1. Choisir 2 ; ajouter 6 ; multiplier par 4 ; soustraire 3.
-2. Choisir 9 ; soustraire 2 ; multiplier par 5 ; ajouter 4.
-3. Choisir 10 ; soustraire 1 ; multiplier par 3 ; ajouter 5.
-4. Choisir 5 ; ajouter 6 ; multiplier par 3 ; soustraire 3.
-5. Choisir 12 ; multiplier par 5 ; ajouter 6 ; soustraire 2.
+1. Choisir 4 ; ajouter 6 ; multiplier par 4 ; soustraire 3.
+2. Choisir 11 ; soustraire 2 ; multiplier par 5 ; ajouter 4.
+3. Choisir 12 ; soustraire 1 ; multiplier par 3 ; ajouter 5.
+4. Choisir 7 ; ajouter 6 ; multiplier par 3 ; soustraire 3.
+5. Choisir 10 ; multiplier par 4 ; ajouter 9 ; soustraire 1.
 
 ::: corrige
-1. 29
-2. 39
-3. 32
-4. 30
-5. 64
+1. 37
+2. 49
+3. 38
+4. 36
+5. 48
 :::
 
 #### Exercice Programmes de calcul 2
 Exécuter le programme de calcul et donner le résultat :
-1. Choisir 10 ; ajouter 8 ; multiplier par 3 ; soustraire 1.
-2. Choisir 8 ; multiplier par 4 ; soustraire 1 ; ajouter 5.
-3. Choisir 10 ; multiplier par 2 ; ajouter 6 ; soustraire 3.
-4. Choisir 6 ; soustraire 2 ; multiplier par 3 ; ajouter 6.
-5. Choisir 9 ; soustraire 2 ; ajouter 6 ; multiplier par 2.
+1. Choisir 12 ; soustraire 2 ; multiplier par 3 ; ajouter 2.
+2. Choisir 10 ; multiplier par 4 ; soustraire 1 ; ajouter 5.
+3. Choisir 12 ; multiplier par 2 ; ajouter 6 ; soustraire 3.
+4. Choisir 8 ; soustraire 2 ; multiplier par 3 ; ajouter 6.
+5. Choisir 11 ; soustraire 2 ; ajouter 6 ; multiplier par 2.
 
 ::: corrige
-1. 53
-2. 36
-3. 23
-4. 18
-5. 26
+1. 32
+2. 44
+3. 27
+4. 24
+5. 30
 :::
 
 #### Exercice Programmes de calcul 3
 Exécuter le programme de calcul et donner le résultat :
-1. Choisir 3 ; ajouter 5 ; multiplier par 2 ; soustraire 3.
-2. Choisir 9 ; soustraire 1 ; multiplier par 2 ; ajouter 5.
-3. Choisir 11 ; soustraire 3 ; multiplier par 4 ; ajouter 7.
-4. Choisir 4 ; multiplier par 5 ; ajouter 2 ; soustraire 1.
-5. Choisir 7 ; ajouter 8 ; multiplier par 2 ; soustraire 1.
+1. Choisir 5 ; ajouter 5 ; multiplier par 2 ; soustraire 3.
+2. Choisir 11 ; soustraire 1 ; multiplier par 2 ; ajouter 5.
+3. Choisir 12 ; soustraire 2 ; multiplier par 4 ; ajouter 8.
+4. Choisir 11 ; ajouter 2 ; soustraire 1 ; multiplier par 3.
+5. Choisir 10 ; multiplier par 2 ; ajouter 2 ; soustraire 3.
 
 ::: corrige
-1. 13
-2. 21
-3. 39
-4. 21
-5. 29
+1. 17
+2. 25
+3. 48
+4. 36
+5. 19
 :::
 
 #### Exercice Programmes de calcul 4
 Exécuter le programme de calcul et donner le résultat :
-1. Choisir 6 ; soustraire 3 ; multiplier par 2 ; ajouter 8.
-2. Choisir 8 ; soustraire 2 ; ajouter 5 ; multiplier par 5.
-3. Choisir 4 ; ajouter 2 ; soustraire 3 ; multiplier par 2.
-4. Choisir 4 ; soustraire 2 ; ajouter 7 ; multiplier par 4.
-5. Choisir 11 ; ajouter 3 ; soustraire 1 ; multiplier par 4.
+1. Choisir 12 ; multiplier par 2 ; ajouter 8 ; soustraire 3.
+2. Choisir 11 ; ajouter 5 ; soustraire 2 ; multiplier par 3.
+3. Choisir 6 ; soustraire 3 ; ajouter 2 ; multiplier par 2.
+4. Choisir 6 ; soustraire 2 ; ajouter 7 ; multiplier par 4.
+5. Choisir 5 ; ajouter 5 ; soustraire 2 ; multiplier par 4.
 
 ::: corrige
-1. 14
-2. 55
-3. 6
-4. 36
-5. 52
+1. 29
+2. 42
+3. 10
+4. 44
+5. 32
 :::
