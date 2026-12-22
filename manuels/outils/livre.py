@@ -9,7 +9,7 @@ from reportlab.pdfgen import canvas
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); dossier = sys.argv[1].strip('/')
 matiere, niveau = dossier.split('/'); BREVET = niveau.endswith('-brevet'); NOM = {'maths': 'Mathématiques', 'physique-chimie': 'Physique-chimie'}[matiere]
-GROS, NIV, QUOI = ('Sujets de brevet', niveau[:-7], 'sujets') if BREVET else (NOM, niveau, 'chapitres')
+GROS, NIV, QUOI = ('Sujets de brevet', niveau[:-7], 'sujets') if BREVET else (NOM, {'1re-spe': '1re spécialité', 'tle-spe': 'Tle spécialité'}.get(niveau, niveau), 'chapitres')
 fiches = []
 for f in sorted(glob.glob(f'{R}/{dossier}/*.md')):
     t = open(f, encoding='utf-8').read()

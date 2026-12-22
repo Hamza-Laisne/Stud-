@@ -385,7 +385,9 @@ def tsigne(xs, lignes, G=100, pas=74, leg=''):
 def tvar(xs, vals, nom='f', G=70, pas=84, leg='', barres=()):
     """Tableau de variations. vals : (texte, niveau 0 bas … 1 haut) pour chaque x, texte '' si rien ; barres : indices des doubles barres
     (la valeur est alors un couple (niveau à gauche, niveau à droite))."""
-    W = G + pas * (len(xs) - 1) + 48; X = lambda i: G + 22 + i * pas; o = _cadre(W, [32, 92], G); o += [T(G / 2 + 2, 25, 'x', i=True, s=14), T(G / 2 + 2, 88, nom, s=14, i=True)]; Y = lambda q: 118 - 62 * q
+    dem = lambda i: 22 if i in barres else max(22, 9 + 3.9 * max(len(str(vals[i][0]).split('/')[0]), len(str(xs[i]).split('/')[0])))
+    mg, md = dem(0), dem(len(xs) - 1) + 4
+    W = G + pas * (len(xs) - 1) + mg + md; X = lambda i: G + mg + i * pas; o = _cadre(W, [32, 92], G); o += [T(G / 2 + 2, 25, 'x', i=True, s=14), T(G / 2 + 2, 88, nom, s=14, i=True)]; Y = lambda q: 118 - 62 * q
     for i, v in enumerate(xs): o.append(TX(X(i), 25, v))
     P = []
     for i, v in enumerate(vals):
