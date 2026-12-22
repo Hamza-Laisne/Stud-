@@ -59,12 +59,11 @@ h2.saut,.corriges{break-before:page}
 .cor{margin:8px 0 12px;padding-left:12px;border-left:3px solid var(--mint);break-inside:avoid-page}
 .cor .ex-t b{background:var(--mint)}
 
-.pied{margin-top:28px;padding-top:10px;border-top:2px solid var(--ink);font-size:8.5pt;color:var(--muted);text-align:center}
 .fig{margin:10px 0 12px;text-align:center;break-inside:avoid}
 .fig svg{max-width:100%;height:auto}
 .fig figcaption{font-size:9pt;color:var(--muted);margin-top:4px}
 /* Fractions : plus d’air pour qu’elles ne se touchent pas d’une ligne à l’autre */
-li:has(.mfrac){margin:.6em 0}
+li:has(.mfrac){margin:.85em 0}
 p:has(.mfrac),td:has(.mfrac){line-height:2.1}
 td:has(.mfrac){padding-top:6px;padding-bottom:6px}
 /* Numéros à deux chiffres entiers ; longues listes d’exercices sur deux colonnes */
@@ -72,3 +71,5 @@ ol{padding-left:1.75em}
 ol:has(>li:nth-child(8)){columns:2;column-gap:3em}
 ol:has(>li:nth-child(8))>li{break-inside:avoid}
 ol:has(>li:nth-child(8))>li:first-child{margin-top:0}
+li:has(.mfrac):has(br){line-height:2.4}
+p:has(.mfrac):has(br){line-height:2.75}

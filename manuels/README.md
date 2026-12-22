@@ -51,7 +51,7 @@ Corrigé détaillé…
 
 Étiquettes conseillées : `{Échauffement}`, `{Approfondissement}`, `{Contrôle}`, `{Algorithmique}`, `{Brevet}`, `{Bac}`.
 
-Chaque chapitre suit le même plan : le cours (définitions, propriétés, méthodes, exemples, erreurs fréquentes), puis 40 à 60 exercices du plus simple au type contrôle, tous corrigés pas à pas.
+Chaque chapitre suit le même plan : le cours (définitions, propriétés, méthodes, exemples, erreurs fréquentes), puis une vingtaine d’exercices ou plus, du plus simple au type contrôle, tous corrigés pas à pas.
 
 ## Programmes officiels
 
@@ -65,7 +65,7 @@ Chaque niveau suit le programme officiel en vigueur. Les textes de référence u
 
 **6ᵉ** (programme 2025) ✅ Nombres entiers et décimaux · ✅ Addition, soustraction, multiplication · ✅ Division · ✅ Fractions : le sens · ✅ Fractions : comparer et calculer · ✅ Pourcentages · ✅ Proportionnalité et échelles · ✅ Problèmes et motifs · ✅ Longueurs, périmètres et cercle · ✅ Aires et volumes · ✅ Durées et horaires · ✅ Distances, cercles et disques · ✅ Angles · ✅ Médiatrice et bissectrice · ✅ Triangles · ✅ Symétrie axiale · ✅ Vision dans l’espace · ✅ Données et tableaux · ✅ Probabilités · ✅ Pensée informatique
 
-**5ᵉ** (programme 2026) ✅ Enchaîner les opérations · ✅ Multiples, diviseurs et divisibilité · ⬜ Nombres relatifs · ⬜ Additionner et soustraire des relatifs · ⬜ Fractions · ⬜ Carrés et cubes · ⬜ Calcul littéral · ⬜ Équations · ⬜ Proportionnalité et pourcentages · ⬜ Grandeurs en fonction d’autres · ⬜ Repérage · ⬜ Angles et parallélisme · ⬜ Triangles · ⬜ Parallélogrammes · ⬜ Symétrie centrale · ⬜ Prismes et cylindres · ⬜ Statistiques · ⬜ Probabilités · ⬜ Algorithmique et programmation
+**5ᵉ** (programme 2026) ✅ Enchaîner les opérations · ✅ Multiples, diviseurs et divisibilité · ✅ Nombres relatifs · ✅ Additionner et soustraire des relatifs · ✅ Fractions · ✅ Carrés et cubes · ✅ Calcul littéral · ✅ Équations · ✅ Proportionnalité et pourcentages · ✅ Grandeurs en fonction d’autres · ✅ Repérage · ✅ Angles et parallélisme · ✅ Triangles · ✅ Parallélogrammes · ✅ Symétrie centrale · ✅ Prismes et cylindres · ✅ Statistiques · ✅ Probabilités · ✅ Algorithmique et programmation
 
 **4ᵉ** ⬜ Nombres relatifs (produit, quotient) · ⬜ Fractions (produit, quotient) · ⬜ Puissances · ⬜ Calcul littéral · ⬜ Équations · ⬜ Proportionnalité · ⬜ Théorème de Pythagore · ⬜ Théorème de Thalès (triangles) · ⬜ Cosinus · ⬜ Translations · ⬜ Pyramides et cônes · ⬜ Statistiques · ⬜ Probabilités · ⬜ Algorithmique
 

@@ -167,7 +167,6 @@ function page({ meta, html, htmlCorr, nbEx }, avecCorriges, feuille) {
 </header>
 <main>${html}</main>
 ${avecCorriges ? `<section class="corriges"><h2>Corrigés</h2>${htmlCorr}</section>` : ''}
-<footer class="pied">Stud+ · Cours de maths et physique-chimie à domicile · 07 82 92 38 89 · studplus.fr</footer>
 </body></html>`;
 }
 
@@ -207,7 +206,7 @@ async function main() {
       await p.evaluate(() => document.fonts.ready);
       await p.pdf({ path: pdf, format: 'A4', printBackground: true, margin: { top: '16mm', bottom: '18mm', left: '15mm', right: '15mm' },
         displayHeaderFooter: true, headerTemplate: '<span></span>',
-        footerTemplate: `<div style="width:100%;font:9px Helvetica,Arial;color:#6B7290;padding:0 15mm;display:flex;justify-content:space-between"><span>Stud+ · ${ch.meta.niveau} · ${ch.meta.titre.replace(/</g, '&lt;')}</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>` });
+        footerTemplate: `<div style="width:100%;font:9px Helvetica,Arial;color:#6B7290;padding:0 15mm;display:flex;justify-content:space-between"><span>Stud+ · ${ch.meta.niveau} · ${ch.meta.titre.replace(/</g, '&lt;')}</span><span>07 82 92 38 89 · studplus.fr</span><span><span class="pageNumber"></span> / <span class="totalPages"></span></span></div>` });
     }
     console.log(`✓ ${rel} : ${ch.nbEx} exercices`);
   }

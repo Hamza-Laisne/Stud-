@@ -327,6 +327,151 @@ def _(r):
     p, n = sum(x for x in L if x > 0), -sum(x for x in L if x < 0)
     return q, (f'{f(p)} - {f(n)} = {f(sum(L))}' if p and n else sum(L))
 
+from math import gcd
+@gen('fracadd5')
+def _(r):
+    while True:
+        d, e = r.choice([2, 3, 4, 5, 6, 7, 8, 9, 10, 12, 15]), r.choice([2, 3, 4, 5, 6, 7, 8, 9, 10, 12])
+        a, b = r.randint(1, 2 * d - 1), r.randint(1, 2 * e - 1)
+        if d != e and gcd(a, d) == 1 and gcd(b, e) == 1: break
+    x, y = F(a, d), F(b, e); m = d * e // gcd(d, e)
+    if r.random() < .5 or x <= y: op, v = '+', x + y
+    else: op, v = '-', x - y
+    na, nb = a * m // d, b * m // e; t = na + nb if op == '+' else na - nb
+    fin = '' if gcd(t, m) == 1 else f' = {fr(v)}'
+    return f'{fr_raw(a, d)} {op} {fr_raw(b, e)}', f'{fr_raw(na, m)} {op} {fr_raw(nb, m)} = {fr_raw(t, m)}{fin}'
+
+@gen('compfrac')
+def _(r):
+    while True:
+        d, e = r.sample([2, 3, 4, 5, 6, 7, 8, 9, 10, 12], 2); a, b = r.randint(1, d + 3), r.randint(1, e + 3)
+        if gcd(a, d) == 1 and gcd(b, e) == 1 and F(a, d) != F(b, e) and abs(F(a, d) - F(b, e)) < F(1, 2): break
+    m = d * e // gcd(d, e); sg_ = '<' if F(a, d) < F(b, e) else '>'
+    return f'{fr_raw(a, d)} \\ \\ldots\\ {fr_raw(b, e)}', f'{fr_raw(a, d)} {sg_} {fr_raw(b, e)} \\quad \\text{{car }} {fr_raw(a * m // d, m)} {sg_} {fr_raw(b * m // e, m)}'
+
+@gen('carrecube')
+def _(r):
+    a, b, c = r.randint(2, 9), r.randint(2, 6), r.randint(2, 5)
+    F_ = [(f'{a}^2 + {b}', a * a + b), (f'{b} \\times {a}^2', b * a * a), (f'{b}^3 - {c}', b**3 - c), (f'({b} + {c})^2', (b + c)**2),
+          (f'{b}^2 + {c}^2', b * b + c * c), (f'{c}^3 + {a}^2', c**3 + a * a), (f'2 \\times {c}^3', 2 * c**3), (f'{a + 3}^2 - {a}^2', (a + 3)**2 - a * a),
+          (f'(0{{,}}{a})^2', D(a * a) / 100), (f'10^3 - {a}^2 \\times 10', 1000 - a * a * 10)]
+    q, v = r.choice(F_); return q, D(v)
+
+@gen('substit')
+def _(r):
+    a, b, x = r.randint(2, 9), r.randint(1, 12), r.randint(2, 10)
+    F_ = [(f'{a}x + {b}', a * x + b, f'{a} \\times {x} + {b}'), (f'{a}(x + {b})', a * (x + b), f'{a} \\times ({x} + {b})'),
+          (f'x^2 + {b}', x * x + b, f'{x}^2 + {b}'), (f'{a * 12} - {a}x', a * 12 - a * x, f'{a * 12} - {a} \\times {x}'), (f'{b}x^2', b * x * x if b > 1 else None, f'{b} \\times {x}^2')]
+    q, v, d = r.choice([z for z in F_ if z[1] is not None]); return f'{q} \\quad \\text{{pour }} x = {x}', f'{d} = {f(D(v))}'
+
+@gen('develop')
+def _(r):
+    k, a, b = r.randint(2, 9), r.choice([1, 1, 2, 3, 4, 5]), r.randint(1, 9); s = r.choice('+-'); ax = 'x' if a == 1 else f'{a}x'
+    if r.random() < .7: return f'{k}({ax} {s} {b})', f'{k * a}x {s} {k * b}'
+    return f'{k}({b} {s} {ax})', f'{k * b} {s} {k * a}x'
+
+@gen('factor')
+def _(r):
+    k = r.randint(2, 9)
+    while True:
+        a, b = r.randint(1, 7), r.randint(1, 9)
+        if gcd(a, b) == 1: break
+    s = r.choice('+-'); ax = 'x' if a == 1 else f'{a}x'
+    return f'{k * a}x {s} {k * b}', f'{k}({ax} {s} {b})'
+
+@gen('reduire')
+def _(r):
+    a, b, c, d = r.randint(2, 9), r.randint(1, 12), r.randint(1, 9), r.randint(1, 12); s1, s2 = r.choice('+-'), r.choice('+-')
+    if s1 == '-' and c >= a: a, c = c + 2, a
+    A = a + c if s1 == '+' else a - c
+    if s2 == '-' and d >= b: b, d = d + 1, b
+    B = b + d if s2 == '+' else b - d
+    X = lambda k: 'x' if k == 1 else f'{k}x'
+    return f'{X(a)} + {b} {s1} {X(c)} {s2} {d}', f'{X(A)}' + (f' + {B}' if B else '')
+
+@gen('equa')
+def _(r):
+    x = r.choice([D(r.randint(-9, 15)), D(r.randint(1, 40)) / 2]); a, b = r.randint(2, 9), r.randint(1, 15); t = r.randint(0, 3)
+    if t == 0: return f'x + {b} = {f(x + b)}', f'x = {f(x + b)} - {b} = {f(x)}'
+    if t == 1: return f'x - {b} = {f(x - b)}', f'x = {f(x - b)} + {b} = {f(x)}'
+    x = abs(x) or D(4)
+    if t == 2: return f'{a}x = {f(a * x)}', f'x = {f(a * x)} \\div {a} = {f(x)}'
+    return f'{f(x + b)} = {b} + x', f'x = {f(x + b)} - {b} = {f(x)}'
+
+@gen('vitesse')
+def _(r):
+    v = r.choice([4, 5, 12, 15, 18, 20, 24, 30, 50, 60, 70, 80, 90, 100, 110]); h2 = r.randint(1, 7); h = D(h2) / 2
+    hh = f'{h2 // 2} h' + (' 30 min' if h2 % 2 else '') if h2 > 1 else '30 min'; d = v * h; t = r.randint(0, 2)
+    if t == 0: return f'§Distance parcourue en {hh} à la vitesse moyenne de ${v}$ km/h ?', f'§${f(h)} \\times {v} = {f(d)}$ km'
+    if t == 1: return f'§Vitesse moyenne si on parcourt ${f(d)}$ km en {hh} ?', f'§${f(d)} \\div {f(h)} = {v}$ km/h'
+    return f'§Durée pour parcourir ${f(d)}$ km à la vitesse moyenne de ${v}$ km/h ?', f'§${f(d)} \\div {v} = {f(h)}$ h, soit {hh}'
+
+@gen('tabval')
+def _(r):
+    a, b = r.randint(2, 9), r.randint(1, 15); xs = sorted(r.sample(range(0, 13), 3)); g, h = r.choice([(lambda x: a * x + b, f'{a}x + {b}'), (lambda x: a * x, f'{a}x'), (lambda x: a * (x + b), f'{a}(x + {b})'), (lambda x: x * x + b, f'x^2 + {b}')])
+    return f'§${h}$ pour $x = {xs[0]}$, $x = {xs[1]}$ et $x = {xs[2]}$', '§' + ' ; '.join(f'${f(D(g(x)))}$' for x in xs)
+
+@gen('angtriq')
+def _(r):
+    t = r.randint(0, 3)
+    if t == 0:
+        a = r.randint(20, 100); b = r.randint(15, 160 - a); return f'§Deux angles mesurent ${a}°$ et ${b}°$.', f'§$180 - {a} - {b} = {180 - a - b}$, soit ${180 - a - b}°$'
+    if t == 1:
+        a = r.randint(12, 78); return f'§Triangle rectangle ; un angle aigu mesure ${a}°$.', f'§$90 - {a} = {90 - a}$, soit ${90 - a}°$'
+    if t == 2:
+        a = r.randint(20, 80); return f'§Triangle isocèle ; un angle à la base mesure ${a}°$. Angle au sommet ?', f'§$180 - 2 \\times {a} = {180 - 2 * a}$, soit ${180 - 2 * a}°$'
+    a = r.randrange(20, 140, 2); return f'§Triangle isocèle ; l’angle au sommet mesure ${a}°$. Angle à la base ?', f'§$(180 - {a}) \\div 2 = {(180 - a) // 2}$, soit ${(180 - a) // 2}°$'
+
+@gen('airetripar')
+def _(r):
+    b, h = D(r.randint(4, 30)) / 2, D(r.randint(4, 24)) / 2
+    if r.random() < .5: return f'§Triangle : base ${f(b)}$ cm, hauteur ${f(h)}$ cm', f'§${f(b)} \\times {f(h)} \\div 2 = {f(b * h / 2)}$ cm²'
+    return f'§Parallélogramme : base ${f(b)}$ cm, hauteur ${f(h)}$ cm', f'§${f(b)} \\times {f(h)} = {f(b * h)}$ cm²'
+
+@gen('volprisme')
+def _(r):
+    t = r.randint(0, 3)
+    if t == 0: a, b, c = (r.randint(2, 12) for _ in range(3)); return f'§Pavé droit de ${a}$ cm, ${b}$ cm et ${c}$ cm', f'§${a} \\times {b} \\times {c} = {f(D(a * b * c))}$ cm³'
+    if t == 1: A, h = D(r.randint(10, 90)) / 2, r.randint(2, 15); return f'§Prisme droit : aire de la base ${f(A)}$ cm², hauteur ${h}$ cm', f'§${f(A)} \\times {h} = {f(A * h)}$ cm³'
+    if t == 2:
+        a, b, h = r.randint(3, 10), r.randint(3, 10), r.randint(4, 12); return f'§Prisme droit de hauteur ${h}$ cm ; base : triangle rectangle dont les côtés de l’angle droit mesurent ${a}$ cm et ${b}$ cm', f'§${a} \\times {b} \\div 2 \\times {h} = {f(D(a * b * h) / 2)}$ cm³'
+    a = r.randint(2, 12); return f'§Cube d’arête ${a}$ cm', f'§${a}^3 = {f(D(a**3))}$ cm³'
+
+@gen('volcyl')
+def _(r):
+    R, h = r.randint(1, 10), r.randint(2, 15); k = R * R * h; import math
+    if r.random() < .35: return f'§Aire d’un disque de rayon ${R}$ cm', f'§$\\pi \\times {R}^2 = {R * R if R > 1 else ""}\\pi \\approx {f(D(str(round(math.pi * R * R, 1))))}$ cm²'
+    return f'§Volume d’un cylindre de rayon ${R}$ cm et de hauteur ${h}$ cm', f'§$\\pi \\times {R}^2 \\times {h} = {f(D(k))}\\pi \\approx {f(D(str(round(math.pi * k))))}$ cm³'
+
+@gen('convvol')
+def _(r):
+    a = D(r.randint(2, 950)) / 10; Q = [('m³', 'dm³', 1000), ('dm³', 'cm³', 1000), ('L', 'cm³', 1000), ('m³', 'L', 1000), ('dm³', 'L', 1), ('cm³', 'mL', 1), ('cL', 'cm³', 10), ('hL', 'L', 100)]
+    u, v, k = r.choice(Q)
+    if r.random() < .5: return f'§${f(a)}$ {u} = … {v}', f'§${f(a * k)}$ {v}'
+    return f'§${f(a * k)}$ {v} = … {u}', f'§${f(a)}$ {u}'
+
+@gen('moyenne')
+def _(r):
+    n = r.choice([4, 5, 5, 8]); L = [r.randint(3, 20) for _ in range(n)]; S = sum(L)
+    while S % (n if n != 5 else 1) and (S * 100) % n: L[0] += 1; S = sum(L)
+    return '§' + ' ; '.join(f'${x}$' for x in L), f'§${S} \\div {n} = {f(D(S) / n)}$'
+
+@gen('freq')
+def _(r):
+    N = r.choice([20, 25, 40, 50, 80, 200]); k = r.randint(1, N - 1); x = D(k) / N; fr_ = fr(F(k, N))
+    return f'§${k}$ sur un effectif total de ${N}$', f'§${fr_} = {f(x)}$, soit ${f(x * 100)}\\,\\%$'
+
+@gen('proba5')
+def _(r):
+    t = r.randint(0, 2)
+    if t == 0:
+        a, b, c = r.randint(1, 8), r.randint(1, 8), r.randint(1, 8); N = a + b + c
+        return f'§Urne : ${a}$ boule{"s" if a > 1 else ""} rouge{"s" if a > 1 else ""}, ${b}$ bleue{"s" if b > 1 else ""}, ${c}$ verte{"s" if c > 1 else ""}. Probabilité de tirer une boule qui n’est pas rouge ?', f'§${fr_raw(b + c, N)}' + (f' = {fr(F(b + c, N))}' if gcd(b + c, N) > 1 else '') + '$'
+    N = r.choice([6, 8, 10, 12, 20])
+    if t == 1:
+        k = r.randint(2, N - 1); q = N - k; return f'§Dé équilibré à ${N}$ faces numérotées de $1$ à ${N}$. Probabilité d’obtenir un nombre strictement plus grand que ${k}$ ?', f'§${fr_raw(q, N)}' + (f' = {fr(F(q, N))}' if gcd(q, N) > 1 else '') + '$'
+    k = r.choice([2, 3, 4, 5]); q = N // k; return f'§Dé équilibré à ${N}$ faces numérotées de $1$ à ${N}$. Probabilité d’obtenir un multiple de ${k}$ ?', f'§${fr_raw(q, N)}' + (f' = {fr(F(q, N))}' if gcd(q, N) > 1 else '') + '$'
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):

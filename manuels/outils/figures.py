@@ -1,5 +1,5 @@
 """Figures SVG des manuels : droites graduées, repères, figures de géométrie, diagrammes."""
-import math
+import math, re
 INK, BLUE, CORAL, MINT, YEL, GRIS = '#0A0F1F', '#2F5BFF', '#FF5A4E', '#0E8F70', '#FFC531', '#C9CFDF'
 
 def n(x):
@@ -17,7 +17,10 @@ def svg(w, h, corps, leg=''):
             + (f'<figcaption>{leg}</figcaption>' if leg else '') + '</figure>')
 
 def cote(*figs):
-    """Plusieurs figures côte à côte."""
+    """Plusieurs figures côte à côte, trois par ligne au plus (réduites si besoin pour tenir dans la page)."""
+    lar = [float(re.search(r'width="([\d.]+)"', f)[1]) for f in figs]
+    k = min([1] + [(610 - 26 * (len(lar[i:i+3]) - 1)) / sum(lar[i:i+3]) for i in range(0, len(lar), 3)])
+    if k < 1: figs = [re.sub(r'(<svg viewBox="[^"]*") width="([\d.]+)" height="([\d.]+)"', lambda m: f'{m[1]} width="{float(m[2])*k:.0f}" height="{float(m[3])*k:.0f}"', f) for f in figs]
     return '<div style="display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:center;align-items:flex-end">' + ''.join(figs) + '</div>'
 
 def droite(a, b, pas=1, pts=None, lab=None, u=36, leg=''):
@@ -59,7 +62,7 @@ def repere(x0, x1, y0, y1, pts=None, u=22, courbe=None, nuage=None, px=1, py=1, 
     if courbe: o.append(f'<polyline points="{" ".join("%.1f,%.1f" % (X(a), Y(b)) for a, b in courbe)}" fill="none" stroke="{BLUE}" stroke-width="2.4" stroke-linejoin="round"/>')
     for a, b in nuage or []: o.append(f'<circle cx="{X(a):.1f}" cy="{Y(b):.1f}" r="3.8" fill="{CORAL}"/>')
     for nom, (a, b) in (pts or {}).items():
-        o += [f'<circle cx="{X(a):.1f}" cy="{Y(b):.1f}" r="3.8" fill="{BLUE}"/>', T(X(a) + 7, Y(b) - 6, nom, BLUE, 13, 'start', 700)]
+        o += [f'<circle cx="{X(a):.1f}" cy="{Y(b):.1f}" r="3.8" fill="{BLUE}"/>', T(X(a) + 7, Y(b) + (16 if b < 0 else -6), nom, BLUE, 13, 'start', 700)]
     return svg(W, H, o, leg)
 
 def geo(P, segs=(), pol=(), droit=(), egal=(), angles=(), cercles=(), noms=None, textes=(), pointilles=(), droites=(), points=(), k=30, m=24, leg='', fill=None):
@@ -126,3 +129,90 @@ def camembert(parts, R=62, leg=''):
         yl = c - 11 * len(parts) + 22 * i + 11
         o += [f'<rect x="{2*c+14}" y="{yl-10}" width="13" height="13" rx="3" fill="{cols[i]}"/>', T(2 * c + 34, yl + 1, nom, s=12, a='start')]; t = e
     return svg(2 * c + 44 + 7.5 * max(len(p[0]) for p in parts), 2 * c, o, leg)
+
+# ---------- Aides de géométrie ----------
+def pol_(O, r, deg): return (O[0] + r * math.cos(math.radians(deg)), O[1] + r * math.sin(math.radians(deg)))
+def mil(A, B): return ((A[0] + B[0]) / 2, (A[1] + B[1]) / 2)
+def proj(P, A, B):
+    """Pied de la perpendiculaire à (AB) passant par P."""
+    dx, dy = B[0] - A[0], B[1] - A[1]; t = ((P[0] - A[0]) * dx + (P[1] - A[1]) * dy) / (dx * dx + dy * dy)
+    return (A[0] + t * dx, A[1] + t * dy)
+def tri(ab, ac, bc, noms='ABC'):
+    """Triangle défini par ses trois côtés, [BC] horizontal en bas."""
+    x = (ab * ab + bc * bc - ac * ac) / (2 * bc); y = math.sqrt(ab * ab - x * x)
+    return {noms[0]: (x, y), noms[1]: (0, 0), noms[2]: (bc, 0)}
+def centre(A, B, C):
+    d = 2 * (A[0] * (B[1] - C[1]) + B[0] * (C[1] - A[1]) + C[0] * (A[1] - B[1])); s = [p[0]**2 + p[1]**2 for p in (A, B, C)]
+    return ((s[0] * (B[1] - C[1]) + s[1] * (C[1] - A[1]) + s[2] * (A[1] - B[1])) / d, (s[0] * (C[0] - B[0]) + s[1] * (A[0] - C[0]) + s[2] * (B[0] - A[0])) / d)
+def secante(haut, bas, marques, noms=('A', 'B'), leg='', droites_=('(d)', '(d′)')):
+    """Deux droites coupées par une sécante. haut/bas : angle entre chaque droite et la sécante (côté haut-droit), en degrés.
+    marques : (sommet 0 = droite du haut, 1 = droite du bas ; position 'hd','hg','bd','bg' ; texte ; couleur)."""
+    B = (0, 0); A = pol_(B, 2.6, bas); i = bas - haut
+    P = {'B': B, 'A': A, 'S': pol_(A, 1.7, bas), 'T': pol_(B, 1.7, bas + 180), 'b1': (3.6, 0), 'b0': (-2.6, 0), 'a1': pol_(A, 3.6 - A[0], i), 'a0': pol_(A, 2.6 + A[0], i + 180)}
+    ang = []
+    for s, pos, t, col in marques:
+        O, d, g, h, b = ('A', 'a1', 'a0', 'S', 'B') if s == 0 else ('B', 'b1', 'b0', 'A', 'T')
+        ang.append(((h if pos[0] == 'h' else b, O, d if pos[1] == 'd' else g), t, col))
+    nn = {k: '' for k in P}; dx = 13
+    nn['A'], nn['B'] = (noms[0], -dx, -10), (noms[1], dx, 13)
+    if any(s == 0 and p == 'hg' for s, p, _, _ in marques): nn['A'] = (noms[0], 14, 14)
+    if any(s == 1 and p == 'bd' for s, p, _, _ in marques): nn['B'] = (noms[1], -14, -10)
+    return geo(P, segs=[('a0', 'a1'), ('b0', 'b1'), ('S', 'T')], angles=ang, noms=nn, textes=[(P['a1'][0] + .45, P['a1'][1], droites_[0]), (4.05, 0, droites_[1])], k=30, m=16, leg=leg)
+
+# ---------- Solides ----------
+def _q(pts): return ' '.join('%.1f,%.1f' % p for p in pts)
+def solide(face, off=(38, -28), haut=None, cot=(), leg='', m=26, caches=(0,)):
+    """Prisme en perspective cavalière. face : sommets de la face avant (px, y vers le bas), dans l'ordre ;
+    caches : indices des sommets dont l'arête fuyante est cachée. cot : (x, y, texte)."""
+    arr = [(x + off[0], y + off[1]) for x, y in face]; k = len(face)
+    P = face + arr; x0, y0 = min(p[0] for p in P) - m, min(p[1] for p in P) - m
+    W, H = max(p[0] for p in P) - x0 + m + 14, max(p[1] for p in P) - y0 + m
+    S = lambda p: (p[0] - x0, p[1] - y0); F, A = [S(p) for p in face], [S(p) for p in arr]
+    o = []
+    for i in range(k):
+        j = (i + 1) % k; cache = i in caches or j in caches
+        if not cache: o.append(f'<polygon points="{_q([F[i], F[j], A[j], A[i]])}" fill="#DCE5FF" stroke="{INK}" stroke-width="1.7" stroke-linejoin="round"/>')
+    o.append(f'<polygon points="{_q(F)}" fill="#EEF2FF" stroke="{INK}" stroke-width="1.7" stroke-linejoin="round"/>')
+    for i in range(k):
+        j = (i + 1) % k
+        if i in caches: o.append(L(*F[i], *A[i], w=1.3, d='5 4'))
+        if i in caches or j in caches: o.append(L(*A[i], *A[j], w=1.3, d='5 4'))
+    for x, y, t in cot: p = S((x, y)); o.append(T(p[0], p[1], t, BLUE, 12.5, w=600))
+    return svg(W, H, o, leg)
+def pave(L_, h, p=(38, -28), tl='', th='', tp='', leg=''):
+    c = []
+    if tl: c.append((L_ / 2, h + 17, tl))
+    if th: c.append((-20 - 2 * len(th) / 3, h / 2 + 4, th))
+    if tp: c.append((L_ + p[0] / 2 + 14 + 2.4 * len(tp), h + p[1] / 2 + 10, tp))
+    return solide([(0, h), (0, 0), (L_, 0), (L_, h)], p, cot=c, leg=leg, m=40, caches=(0,))
+def cylindre(r, h, tr='', th='', leg=''):
+    e = r * .3; m = 30; cx, y1, y2 = m + r, 14 + e, 14 + e + h; o = []
+    o.append(f'<path d="M{cx-r} {y1}V{y2}A{r} {e} 0 0 0 {cx+r} {y2}V{y1}Z" fill="#EEF2FF" stroke="{INK}" stroke-width="1.7"/>')
+    o.append(f'<path d="M{cx-r} {y2}A{r} {e} 0 0 1 {cx+r} {y2}" fill="none" stroke="{INK}" stroke-width="1.3" stroke-dasharray="5 4"/>')
+    o.append(f'<ellipse cx="{cx}" cy="{y1}" rx="{r}" ry="{e}" fill="#DCE5FF" stroke="{INK}" stroke-width="1.7"/>')
+    o += [L(cx, y1, cx + r, y1, CORAL, 1.8), f'<circle cx="{cx}" cy="{y1}" r="2.4" fill="{INK}"/>']
+    if tr: o.append(T(cx + r + 8, y1 - 2, tr, CORAL, 12.5, 'start', 600))
+    if th: o.append(T(cx + r + 8, (y1 + y2) / 2 + 8, th, BLUE, 12.5, 'start', 600))
+    return svg(2 * m + 2 * r + 7 * max(len(tr), len(th)), y2 + e + 12, o, leg)
+def rect(x, y, w, h, f='#EEF2FF'): return f'<rect x="{x:.1f}" y="{y:.1f}" width="{w:.1f}" height="{h:.1f}" fill="{f}" stroke="{INK}" stroke-width="1.7"/>'
+def poly(pts, f='#EEF2FF'): return f'<polygon points="{_q(pts)}" fill="{f}" stroke="{INK}" stroke-width="1.7" stroke-linejoin="round"/>'
+def rond(x, y, r, f='#FFF3D0'): return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{f}" stroke="{INK}" stroke-width="1.7"/>'
+
+# ---------- Programmes par blocs ----------
+COUL = {'ev': '#FFBF00', 'mvt': '#4C97FF', 'ap': '#9966FF', 'cap': '#5CB1D6', 'var': '#FF8C1A', 'rep': '#E09A00', 'sty': '#0FBD8C'}
+def blocs(prog, leg=''):
+    """prog : liste de (type, texte) ou ('rep', texte, [sous-programme])."""
+    o = []; large = [0]
+    def larg(t): return 22 + 7.3 * len(t)
+    def pose(P, x, y):
+        for b in P:
+            c = COUL[b[0]]; w = larg(b[1]); large[0] = max(large[0], x + w); fc = INK if b[0] == 'ev' else '#fff'
+            if b[0] == 'rep':
+                y0 = y; o.append(None); i = len(o) - 1; o.append(T(x + 11, y + 18, b[1], '#fff', 12.5, 'start', 600)); y = pose(b[2], x + 14, y + 28)
+                o[i] = f'<path d="M{x} {y0+4}q0 -4 4 -4h{w-8:.0f}q4 0 4 4v20q0 4 -4 4h-{w-18:.0f}v{y-y0-28}h{w-18:.0f}q4 0 4 4v8q0 4 -4 4h-{w-8:.0f}q-4 0 -4 -4z" fill="{c}" stroke="#A66F00" stroke-width="1"/>'; y += 17
+            else:
+                r = 11 if b[0] == 'ev' else 4
+                o.extend([f'<rect x="{x}" y="{y}" width="{w:.0f}" height="27" rx="{r}" fill="{c}" stroke="rgba(10,15,31,.35)" stroke-width="1"/>', T(x + 11, y + 18, b[1], fc, 12.5, 'start', 600)]); y += 28
+        return y
+    y = pose(prog, 6, 6)
+    return svg(large[0] + 8, y + 6, o, leg)

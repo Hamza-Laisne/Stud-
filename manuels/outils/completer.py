@@ -7,7 +7,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 import figures, series
 for p in sys.argv[1:]:
     s = open(p, encoding='utf-8').read()
-    s = re.sub(r'\[\[fig: (.*?)\]\]\n', lambda m: eval(m[1].replace('\n', ' '), dict(vars(figures))) + '\n', s, flags=re.S)
+    s = re.sub(r'\[\[fig: (.*?)\]\]\n', lambda m: eval(m[1].replace('\n', ' '), dict(vars(figures))) + '\n\n', s, flags=re.S)
     def ser(m):
         t, nb, g, par, ti, co = [x.strip() for x in m[1].split('|')]
         return series.serie(t, int(nb), int(g), par=int(par), titre=ti).replace('Calculer :', co)
