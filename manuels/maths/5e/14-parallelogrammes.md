@@ -3,7 +3,7 @@ titre: Parallélogrammes
 niveau: 5e
 matiere: maths
 numero: 14
-objectifs: Définir et construire un parallélogramme | Utiliser les propriétés des côtés et des diagonales | Reconnaître un rectangle, un losange, un carré | Calculer l’aire d’un parallélogramme
+objectifs: Définir et construire un parallélogramme | Utiliser les propriétés des côtés et des diagonales | Reconnaître un rectangle, un losange, un carré | Calculer l’aire d’un parallélogramme et d’une figure complexe
 ---
 
 ## Le cours
@@ -87,6 +87,29 @@ La hauteur est la distance entre la base et le côté opposé, mesurée **perpen
 
 ::: exemple
 Un parallélogramme a une base de $7$ cm et une hauteur de $4$ cm. Son aire est $7 \times 4 = 28$ cm².
+:::
+
+### 6. Aire d’une figure complexe
+
+::: methode
+Pour calculer l’aire d’une figure qui n’a pas de formule :
+- on la **découpe** en figures simples (rectangles, triangles, parallélogrammes) et on **additionne** leurs aires ;
+- ou bien on la **complète** en une figure simple et on **soustrait** l’aire de ce qui est en trop.
+
+On met d’abord toutes les longueurs dans la même unité.
+:::
+
+<figure class="fig"><svg viewBox="0 0 234 224" width="234" height="224" font-family="Inter"><polygon points="24.0,184.0 184.0,184.0 184.0,84.0 84.0,24.0 24.0,84.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.8" stroke-linejoin="round"/><line x1="24.0" y1="84.0" x2="184.0" y2="84.0" stroke="#2F5BFF" stroke-width="1.5" stroke-dasharray="5 4"/><text x="14.6" y="197.9" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">A</text><text x="193.9" y="197.5" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">B</text><text x="196.3" y="84.9" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">C</text><text x="11.8" y="84.5" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">D</text><text x="81.7" y="16.2" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">E</text><text x="104.0" y="204.0" fill="#0A0F1F" font-size="12.5" text-anchor="middle" font-weight="600">8 cm</text><text x="210.0" y="138.0" fill="#0A0F1F" font-size="12.5" text-anchor="middle" font-weight="600">5 cm</text></svg></figure>
+
+
+::: exemple
+$ABCD$ est un rectangle. La hauteur du triangle $CDE$ relative à $[CD]$ mesure $3$ cm. On découpe la figure $ABCED$ le long de $[CD]$.
+
+Aire du rectangle : $8 \times 5 = 40$ cm².
+
+Aire du triangle : $8 \times 3 \div 2 = 12$ cm².
+
+Aire de la figure : $40 + 12 = 52$ cm².
 :::
 
 ## Exercices
@@ -256,6 +279,17 @@ Convertir.
 2. $4{,}2$ dm²
 3. $600$ cm²
 4. $250\,000$ m²
+:::
+
+#### Exercice Découper ou compléter
+1. Un rectangle $ABCD$ de $10$ cm sur $6$ cm a été privé d’un petit rectangle de $4$ cm sur $2$ cm dans un coin. Calculer l’aire de la figure restante.
+2. $EFGH$ est un trapèze rectangle : ses côtés parallèles mesurent $9$ cm et $6$ cm, et sa hauteur $4$ cm. Le découper en un rectangle et un triangle rectangle, puis calculer son aire.
+3. Dans une plaque rectangulaire de $12$ cm sur $80$ mm, on découpe un parallélogramme de base $5$ cm et de hauteur $4$ cm. Calculer l’aire de la plaque qui reste, en cm².
+
+::: corrige
+1. On soustrait : $10 \times 6 = 60$ et $4 \times 2 = 8$. Il reste $60 - 8 = 52$ cm².
+2. Le rectangle mesure $6$ cm sur $4$ cm : son aire est $24$ cm². Le triangle rectangle a pour côtés de l’angle droit $9 - 6 = 3$ cm et $4$ cm : son aire est $3 \times 4 \div 2 = 6$ cm². L’aire du trapèze est $24 + 6 = 30$ cm².
+3. $80$ mm $= 8$ cm. Aire de la plaque : $12 \times 8 = 96$ cm². Aire du parallélogramme : $5 \times 4 = 20$ cm². Il reste $96 - 20 = 76$ cm².
 :::
 
 ### Niveau 5 · Comme au contrôle

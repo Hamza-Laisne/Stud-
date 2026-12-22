@@ -19,24 +19,27 @@ L’**aire** d’une figure mesure la **surface** qu’elle occupe. Le **périm�
 ### 2. Unités d’aire et conversions
 
 ::: def Unités d’aire
-Un **centimètre carré** ($1$ cm²) est l’aire d’un carré de $1$ cm de côté. De même pour le m², le mm², le km²…
+- Un **centimètre carré** ($1$ cm²) est l’aire d’un carré de $1$ cm de côté.
+- Un **décimètre carré** ($1$ dm²) est l’aire d’un carré de $1$ dm de côté.
+- Un **mètre carré** ($1$ m²) est l’aire d’un carré de $1$ m de côté.
+
+De même, $1$ mm² est l’aire d’un carré de $1$ mm de côté, et $1$ km² celle d’un carré de $1$ km de côté.
 :::
 
 ::: formule Conversions
-Un carré de $1$ m de côté mesure $100$ cm × $100$ cm : $1$ m² $= 10\,000$ cm².
+Un carré de $1$ m de côté contient $10$ rangées de $10$ carrés de $1$ dm de côté :
+- $1$ m² $= 100$ dm² ;
+- de la même façon, $1$ dm² $= 100$ cm².
+:::
 
-| km² | hm² | dam² | m² | dm² | cm² | mm² |
-|---|---|---|---|---|---|---|
-| ×100 → | ×100 → | ×100 → | ×100 → | ×100 → | ×100 → | |
+::: exemple
+$3{,}7$ m² $= 3{,}7 \times 100$ dm² $= 370$ dm².
 
-Pour passer à l’unité **immédiatement plus petite**, on multiplie par $100$ (et non par $10$).
-- $1$ m² $= 100$ dm² $= 10\,000$ cm².
-- $1$ cm² $= 100$ mm².
-- $1$ km² $= 1\,000\,000$ m².
+$245$ cm² $= 245 \div 100$ dm² $= 2{,}45$ dm² : $1$ cm² est le centième de $1$ dm².
 :::
 
 ::: attention
-$1$ m $= 100$ cm, mais $1$ m² $= 10\,000$ cm² !
+$1$ m $= 10$ dm, mais $1$ m² $= 100$ dm² !
 :::
 
 ### 3. Aire du carré et du rectangle
@@ -63,18 +66,21 @@ Pour calculer l’aire d’une figure faite de rectangles, on la **découpe** en
 Le **volume** d’un solide mesure la **place qu’il occupe** dans l’espace. Un **centimètre cube** ($1$ cm³) est le volume d’un cube de $1$ cm d’arête.
 :::
 
-::: formule Pavé droit
-Pour un pavé droit (une boîte) :
-$$\text{volume} = \text{longueur} \times \text{largeur} \times \text{hauteur}.$$
-Pour un cube : $\text{volume} = \text{arête} \times \text{arête} \times \text{arête}$.
+::: methode Compter les cubes par couches
+Pour trouver le volume d’un assemblage de cubes de $1$ cm d’arête, on compte les cubes. Quand les cubes sont rangés en couches identiques :
+1. on compte les cubes d’**une couche** ;
+2. on multiplie par le **nombre de couches**.
 :::
+
+<figure class="fig"><svg viewBox="0 0 178 126" width="178" height="126" font-family="Inter"><polygon points="45.0,65.0 67.0,65.0 67.0,87.0 45.0,87.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,65.0 56.0,56.0 78.0,56.0 67.0,65.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,65.0 78.0,56.0 78.0,78.0 67.0,87.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,43.0 67.0,43.0 67.0,65.0 45.0,65.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,43.0 56.0,34.0 78.0,34.0 67.0,43.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,43.0 78.0,34.0 78.0,56.0 67.0,65.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,21.0 67.0,21.0 67.0,43.0 45.0,43.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,21.0 56.0,12.0 78.0,12.0 67.0,21.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,21.0 78.0,12.0 78.0,34.0 67.0,43.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,65.0 89.0,65.0 89.0,87.0 67.0,87.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,65.0 78.0,56.0 100.0,56.0 89.0,65.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,65.0 100.0,56.0 100.0,78.0 89.0,87.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,43.0 89.0,43.0 89.0,65.0 67.0,65.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,43.0 78.0,34.0 100.0,34.0 89.0,43.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,43.0 100.0,34.0 100.0,56.0 89.0,65.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,21.0 89.0,21.0 89.0,43.0 67.0,43.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,21.0 78.0,12.0 100.0,12.0 89.0,21.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,21.0 100.0,12.0 100.0,34.0 89.0,43.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,65.0 111.0,65.0 111.0,87.0 89.0,87.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,65.0 100.0,56.0 122.0,56.0 111.0,65.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="111.0,65.0 122.0,56.0 122.0,78.0 111.0,87.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,43.0 111.0,43.0 111.0,65.0 89.0,65.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,43.0 100.0,34.0 122.0,34.0 111.0,43.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="111.0,43.0 122.0,34.0 122.0,56.0 111.0,65.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,21.0 111.0,21.0 111.0,43.0 89.0,43.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,21.0 100.0,12.0 122.0,12.0 111.0,21.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="111.0,21.0 122.0,12.0 122.0,34.0 111.0,43.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="111.0,65.0 133.0,65.0 133.0,87.0 111.0,87.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="111.0,65.0 122.0,56.0 144.0,56.0 133.0,65.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="133.0,65.0 144.0,56.0 144.0,78.0 133.0,87.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="111.0,43.0 133.0,43.0 133.0,65.0 111.0,65.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="111.0,43.0 122.0,34.0 144.0,34.0 133.0,43.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="133.0,43.0 144.0,34.0 144.0,56.0 133.0,65.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="111.0,21.0 133.0,21.0 133.0,43.0 111.0,43.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="111.0,21.0 122.0,12.0 144.0,12.0 133.0,21.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="133.0,21.0 144.0,12.0 144.0,34.0 133.0,43.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="133.0,65.0 155.0,65.0 155.0,87.0 133.0,87.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="133.0,65.0 144.0,56.0 166.0,56.0 155.0,65.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="155.0,65.0 166.0,56.0 166.0,78.0 155.0,87.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="133.0,43.0 155.0,43.0 155.0,65.0 133.0,65.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="133.0,43.0 144.0,34.0 166.0,34.0 155.0,43.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="155.0,43.0 166.0,34.0 166.0,56.0 155.0,65.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="133.0,21.0 155.0,21.0 155.0,43.0 133.0,43.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="133.0,21.0 144.0,12.0 166.0,12.0 155.0,21.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="155.0,21.0 166.0,12.0 166.0,34.0 155.0,43.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,74.0 56.0,74.0 56.0,96.0 34.0,96.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,74.0 45.0,65.0 67.0,65.0 56.0,74.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,74.0 67.0,65.0 67.0,87.0 56.0,96.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,52.0 56.0,52.0 56.0,74.0 34.0,74.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,52.0 45.0,43.0 67.0,43.0 56.0,52.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,52.0 67.0,43.0 67.0,65.0 56.0,74.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,30.0 56.0,30.0 56.0,52.0 34.0,52.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,30.0 45.0,21.0 67.0,21.0 56.0,30.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,30.0 67.0,21.0 67.0,43.0 56.0,52.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,74.0 78.0,74.0 78.0,96.0 56.0,96.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,74.0 67.0,65.0 89.0,65.0 78.0,74.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,74.0 89.0,65.0 89.0,87.0 78.0,96.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,52.0 78.0,52.0 78.0,74.0 56.0,74.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,52.0 67.0,43.0 89.0,43.0 78.0,52.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,52.0 89.0,43.0 89.0,65.0 78.0,74.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,30.0 78.0,30.0 78.0,52.0 56.0,52.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,30.0 67.0,21.0 89.0,21.0 78.0,30.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,30.0 89.0,21.0 89.0,43.0 78.0,52.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,74.0 100.0,74.0 100.0,96.0 78.0,96.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,74.0 89.0,65.0 111.0,65.0 100.0,74.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,74.0 111.0,65.0 111.0,87.0 100.0,96.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,52.0 100.0,52.0 100.0,74.0 78.0,74.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,52.0 89.0,43.0 111.0,43.0 100.0,52.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,52.0 111.0,43.0 111.0,65.0 100.0,74.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,30.0 100.0,30.0 100.0,52.0 78.0,52.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,30.0 89.0,21.0 111.0,21.0 100.0,30.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,30.0 111.0,21.0 111.0,43.0 100.0,52.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,74.0 122.0,74.0 122.0,96.0 100.0,96.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,74.0 111.0,65.0 133.0,65.0 122.0,74.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="122.0,74.0 133.0,65.0 133.0,87.0 122.0,96.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,52.0 122.0,52.0 122.0,74.0 100.0,74.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,52.0 111.0,43.0 133.0,43.0 122.0,52.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="122.0,52.0 133.0,43.0 133.0,65.0 122.0,74.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,30.0 122.0,30.0 122.0,52.0 100.0,52.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,30.0 111.0,21.0 133.0,21.0 122.0,30.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="122.0,30.0 133.0,21.0 133.0,43.0 122.0,52.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="122.0,74.0 144.0,74.0 144.0,96.0 122.0,96.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="122.0,74.0 133.0,65.0 155.0,65.0 144.0,74.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="144.0,74.0 155.0,65.0 155.0,87.0 144.0,96.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="122.0,52.0 144.0,52.0 144.0,74.0 122.0,74.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="122.0,52.0 133.0,43.0 155.0,43.0 144.0,52.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="144.0,52.0 155.0,43.0 155.0,65.0 144.0,74.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="122.0,30.0 144.0,30.0 144.0,52.0 122.0,52.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="122.0,30.0 133.0,21.0 155.0,21.0 144.0,30.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="144.0,30.0 155.0,21.0 155.0,43.0 144.0,52.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,83.0 45.0,83.0 45.0,105.0 23.0,105.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,83.0 34.0,74.0 56.0,74.0 45.0,83.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,83.0 56.0,74.0 56.0,96.0 45.0,105.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,61.0 45.0,61.0 45.0,83.0 23.0,83.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,61.0 34.0,52.0 56.0,52.0 45.0,61.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,61.0 56.0,52.0 56.0,74.0 45.0,83.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,39.0 45.0,39.0 45.0,61.0 23.0,61.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,39.0 34.0,30.0 56.0,30.0 45.0,39.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,39.0 56.0,30.0 56.0,52.0 45.0,61.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,83.0 67.0,83.0 67.0,105.0 45.0,105.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,83.0 56.0,74.0 78.0,74.0 67.0,83.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,83.0 78.0,74.0 78.0,96.0 67.0,105.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,61.0 67.0,61.0 67.0,83.0 45.0,83.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,61.0 56.0,52.0 78.0,52.0 67.0,61.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,61.0 78.0,52.0 78.0,74.0 67.0,83.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,39.0 67.0,39.0 67.0,61.0 45.0,61.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,39.0 56.0,30.0 78.0,30.0 67.0,39.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,39.0 78.0,30.0 78.0,52.0 67.0,61.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,83.0 89.0,83.0 89.0,105.0 67.0,105.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,83.0 78.0,74.0 100.0,74.0 89.0,83.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,83.0 100.0,74.0 100.0,96.0 89.0,105.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,61.0 89.0,61.0 89.0,83.0 67.0,83.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,61.0 78.0,52.0 100.0,52.0 89.0,61.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,61.0 100.0,52.0 100.0,74.0 89.0,83.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,39.0 89.0,39.0 89.0,61.0 67.0,61.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,39.0 78.0,30.0 100.0,30.0 89.0,39.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,39.0 100.0,30.0 100.0,52.0 89.0,61.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,83.0 111.0,83.0 111.0,105.0 89.0,105.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,83.0 100.0,74.0 122.0,74.0 111.0,83.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="111.0,83.0 122.0,74.0 122.0,96.0 111.0,105.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,61.0 111.0,61.0 111.0,83.0 89.0,83.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,61.0 100.0,52.0 122.0,52.0 111.0,61.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="111.0,61.0 122.0,52.0 122.0,74.0 111.0,83.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,39.0 111.0,39.0 111.0,61.0 89.0,61.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,39.0 100.0,30.0 122.0,30.0 111.0,39.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="111.0,39.0 122.0,30.0 122.0,52.0 111.0,61.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="111.0,83.0 133.0,83.0 133.0,105.0 111.0,105.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="111.0,83.0 122.0,74.0 144.0,74.0 133.0,83.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="133.0,83.0 144.0,74.0 144.0,96.0 133.0,105.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="111.0,61.0 133.0,61.0 133.0,83.0 111.0,83.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="111.0,61.0 122.0,52.0 144.0,52.0 133.0,61.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="133.0,61.0 144.0,52.0 144.0,74.0 133.0,83.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="111.0,39.0 133.0,39.0 133.0,61.0 111.0,61.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="111.0,39.0 122.0,30.0 144.0,30.0 133.0,39.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="133.0,39.0 144.0,30.0 144.0,52.0 133.0,61.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,92.0 34.0,92.0 34.0,114.0 12.0,114.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,92.0 23.0,83.0 45.0,83.0 34.0,92.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,92.0 45.0,83.0 45.0,105.0 34.0,114.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,70.0 34.0,70.0 34.0,92.0 12.0,92.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,70.0 23.0,61.0 45.0,61.0 34.0,70.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,70.0 45.0,61.0 45.0,83.0 34.0,92.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,48.0 34.0,48.0 34.0,70.0 12.0,70.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,48.0 23.0,39.0 45.0,39.0 34.0,48.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,48.0 45.0,39.0 45.0,61.0 34.0,70.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,92.0 56.0,92.0 56.0,114.0 34.0,114.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,92.0 45.0,83.0 67.0,83.0 56.0,92.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,92.0 67.0,83.0 67.0,105.0 56.0,114.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,70.0 56.0,70.0 56.0,92.0 34.0,92.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,70.0 45.0,61.0 67.0,61.0 56.0,70.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,70.0 67.0,61.0 67.0,83.0 56.0,92.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,48.0 56.0,48.0 56.0,70.0 34.0,70.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,48.0 45.0,39.0 67.0,39.0 56.0,48.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,48.0 67.0,39.0 67.0,61.0 56.0,70.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,92.0 78.0,92.0 78.0,114.0 56.0,114.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,92.0 67.0,83.0 89.0,83.0 78.0,92.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,92.0 89.0,83.0 89.0,105.0 78.0,114.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,70.0 78.0,70.0 78.0,92.0 56.0,92.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,70.0 67.0,61.0 89.0,61.0 78.0,70.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,70.0 89.0,61.0 89.0,83.0 78.0,92.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,48.0 78.0,48.0 78.0,70.0 56.0,70.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,48.0 67.0,39.0 89.0,39.0 78.0,48.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,48.0 89.0,39.0 89.0,61.0 78.0,70.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,92.0 100.0,92.0 100.0,114.0 78.0,114.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,92.0 89.0,83.0 111.0,83.0 100.0,92.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,92.0 111.0,83.0 111.0,105.0 100.0,114.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,70.0 100.0,70.0 100.0,92.0 78.0,92.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,70.0 89.0,61.0 111.0,61.0 100.0,70.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,70.0 111.0,61.0 111.0,83.0 100.0,92.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,48.0 100.0,48.0 100.0,70.0 78.0,70.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,48.0 89.0,39.0 111.0,39.0 100.0,48.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,48.0 111.0,39.0 111.0,61.0 100.0,70.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,92.0 122.0,92.0 122.0,114.0 100.0,114.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,92.0 111.0,83.0 133.0,83.0 122.0,92.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="122.0,92.0 133.0,83.0 133.0,105.0 122.0,114.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,70.0 122.0,70.0 122.0,92.0 100.0,92.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,70.0 111.0,61.0 133.0,61.0 122.0,70.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="122.0,70.0 133.0,61.0 133.0,83.0 122.0,92.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,48.0 122.0,48.0 122.0,70.0 100.0,70.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,48.0 111.0,39.0 133.0,39.0 122.0,48.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="122.0,48.0 133.0,39.0 133.0,61.0 122.0,70.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/></svg></figure>
+
 
 ::: exemple
-Une boîte de $5$ cm × $4$ cm × $3$ cm : une couche de $5 \times 4 = 20$ cubes de $1$ cm³, et $3$ couches : volume $= 60$ cm³.
+Chaque couche contient $5 \times 4 = 20$ cubes. Il y a $3$ couches : $20 \times 3 = 60$ cubes. Le volume du solide est $60$ cm³.
 :::
 
-::: formule Volume et contenance
-$1$ L $= 1$ dm³ $= 1\,000$ cm³ et $1$ mL $= 1$ cm³.
+::: attention
+Certains cubes sont cachés sur le dessin, mais ils comptent : ils soutiennent les cubes du dessus.
 :::
 
 ## Exercices
@@ -183,50 +189,62 @@ On veut carreler le sol d’une salle de bains de $3$ m sur $2{,}4$ m avec des c
 #### Exercice {Échauffement}
 Convertir :
 1. $3$ m² en dm²
-2. $5$ cm² en mm²
-3. $2$ m² en cm²
-4. $700$ mm² en cm²
-5. $45\,000$ cm² en m²
-6. $1{,}5$ km² en m²
+2. $5$ dm² en cm²
+3. $4{,}7$ m² en dm²
+4. $700$ cm² en dm²
+5. $480$ dm² en m²
+6. $65$ cm² en dm²
 
 ::: corrige
 1. $300$ dm²
-2. $500$ mm²
-3. $20\,000$ cm²
-4. $7$ cm²
-5. $4{,}5$ m²
-6. $1\,500\,000$ m²
+2. $500$ cm²
+3. $470$ dm²
+4. $7$ dm²
+5. $4{,}8$ m²
+6. $0{,}65$ dm²
 :::
 
 #### Exercice Trouver l’erreur
-Léna écrit : « $2$ m² $= 200$ cm² ». Corriger son erreur et l’expliquer.
+Léna écrit : « $2$ m² $= 20$ dm² ». Corriger son erreur et l’expliquer.
 
 ::: corrige
-$1$ m² est un carré de $100$ cm sur $100$ cm, soit $10\,000$ cm². Donc $2$ m² $= 20\,000$ cm². Léna a multiplié par $100$ comme pour une longueur.
+$1$ m² est l’aire d’un carré de $10$ dm sur $10$ dm, soit $100$ dm². Donc $2$ m² $= 200$ dm². Léna a multiplié par $10$, comme pour une longueur.
 :::
 
 #### Exercice Ranger des aires
-Ranger dans l’ordre croissant : $0{,}5$ m² $\quad 4\,800$ cm² $\quad 52$ dm² $\quad 49\,000$ mm².
+Ranger dans l’ordre croissant : $0{,}5$ m² $\quad 4\,800$ cm² $\quad 52$ dm² $\quad 0{,}49$ m².
 
 ::: corrige
-En cm² : $5\,000$ ; $4\,800$ ; $5\,200$ ; $490$.
-Ordre : $49\,000$ mm² $< 4\,800$ cm² $< 0{,}5$ m² $< 52$ dm².
+En dm² : $50$ ; $48$ ; $52$ ; $49$.
+Ordre : $4\,800$ cm² $< 0{,}49$ m² $< 0{,}5$ m² $< 52$ dm².
 :::
 
 ### Niveau 4 · Volumes
 
 #### Exercice {Échauffement}
-Calculer le volume :
-1. d’un pavé de $6$ cm × $4$ cm × $2$ cm ;
-2. d’un cube d’arête $3$ cm ;
-3. d’un pavé de $10$ cm × $5$ cm × $1{,}5$ cm ;
-4. d’un cube d’arête $10$ cm.
+Chaque solide est formé de cubes de $1$ cm d’arête. Donner son volume en cm³.
+
+<div style="display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:center;align-items:flex-end"><figure class="fig"><svg viewBox="0 0 101 99" width="101" height="99" font-family="Inter"><polygon points="12.0,65.0 34.0,65.0 34.0,87.0 12.0,87.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,65.0 23.0,56.0 45.0,56.0 34.0,65.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,65.0 45.0,56.0 45.0,78.0 34.0,87.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,43.0 34.0,43.0 34.0,65.0 12.0,65.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,43.0 23.0,34.0 45.0,34.0 34.0,43.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,43.0 45.0,34.0 45.0,56.0 34.0,65.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,21.0 34.0,21.0 34.0,43.0 12.0,43.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,21.0 23.0,12.0 45.0,12.0 34.0,21.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,21.0 45.0,12.0 45.0,34.0 34.0,43.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,65.0 56.0,65.0 56.0,87.0 34.0,87.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,65.0 45.0,56.0 67.0,56.0 56.0,65.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,65.0 67.0,56.0 67.0,78.0 56.0,87.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,43.0 56.0,43.0 56.0,65.0 34.0,65.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,43.0 45.0,34.0 67.0,34.0 56.0,43.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,43.0 67.0,34.0 67.0,56.0 56.0,65.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,65.0 78.0,65.0 78.0,87.0 56.0,87.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,65.0 67.0,56.0 89.0,56.0 78.0,65.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,65.0 89.0,56.0 89.0,78.0 78.0,87.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/></svg><figcaption>Solide A</figcaption></figure><figure class="fig"><svg viewBox="0 0 112 86" width="112" height="86" font-family="Inter"><polygon points="23.0,43.0 45.0,43.0 45.0,65.0 23.0,65.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,43.0 34.0,34.0 56.0,34.0 45.0,43.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,43.0 56.0,34.0 56.0,56.0 45.0,65.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,21.0 45.0,21.0 45.0,43.0 23.0,43.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,21.0 34.0,12.0 56.0,12.0 45.0,21.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,21.0 56.0,12.0 56.0,34.0 45.0,43.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,43.0 67.0,43.0 67.0,65.0 45.0,65.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,43.0 56.0,34.0 78.0,34.0 67.0,43.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,43.0 78.0,34.0 78.0,56.0 67.0,65.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,21.0 67.0,21.0 67.0,43.0 45.0,43.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,21.0 56.0,12.0 78.0,12.0 67.0,21.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,21.0 78.0,12.0 78.0,34.0 67.0,43.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,43.0 89.0,43.0 89.0,65.0 67.0,65.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,43.0 78.0,34.0 100.0,34.0 89.0,43.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,43.0 100.0,34.0 100.0,56.0 89.0,65.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,21.0 89.0,21.0 89.0,43.0 67.0,43.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,21.0 78.0,12.0 100.0,12.0 89.0,21.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,21.0 100.0,12.0 100.0,34.0 89.0,43.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,52.0 34.0,52.0 34.0,74.0 12.0,74.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,52.0 23.0,43.0 45.0,43.0 34.0,52.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,52.0 45.0,43.0 45.0,65.0 34.0,74.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,52.0 56.0,52.0 56.0,74.0 34.0,74.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,52.0 45.0,43.0 67.0,43.0 56.0,52.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,52.0 67.0,43.0 67.0,65.0 56.0,74.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,52.0 78.0,52.0 78.0,74.0 56.0,74.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,52.0 67.0,43.0 89.0,43.0 78.0,52.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,52.0 89.0,43.0 89.0,65.0 78.0,74.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/></svg><figcaption>Solide B</figcaption></figure><figure class="fig"><svg viewBox="0 0 90 108" width="90" height="108" font-family="Inter"><polygon points="23.0,65.0 45.0,65.0 45.0,87.0 23.0,87.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,65.0 34.0,56.0 56.0,56.0 45.0,65.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,65.0 56.0,56.0 56.0,78.0 45.0,87.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,43.0 45.0,43.0 45.0,65.0 23.0,65.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,43.0 34.0,34.0 56.0,34.0 45.0,43.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,43.0 56.0,34.0 56.0,56.0 45.0,65.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,21.0 45.0,21.0 45.0,43.0 23.0,43.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,21.0 34.0,12.0 56.0,12.0 45.0,21.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,21.0 56.0,12.0 56.0,34.0 45.0,43.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,65.0 67.0,65.0 67.0,87.0 45.0,87.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,65.0 56.0,56.0 78.0,56.0 67.0,65.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,65.0 78.0,56.0 78.0,78.0 67.0,87.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,43.0 67.0,43.0 67.0,65.0 45.0,65.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,43.0 56.0,34.0 78.0,34.0 67.0,43.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,43.0 78.0,34.0 78.0,56.0 67.0,65.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,21.0 67.0,21.0 67.0,43.0 45.0,43.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,21.0 56.0,12.0 78.0,12.0 67.0,21.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,21.0 78.0,12.0 78.0,34.0 67.0,43.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,74.0 34.0,74.0 34.0,96.0 12.0,96.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,74.0 23.0,65.0 45.0,65.0 34.0,74.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,74.0 45.0,65.0 45.0,87.0 34.0,96.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,52.0 34.0,52.0 34.0,74.0 12.0,74.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,52.0 23.0,43.0 45.0,43.0 34.0,52.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,52.0 45.0,43.0 45.0,65.0 34.0,74.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,30.0 34.0,30.0 34.0,52.0 12.0,52.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,30.0 23.0,21.0 45.0,21.0 34.0,30.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,30.0 45.0,21.0 45.0,43.0 34.0,52.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,74.0 56.0,74.0 56.0,96.0 34.0,96.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,74.0 45.0,65.0 67.0,65.0 56.0,74.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,74.0 67.0,65.0 67.0,87.0 56.0,96.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/></svg><figcaption>Solide C</figcaption></figure></div>
+
 
 ::: corrige
-1. $48$ cm³
-2. $27$ cm³
-3. $75$ cm³
-4. $1\,000$ cm³
+- Solide A : $3 + 2 + 1 = 6$ cubes, soit $6$ cm³.
+- Solide B : $6$ cubes à l’arrière et $3$ à l’avant, soit $9$ cm³.
+- Solide C : $6$ cubes à l’arrière et $4$ à l’avant, soit $10$ cm³.
+:::
+
+#### Exercice Comparer deux solides
+Les solides D et E sont formés de cubes identiques de $1$ cm d’arête.
+
+<div style="display:flex;flex-wrap:wrap;gap:8px 26px;justify-content:center;align-items:flex-end"><figure class="fig"><svg viewBox="0 0 90 108" width="90" height="108" font-family="Inter"><polygon points="23.0,65.0 45.0,65.0 45.0,87.0 23.0,87.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,65.0 34.0,56.0 56.0,56.0 45.0,65.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,65.0 56.0,56.0 56.0,78.0 45.0,87.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,43.0 45.0,43.0 45.0,65.0 23.0,65.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,43.0 34.0,34.0 56.0,34.0 45.0,43.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,43.0 56.0,34.0 56.0,56.0 45.0,65.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,21.0 45.0,21.0 45.0,43.0 23.0,43.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,21.0 34.0,12.0 56.0,12.0 45.0,21.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,21.0 56.0,12.0 56.0,34.0 45.0,43.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,65.0 67.0,65.0 67.0,87.0 45.0,87.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,65.0 56.0,56.0 78.0,56.0 67.0,65.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,65.0 78.0,56.0 78.0,78.0 67.0,87.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,74.0 34.0,74.0 34.0,96.0 12.0,96.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,74.0 23.0,65.0 45.0,65.0 34.0,74.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,74.0 45.0,65.0 45.0,87.0 34.0,96.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,74.0 56.0,74.0 56.0,96.0 34.0,96.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,74.0 45.0,65.0 67.0,65.0 56.0,74.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,74.0 67.0,65.0 67.0,87.0 56.0,96.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/></svg><figcaption>Solide D</figcaption></figure><figure class="fig"><svg viewBox="0 0 90 86" width="90" height="86" font-family="Inter"><polygon points="23.0,43.0 45.0,43.0 45.0,65.0 23.0,65.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,43.0 34.0,34.0 56.0,34.0 45.0,43.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,43.0 56.0,34.0 56.0,56.0 45.0,65.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,21.0 45.0,21.0 45.0,43.0 23.0,43.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,21.0 34.0,12.0 56.0,12.0 45.0,21.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,21.0 56.0,12.0 56.0,34.0 45.0,43.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,43.0 67.0,43.0 67.0,65.0 45.0,65.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,43.0 56.0,34.0 78.0,34.0 67.0,43.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,43.0 78.0,34.0 78.0,56.0 67.0,65.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,21.0 67.0,21.0 67.0,43.0 45.0,43.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,21.0 56.0,12.0 78.0,12.0 67.0,21.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,21.0 78.0,12.0 78.0,34.0 67.0,43.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,52.0 34.0,52.0 34.0,74.0 12.0,74.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,52.0 23.0,43.0 45.0,43.0 34.0,52.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,52.0 45.0,43.0 45.0,65.0 34.0,74.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,52.0 56.0,52.0 56.0,74.0 34.0,74.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,52.0 45.0,43.0 67.0,43.0 56.0,52.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,52.0 67.0,43.0 67.0,65.0 56.0,74.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,30.0 56.0,30.0 56.0,52.0 34.0,52.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,30.0 45.0,21.0 67.0,21.0 56.0,30.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,30.0 67.0,21.0 67.0,43.0 56.0,52.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/></svg><figcaption>Solide E</figcaption></figure></div>
+
+
+1. Lequel est le plus haut ?
+2. Lequel a le plus grand volume ?
+
+::: corrige
+1. Le solide D : il a $3$ cubes de haut, contre $2$ pour le solide E.
+2. Le solide D est formé de $3 + 1 + 1 + 1 = 6$ cubes et le solide E de $2 + 2 + 1 + 2 = 7$ cubes. Le solide E a le plus grand volume : $7$ cm³ contre $6$ cm³.
 :::
 
 #### Exercice Les petits cubes
@@ -236,49 +254,58 @@ Combien de cubes de $1$ cm d’arête faut-il pour remplir une boîte de $8$ cm 
 Une couche : $8 \times 5 = 40$ cubes. Il y a $4$ couches : $160$ cubes. Le volume est $160$ cm³.
 :::
 
-#### Exercice L’aquarium
-Un aquarium a la forme d’un pavé de $50$ cm de long, $30$ cm de large et $40$ cm de haut.
-1. Calculer son volume en cm³.
-2. Combien de litres d’eau peut-il contenir ?
-3. On le remplit jusqu’à $30$ cm de hauteur. Combien de litres d’eau contient-il ?
+#### Exercice Compléter le cube
+Ce solide est formé de cubes de $1$ cm d’arête. On veut le compléter, sans déplacer de cube, pour obtenir un grand cube de $3$ cm d’arête.
+
+<figure class="fig"><svg viewBox="0 0 123 117" width="123" height="117" font-family="Inter"><polygon points="34.0,65.0 56.0,65.0 56.0,87.0 34.0,87.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,65.0 45.0,56.0 67.0,56.0 56.0,65.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,65.0 67.0,56.0 67.0,78.0 56.0,87.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,43.0 56.0,43.0 56.0,65.0 34.0,65.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,43.0 45.0,34.0 67.0,34.0 56.0,43.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,43.0 67.0,34.0 67.0,56.0 56.0,65.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,21.0 56.0,21.0 56.0,43.0 34.0,43.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,21.0 45.0,12.0 67.0,12.0 56.0,21.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,21.0 67.0,12.0 67.0,34.0 56.0,43.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,65.0 78.0,65.0 78.0,87.0 56.0,87.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,65.0 67.0,56.0 89.0,56.0 78.0,65.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,65.0 89.0,56.0 89.0,78.0 78.0,87.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,43.0 78.0,43.0 78.0,65.0 56.0,65.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,43.0 67.0,34.0 89.0,34.0 78.0,43.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,43.0 89.0,34.0 89.0,56.0 78.0,65.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,21.0 78.0,21.0 78.0,43.0 56.0,43.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,21.0 67.0,12.0 89.0,12.0 78.0,21.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,21.0 89.0,12.0 89.0,34.0 78.0,43.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,65.0 100.0,65.0 100.0,87.0 78.0,87.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,65.0 89.0,56.0 111.0,56.0 100.0,65.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,65.0 111.0,56.0 111.0,78.0 100.0,87.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,43.0 100.0,43.0 100.0,65.0 78.0,65.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,43.0 89.0,34.0 111.0,34.0 100.0,43.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="100.0,43.0 111.0,34.0 111.0,56.0 100.0,65.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,74.0 45.0,74.0 45.0,96.0 23.0,96.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,74.0 34.0,65.0 56.0,65.0 45.0,74.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,74.0 56.0,65.0 56.0,87.0 45.0,96.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,52.0 45.0,52.0 45.0,74.0 23.0,74.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,52.0 34.0,43.0 56.0,43.0 45.0,52.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,52.0 56.0,43.0 56.0,65.0 45.0,74.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,30.0 45.0,30.0 45.0,52.0 23.0,52.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="23.0,30.0 34.0,21.0 56.0,21.0 45.0,30.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,30.0 56.0,21.0 56.0,43.0 45.0,52.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,74.0 67.0,74.0 67.0,96.0 45.0,96.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,74.0 56.0,65.0 78.0,65.0 67.0,74.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,74.0 78.0,65.0 78.0,87.0 67.0,96.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,52.0 67.0,52.0 67.0,74.0 45.0,74.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="45.0,52.0 56.0,43.0 78.0,43.0 67.0,52.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,52.0 78.0,43.0 78.0,65.0 67.0,74.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,74.0 89.0,74.0 89.0,96.0 67.0,96.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="67.0,74.0 78.0,65.0 100.0,65.0 89.0,74.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="89.0,74.0 100.0,65.0 100.0,87.0 89.0,96.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,83.0 34.0,83.0 34.0,105.0 12.0,105.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="12.0,83.0 23.0,74.0 45.0,74.0 34.0,83.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,83.0 45.0,74.0 45.0,96.0 34.0,105.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,83.0 56.0,83.0 56.0,105.0 34.0,105.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="34.0,83.0 45.0,74.0 67.0,74.0 56.0,83.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,83.0 67.0,74.0 67.0,96.0 56.0,105.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,83.0 78.0,83.0 78.0,105.0 56.0,105.0" fill="#EEF2FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="56.0,83.0 67.0,74.0 89.0,74.0 78.0,83.0" fill="#FFC531" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/><polygon points="78.0,83.0 89.0,74.0 89.0,96.0 78.0,105.0" fill="#B9C8FF" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round"/></svg></figure>
+
+
+1. Quel est le volume du solide ?
+2. Combien de petits cubes contient le grand cube ?
+3. Combien de petits cubes faut-il ajouter ?
 
 ::: corrige
-1. $50 \times 30 \times 40 = 60\,000$ cm³.
-2. $60\,000$ cm³ $= 60$ L.
-3. $50 \times 30 \times 30 = 45\,000$ cm³ $= 45$ L.
+1. À l’arrière : $3 + 3 + 2 = 8$ cubes. Au milieu : $3 + 2 + 1 = 6$ cubes. À l’avant : $3$ cubes. En tout, $8 + 6 + 3 = 17$ cubes : le volume est $17$ cm³.
+2. $3 \times 3 = 9$ cubes par couche et $3$ couches : $27$ cubes.
+3. $27 - 17 = 10$ cubes.
 :::
 
-#### Exercice La brique de lait
-Une brique de lait de $1$ L a une base de $9$ cm sur $6$ cm. Quelle est sa hauteur ? (arrondir au mm)
+#### Exercice Même volume
+Avec $24$ cubes de $1$ cm d’arête, Adam veut former des couches identiques et rectangulaires.
+1. Il fait des couches de $4$ cubes sur $3$. Combien de couches obtient-il ?
+2. Donner deux autres façons de ranger les $24$ cubes en au moins $2$ couches.
+3. Que peut-on dire du volume de tous ces solides ?
 
 ::: corrige
-$1$ L $= 1\,000$ cm³. Aire de la base : $54$ cm². Hauteur : $1\,000 \div 54 \approx 18{,}5$ cm.
+1. Une couche contient $4 \times 3 = 12$ cubes : il obtient $24 \div 12 = 2$ couches.
+2. Par exemple, $3$ couches de $4$ cubes sur $2$, ou $4$ couches de $3$ cubes sur $2$.
+3. Ils ont tous le même volume : $24$ cm³.
 :::
 
 ### Niveau 5 · Comme au contrôle
 
 #### Exercice La chambre {Contrôle}
-La chambre de Yanis est un rectangle de $4$ m sur $3{,}5$ m, et elle mesure $2{,}5$ m de haut.
+La chambre de Yanis est un rectangle de $4$ m sur $3{,}5$ m. La porte mesure $0{,}9$ m de large.
 1. Calculer l’aire du sol.
 2. Le parquet coûte $24$ € le m². Calculer le prix du parquet.
-3. Calculer le volume de la chambre.
+3. On pose une plinthe tout autour de la chambre, sauf devant la porte. Quelle longueur de plinthe faut-il ?
 
 ::: corrige
 1. $4 \times 3{,}5 = 14$ m².
 2. $14 \times 24 = 336$ €.
-3. $14 \times 2{,}5 = 35$ m³.
+3. Périmètre : $2 \times (4 + 3{,}5) = 15$ m. Plinthe : $15 - 0{,}9 = 14{,}1$ m.
 :::
 
 #### Exercice Le carton {Contrôle}
-On range des cubes de $5$ cm d’arête dans un carton de $30$ cm × $20$ cm × $15$ cm.
+On range des cubes de $5$ cm d’arête dans un carton de $30$ cm de long, $20$ cm de large et $15$ cm de haut.
 1. Combien de cubes tiennent sur la longueur ? Sur la largeur ? Sur la hauteur ?
 2. Combien de cubes peut-on ranger ?
-3. Vérifier en comparant les volumes.
+3. On a déjà rangé $50$ cubes. Combien peut-on encore en ajouter ?
 
 ::: corrige
-1. $6$ ; $4$ ; $3$.
+1. $30 \div 5 = 6$ cubes ; $20 \div 5 = 4$ cubes ; $15 \div 5 = 3$ cubes.
 2. $6 \times 4 \times 3 = 72$ cubes.
-3. Carton : $9\,000$ cm³ ; un cube : $125$ cm³ ; $9\,000 \div 125 = 72$ ✓.
+3. $72 - 50 = 22$ cubes.
 :::
 
 #### Exercice Défi
@@ -346,102 +373,111 @@ Calculer l’aire :
 
 #### Exercice Conversions d’aires 1
 Convertir :
-1. 58,69 hm² = … m²
-2. 29,89 hm² = … m²
-3. 70,3 m² = … dm²
-4. 86,85 dm² = … dam²
-5. 61,78 dm² = … m²
-6. 20,97 m² = … dam²
-7. 30,1 km² = … hm²
-8. 36,37 dm² = … mm²
+1. 70 dm² = … cm²
+2. 231 dm² = … m²
+3. 46 cm² = … dm²
+4. 19 dm² = … cm²
+5. 978 cm² = … dm²
+6. 26,4 dm² = … cm²
+7. 16 dm² = … cm²
+8. 444 dm² = … m²
 
 ::: corrige
-1. 58,69 hm² = 586 900 m²
-2. 29,89 hm² = 298 900 m²
-3. 70,3 m² = 7 030 dm²
-4. 86,85 dm² = 0,008685 dam²
-5. 61,78 dm² = 0,6178 m²
-6. 20,97 m² = 0,2097 dam²
-7. 30,1 km² = 3 010 hm²
-8. 36,37 dm² = 363 700 mm²
+1. 70 dm² = 7 000 cm²
+2. 231 dm² = 2,31 m²
+3. 46 cm² = 0,46 dm²
+4. 19 dm² = 1 900 cm²
+5. 978 cm² = 9,78 dm²
+6. 26,4 dm² = 2 640 cm²
+7. 16 dm² = 1 600 cm²
+8. 444 dm² = 4,44 m²
 :::
 
 #### Exercice Conversions d’aires 2
 Convertir :
-1. 23,81 cm² = … mm²
-2. 78,42 m² = … cm²
-3. 78 cm² = … m²
-4. 70,4 km² = … dam²
-5. 76,5 hm² = … m²
-6. 13,6 dm² = … mm²
-7. 21,2 mm² = … dm²
-8. 48,31 km² = … hm²
+1. 84,8 m² = … dm²
+2. 300 dm² = … m²
+3. 431 cm² = … dm²
+4. 75,9 m² = … dm²
+5. 152 dm² = … m²
+6. 69,13 m² = … dm²
+7. 85 dm² = … m²
+8. 63,8 m² = … dm²
 
 ::: corrige
-1. 23,81 cm² = 2 381 mm²
-2. 78,42 m² = 784 200 cm²
-3. 78 cm² = 0,0078 m²
-4. 70,4 km² = 704 000 dam²
-5. 76,5 hm² = 765 000 m²
-6. 13,6 dm² = 136 000 mm²
-7. 21,2 mm² = 0,00212 dm²
-8. 48,31 km² = 4 831 hm²
+1. 84,8 m² = 8 480 dm²
+2. 300 dm² = 3 m²
+3. 431 cm² = 4,31 dm²
+4. 75,9 m² = 7 590 dm²
+5. 152 dm² = 1,52 m²
+6. 69,13 m² = 6 913 dm²
+7. 85 dm² = 0,85 m²
+8. 63,8 m² = 6 380 dm²
 :::
 
 #### Exercice Conversions d’aires 3
 Convertir :
-1. 72,18 m² = … dam²
-2. 65,4 cm² = … dm²
-3. 87,88 cm² = … dm²
-4. 25 m² = … dam²
-5. 96,16 cm² = … m²
-6. 60,56 dm² = … m²
-7. 12,2 dm² = … dam²
-8. 7,4 m² = … dam²
+1. 40,82 m² = … dm²
+2. 1 dm² = … cm²
+3. 41,4 dm² = … cm²
+4. 14,7 m² = … dm²
+5. 250 cm² = … dm²
+6. 14,42 m² = … dm²
+7. 312 dm² = … m²
+8. 50 dm² = … m²
 
 ::: corrige
-1. 72,18 m² = 0,7218 dam²
-2. 65,4 cm² = 0,654 dm²
-3. 87,88 cm² = 0,8788 dm²
-4. 25 m² = 0,25 dam²
-5. 96,16 cm² = 0,009616 m²
-6. 60,56 dm² = 0,6056 m²
-7. 12,2 dm² = 0,00122 dam²
-8. 7,4 m² = 0,074 dam²
+1. 40,82 m² = 4 082 dm²
+2. 1 dm² = 100 cm²
+3. 41,4 dm² = 4 140 cm²
+4. 14,7 m² = 1 470 dm²
+5. 250 cm² = 2,5 dm²
+6. 14,42 m² = 1 442 dm²
+7. 312 dm² = 3,12 m²
+8. 50 dm² = 0,5 m²
 :::
 
 #### Exercice Volumes 1
-Calculer le volume :
-1. Pavé de 13 cm × 9 cm × 9,9 cm
-2. Pavé de 13 cm × 5 cm × 1,9 cm
-3. Pavé de 11 cm × 3 cm × 5,8 cm
-4. Pavé de 9 cm × 7 cm × 2,5 cm
-5. Pavé de 9 cm × 3 cm × 4 cm
-6. Pavé de 11 cm × 2 cm × 4 cm
+Des cubes de 1 cm d’arête remplissent une boîte. Calculer le nombre de cubes, puis le volume :
+1. 7 cubes en longueur, 5 en largeur, 5 couches
+2. 8 cubes en longueur, 5 en largeur, 4 couches
+3. 4 cubes en longueur, 5 en largeur, 8 couches
+4. 4 cubes en longueur, 3 en largeur, 4 couches
+5. 6 cubes en longueur, 7 en largeur, 4 couches
+6. 4 cubes en longueur, 2 en largeur, 7 couches
+7. 3 cubes en longueur, 5 en largeur, 2 couches
+8. 6 cubes en longueur, 5 en largeur, 7 couches
 
 ::: corrige
-1. 13 × 9 × 9,9 = 1 158,3 cm³
-2. 13 × 5 × 1,9 = 123,5 cm³
-3. 11 × 3 × 5,8 = 191,4 cm³
-4. 9 × 7 × 2,5 = 157,5 cm³
-5. 9 × 3 × 4 = 108 cm³
-6. 11 × 2 × 4 = 88 cm³
+1. 7 × 5 × 5 = 175 cubes, soit 175 cm³
+2. 8 × 5 × 4 = 160 cubes, soit 160 cm³
+3. 4 × 5 × 8 = 160 cubes, soit 160 cm³
+4. 4 × 3 × 4 = 48 cubes, soit 48 cm³
+5. 6 × 7 × 4 = 168 cubes, soit 168 cm³
+6. 4 × 2 × 7 = 56 cubes, soit 56 cm³
+7. 3 × 5 × 2 = 30 cubes, soit 30 cm³
+8. 6 × 5 × 7 = 210 cubes, soit 210 cm³
 :::
 
 #### Exercice Volumes 2
-Calculer le volume :
-1. Pavé de 3 cm × 4 cm × 7,6 cm
-2. Pavé de 6 cm × 4 cm × 6,2 cm
-3. Pavé de 15 cm × 11 cm × 9,6 cm
-4. Pavé de 8 cm × 5 cm × 8,3 cm
-5. Pavé de 14 cm × 11 cm × 2 cm
-6. Pavé de 7 cm × 5 cm × 3,7 cm
+Des cubes de 1 cm d’arête remplissent une boîte. Calculer le nombre de cubes, puis le volume :
+1. 5 cubes en longueur, 6 en largeur, 5 couches
+2. 6 cubes en longueur, 2 en largeur, 7 couches
+3. 6 cubes en longueur, 3 en largeur, 2 couches
+4. 8 cubes en longueur, 4 en largeur, 5 couches
+5. 8 cubes en longueur, 4 en largeur, 6 couches
+6. 4 cubes en longueur, 7 en largeur, 7 couches
+7. 9 cubes en longueur, 2 en largeur, 3 couches
+8. 5 cubes en longueur, 5 en largeur, 2 couches
 
 ::: corrige
-1. 3 × 4 × 7,6 = 91,2 cm³
-2. 6 × 4 × 6,2 = 148,8 cm³
-3. 15 × 11 × 9,6 = 1 584 cm³
-4. 8 × 5 × 8,3 = 332 cm³
-5. 14 × 11 × 2 = 308 cm³
-6. 7 × 5 × 3,7 = 129,5 cm³
+1. 5 × 6 × 5 = 150 cubes, soit 150 cm³
+2. 6 × 2 × 7 = 84 cubes, soit 84 cm³
+3. 6 × 3 × 2 = 36 cubes, soit 36 cm³
+4. 8 × 4 × 5 = 160 cubes, soit 160 cm³
+5. 8 × 4 × 6 = 192 cubes, soit 192 cm³
+6. 4 × 7 × 7 = 196 cubes, soit 196 cm³
+7. 9 × 2 × 3 = 54 cubes, soit 54 cm³
+8. 5 × 5 × 2 = 50 cubes, soit 50 cm³
 :::
+

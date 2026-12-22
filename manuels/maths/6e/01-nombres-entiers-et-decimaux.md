@@ -117,6 +117,13 @@ $12{,}68$ a plus de chiffres que $12{,}7$, mais il est plus **petit**. Pour s’
 - **Ordre décroissant** : du plus grand au plus petit, avec le symbole $>$.
 :::
 
+::: def Les symboles ⩽ et ⩾
+- $\leqslant$ se lit « est inférieur ou égal à ».
+- $\geqslant$ se lit « est supérieur ou égal à ».
+
+Par exemple, $4 \leqslant 7$ est vrai, et $7 \leqslant 7$ est vrai aussi, car les deux nombres sont égaux.
+:::
+
 ### 5. Encadrer, intercaler, arrondir
 
 ::: def Encadrement
@@ -480,6 +487,20 @@ Sur une demi-droite, les graduations $0$ et $1$ sont séparées par $4$ interval
 :::
 
 ### Niveau 4 · Comparer et ranger
+
+#### Exercice Inférieur ou égal
+Vrai ou faux ?
+1. $5 \leqslant 5$
+2. $3{,}2 \geqslant 3{,}20$
+3. $4{,}1 \leqslant 4{,}09$
+4. $0{,}7 \geqslant 0{,}07$
+
+::: corrige
+1. **Vrai** : les deux nombres sont égaux.
+2. **Vrai** : $3{,}2 = 3{,}20$.
+3. **Faux** : $4{,}1 = 4{,}10$ et $4{,}10 > 4{,}09$.
+4. **Vrai** : $7$ dixièmes est supérieur à $7$ centièmes.
+:::
 
 #### Exercice {Échauffement}
 Compléter avec $<$, $>$ ou $=$ :

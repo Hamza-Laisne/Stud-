@@ -198,6 +198,19 @@ def rect(x, y, w, h, f='#EEF2FF'): return f'<rect x="{x:.1f}" y="{y:.1f}" width=
 def poly(pts, f='#EEF2FF'): return f'<polygon points="{_q(pts)}" fill="{f}" stroke="{INK}" stroke-width="1.7" stroke-linejoin="round"/>'
 def rond(x, y, r, f='#FFF3D0'): return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{f}" stroke="{INK}" stroke-width="1.7"/>'
 
+def cubes(H, leg='', u=22, d=(11, -9)):
+    """Assemblage de cubes. H : rangées de l'arrière vers l'avant, chacune donnant la hauteur des colonnes de gauche à droite."""
+    n_, m = len(H), 12; o = []; hm = max(map(max, H))
+    W = len(H[0]) * u + n_ * d[0] + 2 * m; Ht = hm * u - n_ * d[1] + 2 * m
+    for r, rang in enumerate(H):
+        k = n_ - 1 - r
+        for c, h in enumerate(rang):
+            for z in range(h):
+                x, y = m + c * u + k * d[0], Ht - m - (z + 1) * u + k * d[1]; dx, dy = d
+                for pts, fd in (([(x, y), (x + u, y), (x + u, y + u), (x, y + u)], '#EEF2FF'), ([(x, y), (x + dx, y + dy), (x + u + dx, y + dy), (x + u, y)], '#FFC531'), ([(x + u, y), (x + u + dx, y + dy), (x + u + dx, y + u + dy), (x + u, y + u)], '#B9C8FF')):
+                    o.append(f'<polygon points="{_q(pts)}" fill="{fd}" stroke="{INK}" stroke-width="1.3" stroke-linejoin="round"/>')
+    return svg(W, Ht, o, leg)
+
 # ---------- Programmes par blocs ----------
 COUL = {'ev': '#FFBF00', 'mvt': '#4C97FF', 'ap': '#9966FF', 'cap': '#5CB1D6', 'var': '#FF8C1A', 'rep': '#E09A00', 'sty': '#0FBD8C'}
 def blocs(prog, leg=''):

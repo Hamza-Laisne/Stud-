@@ -121,11 +121,15 @@ Non : $0{,}5$ h $=$ une demi-heure $= 30$ min. Donc $2{,}5$ h $= 2$ h $30$ min.
 1. Combien d’heures dans une semaine ?
 2. Combien de semaines complètes dans $100$ jours ? Combien de jours restent ?
 3. Combien de jours dans $3$ années non bissextiles ?
+4. Convertir $400$ heures en semaines, jours et heures.
+5. Quelle est la durée la plus longue : $76$ mois ou $6$ ans ?
 
 ::: corrige
 1. $7 \times 24 = 168$ h.
 2. $100 = 7 \times 14 + 2$ : $14$ semaines et $2$ jours.
 3. $3 \times 365 = 1\,095$ jours.
+4. $400 = 24 \times 16 + 16$ : $16$ jours et $16$ heures. Comme $16 = 7 \times 2 + 2$, on obtient $2$ semaines, $2$ jours et $16$ heures.
+5. $6$ ans $= 6 \times 12 = 72$ mois : $76$ mois est plus long.
 :::
 
 ### Niveau 2 · Calculer des durées

@@ -142,6 +142,18 @@ def _(r):
     y = x * D(100) ** (j - i)
     return f'§{tf(x)} {UA[i]} = … {UA[j]}', f'§{tf(x)} {UA[i]} = {tf(y)} {UA[j]}'
 
+@gen('convaire6')
+def _(r):
+    U = ['m²', 'dm²', 'cm²']; i = r.randint(0, 1); a, b = (i, i + 1) if r.random() < .5 else (i + 1, i)
+    x = dec(r, 0, 99, r.choice([0, 1, 1, 2])) if b > a else D(r.randint(3, 980))
+    x = x or D(3); y = x * 100 if b > a else x / 100
+    return f'§{tf(x)} {U[a]} = … {U[b]}', f'§{tf(x)} {U[a]} = {tf(y)} {U[b]}'
+
+@gen('couches6')
+def _(r):
+    a, b, c = r.randint(3, 9), r.randint(2, 7), r.randint(2, 8)
+    return f'§{a} cubes en longueur, {b} en largeur, {c} couches', f'§{a} × {b} × {c} = {a * b * c} cubes, soit {a * b * c} cm³'
+
 @gen('airerect')
 def _(r):
     L, l = dec(r, 1, 20, r.choice([0, 1])), dec(r, 1, 12, r.choice([0, 1]))

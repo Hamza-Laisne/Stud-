@@ -62,6 +62,17 @@ Sur un plan ou une carte, les longueurs sont **proportionnelles** aux longueurs 
 - On n’oublie pas de convertir les unités.
 :::
 
+::: def Échelle graphique
+Une **échelle graphique** est un petit segment dessiné sur le plan. Elle indique la longueur réelle qu’il représente.
+:::
+
+<figure class="fig"><svg viewBox="0 0 150 44" width="150" height="44" font-family="Inter"><line x1="56.0" y1="14.0" x2="94.0" y2="14.0" stroke="#0A0F1F" stroke-width="2"/><line x1="56.0" y1="9.0" x2="56.0" y2="19.0" stroke="#0A0F1F" stroke-width="2"/><line x1="94.0" y1="9.0" x2="94.0" y2="19.0" stroke="#0A0F1F" stroke-width="2"/><text x="56.0" y="36.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="400">0</text><text x="98.0" y="36.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="400">10 m</text></svg></figure>
+
+
+::: exemple
+Ce segment mesure $1$ cm : $1$ cm sur le plan représente donc $10$ m en réalité. Deux arbres distants de $4{,}5$ cm sur le plan sont distants de $4{,}5 \times 10 = 45$ m en réalité.
+:::
+
 ## Exercices
 
 ### Niveau 1 · Proportionnel ou pas ?
@@ -209,6 +220,18 @@ Une carte est à l’échelle $\dfrac{1}{50\,000}$. Deux villages sont distants 
 
 ::: corrige
 $6 \times 50\,000 = 300\,000$ cm $= 3\,000$ m $= 3$ km.
+:::
+
+#### Exercice Le parc
+Sur le plan d’un parc, l’échelle graphique est un segment de $2$ cm qui représente $50$ m.
+1. Quelle longueur réelle est représentée par $1$ cm ?
+2. L’allée principale mesure $6$ cm sur le plan. Quelle est sa longueur réelle ?
+3. Le lac est long de $200$ m. Quelle est sa longueur sur le plan ?
+
+::: corrige
+1. $50 \div 2 = 25$ m.
+2. $6 \times 25 = 150$ m.
+3. $200 \div 25 = 8$ cm.
 :::
 
 #### Exercice La maquette
