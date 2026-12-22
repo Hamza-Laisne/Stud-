@@ -153,6 +153,22 @@ def _(r):
     a, b, c = r.randint(2, 15), r.randint(2, 12), dec(r, 1, 10, r.choice([0, 0, 1]))
     return f'§Pavé de {a} cm × {b} cm × {tf(c)} cm', f'§{a} × {b} × {tf(c)} = {tf(a * b * c)} cm³'
 
+def hm(m, horaire=True):
+    h, mn = divmod(m, 60)
+    if horaire: return f'{h % 24} h {mn:02d}'
+    return f'{h} h {mn:02d} min' if h else f'{mn} min'
+
+@gen('duree')
+def _(r):
+    a = r.randint(6 * 60, 20 * 60); d = r.randint(10, 300)
+    return f'§De {hm(a)} à {hm(a + d)}', f'§{hm(d, False)}'
+
+@gen('horfin')
+def _(r):
+    a = r.randint(6 * 60, 21 * 60); d = r.randint(15, 200)
+    if r.random() < .5: return f'§Début {hm(a)}, durée {hm(d, False)} : fin ?', f'§{hm(a + d)}'
+    return f'§Fin {hm(a + d)}, durée {hm(d, False)} : début ?', f'§{hm(a)}'
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):
