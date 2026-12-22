@@ -31,7 +31,7 @@ Dans un triangle, deux angles mesurent $48°$ et $75°$. Le troisième mesure $1
 
 ::: prop Triangles particuliers
 - Dans un triangle **rectangle**, la somme des deux angles aigus est $90°$.
-- Dans un triangle **isocèle**, les deux angles à la base ont la même mesure.
+- Dans un triangle **isocèle**, les deux angles à la base ont la même mesure. Réciproquement, un triangle qui a deux angles de même mesure est isocèle.
 - Dans un triangle **équilatéral**, les trois angles mesurent $60°$.
 :::
 

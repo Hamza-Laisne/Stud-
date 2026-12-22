@@ -48,7 +48,7 @@ Un rectangle de $7$ cm sur $4{,}5$ cm : périmètre $= 2 \times (7 + 4{,}5) = 2 
 ::: prop Le nombre $\pi$
 Pour **tous** les cercles, la longueur du cercle divisée par son diamètre donne toujours le **même nombre**. On l’appelle $\pi$ (« pi »).
 $$\pi = 3{,}141\,592\,653\ldots \qquad \pi \approx 3{,}14.$$
-$\pi$ n’est pas un nombre décimal : il a une infinité de chiffres après la virgule, sans répétition.
+$\pi$ n’est pas un nombre décimal : il a une infinité de chiffres après la virgule, sans motif qui se répète.
 :::
 
 ::: formule Longueur d’un cercle

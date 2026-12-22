@@ -29,7 +29,7 @@ En revanche, $58 = 8 \times 7 + 2$ : le reste vaut $2$, donc $58$ n’est pas di
 ::: attention
 - Tout nombre entier est un multiple de $1$ et de lui-même.
 - $0$ est un multiple de tous les nombres ($0 = 5 \times 0$), mais on ne divise jamais par $0$.
-- Les multiples d’un nombre sont **infinis** ; ses diviseurs sont en nombre **limité**.
+- Un nombre non nul a une **infinité** de multiples, mais un nombre **limité** de diviseurs.
 :::
 
 ### 2. Trouver tous les diviseurs d’un nombre

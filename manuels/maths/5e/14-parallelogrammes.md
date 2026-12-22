@@ -32,7 +32,7 @@ $ABCD$ signifie que l’on rencontre les sommets dans cet ordre en faisant le to
 ### 2. Reconnaître un parallélogramme
 
 ::: prop
-Un quadrilatère (non croisé) est un parallélogramme si **une seule** de ces conditions est remplie :
+Un quadrilatère (non croisé) est un parallélogramme dès que **l’une** de ces conditions est remplie :
 - ses côtés opposés sont parallèles deux à deux ;
 - ses côtés opposés sont de même longueur deux à deux ;
 - deux côtés opposés sont **à la fois** parallèles et de même longueur ;
@@ -94,7 +94,7 @@ Un parallélogramme a une base de $7$ cm et une hauteur de $4$ cm. Son aire est 
 ### Niveau 1 · Les propriétés
 
 #### Exercice {Échauffement}
-$EFGH$ est un parallélogramme de centre $O$. $EF = 7$ cm, $FG = 4$ cm, $EO = 5$ cm et $\widehat{HEF} = 65°$. Donner, en justifiant :
+$EFGH$ est un parallélogramme de centre $O$. $EF = 7$ cm, $FG = 4$ cm, $EO = 4{,}7$ cm et $\widehat{HEF} = 65°$. Donner, en justifiant :
 1. la longueur $GH$ ;
 2. la longueur $EH$ ;
 3. la longueur $EG$ ;
@@ -104,7 +104,7 @@ $EFGH$ est un parallélogramme de centre $O$. $EF = 7$ cm, $FG = 4$ cm, $EO = 5$
 ::: corrige
 1. $[GH]$ et $[EF]$ sont opposés : $GH = 7$ cm.
 2. $[EH]$ et $[FG]$ sont opposés : $EH = 4$ cm.
-3. $O$ est le milieu de la diagonale $[EG]$ : $EG = 2 \times 5 = 10$ cm.
+3. $O$ est le milieu de la diagonale $[EG]$ : $EG = 2 \times 4{,}7 = 9{,}4$ cm.
 4. $\widehat{FGH}$ et $\widehat{HEF}$ sont opposés : $\widehat{FGH} = 65°$.
 5. $\widehat{HEF}$ et $\widehat{EFG}$ se suivent : $180 - 65 = 115$, soit $115°$.
 :::

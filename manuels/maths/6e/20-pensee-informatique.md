@@ -189,7 +189,7 @@ Répéter $4$ fois : avancer de $2$, tourner à gauche.
 :::
 
 #### Exercice L’hexagone {Approfondissement}
-On veut tracer un hexagone régulier ($6$ côtés égaux) de côté $3$ cm. De quel angle le crayon doit-il tourner à chaque sommet ? Écrire le programme.
+On veut tracer un hexagone régulier ($6$ côtés égaux et $6$ angles égaux) de côté $3$ cm. De quel angle le crayon doit-il tourner à chaque sommet ? Écrire le programme.
 
 ::: corrige
 Après $6$ sommets, le crayon a fait un tour complet : $360 \div 6 = 60°$. Programme : répéter $6$ fois : avancer de $3$ cm, tourner de $60°$.

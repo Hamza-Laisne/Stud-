@@ -218,7 +218,7 @@ Calculer :
 :::
 
 #### Exercice Les soldes
-Un sweat coûte $40$ €. Il est soldé à $30\,\%$.
+Un sweat coûte $40$ €. Il est soldé avec une réduction de $30\,\%$.
 1. Calculer le montant de la réduction.
 2. Calculer le prix soldé.
 

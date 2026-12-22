@@ -27,7 +27,7 @@ Un carré de $1$ m de côté mesure $100$ cm × $100$ cm : $1$ m² $= 10\,000$ c
 
 | km² | hm² | dam² | m² | dm² | cm² | mm² |
 |---|---|---|---|---|---|---|
-| ×100 ↓ | ×100 ↓ | ×100 ↓ | ×100 ↓ | ×100 ↓ | ×100 ↓ | |
+| ×100 → | ×100 → | ×100 → | ×100 → | ×100 → | ×100 → | |
 
 Pour passer à l’unité **immédiatement plus petite**, on multiplie par $100$ (et non par $10$).
 - $1$ m² $= 100$ dm² $= 10\,000$ cm².
@@ -249,7 +249,7 @@ Un aquarium a la forme d’un pavé de $50$ cm de long, $30$ cm de large et $40$
 :::
 
 #### Exercice La brique de lait
-Une brique de lait de $1$ L a une base de $9$ cm sur $6$ cm. Quelle doit être sa hauteur au minimum ? (arrondir au mm)
+Une brique de lait de $1$ L a une base de $9$ cm sur $6$ cm. Quelle est sa hauteur ? (arrondir au mm)
 
 ::: corrige
 $1$ L $= 1\,000$ cm³. Aire de la base : $54$ cm². Hauteur : $1\,000 \div 54 \approx 18{,}5$ cm.
