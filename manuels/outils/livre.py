@@ -8,8 +8,8 @@ from pypdf.generic import Fit
 from reportlab.pdfgen import canvas
 
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); dossier = sys.argv[1].strip('/')
-matiere, niveau = dossier.split('/'); BREVET = niveau.endswith('-brevet'); NOM = {'maths': 'Mathématiques', 'physique-chimie': 'Physique-chimie'}[matiere]
-GROS, NIV, QUOI = ('Sujets de brevet', niveau[:-7], 'sujets') if BREVET else (NOM, {'1re-spe': '1re spécialité', 'tle-spe': 'Tle spécialité'}.get(niveau, niveau), 'chapitres')
+matiere, niveau = dossier.split('/'); EPREUVE = niveau.endswith('-epreuve'); BREVET = niveau.endswith('-brevet') or EPREUVE; NOM = {'maths': 'Mathématiques', 'physique-chimie': 'Physique-chimie'}[matiere]
+GROS, NIV, QUOI = ('Sujets blancs', niveau[:-8], 'sujets') if EPREUVE else ('Sujets de brevet', niveau[:-7], 'sujets') if BREVET else (NOM, {'1re-spe': '1re spécialité', 'tle-spe': 'Tle spécialité'}.get(niveau, niveau), 'chapitres')
 fiches = []
 for f in sorted(glob.glob(f'{R}/{dossier}/*.md')):
     t = open(f, encoding='utf-8').read()
@@ -27,6 +27,7 @@ for corr in (False, True):
     total = page - 1; ex = sum(l[3] for l in L)
     som = ''.join(f'<div class="li"><b>{n or ""}</b><span>{t}</span><i></i><em>{d}</em></div>' for (n, t, _, _), d in zip(L, debuts))
     sous = f'Mathématiques · {len(L) - 1} sujets complets, au format de la session 2027<br>{"Sujets et corrigés détaillés" if corr else "Sujets"}' if BREVET else f'{len(L)} chapitres · {ex} exercices<br>{"Cours, exercices et corrigés" if corr else "Cours et exercices"}'
+    if EPREUVE: sous = f'Épreuve anticipée de mathématiques<br>Spécialité · {len(L) - 1} sujets complets' + ('<br>Avec les corrigés et le barème' if corr else '')
     html = f'''<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">{styles}<style>
 @page{{size:A4;margin:0}}html,body{{margin:0!important;padding:0!important;background:#fff;max-width:none!important}}
 .p{{width:210mm;height:296.5mm;box-sizing:border-box;overflow:hidden;break-after:page;position:relative;font-family:Inter}}.p:last-child{{break-after:auto}}
