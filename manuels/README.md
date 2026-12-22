@@ -58,7 +58,7 @@ Chaque chapitre suit le même plan : le cours (définitions, propriétés, méth
 
 ### Mathématiques
 
-**6ᵉ** ⬜ Nombres entiers et décimaux · ⬜ Addition, soustraction, multiplication · ⬜ Division · ⬜ Fractions · ⬜ Proportionnalité · ⬜ Droites, segments, cercles · ⬜ Angles · ⬜ Symétrie axiale · ⬜ Figures usuelles · ⬜ Périmètres et aires · ⬜ Volumes et unités · ⬜ Repérage · ⬜ Données et graphiques · ⬜ Programmation
+**6ᵉ** ✅ Nombres entiers et décimaux · ⬜ Addition, soustraction, multiplication · ⬜ Division · ⬜ Fractions · ⬜ Proportionnalité · ⬜ Droites, segments, cercles · ⬜ Angles · ⬜ Symétrie axiale · ⬜ Figures usuelles · ⬜ Périmètres et aires · ⬜ Volumes et unités · ⬜ Repérage · ⬜ Données et graphiques · ⬜ Programmation
 
 **5ᵉ** ⬜ Priorités opératoires · ⬜ Nombres relatifs (addition, soustraction) · ⬜ Fractions · ⬜ Calcul littéral · ⬜ Proportionnalité et pourcentages · ⬜ Triangles · ⬜ Parallélogrammes · ⬜ Symétrie centrale · ⬜ Aires et périmètres · ⬜ Prismes et cylindres · ⬜ Repérage dans le plan · ⬜ Statistiques · ⬜ Probabilités
 
