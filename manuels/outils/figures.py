@@ -46,7 +46,30 @@ def frise(etapes, sauts, larg=None, leg=''):
               f'<path d="M{z-13} {y-13}L{z-3} {y-9}L{z-6} {y-19}" fill="none" stroke="{BLUE}" stroke-width="1.8"/>', T((x + z) / 2, y - 37, t, BLUE, 13, w=700)]
     return svg(X[-1] + 50, 96, o, leg)
 
-def repere(x0, x1, y0, y1, pts=None, u=22, courbe=None, nuage=None, px=1, py=1, lx='', ly='', leg='', seg=None, ux=None, uy=None, pas_lab=1):
+def boite(x, y, txt, s=11, a='middle', w=500):
+    """rectangle occupé par un texte (approché)"""
+    l = sum(.33 if c in "()., ;:'|₁₂₃il" else .62 for c in txt) * s * (1.05 if w >= 600 else 1)
+    g = x - (l if a == 'end' else l / 2 if a == 'middle' else 0)
+    return g, y - .76 * s, g + l, y + .08 * s
+
+def ecart(bt, poly):
+    """distance entre un rectangle et une ligne brisée (0 si elle le traverse)"""
+    d = 1e9
+    for (xa, ya), (xb, yb) in zip(poly, poly[1:]):
+        m = max(1, int(math.hypot(xb - xa, yb - ya) / 1.5))
+        for i in range(m + 1):
+            x, y = xa + (xb - xa) * i / m, ya + (yb - ya) * i / m
+            d = min(d, math.hypot(max(bt[0] - x, 0, x - bt[2]), max(bt[1] - y, 0, y - bt[3])))
+    return d
+
+def placer(cands, polys, pris, s=10.5, mini=1.8, w=500):
+    """première position (x, y, txt, ancre) dont le texte ne touche ni un tracé ni un autre texte ; None sinon"""
+    for x, y, t, a in cands:
+        b = boite(x, y, t, s, a, w)
+        if all(ecart(b, q) >= mini for q in polys) and all(b[2] < p[0] or p[2] < b[0] or b[3] < p[1] or p[3] < b[1] for p in pris):
+            pris.append(b); return x, y, t, a
+
+def repere(x0, x1, y0, y1, pts=None, u=22, courbe=None, nuage=None, px=1, py=1, lx='', ly='', leg='', seg=None, ux=None, uy=None, pas_lab=1, polys=(), pris=None):
     """Repère orthogonal. px, py : valeur d'une graduation. courbe : liste de points reliés ; nuage : points sans nom."""
     ux, uy = ux or u, uy or u
     G, B = (38 if x0 >= 0 else 14), 24
@@ -60,13 +83,19 @@ def repere(x0, x1, y0, y1, pts=None, u=22, courbe=None, nuage=None, px=1, py=1, 
     o += [L(X(x0), Y(ay), X(x1) + 9, Y(ay), w=1.8), L(X(ax), Y(y0), X(ax), Y(y1) - 9, w=1.8)]
     o += [f'<path d="M{X(x1)+4:.1f} {Y(ay)-4:.1f}L{X(x1)+10:.1f} {Y(ay):.1f}L{X(x1)+4:.1f} {Y(ay)+4:.1f}M{X(ax)-4:.1f} {Y(y1)-4:.1f}L{X(ax):.1f} {Y(y1)-10:.1f}L{X(ax)+4:.1f} {Y(y1)-4:.1f}" fill="none" stroke="{INK}" stroke-width="1.6"/>']
     base, o = o, []; f = lambda v: n(int(v) if v == int(v) else float(v))
+    traces = list(polys) + ([[(X(a), Y(b)) for a, b in courbe]] if courbe else []) + [[(X(a[0]), Y(a[1])), (X(b[0]), Y(b[1]))] for a, b in seg or []]
+    pris = [] if pris is None else pris
+    def mettre(c, s=10.5, w=500):
+        r = placer(c, traces, pris, s, w=w)
+        if r: o.append(T(r[0], r[1], r[2], s=s, a=r[3], w=w))
+        else: print('  ! graduation sans place :', c[0][2])
     for i in range(0, round((x1 - x0) / px) + 1, pas_lab):
         v = x0 + i * px
-        if v != 0 or x0 >= 0: o.append(T(X(v), Y(ay) + 14, f(v), s=10.5))
+        if v != 0 or x0 >= 0: mettre([(X(v) + d, Y(ay) + h, f(v), 'middle') for h, d in ((14, 0), (14, 4), (14, -4), (14, 7), (14, -7), (-6, 0), (-6, 5), (-6, -5), (-6, 8), (-6, -8))])
     for j in range(round((y1 - y0) / py) + 1):
         v = y0 + j * py
-        if v != 0: o.append(T(X(ax) - 6, Y(v) + 4, f(v), s=10.5, a='end'))
-    if x0 < 0: o.append(T(X(0) - 6, Y(0) + 14, 'O', s=11, a='end', w=700))
+        if v != 0: mettre([(X(ax) - 6, Y(v) + 4 + d, f(v), 'end') for d in (0, -4, 4)] + [(X(ax) + e, Y(v) + 4 + d, f(v), 'start') for e in (6, 3) for d in (0, -4, 4, -7, 7)] + [(X(ax) - 3, Y(v) + 4 + d, f(v), 'end') for d in (0, -4, 4, -7, 7)])
+    if x0 < 0: mettre([(X(0) - 6, Y(0) + 14, 'O', 'end'), (X(0) + 6, Y(0) + 14, 'O', 'start'), (X(0) - 6, Y(0) - 6, 'O', 'end'), (X(0) + 6, Y(0) - 6, 'O', 'start'), (X(0) - 5, Y(0) + 20, 'O', 'end'), (X(0) + 5, Y(0) + 20, 'O', 'start')], 11, 700)
     if lx: o.append(T(W - 2, Y(ay) - 7, lx, s=11, a='end', w=600))
     if ly: o.append(T(X(ax) + 8, 12, ly, s=11, a='start', w=600))
     grad, o = [_halo(t).replace('stroke-width="4"', 'stroke-width="2.4"') for t in o], base   # les nombres passent par-dessus les tracés, sur fond blanc
@@ -82,7 +111,7 @@ def geo(P, segs=(), pol=(), droit=(), egal=(), angles=(), cercles=(), noms=None,
     """Figure de géométrie. P = {nom: (x, y)} (y vers le haut, unité = k px).
     segs/pointilles/droites : 'AB' ou ('A','B') ; pol : 'ABC' ; droit : 'ABC' (angle droit en B) ;
     egal : ('AB', nb de traits) ; angles : ('ABC', texte, couleur) ; cercles : ('O', rayon) ; textes : (x, y, texte, couleur)."""
-    cx = [p[0] for p in P.values()] + [P[c][0] + s * r for c, r in cercles for s in (-1, 1)] + [t[0] for t in textes]
+    cx = [p[0] for p in P.values()] + [P[c][0] + s * r for c, r in cercles for s in (-1, 1)] + [t[0] + s * max(0, 3.6 * len(re.sub('<[^>]+>', '', str(t[2]))) - 18) / k for t in textes for s in (-1, 1)]
     cy = [p[1] for p in P.values()] + [P[c][1] + s * r for c, r in cercles for s in (-1, 1)] + [t[1] for t in textes]
     x0, y1 = min(cx), max(cy); W = (max(cx) - x0) * k + 2 * m; H = (y1 - min(cy)) * k + 2 * m
     X = lambda p: (m + (p[0] - x0) * k, m + (y1 - p[1]) * k)

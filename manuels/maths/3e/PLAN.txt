@@ -1,0 +1,7 @@
+Maths 3e : programme de cycle 4 (2020), attendus de fin d'année de 3e.
+01 arithmétique · 02 calcul numérique · 03 développer · 04 factoriser · 05 équations
+06 notion de fonction · 07 fonctions linéaires et pourcentages · 08 fonctions affines
+09 Thalès · 10 triangles semblables · 11 trigonométrie
+12 homothétie · 13 rotation, frises et pavages · 14 agrandissement et réduction · 15 sphère et boule
+16 grandeurs composées · 17 statistiques · 18 probabilités · 19 algorithmique et programmation
+Hors programme : inéquations, systèmes d'équations.
