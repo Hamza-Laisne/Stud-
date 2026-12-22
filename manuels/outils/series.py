@@ -182,6 +182,19 @@ def _(r):
     if a == 90: a = 91
     return f'§Un des angles mesure {a}°.', f'§{a}° (opposé par le sommet), {180 - a}° et {180 - a}° (supplémentaires).'
 
+@gen('bissect')
+def _(r):
+    a = r.choice(range(10, 180, 2))
+    if r.random() < .5: return f'§L’angle mesure {a}°. Mesure de chacun des deux angles obtenus ?', f'§{a} ÷ 2 = {tf(D(a) / 2)}°'
+    return f'§Chacun des deux angles obtenus mesure {a // 2}°. Mesure de l’angle de départ ?', f'§{a // 2} × 2 = {a // 2 * 2}°'
+
+@gen('equid')
+def _(r):
+    x = dec(r, 2, 12, 1); y = x if r.random() < .5 else x + dec(r, 1, 3, 1) * r.choice([1, -1])
+    if y <= 0: y = x
+    rep = 'oui, car il est à égale distance de A et de B' if x == y else 'non, car il n’est pas à égale distance de A et de B'
+    return f'§MA = {tf(x)} cm et MB = {tf(y)} cm. M est-il sur la médiatrice de [AB] ?', f'§{rep.capitalize()}.'
+
 def serie(typ, n, graine, par=8, titre='Série'):
     r = random.Random(graine); out = []
     for i in range(n):
