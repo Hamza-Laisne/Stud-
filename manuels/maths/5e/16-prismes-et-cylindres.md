@@ -305,7 +305,7 @@ On roule une feuille rectangulaire de $20$ cm sur $30$ cm pour former la surface
 
 ::: corrige
 - **Le côté de $30$ cm devient le périmètre** : rayon $30 \div (2\pi) \approx 4{,}77$ cm, hauteur $20$ cm. Volume : environ $\pi \times 4{,}77^2 \times 20 \approx 1\,430$ cm³.
-- **Le côté de $20$ cm devient le périmètre** : rayon $20 \div (2\pi) \approx 3{,}18$ cm, hauteur $30$ cm. Volume : environ $\pi \times 3{,}18^2 \times 30 \approx 953$ cm³.
+- **Le côté de $20$ cm devient le périmètre** : rayon $20 \div (2\pi) \approx 3{,}18$ cm, hauteur $30$ cm. Volume : environ $\pi \times 3{,}18^2 \times 30 \approx 950$ cm³.
 
 Le cylindre le plus large (et le plus bas) a le plus grand volume : le rayon compte **au carré**.
 :::
