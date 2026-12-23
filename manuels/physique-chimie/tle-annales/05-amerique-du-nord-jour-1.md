@@ -5,7 +5,7 @@ matiere: physique-chimie
 numero: 5
 type: sujet
 epreuve: bac
-compte: 3 h 30 · 20 points · 3 exercices · calculatrice autorisée
+compte: 3 h 30 · 20 points · 3 exercices · calculatrice autorisée
 objectifs: Acide-base et titrage | Mécanismes | Effet photoélectrique | Panneau solaire | Lancer dans le champ de pesanteur
 ---
 
@@ -20,7 +20,7 @@ Cet exercice s’intéresse tout d’abord au captage du dioxyde de carbone par 
 
 **Données pour tout l’exercice :**
 
-- Masse molaire de la molécule d’éthanolamine : $M$(C₂H₇NO) = 61,0 g⋅mol⁻¹ ;
+- Masse molaire de la molécule d’éthanolamine : $M$(C₂H₇NO) = 61,0 g⋅mol⁻¹ ;
 - Densité des solutions aqueuses d’éthanolamine : $d = 1{,}0$ ;
 - Masse volumique de l’eau : $ρ_{\mathrm{eau}} = 1{,}00$ g⋅mL⁻¹ ;
 - Couple acide-base de l’éthanolamine : C₂H₈NO⁺(aq) / C₂H₇NO(aq) ;
@@ -46,7 +46,7 @@ Cette transformation est non-totale.
 **Q.1.** Reproduire, sur la copie, la formule topologique de la molécule d’éthanolamine. Entourer les groupes caractéristiques de la molécule puis nommer les familles fonctionnelles associées.
 On considère un volume $V = 1{,}0$ L d’une solution d’éthanolamine à 20 % en masse.
 
-**Q.2.** Vérifier que la valeur de la concentration en quantité de matière $C$ de la solution aqueuse d’éthanolamine à 20 % est de 3,3 mol⋅L⁻¹.
+**Q.2.** Vérifier que la valeur de la concentration en quantité de matière $C$ de la solution aqueuse d’éthanolamine à 20 % est de 3,3 mol⋅L⁻¹.
 La mesure du pH de la solution donne pH = 11.
 
 **Q.3.** Représenter le diagramme de prédominance du couple acide-base de l’éthanolamine.
@@ -81,14 +81,14 @@ On s'intéresse à une partie du mécanisme réactionnel de la réaction de capt
 L’éthanolamine peut s’altérer au fil du temps, entraînant une diminution progressive de sa concentration. Un technicien souhaite s’assurer que la solution aqueuse S d’éthanolamine dont il dispose peut être utilisée pour le captage du dioxyde de carbone. Pour cela, il réalise un titrage pH-métrique.
 La solution S est préalablement diluée 50 fois. La solution obtenue est notée S₅₀.
 
-**Q.11.** Choisir le matériel qui permet de préparer 250,0 mL de solution S₅₀ à partir de la solution S en justifiant la verrerie choisie.
+**Q.11.** Choisir le matériel qui permet de préparer 250,0 mL de solution S₅₀ à partir de la solution S en justifiant la verrerie choisie.
 Verrerie à disposition :
 
-- Béchers : 50 mL, 100 mL, 250 mL ;
-- Pipettes jaugées : 5,0 mL, 10,0 mL, 20,0 mL ;
-- Pipettes graduées : 5,0 mL, 10,0 mL ;
-- Éprouvettes graduées : 20 mL, 100 mL, 250 mL ;
-- Fioles jaugées : 50,0 mL, 100,0 mL, 250,0 mL.
+- Béchers : 50 mL, 100 mL, 250 mL ;
+- Pipettes jaugées : 5,0 mL, 10,0 mL, 20,0 mL ;
+- Pipettes graduées : 5,0 mL, 10,0 mL ;
+- Éprouvettes graduées : 20 mL, 100 mL, 250 mL ;
+- Fioles jaugées : 50,0 mL, 100,0 mL, 250,0 mL.
 
 Le technicien dose par titrage avec suivi pH-métrique un volume $V_{B} = 25{,}0$ mL de solution diluée S₅₀. La solution titrante est de l’acide chlorhydrique de concentration $C_{A} = 0{,}10$ mol∙L⁻¹. La figure 1 ci-dessous présente l’évolution du pH du milieu réactionnel en fonction du volume versé de solution titrante.
 L’équation de la réaction modélisant la transformation observée durant le dosage par titrage est : C₂H₇NO (aq) + H₃O⁺ (aq) → C₂H₈NO⁺ (aq) + H₂O (ℓ)
@@ -120,9 +120,9 @@ La concentration en éthanolamine influence l’efficacité du captage : une con
 Le méthanol (CH₃OH) peut être obtenu par réaction entre le dioxyde de carbone et le dihydrogène ; il se forme également de l’eau. La transformation est totale.
 
 **Q.16.** Écrire l’équation de la réaction modélisant la formation du méthanol.
-En France, le projet EDF-Hynovi prévoit la fabrication de 200 000 tonnes de méthanol de synthèse par an à partir du CO₂ d’une cimenterie. La quantité de dihydrogène nécessaire est de 37 500 tonnes. Pour produire le dihydrogène, l’usine prévoit d’utiliser des électrolyseurs dont la puissance totale est de 330 MW. L’énergie nécessaire à la production d’un kilogramme de dihydrogène est de 55 kW·h.
+En France, le projet EDF-Hynovi prévoit la fabrication de 200 000 tonnes de méthanol de synthèse par an à partir du CO₂ d’une cimenterie. La quantité de dihydrogène nécessaire est de 37 500 tonnes. Pour produire le dihydrogène, l’usine prévoit d’utiliser des électrolyseurs dont la puissance totale est de 330 MW. L’énergie nécessaire à la production d’un kilogramme de dihydrogène est de 55 kW·h.
 
-**Q.17.** Déterminer la durée nécessaire à la production des 37 500 tonnes de dihydrogène.
+**Q.17.** Déterminer la durée nécessaire à la production des 37 500 tonnes de dihydrogène.
 
 **Q.18.** En déduire si la puissance des électrolyseurs est suffisante pour la production attendue.
 
@@ -161,7 +161,7 @@ $\tau$ est très inférieur à $1$ : la réaction avec l’eau est très peu ava
 
 **Q.10.**
 
-<figure class="fig off"><svg viewBox="0 0 458.1 68.3" style="width:389pt;max-width:100%;overflow:visible" font-family="Inter"><image href="fig:05-etape1.png" width="458.1" height="68.3"/><defs><marker id="fa5" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#C026D3"/></marker></defs><path d="M94.7 45.9Q145.7 75.9 192.7 44.9" fill="none" stroke="#C026D3" stroke-width="1.5" marker-end="url(#fa5)"/><path d="M177.7 34.9Q168.7 17.9 159.7 30.9" fill="none" stroke="#C026D3" stroke-width="1.5" marker-end="url(#fa5)"/></svg></figure>
+<figure class="fig off"><svg viewBox="0 0 458.1 68.3" style="width:389pt;max-width:100%;overflow:visible" font-family="Inter"><image href="fig:05-etape1.png" width="458.1" height="68.3"/><defs><marker id="fa5" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#C026D3"/></marker></defs><path d="M94.7 45.9Q145.7 75.9 192.7 44.9" fill="none" stroke="#C026D3" stroke-width="1.5" marker-end="url(#fa5)"/><path d="M177.7 34.9Q168.7 17.9 159.7 30.9" fill="none" stroke="#C026D3" stroke-width="1.5" marker-end="url(#fa5)"/></svg></figure>
 
 
 
@@ -169,13 +169,13 @@ L’atome d’azote porte un doublet non liant : c’est un site donneur d’él
 Le carbone ne peut pas former plus de quatre liaisons : un doublet d’une double liaison C=O bascule vers l’atome d’oxygène, qui porte alors une charge négative.
 
 **Q.11.** Lors d’une dilution, la quantité de matière se conserve. Pour un facteur $50$, le volume à prélever est $\dfrac{250{,}0}{50} = 5{,}0$ mL.
-On prélève $5{,}0$ mL de solution S avec la **pipette jaugée de 5,0 mL**, après en avoir versé un peu dans un bécher de $50$ mL. On verse ce volume dans la **fiole jaugée de 250,0 mL**, puis on complète avec de l’eau distillée jusqu’au trait de jauge. La verrerie jaugée est la plus précise : c’est elle qu’il faut pour une dilution.
+On prélève $5{,}0$ mL de solution S avec la **pipette jaugée de 5,0 mL**, après en avoir versé un peu dans un bécher de $50$ mL. On verse ce volume dans la **fiole jaugée de 250,0 mL**, puis on complète avec de l’eau distillée jusqu’au trait de jauge. La verrerie jaugée est la plus précise : c’est elle qu’il faut pour une dilution.
 
 **Q.12.** À l’équivalence, les réactifs titré et titrant ont été introduits dans les proportions stœchiométriques : ils sont tous les deux entièrement consommés.
 
 **Q.13.** On utilise la courbe de la dérivée $\dfrac{\mathrm{d}(\mathrm{pH})}{\mathrm{d}V}$. Le pH chute brutalement à l’équivalence, donc la dérivée y passe par un minimum. On lit l’abscisse de ce minimum : $V_{\mathrm{E}} \approx 14{,}3$ mL.
 
-<figure class="fig off"><svg viewBox="0 0 524.3 215.7" style="width:341pt;max-width:100%;overflow:visible" font-family="Inter"><image href="fig:05-titrage.png" width="524.3" height="215.7"/><path d="M307.1 9.7L307.1 196.2" fill="none" stroke="#C026D3" stroke-width="1.8" stroke-dasharray="5 3"/><text x="303.1" y="189.7" text-anchor="end" font-size="11" font-weight="700" fill="#C026D3" stroke="#fff" stroke-width="3.5" paint-order="stroke">V<tspan dy="3" font-size="8">E</tspan><tspan dy="-3"> ≈ 14,3 mL</tspan></text></svg></figure>
+<figure class="fig off"><svg viewBox="0 0 524.3 215.7" style="width:341pt;max-width:100%;overflow:visible" font-family="Inter"><image href="fig:05-titrage.png" width="524.3" height="215.7"/><path d="M307.1 9.7L307.1 196.2" fill="none" stroke="#C026D3" stroke-width="1.8" stroke-dasharray="5 3"/><text x="303.1" y="189.7" text-anchor="end" font-size="11" font-weight="700" fill="#C026D3" stroke="#fff" stroke-width="3.5" paint-order="stroke">V<tspan dy="3" font-size="8">E</tspan><tspan dy="-3"> ≈ 14,3 mL</tspan></text></svg></figure>
 
 
 
@@ -243,7 +243,7 @@ On éclaire la plaque de zinc avec une radiation de longueur d’onde $λ = 250$
 
 - Puissance lumineuse reçue : $P_{\mathrm{lum}} = E \times S$, avec $E$ l’éclairement en W∙m⁻² et $S$ la surface utile du convertisseur en m².
 
-Les cellules photovoltaïques installées sur le toit des habitations fonctionnent grâce à l’effet photoélectrique. Un particulier souhaite poser des panneaux sur sa toiture afin de diminuer sa facture d’électricité. Un installateur lui propose des panneaux rectangulaires de 1 346 mm de longueur et 1 112 mm de largeur.
+Les cellules photovoltaïques installées sur le toit des habitations fonctionnent grâce à l’effet photoélectrique. Un particulier souhaite poser des panneaux sur sa toiture afin de diminuer sa facture d’électricité. Un installateur lui propose des panneaux rectangulaires de 1 346 mm de longueur et 1 112 mm de largeur.
 Les graphiques de la figure 2 représentent, pour différents éclairements, l’évolution de l’intensité $I$ et de la puissance électrique $P$ fournis par le panneau en fonction de la tension $U$ aux bornes du panneau :
 
 <figure class="fig off"><svg viewBox="0 0 258.4 273.6" style="width:245pt;max-width:100%;overflow:visible" font-family="Inter"><image href="fig:05-panneau.png" width="258.4" height="273.6"/></svg><figcaption>Figure 2 – Caractéristiques du panneau photovoltaïque</figcaption></figure>
@@ -251,8 +251,8 @@ Les graphiques de la figure 2 représentent, pour différents éclairements, l�
 
 
 
-**Q.8.** Calculer la valeur du rendement d’un panneau photovoltaïque dans les conditions optimales de fonctionnement, pour un éclairement moyen de 800 W⋅m⁻².
-La consommation annuelle de ce particulier est de 7 500 kW⋅h. Il souhaite que la moitié de cette consommation soit couverte par les panneaux photovoltaïques. Le rendement moyen annuel de chaque panneau est d’environ 10 %.
+**Q.8.** Calculer la valeur du rendement d’un panneau photovoltaïque dans les conditions optimales de fonctionnement, pour un éclairement moyen de 800 W⋅m⁻².
+La consommation annuelle de ce particulier est de 7 500 kW⋅h. Il souhaite que la moitié de cette consommation soit couverte par les panneaux photovoltaïques. Le rendement moyen annuel de chaque panneau est d’environ 10 %.
 
 **Q.9.** Déterminer le nombre de panneaux à installer, sachant que l’énergie surfacique moyenne reçue chaque jour est d’environ 4,1 kW⋅h⋅m⁻² dans la région. Commenter le résultat.
 *Le candidat est invité à prendre des initiatives et à présenter la démarche suivie, même si elle n'a* *pas abouti. La démarche est évaluée et nécessite d'être correctement présentée.*
@@ -292,7 +292,7 @@ $\eta = \dfrac{P_{\mathrm{max}}}{P_{\mathrm{lum}}} = \dfrac{140}{1\,200} \approx
 
 #### Exercice La Wemba-mania {5 points}
 Victor Wembanyama, célèbre joueur français de basket, évoluait au Metropolitans 92 lors du championnat 2022-2023 lorsqu’il a effectué ce lancer franc au cours d’un match contre Monaco (voir figure 1).
-Au basket, les joueurs doivent marquer un panier en se tenant derrière la ligne de lancer franc située à 4,2 m du centre du panier.
+Au basket, les joueurs doivent marquer un panier en se tenant derrière la ligne de lancer franc située à 4,2 m du centre du panier.
 On étudie dans cet exercice cette phase de jeu. L’analyse sera menée dans le référentiel terrestre supposé galiléen. On s’intéresse à la trajectoire du centre d’inertie G du ballon. On considère que le ballon, de masse $m$, est uniquement soumis à son poids.
 
 <figure class="fig off"><svg viewBox="0 0 289.9 244.5" style="width:275pt;max-width:100%;overflow:visible" font-family="Inter"><image href="fig:05-chrono.png" width="289.9" height="244.5"/></svg><figcaption>Figure 1 – Chronophotographie du lancer franc</figcaption></figure>

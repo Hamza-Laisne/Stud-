@@ -5,7 +5,7 @@ matiere: physique-chimie
 numero: 4
 type: sujet
 epreuve: bac
-compte: 3 h 30 · 20 points · 3 exercices · calculatrice autorisée
+compte: 3 h 30 · 20 points · 3 exercices · calculatrice autorisée
 objectifs: Son et atténuation | Loi de Newton | Écoulement et chute | Titrage et cinétique | Électrolyse
 ---
 
@@ -55,7 +55,7 @@ Cette partie du bâtiment va bénéficier de travaux d’isolation phonique, com
 
 D’après la norme NFS32-001, les sirènes sont réparties par classe, selon leur niveau d’intensité sonore mesuré à 2,0 mètres, comme indiqué sur le tableau de la figure 4.
 
-<table class="tab "><tr><th>Classe de la sirène</th><th>A</th><th>B</th><th>C</th><th>D</th></tr><tr><td>Niveau d’intensité sonore mesuré à 2,0 m</td><td>&lt; 90 dB</td><td>de 90 dB à 105 dB</td><td>de 105 dB à 115 dB</td><td>&gt; 115 dB</td></tr></table>
+<table class="tab "><tr><th>Classe de la sirène</th><th>A</th><th>B</th><th>C</th><th>D</th></tr><tr><td>Niveau d’intensité sonore mesuré à 2,0 m</td><td>&lt; 90 dB</td><td>de 90 dB à 105 dB</td><td>de 105 dB à 115 dB</td><td>&gt; 115 dB</td></tr></table>
 
 <p class="fleg">Figure 4. Niveau d’intensité sonore du son émis par une sirène selon sa classe</p>
 
@@ -69,7 +69,7 @@ Niveaux d’intensité sonore : $L_2 = L_1 - 20 \log\left(\dfrac{d_2}{d_1}\right
 - $L_{2}$ : niveau d’intensité sonore, en dB, à la distance $d_{2}$, en m, de la source.
 
 
-**Q3.** Calculer la valeur du niveau d’intensité sonore, noté $L$, mesuré à 2,0 m, du son émis par la sirène à installer, puis déterminer sa classe.
+**Q3.** Calculer la valeur du niveau d’intensité sonore, noté $L$, mesuré à 2,0 m, du son émis par la sirène à installer, puis déterminer sa classe.
 
 
 **2. Le sprinkler, un dispositif d’extinction automatique**
@@ -157,7 +157,7 @@ Quelques dizaines de secondes après le début d’un violent incendie, des fum�
 
 Le but de cette partie est d’étudier la portée d’une lance à incendie dont les caractéristiques principales sont données dans la documentation présentée figure 7.
 
-<table class="tab "><tr><td>Débit volumique maximal</td><td>500 L·min⁻¹ (réglable par bague tournante)</td></tr><tr><td>Portée maximale</td><td>40 m pour une pression d’entrée de 8 bar</td></tr><tr><td>Masse</td><td>1,9 kg</td></tr><tr><td>Matériaux</td><td>aluminium anodisé, nylon, caoutchouc</td></tr></table>
+<table class="tab "><tr><td>Débit volumique maximal</td><td>500 L·min⁻¹ (réglable par bague tournante)</td></tr><tr><td>Portée maximale</td><td>40 m pour une pression d’entrée de 8 bar</td></tr><tr><td>Masse</td><td>1,9 kg</td></tr><tr><td>Matériaux</td><td>aluminium anodisé, nylon, caoutchouc</td></tr></table>
 
 <p class="fleg">Figure 7. Caractéristiques de la lance à mains EFE-EUROJET-500 (d’après https://www.motopompe-incendie.com)</p>
 
@@ -170,8 +170,8 @@ Le but de cette partie est d’étudier la portée d’une lance à incendie don
 **Données**
 
 - le débit volumique d’écoulement d’un fluide dans un tube, noté $D_{\mathrm{V}}$, exprimé en m³·s⁻¹, est lié à la vitesse du fluide, notée $v$, exprimée en m·s⁻¹, et à la section, notée $S$, exprimée en m², du tube d’écoulement par la relation $D_{\mathrm{V}} = S \cdot v$ ;
-- 1 bar = $10^{5}$ Pa ;
-- la lance à incendie est fixée à l’extrémité d’un tuyau cylindrique de 45 mm de diamètre et dont la section au point A (figure 8) vaut : $S_{\mathrm{A}} = 1{,}6\times 10^{-3}$ m² ;
+- 1 bar = $10^{5}$ Pa ;
+- la lance à incendie est fixée à l’extrémité d’un tuyau cylindrique de 45 mm de diamètre et dont la section au point A (figure 8) vaut : $S_{\mathrm{A}} = 1{,}6\times 10^{-3}$ m² ;
 - lors de l’écoulement permanent et incompressible d’un fluide, la relation de Bernoulli sur une ligne de courant entre deux points A et B s’écrit :
 
 $$\dfrac{1}{2}\rho \cdot v_{\mathrm{A}}^2 + \rho \cdot g \cdot z_{\mathrm{A}} + P_{\mathrm{A}} = \dfrac{1}{2}\rho \cdot v_{\mathrm{B}}^2 + \rho \cdot g \cdot z_{\mathrm{B}} + P_{\mathrm{B}}$$
@@ -290,7 +290,7 @@ Le but de cet exercice est de contrôler la teneur de ce principe actif dans un 
 
 **Données**
 
-- masse molaire du paracétamol : $M$(C₈H₉NO₂) = 151 g·mol⁻¹ ;
+- masse molaire du paracétamol : $M$(C₈H₉NO₂) = 151 g·mol⁻¹ ;
 - conductivités ioniques molaires $λ$ de quelques ions à 25 °C :
 
 <table class="tab "><tr><th>Ion</th><th>Na⁺</th><th>OH⁻</th><th>C₈H₈NO₂⁻</th></tr><tr><td>$\lambda$ (S·m²·mol⁻¹)</td><td>$5{,}01 \times 10^{-3}$</td><td>$19{,}8 \times 10^{-3}$</td><td>$1{,}7 \times 10^{-3}$</td></tr></table>
@@ -307,7 +307,7 @@ Le but de cet exercice est de contrôler la teneur de ce principe actif dans un 
 
 
 **Q1.** Écrire la formule semi-développée du paracétamol, puis entourer et nommer les groupes caractéristiques présents dans cette molécule.
-On souhaite contrôler la teneur en paracétamol dans un sachet dont la notice indique qu’il contient 500 mg de paracétamol. On réalise pour cela un titrage avec suivi conductimétrique :
+On souhaite contrôler la teneur en paracétamol dans un sachet dont la notice indique qu’il contient 500 mg de paracétamol. On réalise pour cela un titrage avec suivi conductimétrique :
 
 - on dissout le contenu d’un sachet de paracétamol, de formule chimique brute C₈H₉NO₂, dans un grand volume d’eau distillée ;
 - on titre la solution obtenue par une solution titrante d’hydroxyde de sodium (Na⁺(aq)+OH⁻(aq)) dont la concentration en quantité de matière apportée, notée $C$, a pour valeur $C = 0{,}250$ mol·L⁻¹.
@@ -340,7 +340,7 @@ notée $m_{\mathrm{mes}}$, à la valeur de référence, notée $m_{\mathrm{ref}}
 **2. Étude cinétique**
 
 L’efficacité du paracétamol dépend de sa concentration dans le sang qui diminue progressivement au cours du temps car le paracétamol est transformé en différents produits. L’un d’eux est toxique et ne doit pas être présent de façon excessive dans l’organisme. Il est donc recommandé de ne pas dépasser un gramme de paracétamol par prise, en respectant un intervalle d’au moins six heures entre deux prises.
-On se propose de vérifier si l’on peut expliquer ces recommandations à partir de l’évolution de la concentration de paracétamol dans le sang à la suite de la prise d’un comprimé en contenant 1 g. On considère que :
+On se propose de vérifier si l’on peut expliquer ces recommandations à partir de l’évolution de la concentration de paracétamol dans le sang à la suite de la prise d’un comprimé en contenant 1 g. On considère que :
 
 - la valeur maximale de la concentration du paracétamol dans le sang est égale à 132 µmol·L⁻¹ ;
 - l’évolution de la concentration en paracétamol dans le sang suit ensuite une loi de vitesse d’ordre 1.
@@ -366,7 +366,7 @@ L’évolution temporelle de la concentration en quantité de matière de parac�
 
 
 **Q8.** En utilisant la courbe de la figure 1, montrer sans calcul que la vitesse de disparition du paracétamol diminue au cours du temps.
-La date $t = 0$ h correspond au pic de concentration en quantité de matière de paracétamol dans le sang. On considère que ce pic est atteint 30 minutes après la prise unique de 1 g de paracétamol et que l’effet antalgique du paracétamol sur un individu s’atténue fortement lorsque sa concentration en masse dans le sang devient inférieure à $c_{\mathrm{lim}} = 8$ mg·L⁻¹.
+La date $t = 0$ h correspond au pic de concentration en quantité de matière de paracétamol dans le sang. On considère que ce pic est atteint 30 minutes après la prise unique de 1 g de paracétamol et que l’effet antalgique du paracétamol sur un individu s’atténue fortement lorsque sa concentration en masse dans le sang devient inférieure à $c_{\mathrm{lim}} = 8$ mg·L⁻¹.
 
 **Q9.** Déterminer la valeur de la durée nécessaire pour que la valeur limite $c_{\mathrm{lim}}$ soit atteinte depuis la prise du médicament. Expliquer l’écart avec les recommandations indiquées sur la notice.
 *Le candidat est invité à prendre des initiatives et à présenter correctement sa* *démarche, même non aboutie, car elle sera évaluée.*
@@ -388,7 +388,7 @@ La date $t = 0$ h correspond au pic de concentration en quantité de matière de
 
 **Q3.** On trace les deux droites qui passent par les points éloignés du changement de pente. L’abscisse de leur intersection est le volume équivalent : $V_{\mathrm{E}} \approx 13{,}7$ mL.
 
-<figure class="fig off"><svg viewBox="0 0 444.8 252.3" style="width:320pt;max-width:100%;overflow:visible" font-family="Inter"><image href="fig:04-annexe1.png" width="444.8" height="252.3"/><path d="M41.2 223.5L303.0 147.9" fill="none" stroke="#2454FF" stroke-width="1.8"/><path d="M213.2 190.7L419.7 25.7" fill="none" stroke="#E4572E" stroke-width="1.8"/><path d="M246.1 164.3L246.1 225.4" fill="none" stroke="#C026D3" stroke-width="1.8" stroke-dasharray="5 3"/><text x="250.1" y="219.0" text-anchor="start" font-size="11" font-weight="700" fill="#C026D3" stroke="#fff" stroke-width="3.5" paint-order="stroke">V<tspan dy="3" font-size="8">E</tspan><tspan dy="-3"> ≈ 13,7 mL</tspan></text></svg></figure>
+<figure class="fig off"><svg viewBox="0 0 444.8 252.3" style="width:320pt;max-width:100%;overflow:visible" font-family="Inter"><image href="fig:04-annexe1.png" width="444.8" height="252.3"/><path d="M41.2 223.5L303.0 147.9" fill="none" stroke="#2454FF" stroke-width="1.8"/><path d="M213.2 190.7L419.7 25.7" fill="none" stroke="#E4572E" stroke-width="1.8"/><path d="M246.1 164.3L246.1 225.4" fill="none" stroke="#C026D3" stroke-width="1.8" stroke-dasharray="5 3"/><text x="250.1" y="219.0" text-anchor="start" font-size="11" font-weight="700" fill="#C026D3" stroke="#fff" stroke-width="3.5" paint-order="stroke">V<tspan dy="3" font-size="8">E</tspan><tspan dy="-3"> ≈ 13,7 mL</tspan></text></svg></figure>
 
 
 
@@ -432,14 +432,14 @@ Les matières biologiques d’origine humaine conduisent à la formation d’amm
 
 **2. L’ion hypochlorite au service de la désinfection**
 
-L’AFSSET (agence française de sécurité sanitaire environnementale et du travail) est chargée d’assurer la sécurité sanitaire des usagers des piscines. Elle recommande une concentration en masse en « chlore libre » comprise entre 2 et 4 mg·L⁻¹.
+L’AFSSET (agence française de sécurité sanitaire environnementale et du travail) est chargée d’assurer la sécurité sanitaire des usagers des piscines. Elle recommande une concentration en masse en « chlore libre » comprise entre 2 et 4 mg·L⁻¹.
 
 **Données**
 
-- masses molaires : $M$(HCℓO) = 52,5 g·mol⁻¹ ; $M$(CℓO⁻) = 51,5 g·mol⁻¹ ;
+- masses molaires : $M$(HCℓO) = 52,5 g·mol⁻¹ ; $M$(CℓO⁻) = 51,5 g·mol⁻¹ ;
 - couple acide-base associé à l’ion hypochlorite : HCℓO(aq) / CℓO⁻(aq) ;
 - p$K_{\mathrm{A}}$ du couple HCℓO(aq) / CℓO⁻(aq) : p$K_{\mathrm{A}} = 7{,}5$ à 25 °C ;
-- concentration standard : $c$° = 1 mol·L⁻¹.
+- concentration standard : $c$° = 1 mol·L⁻¹.
 
 L’acide hypochloreux est un acide au sens de Brönsted.
 
@@ -495,7 +495,7 @@ Une piscine neuve est équipée d’un électrolyseur fonctionnant sur le même 
 - constante d’Avogadro : $N_{A} = 6{,}02\times 10^{23}$ mol⁻¹;
 - charge électrique élémentaire : $e = 1{,}6\times 10^{-19}$ C ;
 - intensité du courant fourni par l’électrolyseur : $I = 5{,}0$ A ;
-- masses molaires : $M$(HCℓO) = 52,5 g·mol⁻¹ ; $M$(CℓO⁻) = 51,5 g·mol⁻¹ ;
+- masses molaires : $M$(HCℓO) = 52,5 g·mol⁻¹ ; $M$(CℓO⁻) = 51,5 g·mol⁻¹ ;
 - volume de la piscine : $V = 50$ m³.
 
 

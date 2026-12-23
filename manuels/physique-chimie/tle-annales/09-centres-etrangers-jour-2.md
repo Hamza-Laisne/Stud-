@@ -5,7 +5,7 @@ matiere: physique-chimie
 numero: 9
 type: sujet
 epreuve: bac
-compte: 3 h 30 · 20 points · 3 exercices · calculatrice autorisée
+compte: 3 h 30 · 20 points · 3 exercices · calculatrice autorisée
 objectifs: Cyclotron | Champ électrique | Radioactivité du fluor 18 | Titrage de l’acide azélaïque | Estérification
 ---
 
@@ -72,7 +72,7 @@ $$x(t) = \dfrac{1}{2} \times \dfrac{e \cdot U}{m \cdot d} \times t^2$$
 **Q.5.** Calculer la valeur de la vitesse $v_{\mathrm{sortie}}$ de l’ion H⁻ après le premier passage dans la zone accélératrice lorsque x($t$) = $d$.
 
 **Q.6.** Vérifier que l’énergie cinétique de l’ion H⁻ à la sortie de la zone accélératrice vaut $E_{C} = 1{,}0\times 10^{-14}$ J.
-À chaque passage entre les plaques, les particules gagnent une énergie cinétique égale à $1{,}0\times 10^{-14}$ J. Par contre, les particules n’acquièrent pas d’énergie cinétique dans les cavités. En sortie du cyclotron, les particules possèdent une énergie cinétique de 70 MeV.
+À chaque passage entre les plaques, les particules gagnent une énergie cinétique égale à $1{,}0\times 10^{-14}$ J. Par contre, les particules n’acquièrent pas d’énergie cinétique dans les cavités. En sortie du cyclotron, les particules possèdent une énergie cinétique de 70 MeV.
 
 **Q.7.** Calculer le nombre de tours complets que les particules ont effectués avant la sortie du cyclotron.
 *Pour cette question, le candidat est invité à prendre des initiatives et à présenter la démarche suivie,* *même si elle n’a pas abouti. La démarche est évaluée et doit être correctement présentée.*
@@ -112,11 +112,11 @@ $c$, la célérité des ondes électromagnétiques dans l’air et dans le vide,
 Les protons accélérés par le cyclotron permettent la production de radioisotopes comme le fluor 18. Le fluor 18 radioactif entre dans la composition du fluorodésoxyglucose (FDG), un traceur radioactif qui s’accumule dans les zones cancéreuses. La désintégration de ce traceur émet des photons. Ceux-ci sont captés et analysés grâce à une gamma-caméra, placée autour de la zone à étudier. La scintigraphie est réalisée dans un service hospitalier de médecine nucléaire, lors d’un examen en plusieurs étapes :
 
 - injection dans une veine d’une petite quantité du traceur radioactif ;
-- attente d’environ 1 h pour la diffusion et la fixation du traceur dans l’organisme ;
+- attente d’environ 1 h pour la diffusion et la fixation du traceur dans l’organisme ;
 
 - enregistrement et production de clichés de l’organe à étudier puis analyse de ces clichés. Cette étape dure environ 30 minutes ;
 
-- sortie du patient de l’hôpital 2 h après le début de l’examen.
+- sortie du patient de l’hôpital 2 h après le début de l’examen.
 
 Pour former le fluor 18, les protons H⁺ (dont la représentation symbolique est $\ce{^{1}_{1}H}$) accélérés par le cyclotron bombardent une cible riche en oxygène 18. Lors de cette réaction, un neutron (noté $\ce{^{1}_{0}n}$) est également produit.
 
@@ -125,7 +125,7 @@ Pour former le fluor 18, les protons H⁺ (dont la représentation symbolique es
 Le fluor 18 contenu dans le traceur radioactif se désintègre par radioactivité $β^{+}$.
 
 **Q.9.** Donner le nom et le symbole de la particule émise lors d’une désintégration radioactive $β^{+}$. Écrire l’équation de la transformation nucléaire qui correspond à cette désintégration.
-Cette désintégration est accompagnée de l’émission de photons dont l’énergie moyenne est de 511 keV.
+Cette désintégration est accompagnée de l’émission de photons dont l’énergie moyenne est de 511 keV.
 
 **Q.10.** Calculer la longueur d’onde correspondant à l’énergie moyenne transportée par le photon. Justifier alors l’utilisation d’une gamma-caméra pour analyser ce rayonnement.
 Pour la suite, on note $N_{0}$ le nombre de noyaux de fluor 18 contenu dans le traceur à l’instant $t = 0$ s, correspondant au moment de l’injection et on note $N(t)$, le nombre de noyaux de fluor 18 présent dans le corps du patient à la date $t$.
@@ -198,7 +198,7 @@ De plus, $N(0) = N_0 \times \mathrm{e}^0 = N_0$ : la condition initiale est resp
 
 **Q.12.** Le temps de demi-vie $t_{1/2}$ est la durée au bout de laquelle la moitié des noyaux radioactifs initialement présents se sont désintégrés. On cherche la date où il reste $50$ % des noyaux.
 
-<figure class="fig off"><svg viewBox="0 0 498.4 288.0" style="width:299pt;max-width:100%;overflow:visible" font-family="Inter"><image href="fig:09-decroissance.png" width="498.4" height="288.0"/><path d="M38.7 136.6L126.4 136.6L126.4 258.7" fill="none" stroke="#C026D3" stroke-width="2" stroke-dasharray="6 4"/><text x="132.4" y="239.2" text-anchor="start" font-size="15" font-weight="700" fill="#C026D3" stroke="#fff" stroke-width="3.5" paint-order="stroke">6 600 s</text></svg></figure>
+<figure class="fig off"><svg viewBox="0 0 498.4 288.0" style="width:299pt;max-width:100%;overflow:visible" font-family="Inter"><image href="fig:09-decroissance.png" width="498.4" height="288.0"/><path d="M38.7 136.6L126.4 136.6L126.4 258.7" fill="none" stroke="#C026D3" stroke-width="2" stroke-dasharray="6 4"/><text x="132.4" y="239.2" text-anchor="start" font-size="15" font-weight="700" fill="#C026D3" stroke="#fff" stroke-width="3.5" paint-order="stroke">6 600 s</text></svg></figure>
 
 
 
@@ -237,7 +237,7 @@ La formule de l’acide azélaïque est : HOOC – (CH₂)₇ – COOH.
 **Q.2.** Entourer le(s) groupe(s) caractéristique(s) et nommer les fonctions chimiques associées.
 
 **Q.3.** Exploiter les règles de nomenclature fournies pour nommer la molécule d’acide azélaïque en nomenclature officielle.
-L’acide azélaïque est un diacide faible noté AH₂. Ses deux acidités, marquées par la perte d’un premier proton H⁺ puis d’un second, peuvent être caractérisées par deux valeurs de p$K_{a}$ : p$K_{\mathrm{a1}} = 4{,}55$ et p$K_{\mathrm{a2}} = 5{,}50$.
+L’acide azélaïque est un diacide faible noté AH₂. Ses deux acidités, marquées par la perte d’un premier proton H⁺ puis d’un second, peuvent être caractérisées par deux valeurs de p$K_{a}$ : $\mathrm{p}K_{\mathrm{a1}} = 4{,}55$ et $\mathrm{p}K_{\mathrm{a2}} = 5{,}50$.
 
 **Q.4.** Établir le diagramme de prédominance de l’acide azélaïque.
 
@@ -253,7 +253,7 @@ Sur le site qui vend ce sérum, on peut lire la description suivante :
 
 Dans un premier temps, une solution diluée de sérum est préparée selon le protocole ci-dessous :
 
-- Verser la totalité du flacon, c’est-à-dire un volume $V_{\mathrm{sérum}} = 30{,}0$ mL, dans une fiole jaugée de 100,0 mL ;
+- Verser la totalité du flacon, c’est-à-dire un volume $V_{\mathrm{sérum}} = 30{,}0$ mL, dans une fiole jaugée de 100,0 mL ;
 - Ajouter de l’eau, ajuster jusqu’au trait de jauge. Agiter pour homogénéiser.
 
 Pour vérifier le pourcentage massique indiqué par le site commercial, un titrage par suivi pH-métrique est effectué. Un volume $V_{a} = 10{,}0$ mL de la solution diluée de sérum est titré par une solution d’hydroxyde de sodium de concentration en quantité de matière $C_{b} = 0{,}200$ mol·L⁻¹.
@@ -278,7 +278,7 @@ Pour vérifier le pourcentage massique indiqué par le site commercial, un titra
 **Q.6.** Schématiser et légender le montage permettant de réaliser ce titrage, en indiquant le nom et la position des espèces chimiques titrante et titrée.
 L’équation de la réaction support du titrage est : AH₂ (aq) + 2 HO⁻ (aq) → A²⁻ (aq) + 2 H₂O (ℓ)
 
-**Q.7.** Montrer, en exploitant les résultats du titrage, que la masse d’acide azélaïque dans un flacon de sérum vaut 3,3 g.
+**Q.7.** Montrer, en exploitant les résultats du titrage, que la masse d’acide azélaïque dans un flacon de sérum vaut 3,3 g.
 *Le candidat est invité à prendre des initiatives et à présenter la démarche suivie, même si elle n'a* *pas abouti. La démarche est évaluée et nécessite d'être correctement présentée.*
 
 **Q.8.** En déduire si le pourcentage massique déterminé expérimentalement est cohérent avec l’indication donnée par le site de vente.
@@ -315,7 +315,7 @@ La molécule est l’**acide nonanedioïque**.
 
 **Q.7.** *Volume à l’équivalence.* La courbe dérivée est maximale pour $V_{\mathrm{E}} \approx 17{,}4$ mL.
 
-<figure class="fig off"><svg viewBox="0 0 520.0 253.3" style="width:312pt;max-width:100%;overflow:visible" font-family="Inter"><image href="fig:09-titrage.png" width="520.0" height="253.3"/><path d="M329.9 34.7L329.9 234.7" fill="none" stroke="#C026D3" stroke-width="2" stroke-dasharray="6 4"/><text x="352.7" y="139.3" text-anchor="start" font-size="14" font-weight="700" fill="#C026D3" stroke="#fff" stroke-width="3.5" paint-order="stroke">V<tspan dy="3" font-size="9">E</tspan><tspan dy="-3"> ≈ 17,4 mL</tspan></text></svg></figure>
+<figure class="fig off"><svg viewBox="0 0 520.0 253.3" style="width:312pt;max-width:100%;overflow:visible" font-family="Inter"><image href="fig:09-titrage.png" width="520.0" height="253.3"/><path d="M329.9 34.7L329.9 234.7" fill="none" stroke="#C026D3" stroke-width="2" stroke-dasharray="6 4"/><text x="352.7" y="139.3" text-anchor="start" font-size="14" font-weight="700" fill="#C026D3" stroke="#fff" stroke-width="3.5" paint-order="stroke">V<tspan dy="3" font-size="9">E</tspan><tspan dy="-3"> ≈ 17,4 mL</tspan></text></svg></figure>
 
 
 
@@ -341,10 +341,10 @@ Le but de cet exercice est d’étudier une réaction de synthèse d’un ester,
 
 La synthèse de l’ester étudié est réalisée avec le protocole expérimental suivant :
 
-- introduire 0,150 mol d’acide éthanoïque pur et 0,150 mol d’éthanol pur dans un ballon ;
-- ajouter un volume de 0,5 mL d’acide sulfurique concentré et quelques grains de pierre ponce ;
+- introduire 0,150 mol d’acide éthanoïque pur et 0,150 mol d’éthanol pur dans un ballon ;
+- ajouter un volume de 0,5 mL d’acide sulfurique concentré et quelques grains de pierre ponce ;
 - adapter un réfrigérant à eau ;
-- chauffer l’ensemble à reflux pendant 1 h. Laisser refroidir le mélange réactionnel.
+- chauffer l’ensemble à reflux pendant 1 h. Laisser refroidir le mélange réactionnel.
 
 Trois montages sont proposés pour réaliser cette synthèse :
 
@@ -355,9 +355,9 @@ Trois montages sont proposés pour réaliser cette synthèse :
 **Données :**
 
 Masses molaires atomiques :
-- $M$(H) = 1,0 g·mol⁻¹ ;
-- $M$(C) = 12,0 g·mol⁻¹ ;
-- $M$(O) = 16,0 g·mol⁻¹.
+- $M$(H) = 1,0 g·mol⁻¹ ;
+- $M$(C) = 12,0 g·mol⁻¹ ;
+- $M$(O) = 16,0 g·mol⁻¹.
 
 
 **Q.1.** Choisir parmi les montages ci-dessus un montage adapté à la synthèse de l’ester. Indiquer l’intérêt de l’élément 1 et celui de l’élément 2 sur le montage choisi.
