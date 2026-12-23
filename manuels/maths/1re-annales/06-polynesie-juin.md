@@ -228,7 +228,7 @@ Le but de cette partie est de déterminer les valeurs des réels $b$ et $c$.
 2. Pour tout réel $x$, $\mathrm{e}^{-x} > 0$ : $f'(x)$ est du signe de $-\dfrac{1}{2}x - \dfrac{1}{2}$, c’est-à-dire de $-(x + 1)$.
    $f'(x)$ est positif sur $]-\infty \,;\, -1[$, nul en $-1$ et négatif sur $]-1 \,;\, +\infty[$.
    $f$ est strictement croissante sur $]-\infty \,;\, -1]$ et strictement décroissante sur $[-1 \,;\, +\infty[$.
-3. D’après la question 2, $f$ admet un maximum en $-1$ : $f(-1) = \left(-\dfrac{1}{2} + 1\right)\mathrm{e}^1 = \dfrac{\mathrm{e}}{2} \approx 1{,}35$.
+3. D’après la question 2, $f$ admet un maximum en $-1$ : $f(-1) = \left(-\dfrac{1}{2} + 1\right)\mathrm{e}^1 = \dfrac{\mathrm{e}}{2} \approx 1{,}36$.
    Pour tout réel $x$, $f(x) \leqslant \dfrac{\mathrm{e}}{2}$, et $\dfrac{\mathrm{e}}{2} < 2$ : l’affirmation est vraie.
 4. $f(0) = 1 \times \mathrm{e}^0 = 1$ et $f'(0) = -\dfrac{1}{2}\mathrm{e}^0 = -\dfrac{1}{2}$. La tangente a pour équation $y = f'(0)(x - 0) + f(0)$, soit $y = -\dfrac{1}{2}x + 1$.
 

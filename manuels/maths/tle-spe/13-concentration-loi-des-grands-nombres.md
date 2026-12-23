@@ -70,7 +70,7 @@ La loi des grands nombres ne dit pas que le hasard « se rattrape ». Après dix
 :::
 
 ::: histoire
-Jacques Bernoulli publie la première version de la loi des grands nombres en 1713, dans l’*Ars Conjectandi*. L’inégalité de Bienaymé-Tchebychev date du XIXᵉ siècle.
+La première version de la loi des grands nombres est due à Jacques Bernoulli. Elle paraît en 1713, après sa mort, dans l’*Ars Conjectandi*. L’inégalité de Bienaymé-Tchebychev date du XIXᵉ siècle.
 :::
 
 ### 4. Choisir une taille d’échantillon

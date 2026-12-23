@@ -307,7 +307,7 @@ def seuil():
     return n
 ```
 
-$u_{13} \approx 1\,098$ et $u_{14} \approx 1\,109$ : la fonction renvoie $14$. C’est en $2040$.
+$u_{13} \approx 1\,098$ et $u_{14} \approx 1\,108$ : la fonction renvoie $14$. C’est en $2040$.
 :::
 
 #### Exercice Une suite auxiliaire {Bac}
