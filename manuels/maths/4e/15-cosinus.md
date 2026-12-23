@@ -281,7 +281,7 @@ Arrondir les longueurs au millimètre et les angles au degré.
 2. $DF = 15 \times \cos(38°) \approx 11{,}8$ cm
 3. $\cos(\widehat{FBR}) = \dfrac{6}{8}$, donc $\widehat{FBR} \approx 41°$
 4. $CS = 6 \div \cos(69°) \approx 16{,}7$ cm
-5. $\cos(\widehat{FCM}) = \dfrac{7}{14}$, donc $\widehat{FCM} \approx 60°$
+5. $\cos(\widehat{FCM}) = \dfrac{7}{14}$, donc $\widehat{FCM} = 60°$
 6. $CE = 16 \times \cos(61°) \approx 7{,}8$ cm
 :::
 
@@ -295,7 +295,7 @@ Arrondir les longueurs au millimètre et les angles au degré.
 6. Triangle $CTB$ rectangle en $C$. $TB = 17$ cm et $\widehat{CTB} = 27°$. Calculer $CT$.
 
 ::: corrige
-1. $\cos(\widehat{ERC}) = \dfrac{4}{8}$, donc $\widehat{ERC} \approx 60°$
+1. $\cos(\widehat{ERC}) = \dfrac{4}{8}$, donc $\widehat{ERC} = 60°$
 2. $TF = 12 \div \cos(65°) \approx 28{,}4$ cm
 3. $FD = 11 \times \cos(19°) \approx 10{,}4$ cm
 4. $\cos(\widehat{CBT}) = \dfrac{6}{11}$, donc $\widehat{CBT} \approx 57°$
