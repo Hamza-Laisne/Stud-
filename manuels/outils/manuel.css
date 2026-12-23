@@ -141,3 +141,7 @@ li:has(>ul>li>.sl):has(.mfrac){line-height:inherit}
 /* Interligne normal ; ce sont les fractions qui prennent leur place */
 .bac p,.bac li,.bac td,.bac li:has(>.sl):has(.mfrac){line-height:1.6!important}.bac li:has(.mfrac){margin:.3em 0}
 .bac .base:has(.mfrac:not(.msupsub .mfrac)){margin:.28em 0}.bac .katex-display .base:has(.mfrac){margin:0}
+
+/* Physique-chimie : un tableau ne se coupe pas entre deux pages et reste dans la largeur */
+.physique-chimie table{break-inside:avoid;max-width:calc(100% - 4px)}
+.physique-chimie p:has(+table),.physique-chimie p:has(+.fig){break-after:avoid}

@@ -1,0 +1,281 @@
+"""Schémas de physique-chimie : circuits, verrerie, particules, molécules, forces, énergie, ondes, optique, pH."""
+import math, random
+from figures import *
+from figures import _ell, _halo
+EAU, METAL, ORANGE = '#BFDBFF', '#D9DEEA', '#F28C28'
+
+def rnd(x, y, r, f='#fff', c=INK, w=1.7): return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{f}" stroke="{c}" stroke-width="{w}"/>'
+def ch(d, c=INK, w=1.7, f='none', dash=''): return f'<path d="{d}" fill="{f}" stroke="{c}" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round"' + (f' stroke-dasharray="{dash}"' if dash else '') + '/>'
+def H(x, y, t, c=INK, s=12, a='middle', w=600): return _halo(T(x, y, t, c, s, a, w))
+
+# ---------- Électricité ----------
+DEMI = {'pile': 5, 'gen': 14, 'lampe': 13, 'moteur': 13, 'A': 13, 'V': 13, 'ohm': 13, 'R': 19, 'inter_o': 15, 'inter_f': 15, 'diode': 9, 'diode_inv': 9, 'del': 9, 'C': 5, 'fil': 0, 'pv': 13, 'capteur': 19}
+def dipole(k, x, y, t='', dessus=True):
+    """Symbole normalisé centré en (x, y) sur un fil horizontal. Pile : la grande barre est la borne +, à gauche."""
+    o = []; d = DEMI[k]
+    if k == 'pile': o = [L(x - 5, y - 15, x - 5, y + 15, w=1.8), L(x + 5, y - 8, x + 5, y + 8, w=4), T(x - 15, y - 8, '+', CORAL, 13, w=700), T(x + 15, y - 8, '−', BLUE, 13, w=700)]
+    elif k == 'C': o = [L(x - 5, y - 14, x - 5, y + 14, w=2.4), L(x + 5, y - 14, x + 5, y + 14, w=2.4)]
+    elif k == 'gen': o = [rnd(x, y, 14), T(x, y + 5, 'G', s=14, w=700)]
+    elif k == 'lampe': r = 13; q = r * .707; o = [rnd(x, y, r), L(x - q, y - q, x + q, y + q), L(x - q, y + q, x + q, y - q)]
+    elif k in ('moteur', 'A', 'V', 'ohm'): o = [rnd(x, y, 13), T(x, y + 5, {'moteur': 'M', 'ohm': 'Ω'}.get(k, k), s=14, w=700)]
+    elif k == 'R': o = [rect(x - 19, y - 7.5, 38, 15, '#fff')]
+    elif k == 'inter_f': o = [L(x - 15, y, x + 15, y), rnd(x - 13, y, 2.6, INK), rnd(x + 13, y, 2.6, INK)]
+    elif k == 'inter_o': o = [L(x - 13, y, x + 10, y - 14), rnd(x - 13, y, 2.6, INK), rnd(x + 13, y, 2.6, INK)]
+    elif k in ('diode', 'del', 'diode_inv'):
+        s = -1 if k == 'diode_inv' else 1
+        o = [L(x - 9, y, x + 9, y), f'<polygon points="{x-9*s:.1f},{y-9:.1f} {x-9*s:.1f},{y+9:.1f} {x+9*s:.1f},{y:.1f}" fill="{INK}" stroke="{INK}"/>', L(x + 9 * s, y - 10, x + 9 * s, y + 10, w=2.2)]
+        if k == 'del': o += [fleche(x + 1, y - 13, x + 8, y - 24, w=1.3, t=5), fleche(x + 9, y - 13, x + 16, y - 24, w=1.3, t=5)]
+    if k == 'pv': o = [rnd(x, y, 13), L(x - 13, y, x - 3, y), L(x + 3, y, x + 13, y), L(x - 3, y - 7, x - 3, y + 7, w=1.6), L(x + 3, y - 4, x + 3, y + 4, w=3), fleche(x - 23, y - 22, x - 12, y - 12, w=1.3, t=5), fleche(x - 14, y - 27, x - 4, y - 16, w=1.3, t=5)]
+    if k == 'capteur': o = [rect(x - 19, y - 7.5, 38, 15, '#fff'), fleche(x - 16, y - 24, x - 6, y - 10, w=1.3, t=5), fleche(x - 5, y - 24, x + 5, y - 10, w=1.3, t=5)]
+    if t: o.append(T(x, y + (-(28 if k == 'del' else 20) if dessus else 29), t, BLUE, 12, w=700))
+    return ''.join(o)
+
+def _comp(c): return (c, '') if isinstance(c, str) else (c[0], c[1])
+def circuit(*lignes, volt=(), courant=(), noeuds=(), W=250, h=66, leg='', vh=40):
+    """Une ligne = une branche horizontale (liste de dipôles 'k' ou ('k', texte)) ; la 1re porte le générateur, les suivantes sont en dérivation.
+    volt : (ligne, rang[, texte]) = voltmètre branché aux bornes du dipôle ; courant : (ligne, côté 'g'/'d', texte) ; noeuds : lettres (gauche, droite) des nœuds."""
+    o = []; x0, x1 = 34, 34 + W; sup = {v[0] for v in volt}; y = 34; ys = []
+    for i in range(len(lignes)): y += (vh if i in sup and i == 0 else 0); ys.append(y); y += h + (vh if i in sup and i else 0) + (vh if i + 1 in () else 0)
+    # voltmètre de la 1re ligne au-dessus, des autres au-dessous
+    o += [L(x0, ys[0], x0, ys[-1]), L(x1, ys[0], x1, ys[-1])]; bas = ys[-1] + (vh if len(lignes) - 1 in sup and len(lignes) > 1 else 0)
+    for i, (li, Y) in enumerate(zip(lignes, ys)):
+        m = len(li); X = [x0 + W * (j + 1) / (m + 1) for j in range(m)] if m > 1 else [x0 + W / 2]; p = x0
+        for j, (c, x) in enumerate(zip(li, X)):
+            k, t = _comp(c); o += [L(p, Y, x - DEMI[k], Y), dipole(k, x, Y, t, dessus=not (i == 0 and i in sup and any(v[0] == i and v[1] == j for v in volt)))]; p = x + DEMI[k]
+        o.append(L(p, Y, x1, Y))
+        for v in volt:
+            if v[0] != i: continue
+            x = X[v[1]]; s = -1 if i == 0 else 1; e = 30; o += [ch(f'M{x-e:.1f} {Y}V{Y+s*vh}H{x-13:.1f}M{x+13:.1f} {Y+s*vh}H{x+e:.1f}V{Y}'), dipole('V', x, Y + s * vh), rnd(x - e, Y, 2.8, INK), rnd(x + e, Y, 2.8, INK)]
+            if len(v) > 2: o.append(T(x + e + 5, Y + s * vh + 4, v[2], BLUE, 12, 'start', 700))
+        for c in courant:
+            if c[0] != i: continue
+            sens = -1 if i == 0 else 1  # la borne + est à gauche : le courant part à gauche, revient par la droite
+            xf = x0 + 22 if c[1] == 'g' else x1 - 22
+            o += [f'<polygon points="{xf+6*sens:.1f},{Y} {xf-5*sens:.1f},{Y-6} {xf-5*sens:.1f},{Y+6}" fill="{CORAL}"/>', T(xf, Y - 11, c[2], CORAL, 12.5, w=700)]
+    if len(ys) > 2 or noeuds:
+        for Y in ys[1:-1]: o += [rnd(x0, Y, 3.4, INK), rnd(x1, Y, 3.4, INK)]
+        if noeuds: o += [T(x0 - 9, ys[1] + 4, noeuds[0], s=13, a='end', w=700), T(x1 + 9, ys[1] + 4, noeuds[1], s=13, a='start', w=700)]
+    return svg(W + 68, bas + 36, o, leg)
+
+def symboles(liste, leg=''):
+    """Planche de symboles normalisés : liste de (dipôle, nom), 4 par ligne."""
+    o = []
+    for i, (k, t) in enumerate(liste):
+        x, y = 74 + 146 * (i % 4), 40 + 82 * (i // 4); o += [L(x - 40, y, x - DEMI[k], y), L(x + DEMI[k], y, x + 40, y), dipole(k, x, y), T(x, y + 37, t, s=12, w=500)]
+    return svg(74 + 146 * (min(4, len(liste)) - 1) + 74, 40 + 82 * ((len(liste) - 1) // 4) + 48, o, leg)
+
+# ---------- Verrerie et mesures ----------
+def becher(x, y, w=64, h=76, niv=.6, coul=EAU, t='', grains=(), inclin=0):
+    """Bécher posé en (x, y) = milieu du fond ; niv = part remplie ; grains = [(dx, dy, r, couleur)]."""
+    g, d, hy = x - w / 2, x + w / 2, y - h * niv
+    o = [f'<path d="M{g+1:.1f} {hy:.1f}H{d-1:.1f}V{y-5:.1f}Q{d-1:.1f} {y-1:.1f} {d-6:.1f} {y-1:.1f}H{g+6:.1f}Q{g+1:.1f} {y-1:.1f} {g+1:.1f} {y-5:.1f}Z" fill="{coul}"/>' if niv else '', L(g, hy, d, hy, BLUE if coul == EAU else INK, 1.3) if niv else '',
+         ch(f'M{g-6:.1f} {y-h:.1f}L{g:.1f} {y-h+6:.1f}V{y-6:.1f}Q{g:.1f} {y:.1f} {g+6:.1f} {y:.1f}H{d-6:.1f}Q{d:.1f} {y:.1f} {d:.1f} {y-6:.1f}V{y-h:.1f}')]
+    o += [rnd(x + a, y + b, r, c, w=1) for a, b, r, c in grains]
+    if t: o.append(T(x, y + 19, t, s=12, w=600))
+    return ''.join(o)
+
+def eprouvette(x, y, vmax, val, pas, gros, h=150, w=30, coul=EAU, t='', unite='mL', objet=None):
+    """Éprouvette graduée ; pas = petite graduation, gros = graduation chiffrée ; ménisque creux dont le bas est au volume val."""
+    Y = lambda v: y - 8 - (h - 26) * v / vmax; g, d = x - w / 2, x + w / 2; m = Y(val)
+    o = [f'<path d="M{g:.1f} {m-4:.1f}Q{x:.1f} {m+4:.1f} {d:.1f} {m-4:.1f}V{y-4:.1f}H{g:.1f}Z" fill="{coul}" stroke="{BLUE}" stroke-width="1.2"/>', ch(f'M{g-4:.1f} {y-h:.1f}L{g:.1f} {y-h+5:.1f}V{y-4:.1f}H{d:.1f}V{y-h:.1f}M{g-13:.1f} {y:.1f}V{y-4:.1f}H{d+13:.1f}V{y:.1f}Z')]
+    if objet: o.append(rnd(x, y - 4 - objet, objet, '#9AA3BF'))
+    for i in range(1, round(vmax / pas) + 1):
+        v = i * pas; G = abs(v / gros - round(v / gros)) < 1e-6; o.append(L(d, Y(v), d - (13 if G else 7), Y(v), w=1.2 if G else .9))
+        if G: o.append(T(d + 6, Y(v) + 3.8, n(round(v, 3)), s=10.5, a='start'))
+    o.append(T(d + 6, y - h + 2, unite, s=11, a='start', w=700))
+    if t: o.append(T(x, y + 18, t, s=12, w=600))
+    return ''.join(o)
+
+def balance(x, y, val, dessus=True):
+    """Balance électronique : plateau, afficheur ; (x, y) = milieu du bas. Un objet se pose en y − 40."""
+    return rect(x - 48, y - 30, 96, 30, METAL) + rect(x - 40, y - 40, 80, 5, '#fff') + L(x, y - 35, x, y - 30, w=5) + rect(x - 32, y - 24, 64, 18, '#E8F7D8') + T(x, y - 10.5, val, s=12, w=700)
+
+def thermometre(x, y, t, t0=-10, t1=110, pas=10, h=150):
+    Y = lambda v: y - 16 - (h - 26) * (v - t0) / (t1 - t0)
+    o = [f'<rect x="{x-5}" y="{y-h}" width="10" height="{h-8}" rx="5" fill="#fff" stroke="{INK}" stroke-width="1.5"/>', rnd(x, y - 7, 8, CORAL), L(x, y - 10, x, Y(t), CORAL, 4)]
+    for i in range(round((t1 - t0) / pas) + 1): v = t0 + i * pas; o += [L(x + 5, Y(v), x + 10, Y(v), w=1)] + ([T(x + 13, Y(v) + 3.6, n(v), s=10, a='start')] if i % 2 == 1 or t1 - t0 <= 5 * pas else [])
+    return ''.join(o) + T(x, y - h - 5, '°C', s=11, w=700)
+
+def planche(W, H_, *corps, leg=''): return svg(W, H_, corps, leg)
+
+# ---------- Matière ----------
+def particules(etat, x=0, y=0, w=104, h=100, coul=(BLUE,), r=6.2, seed=1, nb=None):
+    """Modèle particulaire dans un récipient fermé : 'solide' (rangées serrées), 'liquide' (serrées, en désordre), 'gaz' (dispersées)."""
+    R_ = random.Random(seed); P = []; o = [ch(f'M{x} {y}H{x+w}V{y+h}H{x}Z', f='#FBFCFF')]
+    if etat == 'solide':
+        for i in range(4): P += [(x + w / 2 + (j - 2) * 2 * r, y + h - 1.5 - r - i * 2 * r) for j in range(5)]
+    elif etat == 'liquide':
+        for i in range(3):
+            m = int((w - 4) // (2 * r + 1.4)) - (i % 2); g = (w - 2 * r * m) / (m + 1)
+            P += [(x + g + r + j * (2 * r + g) + R_.uniform(-.6, .6), y + h - 1.8 - r - i * (2 * r - .6) + R_.uniform(-.7, .4)) for j in range(m)]
+    else:
+        k = 0
+        while len(P) < (nb or 9) and k < 9000:
+            k += 1; a, b = R_.uniform(x + r + 4, x + w - r - 4), R_.uniform(y + r + 4, y + h - r - 4)
+            if all(math.hypot(a - c, b - d) > 3.3 * r for c, d in P): P.append((a, b))
+    o += [rnd(a, b, r, coul[i % len(coul)], w=1) for i, (a, b) in enumerate(P)]
+    return ''.join(o)
+def trois_etats(leg=''):
+    return svg(430, 134, [particules(e, 14 + 147 * i, 8) + T(14 + 147 * i + 52, 126, e[0].upper() + e[1:], s=12.5, w=700) for i, e in enumerate(('solide', 'liquide', 'gaz'))], leg)
+
+ATOME = {'H': ('#fff', 8.5), 'C': ('#333A4D', 12), 'O': ('#F0574B', 11.5), 'N': ('#4B74F5', 11.5), 'S': ('#FFD54A', 14), 'Cl': ('#4CC38A', 13), 'Fe': ('#B98B62', 14), 'Cu': ('#E39A5B', 14), 'Na': ('#A78BDA', 13), 'Al': ('#C3C9D8', 14), 'Zn': ('#9FB0C8', 14)}
+_h = lambda R, *a: [('H', R * math.cos(math.radians(t)), -R * math.sin(math.radians(t))) for t in a]
+MOL = {'H2': [('H', -7, 0), ('H', 7, 0)], 'O2': [('O', -9.5, 0), ('O', 9.5, 0)], 'N2': [('N', -9.5, 0), ('N', 9.5, 0)], 'Cl2': [('Cl', -11, 0), ('Cl', 11, 0)], 'HCl': [('H', -14, 0), ('Cl', 3, 0)],
+       'H2O': _h(15, 218, 322) + [('O', 0, -1)], 'CO2': [('O', -18, 0), ('O', 18, 0), ('C', 0, 0)], 'CO': [('O', 10, 0), ('C', -9, 0)], 'CH4': _h(16, 90, 200, 340) + [('C', 0, 0)] + _h(9, 262), 'NH3': _h(15, 200, 340) + [('N', 0, -2)] + _h(9, 270),
+       'C3H8': [('H', -20 + a, b) for a, b in ((-15, 5), (-6, -15), (-6, 16))] + [('H', 20 + a, b) for a, b in ((15, 5), (6, -15), (6, 16))] + [('H', -5, -19), ('H', 5, 15)] + [('C', -20, 2), ('C', 20, 2), ('C', 0, -4)],
+       'SO2': [('O', -17, 7), ('O', 17, 7), ('S', 0, -3)]}
+for a in ATOME: MOL.setdefault(a, [(a, 0, 0)])
+def _mol(m, x, y): return ''.join(rnd(x + a, y + b, ATOME[s][1], ATOME[s][0], w=1.3) for s, a, b in MOL[m])
+def _form(m):
+    s = ''; bas = False
+    for c in m: s += (f'<tspan dy="3.5" font-size="78%">{c}</tspan>' if c.isdigit() else (f'<tspan dy="-3.5">{c}</tspan>' if bas else c)); bas = c.isdigit()
+    return s
+def _demi(m): return max(abs(a) + ATOME[s][1] for s, a, b in MOL[m]), max(abs(b) + ATOME[s][1] for s, a, b in MOL[m])
+def molecules(noms, leg='', formule=True, par=6):
+    """Modèles moléculaires éclatés compacts, avec leur nom : [('H2O', 'eau'), …]."""
+    o = []; pas = 98
+    for i, z in enumerate(noms):
+        m, t = z if isinstance(z, tuple) else (z, ''); x, y = 49 + pas * (i % par), 34 + 86 * (i // par); o.append(_mol(m, x, y))
+        if formule: o.append(T(x, y + 40, _form(m), s=13, w=700))
+        if t: o.append(T(x, y + (56 if formule else 42), t, s=11))
+    return svg(pas * min(par, len(noms)), 34 + 86 * ((len(noms) - 1) // par) + 62, o, leg)
+def reaction(gauche, droite, leg='', mots=None):
+    """Bilan avec modèles : [(nombre, 'CH4'), …] → […]."""
+    o = []; x = 12; y = 46
+    def cote_(L_):
+        nonlocal x
+        for i, (k, m) in enumerate(L_):
+            if i: o.append(T(x + 9, y + 6, '+', s=20, w=700)); x += 24
+            d, hh = _demi(m); c = 1 if k == 1 else 1 if k <= 2 else 2; r = math.ceil(k / c)
+            for j in range(k): o.append(_mol(m, x + d + (j // r) * (2 * d + 6), y + ((j % r) - (r - 1) / 2) * (2 * hh + 4)))
+            l = c * 2 * d + (c - 1) * 6; o.append(T(x + l / 2, y + 58, (f'{k} ' if k > 1 else '') + _form(m), s=13, w=700)); x += l + 6
+    cote_(gauche); o.append(fleche(x + 4, y, x + 48, y, w=2.4, t=10)); x += 60; cote_(droite)
+    return svg(x + 8, y + 66, o, leg)
+
+def ph(pts=(), leg=''):
+    """Échelle de pH de 0 à 14 ; pts = [(valeur, nom)]."""
+    C = ['#D93A2B', '#E8562C', '#F0742F', '#F59333', '#F9B43B', '#F6D04A', '#DCD94F', '#6FBF56', '#45AE77', '#2F9D94', '#2B86B0', '#2C6CBE', '#3355B8', '#4340A6', '#4F2F92']; u = 36; x0 = 20; y = 58
+    X = lambda v: x0 + u * (v + .5); o = [f'<rect x="{x0+u*i}" y="{y}" width="{u}" height="24" fill="{c}"/>' for i, c in enumerate(C)]
+    o += [T(X(i), y + 17, str(i), '#fff' if i not in (4, 5, 6) else INK, 13, w=700) for i in range(15)] + [ch(f'M{x0} {y}H{x0+15*u}V{y+24}H{x0}Z')]
+    o += [T(X(3), y + 46, 'solution acide', CORAL, 12.5, w=700), T(X(7), y + 46, 'neutre', MINT, 12.5, w=700), T(X(11), y + 46, 'solution basique', BLUE, 12.5, w=700)]
+    niv = []
+    for v, t in sorted(pts):
+        k = 0; l = len(t) * 3.6 + 5
+        while any(kk == k and abs(X(v) - a) < l + b for a, b, kk in niv): k += 1
+        niv.append((X(v), l, k)); yy = y - 12 - 17 * k; o += [L(X(v), y, X(v), yy + 3, w=1.2), T(X(v), yy, t, s=11.5, w=600)]
+    top = max([k for *_, k in niv] or [0]); dy = 17 * max(0, top - 1)
+    return f'<figure class="fig"><svg viewBox="0 {-dy} {2*x0+15*u} {112+dy}" width="{2*x0+15*u}" height="{112+dy}" font-family="Inter">{"".join(o)}</svg>' + (f'<figcaption>{leg}</figcaption>' if leg else '') + '</figure>'
+
+# ---------- Énergie ----------
+def chaine(*et, leg=''):
+    """Chaîne d'énergie : textes alternés 'R:nom' (réservoir, ovale), 'C:nom' (convertisseur, rectangle), '>texte' (transfert), 'v:texte' (perte vers le bas après un convertisseur). « | » coupe la ligne."""
+    o = []; x = 8; y = 38; bas = 0; dern = None
+    for e in et:
+        if e[:2] in ('R:', 'C:'):
+            li = e[2:].split('|'); w = max(66, max(len(l) for l in li) * 6.7 + 20); hh = 44
+            o.append(f'<rect x="{x:.1f}" y="{y-hh/2}" width="{w:.1f}" height="{hh}" rx="{22 if e[0]=="R" else 5}" fill="{"#FFF3D0" if e[0]=="R" else "#E3F8F1"}" stroke="{INK}" stroke-width="1.7"/>')
+            o += [T(x + w / 2, y + 4.4 + 14 * (i - (len(li) - 1) / 2), l, s=12, w=700) for i, l in enumerate(li)]; dern = x + w / 2; x += w
+        elif e[0] == '>':
+            li = e[1:].split('|'); w = max(len(l) for l in li) * 6 + 22; o.append(fleche(x + 3, y, x + w - 3, y, CORAL, 2.2, 9)); o += [T(x + w / 2 - 2, y - 8 - 13 * (len(li) - 1 - i), l, CORAL, 11, w=600) for i, l in enumerate(li)]; x += w
+        elif e[:2] == 'v:': li = e[2:].split('|'); o.append(fleche(dern, y + 24, dern, y + 56, CORAL, 2.2, 9)); o += [T(dern, y + 71 + 13 * i, l, CORAL, 11, w=600) for i, l in enumerate(li)]; bas = max(bas, 40 + 13 * len(li))
+    return svg(x + 8, y + 32 + bas, o, leg)
+
+# ---------- Mouvement et forces ----------
+def chrono(xs, u=1, y=0, lab=(), leg='', ech=None, dt='', objet='rond'):
+    """Positions successives sur une ligne droite (abscisses en px/u) ; ech = (longueur en unités, texte)."""
+    X = [26 + a * u for a in xs]; o = [L(12, 34, X[-1] + 24, 34, GRIS, 1.4)] + [rnd(x, 34, 5.2, BLUE, w=1.2) for x in X]
+    o += [T(x, 20, t, s=11.5, w=700) for x, t in zip(X, lab)]
+    if ech: l = ech[0] * u; o += [L(26, 62, 26 + l, 62, w=1.6), L(26, 57, 26, 67), L(26 + l, 57, 26 + l, 67), T(26 + l + 8, 66, ech[1], s=11.5, a='start', w=600)]
+    if dt: o.append(T(X[-1] + 20, 66, dt, s=11.5, a='end', w=600))
+    return svg(X[-1] + 34, 76 if ech or dt else 48, o, leg)
+def force(x, y, dx, dy, nom, c=CORAL, ou=None, s=13, point=True):
+    """Force : flèche issue du point d'application (x, y), nom avec flèche au-dessus. ou = décalage du nom par rapport au bout."""
+    d = math.hypot(dx, dy) or 1; a, b = ou or (dy / d * 18 + 4, -dx / d * 18 + (4 if abs(dx) > abs(dy) else 0))
+    m = nom.split('_'); t = m[0] + (f'<tspan dy="4" font-size="74%">{m[1]}</tspan>' if len(m) > 1 else ''); X, Y = x + dx * (.62 if not ou else 1) + a, y + dy * (.62 if not ou else 1) + b
+    return fleche(x, y, x + dx, y + dy, c, 2.6, 10) + (rnd(x, y, 3, c, c) if point else '') + T(X, Y, t, c, s + 1, 'start', 700) + ch(f'M{X-1:.1f} {Y-13:.1f}H{X+11:.1f}M{X+7.5:.1f} {Y-16:.1f}L{X+11:.1f} {Y-13:.1f}L{X+7.5:.1f} {Y-10:.1f}', c, 1.3)
+def sol(x0, x1, y, k=9): return L(x0, y, x1, y, w=1.8) + ''.join(L(x, y, x - 6, y + 7, w=1) for x in range(int(x0) + 8, int(x1) + 1, k))
+def dynamo(x, y, val, l=70):
+    """Dynamomètre vertical accroché en (x, y) ; renvoie le dessin ; le crochet du bas est en y + l + 26."""
+    return rnd(x, y + 5, 5) + rect(x - 11, y + 10, 22, l, '#fff') + ''.join(L(x - 11, y + 10 + l * i / 10, x - (3 if i % 5 else -1), y + 10 + l * i / 10, w=.9) for i in range(1, 10)) + L(x, y + 10 + l, x, y + l + 18, w=1.8) + ch(f'M{x} {y+l+18}q7 4 0 9q-6 1 -6 -4') + T(x + 18, y + 10 + l / 2 + 4, val, BLUE, 12.5, 'start', 700)
+
+# ---------- Ondes ----------
+def oscillo(f, tmax, ymax, ndx=10, ndy=8, lx='', ly='', leg='', u=26, c=BLUE, pts=600, etiq=()):
+    """Écran d'oscilloscope : f(t) sur ndx × ndy divisions, t de 0 à tmax, y de −ymax à ymax."""
+    W, H_ = ndx * u, ndy * u; x0, y0 = 16, 10; o = [rect(x0, y0, W, H_, '#F6F9FF')]
+    o += [L(x0 + i * u, y0, x0 + i * u, y0 + H_, GRIS, 1) for i in range(1, ndx)] + [L(x0, y0 + i * u, x0 + W, y0 + i * u, GRIS, 1) for i in range(1, ndy)]
+    o += [L(x0, y0 + H_ / 2, x0 + W, y0 + H_ / 2, INK, 1.3), L(x0 + W / 2, y0, x0 + W / 2, y0 + H_, INK, 1)]
+    P = [(x0 + W * i / pts, y0 + H_ / 2 - H_ / 2 * max(-1, min(1, f(tmax * i / pts) / ymax))) for i in range(pts + 1)]; o.append(ch('M' + 'L'.join(f'{a:.1f} {b:.1f}' for a, b in P), c, 2.2))
+    o += [H(x0 + W * a, y0 + H_ * b, t, CORAL, 12) for a, b, t in etiq]
+    if lx or ly: o.append(T(x0 + W / 2, y0 + H_ + 19, ' · '.join(z for z in (lx, ly) if z), s=11.5, w=600))
+    return svg(W + 32, H_ + (38 if lx or ly else 20), o, leg)
+
+# ---------- Optique ----------
+def rayon(x1, y1, x2, y2, c=ORANGE, w=2, f=.55):
+    """Rayon lumineux : trait plein avec une flèche au milieu."""
+    d = math.atan2(y2 - y1, x2 - x1); a, b = x1 + (x2 - x1) * f, y1 + (y2 - y1) * f; p = lambda s: f'{a-9*math.cos(d+s):.1f},{b-9*math.sin(d+s):.1f}'
+    return L(x1, y1, x2, y2, c, w) + f'<polygon points="{a:.1f},{b:.1f} {p(.4)} {p(-.4)}" fill="{c}"/>'
+def soleil(x, y, r=14): return ''.join(L(x + (r + 4) * math.cos(a), y + (r + 4) * math.sin(a), x + (r + 11) * math.cos(a), y + (r + 11) * math.sin(a), '#E0A100', 2) for a in [k * math.pi / 4 for k in range(8)]) + rnd(x, y, r, YEL)
+def lentille(f, OA, AB, u=16, x0=None, x1=None, hy=5, leg='', rayons=True, quad_=True):
+    """Lentille mince convergente (cm) : f' = f, OA < 0, AB > 0. Construit l'image avec les 3 rayons ; renvoie la figure (échelle 1 unité = u px)."""
+    OI = 1 / (1 / f + 1 / OA); g = OI / OA; AI = AB * g; x0 = x0 if x0 is not None else min(OA, -f) - 2; x1 = x1 if x1 is not None else max(OI, f) + 2
+    X = lambda v: 16 + (v - x0) * u; Y = lambda v: 14 + (hy - v) * u; W, H_ = (x1 - x0) * u + 32, 2 * hy * u + 28; o = []
+    if quad_: o += [L(X(i), Y(hy), X(i), Y(-hy), '#E3E7F1', .9) for i in range(math.ceil(x0), math.floor(x1) + 1)] + [L(X(x0), Y(j), X(x1), Y(j), '#E3E7F1', .9) for j in range(-hy, hy + 1)]
+    o += [fleche(X(x0), Y(0), X(x1) + 8, Y(0), w=1.3), fleche(X(0), Y(0), X(0), Y(hy) - 3, BLUE, 2.2, 9), fleche(X(0), Y(0), X(0), Y(-hy) + 3, BLUE, 2.2, 9)]
+    if rayons:
+        if OI > 0:
+            o += [rayon(X(OA), Y(AB), X(0), Y(AB)), rayon(X(0), Y(AB), X(OI), Y(AI)), rayon(X(OA), Y(AB), X(OI), Y(AI), f=.3), rayon(X(OA), Y(AB), X(0), Y(AI)), rayon(X(0), Y(AI), X(OI), Y(AI))]
+        else:
+            q = min(x1, 2.2 * f); o += [rayon(X(OA), Y(AB), X(0), Y(AB)), rayon(X(0), Y(AB), X(q), Y(AB - AB / f * q)), rayon(X(OA), Y(AB), X(q), Y(AB / OA * q), f=.7), L(X(OI), Y(AI), X(0), Y(AB), ORANGE, 1.4, '5 4'), L(X(OI), Y(AI), X(OA), Y(AB), ORANGE, 1.4, '5 4')]
+    o += [fleche(X(OA), Y(0), X(OA), Y(AB), INK, 2.6, 9), fleche(X(OI), Y(0), X(OI), Y(AI), CORAL, 2.6, 9)]
+    for v, t in ((-f, 'F'), (f, 'F′')): o += [L(X(v), Y(0) - 4, X(v), Y(0) + 4, w=2), H(X(v), Y(0) + 17, t)]
+    o += [H(X(0) - 10, Y(0) + 17, 'O'), H(X(OA), Y(0) + 17, 'A'), H(X(OA), Y(AB) - 6, 'B'), H(X(OI), Y(0) + (-8 if AI < 0 else 17), 'A′', CORAL), H(X(OI), Y(AI) + (17 if AI < 0 else -6), 'B′', CORAL)]
+    return svg(W, H_, o, leg)
+def refraction(n1, n2, i1, m1='air', m2='eau', leg='', R=92, reflechi=False, noms=('i₁', 'i₂')):
+    """Rayon qui change de milieu, angles exacts (loi de Snell-Descartes)."""
+    s = n1 * math.sin(math.radians(i1)) / n2; x, y = 130, 104; a = math.radians(i1); o = [f'<rect x="10" y="{y}" width="240" height="94" fill="{EAU if m2 == "eau" else "#DCEBEA"}"/>', L(10, y, 250, y, w=1.7), L(x, 8, x, y + 92, INK, 1.2, '5 4')]
+    o.append(rayon(x - R * math.sin(a), y - R * math.cos(a), x, y))
+    arc = lambda t0, t1, r: ch(f'M{x+r*math.sin(t0):.1f} {y-r*math.cos(t0):.1f}A{r} {r} 0 0 {1 if t1 > t0 else 0} {x+r*math.sin(t1):.1f} {y-r*math.cos(t1):.1f}', BLUE, 1.4)
+    o += [arc(-a, 0, 34), T(x - 47 * math.sin(a / 2), y - 47 * math.cos(a / 2) + 4, noms[0], BLUE, 13, w=700)]
+    if s < 1: b = math.asin(s); o += [rayon(x, y, x + R * math.sin(b), y + R * math.cos(b)), arc(math.pi - b, math.pi, 40), T(x + 54 * math.sin(b / 2) + (2 if b > .5 else 6), y + 54 * math.cos(b / 2) + 4, noms[1], BLUE, 13, w=700)]
+    if reflechi or s >= 1: o.append(rayon(x, y, x + R * math.sin(a), y - R * math.cos(a)))
+    return svg(260, 204, o + [T(20, 24, m1, s=12.5, a='start', w=700), T(20, 188, m2, s=12.5, a='start', w=700)], leg)
+
+def graphe(x, y, series, lx='', ly='', W=360, Hh=170, leg='', etiq=(), points=True, dec=None):
+    """Graphique : x = (min, max, pas), y = (min, max, pas) ; series = [[(x, y), …], …] (ou (liste, options 'c'=couleur, 'pts'=bool, 'trait'=bool, 'nom'=texte)).
+    Les nombres de l'axe horizontal sont toujours écrits sous le cadre ; etiq = [(x, y, texte[, ancre])]."""
+    gx = max(34, 9 + 7.4 * max(len(n(round(y[0] + k * y[2], 6))) for k in range(round((y[1] - y[0]) / y[2]) + 1))); hy = 34
+    X = lambda v: gx + W * (v - x[0]) / (x[1] - x[0]); Y = lambda v: hy + Hh * (y[1] - v) / (y[1] - y[0]); o = []
+    for k in range(round((x[1] - x[0]) / x[2]) + 1): v = round(x[0] + k * x[2], 6); o += [L(X(v), hy, X(v), hy + Hh, GRIS, 1), T(X(v), hy + Hh + 16, n(int(v) if v == int(v) else v), s=12)]
+    for k in range(round((y[1] - y[0]) / y[2]) + 1): v = round(y[0] + k * y[2], 6); o += [L(gx, Y(v), gx + W, Y(v), GRIS, 1), T(gx - 6, Y(v) + 4, n(int(v) if v == int(v) else v), s=12, a='end')]
+    base = 0 if y[0] <= 0 <= y[1] else y[0]; o += [fleche(gx, Y(base), gx + W + 14, Y(base)), fleche(gx, hy + Hh, gx, hy - 12), T(gx + 8, hy - 14, ly, s=12, a='start', w=600), T(gx + W + 10, hy + Hh + 33, lx, s=12, a='end', w=600)]
+    for i, z in enumerate(series):
+        z, op = z if isinstance(z, tuple) and isinstance(z[1], dict) else (z, {}); c = op.get('c', (BLUE, CORAL, MINT)[i % 3])
+        if op.get('trait', True): o.append(ch('M' + 'L'.join(f'{X(a):.1f} {Y(b):.1f}' for a, b in z), c, 2.4, dash=op.get('dash', '')))
+        if op.get('pts', points): o += [rnd(X(a), Y(b), 3.4, c, c) for a, b in z]
+        if op.get('nom'): a, b = z[-1]; o.append(H(X(a) - 4, Y(b) - 9, op['nom'], c, 12.5, 'end', 700))
+    for e in etiq: o.append(H(X(e[0]), Y(e[1]), e[2], e[4] if len(e) > 4 else CORAL, 12.5, e[3] if len(e) > 3 else 'middle', 700))
+    return svg(gx + W + 26, hy + Hh + 40, o, leg)
+
+def danger(liste, leg='', par=4):
+    """Pictogrammes de danger (losange rouge, dessin noir) avec leur nom."""
+    o = []; N = '#0A0F1F'
+    F = {'flamme': f'<path d="M0 17C-13 17 -14 3 -7 -4C-6 1 -3 2 -3 -1C-5 -9 1 -14 4 -20C3 -11 13 -4 12 5C12 13 7 17 0 17Z" fill="{N}"/><path d="M0 14C-5 14 -5 7 0 2C5 7 5 14 0 14Z" fill="#fff"/>' + L(-12, 20, 12, 20, N, 2.4),
+         'comburant': rnd(0, 9, 8.5, '#fff', N, 2.6) + f'<path d="M0 2C-8 0 -7 -7 -3 -10C-2 -7 0 -8 -1 -12C-1 -16 2 -18 3 -20C3 -14 9 -10 7 -4C6 0 3 2 0 2Z" fill="{N}"/>' + L(-10, 21, 10, 21, N, 2.4),
+         'crane': f'<ellipse cx="0" cy="-7" rx="11" ry="10" fill="{N}"/><rect x="-6" y="0" width="12" height="8" fill="{N}"/>' + rnd(-4.3, -6, 2.8, '#fff', '#fff', 0) + rnd(4.3, -6, 2.8, '#fff', '#fff', 0) + L(-2, 3, -2, 8, '#fff', 1) + L(2, 3, 2, 8, '#fff', 1) + L(-13, 9, 13, 19, N, 3.4) + L(13, 9, -13, 19, N, 3.4),
+         'exclam': f'<path d="M-4.5 -18H4.5L3 7H-3Z" fill="{N}"/>' + rnd(0, 14, 4, N, N, 0),
+         'corrosif': f'<g transform="translate(-9,-13) rotate(35)"><rect x="-4" y="-9" width="8" height="16" fill="#fff" stroke="{N}" stroke-width="2"/></g><g transform="translate(10,-13) rotate(-35)"><rect x="-4" y="-9" width="8" height="16" fill="#fff" stroke="{N}" stroke-width="2"/></g>' + ''.join(rnd(a, b, 1.6, N, N, 0) for a, b in ((-12, -1), (-11, 5), (11, -1), (10, 5))) + f'<path d="M-22 9H-13Q-11 13 -8 9H-2V15H-22Z" fill="{N}"/><path d="M3 11Q8 9 10 12T20 9L21 14Q14 17 3 16Z" fill="{N}"/>',
+         'sante': rnd(0, -16, 5, N, N, 0) + f'<path d="M-13 18V0Q-13 -9 -4 -9H4Q13 -9 13 0V18Z" fill="{N}"/><path d="M0 -6L2.5 1L9 0L4 5L8 12L1 9L-2 16L-3 8L-10 8L-4.5 3.5L-7 -3L-1.5 0Z" fill="#fff"/>',
+         'gaz': f'<g transform="rotate(35)"><path d="M-7 18V-9Q-7 -15 -2.5 -16V-20H2.5V-16Q7 -15 7 -9V18Z" fill="{N}"/></g>',
+         'poisson': f'<path d="M-4 12Q4 2 15 11L21 6V17L15 13Q5 21 -4 12Z" fill="{N}"/>' + rnd(1, 11, 1.2, '#fff', '#fff', 0) + ch('M-14 17V-16M-14 -2L-21 -9M-14 -6L-5 -14M-14 6L-20 2', N, 2.6) + L(-22, 18, 6, 18, N, 2)}
+    for i, (k, t) in enumerate(liste):
+        x, y = 72 + 140 * (i % par), 44 + 112 * (i // par); o.append(f'<g transform="translate({x},{y})"><path d="M0 -37L37 0L0 37L-37 0Z" fill="#fff" stroke="#D93A2B" stroke-width="5" stroke-linejoin="round"/><g transform="scale(.86)">{F[k]}</g></g>')
+        o += [T(x, y + 55 + 14 * j, l, s=12, w=600) for j, l in enumerate(t.split('|'))]
+    return svg(72 + 140 * (min(par, len(liste)) - 1) + 72, 44 + 112 * ((len(liste) - 1) // par) + 76, o, leg)
+
+def lune(x, y, r, p):
+    """Lune vue de la France : |p| = part éclairée du disque (0 nouvelle, 1 pleine) ; p > 0 croissante (droite éclairée), p < 0 décroissante (gauche)."""
+    k = abs(p); c = '#FFF3D0'; o = rnd(x, y, r, c if k == 1 else '#2B3350')
+    if 0 < k < 1:
+        d = 1 if p > 0 else 0; rx = abs(2 * k - 1) * r; f = d if k > .5 else 1 - d
+        o += f'<path d="M{x} {y-r}A{r} {r} 0 0 {d} {x} {y+r}A{rx:.1f} {r} 0 0 {f} {x} {y-r}Z" fill="{c}"/>'
+    return o + f'<circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="{INK}" stroke-width="1.7"/>'

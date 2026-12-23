@@ -15,6 +15,7 @@ const fs = require('fs');
 const path = require('path');
 const { marked } = require('marked');
 const katex = require('katex');
+require('katex/contrib/mhchem'); // équations chimiques : $\ce{2 H2 + O2 -> 2 H2O}$
 
 const RACINE = path.resolve(__dirname, '..');
 const SORTIE = path.join(RACINE, 'pdf');
