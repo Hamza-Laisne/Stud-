@@ -106,8 +106,8 @@ $$\dfrac{1}{2}m v_B^2 - \dfrac{1}{2}m v_A^2 = q\,U_{AB}$$
 import matplotlib.pyplot as plt
 m, g = 0.050, 9.81
 t = [0, 0.1, 0.2, 0.3, 0.4]              # s
-z = [1.00, 1.35, 1.61, 1.76, 1.82]       # m
-v = [4.50, 3.76, 3.11, 2.60, 2.30]       # m/s
+z = [1.00, 1.35, 1.60, 1.76, 1.81]       # m
+v = [4.50, 3.66, 2.91, 2.33, 2.08]       # m/s
 Ec = [0.5*m*x**2 for x in v]
 Ep = [m*g*h for h in z]
 Em = [a + b for a, b in zip(Ec, Ep)]

@@ -94,16 +94,27 @@ Pour un volume versé $V$, la réaction $\ce{AH + HO- -> A- + H2O}$ est totale.
 Quantités de matière, en mmol, pour $c_A V_A = 1{,}0$ mmol et $c_B = 0{,}10$ mol·L⁻¹.
 
 ```
+import matplotlib.pyplot as plt
 cb, na, ve = 0.10, 1.0, 10.0
-for V in range(0, 21, 5):
+volume = list(range(0, 21))
+acide, base, ho = [], [], []
+for V in volume:
     if V <= ve:
-        acide, base, ho = na - cb*V, cb*V, 0
+        acide.append(na - cb*V)
+        base.append(cb*V)
+        ho.append(0)
     else:
-        acide, base, ho = 0, na, cb*(V - ve)
-    print(V, round(acide, 2), round(base, 2), round(ho, 2))
+        acide.append(0)
+        base.append(na)
+        ho.append(cb*(V - ve))
+plt.plot(volume, acide, label="AH")
+plt.plot(volume, base, label="A-")
+plt.plot(volume, ho, label="HO-")
+plt.legend()
+plt.show()
 ```
 
-Pour obtenir la courbe, on range ces valeurs dans des listes et on les trace avec `matplotlib`.
+Les courbes changent de pente au volume équivalent, $10{,}0$ mL.
 :::
 
 ## Exercices

@@ -103,15 +103,18 @@ Un seul de ces tests suffit.
 
 ::: exemple Avec Python : vitesses approchées et test
 ```
+import matplotlib.pyplot as plt
 t = [0, 5, 10, 15, 20]               # min
 c = [20.0, 14.1, 10.0, 7.1, 5.0]     # mmol/L
 for i in range(4):
     v = -(c[i+1] - c[i]) / (t[i+1] - t[i])
     m = (c[i] + c[i+1]) / 2
     print(round(m, 2), round(v, 2), round(v / m, 3))
+    plt.plot(m, v, "bo")
+plt.show()
 ```
 
-Le rapport $\dfrac{v}{[\text{R}]}$ affiché reste voisin de $0{,}069$ min⁻¹ : il est constant, l’ordre 1 est vérifié.
+Le rapport $\dfrac{v}{[\text{R}]}$ affiché reste voisin de $0{,}069$ min⁻¹ : il est constant, l’ordre 1 est vérifié. Sur le graphique, qui donne la vitesse en fonction de la concentration, les points sont alignés avec l’origine. Pour tracer l’évolution de la concentration au cours du temps, on écrit `plt.plot(t, c)`.
 :::
 
 ## Exercices
