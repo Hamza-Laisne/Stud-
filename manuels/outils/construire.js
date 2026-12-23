@@ -100,7 +100,7 @@ async function aerer(p, h) {
 
 /* ---------- Lecture d'une fiche ---------- */
 function lireFiche(fichier) {
-  const brut = fs.readFileSync(fichier, 'utf8');
+  const brut = fs.readFileSync(fichier, 'utf8').replace(/([A-Za-zΩ])·(?=[A-Za-z]+⁻)/g, '$1\u2060·\u2060');
   const m = brut.match(/^---\n([\s\S]*?)\n---\n/);
   if (!m) throw new Error(`${fichier} : en-tête --- manquant`);
   const meta = Object.fromEntries(m[1].split('\n').filter(Boolean).map(l => { const i = l.indexOf(':'); return [l.slice(0, i).trim(), l.slice(i + 1).trim()]; }));

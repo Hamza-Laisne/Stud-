@@ -1,3 +1,4 @@
+import re
 """Schémas de physique-chimie : circuits, verrerie, particules, molécules, forces, énergie, ondes, optique, pH."""
 import math, random
 from figures import *
@@ -12,7 +13,7 @@ def H(x, y, t, c=INK, s=12, a='middle', w=600): return _halo(T(x, y, t, c, s, a,
 DEMI = {'pile': 5, 'gen': 14, 'lampe': 13, 'moteur': 13, 'A': 13, 'V': 13, 'ohm': 13, 'R': 19, 'inter_o': 15, 'inter_f': 15, 'diode': 9, 'diode_inv': 9, 'del': 9, 'C': 5, 'fil': 0, 'pv': 13, 'capteur': 19}
 def dipole(k, x, y, t='', dessus=True):
     """Symbole normalisé centré en (x, y) sur un fil horizontal. Pile : la grande barre est la borne +, à gauche."""
-    o = []; d = DEMI[k]
+    o = []; d = DEMI[k]; t = re.sub(r'_(\w)', r'<tspan dy="3" font-size="74%">\1</tspan>', t)
     if k == 'pile': o = [L(x - 5, y - 15, x - 5, y + 15, w=1.8), L(x + 5, y - 8, x + 5, y + 8, w=4), T(x - 15, y - 8, '+', CORAL, 13, w=700), T(x + 15, y - 8, '−', BLUE, 13, w=700)]
     elif k == 'C': o = [L(x - 5, y - 14, x - 5, y + 14, w=2.4), L(x + 5, y - 14, x + 5, y + 14, w=2.4)]
     elif k == 'gen': o = [rnd(x, y, 14), T(x, y + 5, 'G', s=14, w=700)]
@@ -241,15 +242,18 @@ def lentille(f, OA, AB, u=16, x0=None, x1=None, hy=5, leg='', rayons=True, quad_
     for v, t in ((-f, 'F'), (f, 'F′')): o += [L(X(v), Y(0) - 4, X(v), Y(0) + 4, w=2), H(X(v), Y(0) + 17, t)]
     o += [H(X(0) - 10, Y(0) + 17, 'O'), H(X(OA), Y(0) + 17, 'A'), H(X(OA), Y(AB) - 6, 'B'), H(X(OI), Y(0) + (-8 if AI < 0 else 17), 'A′', CORAL), H(X(OI), Y(AI) + (17 if AI < 0 else -6), 'B′', CORAL)]
     return svg(W, H_, o, leg)
-def refraction(n1, n2, i1, m1='air', m2='eau', leg='', R=92, reflechi=False, noms=('i₁', 'i₂')):
-    """Rayon qui change de milieu, angles exacts (loi de Snell-Descartes)."""
-    s = n1 * math.sin(math.radians(i1)) / n2; x, y = 130, 104; a = math.radians(i1); o = [f'<rect x="10" y="{y}" width="240" height="94" fill="{EAU if m2 == "eau" else "#DCEBEA"}"/>', L(10, y, 250, y, w=1.7), L(x, 8, x, y + 92, INK, 1.2, '5 4')]
-    o.append(rayon(x - R * math.sin(a), y - R * math.cos(a), x, y))
-    arc = lambda t0, t1, r: ch(f'M{x+r*math.sin(t0):.1f} {y-r*math.cos(t0):.1f}A{r} {r} 0 0 {1 if t1 > t0 else 0} {x+r*math.sin(t1):.1f} {y-r*math.cos(t1):.1f}', BLUE, 1.4)
-    o += [arc(-a, 0, 34), T(x - 47 * math.sin(a / 2), y - 47 * math.cos(a / 2) + 4, noms[0], BLUE, 13, w=700)]
-    if s < 1: b = math.asin(s); o += [rayon(x, y, x + R * math.sin(b), y + R * math.cos(b)), arc(math.pi - b, math.pi, 40), T(x + 54 * math.sin(b / 2) + (2 if b > .5 else 6), y + 54 * math.cos(b / 2) + 4, noms[1], BLUE, 13, w=700)]
-    if reflechi or s >= 1: o.append(rayon(x, y, x + R * math.sin(a), y - R * math.cos(a)))
-    return svg(260, 204, o + [T(20, 24, m1, s=12.5, a='start', w=700), T(20, 188, m2, s=12.5, a='start', w=700)], leg)
+def refraction(n1, n2, i1, m1='air', m2='eau', leg='', R=92, reflechi=False, noms=('i₁', 'i₂'), monte=False):
+    """Rayon qui change de milieu, angles exacts (loi de Snell-Descartes). monte=True : le milieu de départ est en bas, le rayon monte."""
+    s = n1 * math.sin(math.radians(i1)) / n2; x, y = 130, 104; a = math.radians(i1); q = -1 if monte else 1; V = lambda dy: y + q * dy
+    coul = lambda m: EAU if m == 'eau' else '#fff' if m in ('air', 'vide') else '#DCEBEA'
+    o = [f'<rect x="10" y="{y if (k > 0) == (q > 0) else 10}" width="240" height="94" fill="{coul(m)}"/>' for k, m in ((-1, m1), (1, m2)) if coul(m) != '#fff']
+    o += [L(10, y, 250, y, w=1.7), L(x, 10, x, y + 92, INK, 1.2, '5 4'), rayon(x - R * math.sin(a), V(-R * math.cos(a)), x, y)]
+    arc = lambda t0, t1, r: ch(f'M{x+r*math.sin(t0):.1f} {V(-r*math.cos(t0)):.1f}A{r} {r} 0 0 {1 if (t1 > t0) == (q > 0) else 0} {x+r*math.sin(t1):.1f} {V(-r*math.cos(t1)):.1f}', BLUE, 1.4)
+    o += [arc(-a, 0, 34), T(x - 47 * math.sin(a / 2), V(-47 * math.cos(a / 2)) + 4, noms[0], BLUE, 13, w=700)]
+    if s < 1: b = math.asin(s); o += [rayon(x, y, x + R * math.sin(b), V(R * math.cos(b))), arc(math.pi - b, math.pi, 40), T(x + 54 * math.sin(b / 2) + (2 if b > .5 else 6), V(54 * math.cos(b / 2)) + 4, noms[1], BLUE, 13, w=700)]
+    if reflechi or s >= 1: o.append(rayon(x, y, x + R * math.sin(a), V(-R * math.cos(a))))
+    h, k = (m2, m1) if monte else (m1, m2)
+    return svg(260, 204, o + [T(20, 26, h, s=12.5, a='start', w=700), T(20, 188, k, s=12.5, a='start', w=700)], leg)
 
 def graphe(x, y, series, lx='', ly='', W=360, Hh=170, leg='', etiq=(), points=True, dec=None):
     """Graphique : x = (min, max, pas), y = (min, max, pas) ; series = [[(x, y), …], …] (ou (liste, options 'c'=couleur, 'pts'=bool, 'trait'=bool, 'nom'=texte)).
@@ -337,3 +341,126 @@ def decibels(pts, leg=''):
     o += [f'<rect x="{X(0)}" y="62" width="{X(140) - X(0)}" height="16" fill="none" stroke="{INK}" stroke-width="1.6"/>'] + [L(X(v), 78, X(v), 84, w=1.3) + T(X(v), 98, str(v), s=12) for v in range(0, 141, 20)] + [T(X(140) + 12, 98, 'dB', s=12.5, a='start', w=700)]
     for i, (v, t) in enumerate(pts): h = 14 if i % 2 else 36; o += [L(X(v), h + 5, X(v), 62, w=1.1), T(X(v), h, t, s=12, w=600)]
     return svg(500, 106, o, leg)
+
+# ---------- Lycée : chromatographie, verrerie jaugée ----------
+def ccm(depots, leg='', H_=170):
+    """Chromatogramme : depots = [(nom, [hauteurs de 0 à 1 entre la ligne de dépôt et le front])]."""
+    u = 46; W = u * len(depots) + 24; x0, y0 = 34, 12; yd, yf = y0 + H_ - 24, y0 + 20; o = [rect(x0, y0, W, H_, '#FBFBF7')]
+    o += [L(x0, yf, x0 + W, yf, GRIS, 1.4, '5 4'), L(x0, yd, x0 + W, yd, INK, 1.2), T(x0 + W + 8, yf + 4, 'front du solvant', s=11.5, a='start', w=600), T(x0 + W + 8, yd + 4, 'ligne de dépôt', s=11.5, a='start', w=600)]
+    for i, (nom, h) in enumerate(depots):
+        x = x0 + 12 + u * (i + .5); o += [L(x, yd - 3, x, yd + 3, INK, 1.4), T(x, y0 + H_ + 17, nom, s=13, w=700)]
+        o += [f'<ellipse cx="{x}" cy="{yd - (yd - yf) * a:.1f}" rx="8" ry="5.5" fill="#9A7BD0" stroke="{INK}" stroke-width="1"/>' for a in h]
+    return svg(x0 + W + 122, y0 + H_ + 28, o, leg)
+def fiole(x, y, niv=1, coul='#A9C8FF', t=''):
+    """Fiole jaugée posée en (x, y) ; niv = 1 : ménisque au trait de jauge, .5 : à moitié, 0 : vide."""
+    f = f'M{x-5} {y-96}V{y-52}Q{x-30} {y-36} {x-30} {y-16}Q{x-30} {y} {x-22} {y}H{x+22}Q{x+30} {y} {x+30} {y-16}Q{x+30} {y-36} {x+5} {y-52}V{y-96}'
+    q = {1: f'M{x-5} {y-76}V{y-52}Q{x-30} {y-36} {x-30} {y-16}Q{x-30} {y} {x-22} {y}H{x+22}Q{x+30} {y} {x+30} {y-16}Q{x+30} {y-36} {x+5} {y-52}V{y-76}Z', .5: f'M{x-29} {y-22}Q{x-31} {y} {x-22} {y}H{x+22}Q{x+31} {y} {x+29} {y-22}Z'}.get(niv, '')
+    return (ch(q, coul, 0, coul) if q else '') + ch(f) + L(x - 9, y - 76, x + 9, y - 76, CORAL, 1.8) + (T(x, y + 17, t, s=11.5, w=600) if t else '')
+def teintes(vals, coul=((226, 236, 255), (38, 70, 190)), leg=''):
+    """Échelle de teintes : vals = [(nom, valeur de 0 à 1)] ; la couleur se fonce avec la valeur."""
+    o = []
+    for i, (nom, v) in enumerate(vals):
+        c = '#%02X%02X%02X' % tuple(round(a + (b - a) * v) for a, b in zip(*coul)); o.append(becher(44 + 74 * i, 92, 52, 66, .75, c)); o.append(T(44 + 74 * i, 112, nom, s=12.5, w=700))
+    return svg(74 * len(vals) + 14, 120, o, leg)
+PERIODE = [('H', 1, 1), ('He', 2, 8), ('Li', 3, 1), ('Be', 4, 2), ('B', 5, 3), ('C', 6, 4), ('N', 7, 5), ('O', 8, 6), ('F', 9, 7), ('Ne', 10, 8), ('Na', 11, 1), ('Mg', 12, 2), ('Al', 13, 3), ('Si', 14, 4), ('P', 15, 5), ('S', 16, 6), ('Cl', 17, 7), ('Ar', 18, 8)]
+def periodique(leg='', cache=(), marque=()):
+    """Trois premières lignes du tableau périodique (colonnes 1, 2 et 13 à 18), blocs s et p en couleur ; cache = symboles remplacés par « ? » ou {symbole: texte}."""
+    o = []; u, h = 46, 44; X = lambda c: 44 + u * (c - 1) + (22 if c > 2 else 0); cache = cache if isinstance(cache, dict) else {k: '?' for k in cache}
+    for c, t in zip(range(1, 9), (1, 2, 13, 14, 15, 16, 17, 18)): o.append(T(X(c) + u / 2, 14, str(t), '#5B6478', 11.5))
+    for l in range(3): o.append(T(24, 24 + h * l + 27, str(l + 1), '#5B6478', 11.5))
+    for s, z, c in PERIODE:
+        l = 0 if z < 3 else 1 if z < 11 else 2; x, y = X(c), 24 + h * l
+        o.append(f'<rect x="{x}" y="{y}" width="{u}" height="{h}" fill="{"#FFF0C4" if c < 3 or s == "He" else "#DDE8FF"}" stroke="{INK}" stroke-width="{2.6 if s in marque else 1.1}"/>')
+        if s in cache: o.append(T(x + u / 2, y + 29, cache[s], CORAL, 17, w=700))
+        else: o += [T(x + u / 2, y + 31, s, s=16, w=700), T(x + 5, y + 12, str(z), s=10, a='start')]
+    o += [rect(44, 166, 14, 12, '#FFF0C4'), T(64, 176.5, 'bloc s', s=11.5, a='start', w=600), rect(120, 166, 14, 12, '#DDE8FF'), T(140, 176.5, 'bloc p', s=11.5, a='start', w=600)]
+    return svg(X(8) + u + 12, 184, o, leg)
+
+# ---------- Lycée : schémas de Lewis, montage à reflux ----------
+# (atomes : symbole, x, y, directions des doublets non liants en degrés ; liaisons : i, j, ordre)
+LEWIS = {
+ 'H2': ([('H', 0, 0, []), ('H', 1, 0, [])], [(0, 1, 1)]),
+ 'HCl': ([('H', 0, 0, []), ('Cl', 1, 0, [90, 0, -90])], [(0, 1, 1)]),
+ 'Cl2': ([('Cl', 0, 0, [90, 180, -90]), ('Cl', 1, 0, [90, 0, -90])], [(0, 1, 1)]),
+ 'O2': ([('O', 0, 0, [130, -130]), ('O', 1, 0, [50, -50])], [(0, 1, 2)]),
+ 'N2': ([('N', 0, 0, [180]), ('N', 1, 0, [0])], [(0, 1, 3)]),
+ 'H2O': ([('H', 0, 0, []), ('O', 1, 0, [90, -90]), ('H', 2, 0, [])], [(0, 1, 1), (1, 2, 1)]),
+ 'CO2': ([('O', 0, 0, [130, -130]), ('C', 1, 0, []), ('O', 2, 0, [50, -50])], [(0, 1, 2), (1, 2, 2)]),
+ 'NH3': ([('H', 0, 0, []), ('N', 1, 0, [90]), ('H', 2, 0, []), ('H', 1, 1, [])], [(0, 1, 1), (1, 2, 1), (1, 3, 1)]),
+ 'CH4': ([('H', 0, 1, []), ('C', 1, 1, []), ('H', 2, 1, []), ('H', 1, 0, []), ('H', 1, 2, [])], [(0, 1, 1), (1, 2, 1), (1, 3, 1), (1, 4, 1)]),
+ 'CH2O': ([('H', 0, 0, []), ('C', 1, 0, []), ('O', 2, 0, [50, -50]), ('H', 1, 1, [])], [(0, 1, 1), (1, 2, 2), (1, 3, 1)]),
+ 'CH4O': ([('H', 0, 1, []), ('C', 1, 1, []), ('H', 1, 0, []), ('H', 1, 2, []), ('O', 2, 1, [90, -90]), ('H', 3, 1, [])], [(0, 1, 1), (1, 2, 1), (1, 3, 1), (1, 4, 1), (4, 5, 1)]),
+ 'HF': ([('H', 0, 0, []), ('F', 1, 0, [90, 0, -90])], [(0, 1, 1)]),
+ 'C2H6O': ([('H', 0, 1, []), ('C', 1, 1, []), ('H', 1, 0, []), ('H', 1, 2, []), ('C', 2, 1, []), ('H', 2, 0, []), ('H', 2, 2, []), ('O', 3, 1, [90, -90]), ('H', 4, 1, [])], [(0, 1, 1), (1, 2, 1), (1, 3, 1), (1, 4, 1), (4, 5, 1), (4, 6, 1), (4, 7, 1), (7, 8, 1)]),
+ 'HCN': ([('H', 0, 0, []), ('C', 1, 0, []), ('N', 2, 0, [0])], [(0, 1, 1), (1, 2, 3)])}
+def lewis(noms, leg='', u=46):
+    """Schémas de Lewis côte à côte : noms = [(clé de LEWIS, légende)]."""
+    o = []; x0 = 34; hm = max(max(a[2] for a in LEWIS[k][0]) for k, _ in noms); base = 30 + hm * u
+    for k, nom in noms:
+        at, li = LEWIS[k]; lx = max(a[1] for a in at); ly = max(a[2] for a in at); l = max(lx * u, 6.6 * len(nom) - 24); dx = x0 + (l - lx * u) / 2; dy = 30 + (hm - ly) * u / 2
+        P = [(dx + a[1] * u, dy + a[2] * u) for a in at]
+        for i, j, n_ in li:
+            (xa, ya), (xb, yb) = P[i], P[j]; d = math.hypot(xb - xa, yb - ya); ux, uy = (xb - xa) / d, (yb - ya) / d
+            for e in {1: (0,), 2: (-3, 3), 3: (-5, 0, 5)}[n_]: o.append(L(xa + 12 * ux - e * uy, ya + 12 * uy + e * ux, xb - 12 * ux - e * uy, yb - 12 * uy + e * ux, INK, 2))
+        for (s, _, _, dn), (x, y) in zip(at, P):
+            o.append(T(x, y + 6, s, s=17, w=700))
+            for g in dn:
+                r = math.radians(g); cx, cy = x + 14 * math.cos(r), y - 13 * math.sin(r); o.append(L(cx - 7 * math.sin(r), cy - 7 * math.cos(r), cx + 7 * math.sin(r), cy + 7 * math.cos(r), CORAL, 2.6))
+        o.append(T(x0 + l / 2, base + 40, nom, s=12, w=600)); x0 += l + 74
+    return svg(x0 - 40, base + 50, o, leg)
+def reflux(noms=('réfrigérant à eau', 'sortie de l’eau', 'entrée de l’eau', 'ballon', 'mélange réactionnel', 'chauffe-ballon', 'support élévateur'), leg=''):
+    """Montage de chauffage à reflux légendé ; noms : les sept légendes, de haut en bas."""
+    x = 150; o = [rect(x - 13, 24, 26, 118, '#DCEBFF'), L(x - 5, 10, x - 5, 150), L(x + 5, 10, x + 5, 150)]
+    o += [rect(x + 13, 36, 20, 8, '#DCEBFF'), rect(x + 13, 122, 20, 8, '#DCEBFF'), fleche(x + 35, 40, x + 58, 40, BLUE, 1.8, 6), fleche(x + 58, 126, x + 36, 126, BLUE, 1.8, 6)]
+    o += [f'<path d="M{x-42} 203H{x+42}A42 42 0 0 1 {x-42} 203Z" fill="#FFE3A8"/>', ch(f'M{x-8} 142V162A42 42 0 1 0 {x+8} 162V142'), L(x - 41, 203, x + 41, 203, INK, 1.2)]
+    o += [ch(f'M{x-62} 210H{x-46}A46 46 0 0 0 {x+46} 210H{x+62}V262H{x-62}Z', f=METAL), rnd(x - 48, 250, 4, CORAL, w=1), rect(x - 54, 262, 108, 6, '#fff'), L(x - 44, 268, x + 44, 292), L(x + 44, 268, x - 44, 292), rect(x - 54, 292, 108, 6, '#fff')]
+    o += [L(40, 298, 40, 10, METAL, 5), L(40, 80, x - 13, 80, INK, 2), L(40, 152, x - 8, 152, INK, 2), L(20, 299, 300, 299, INK, 1.7)]
+    for t, y, xa, ya in zip(noms, (72, 34, 120, 172, 200, 236, 284), (x + 13, None, None, x + 35, x + 26, x + 62, x + 54), (76, 0, 0, 176, 212, 240, 280)):
+        o.append(T(272 if xa else 216, y + (10 if not xa else 4), t, s=12, a='start', w=600))
+        if xa: o.append(L(xa, ya, 266, y, GRIS, 1.2))
+    return svg(420, 306, o, leg)
+
+# ---------- Lycée : positions successives et vecteurs dans un quadrillage ----------
+def traj(P, vec=(), cols=16, rows=10, u=22, lab=(), leg='', ech='', autres=()):
+    """Positions P (en carreaux, y vers le haut) ; vec = [(x, y, dx, dy, nom, couleur, (décalage du nom))] ; ech = texte de l'échelle ; lab = [(nom, dx, dy)]."""
+    X = lambda v: 12 + v * u; Y = lambda v: 12 + (rows - v) * u
+    o = [L(X(i), Y(0), X(i), Y(rows), '#DDE1EC', .9) for i in range(cols + 1)] + [L(X(0), Y(j), X(cols), Y(j), '#DDE1EC', .9) for j in range(rows + 1)]
+    o += [f(X, Y) for f in autres] + [rnd(X(x), Y(y), 4.2, INK, INK) for x, y in P]
+    for x, y, dx, dy, nom, c, ou in vec: o.append(force(X(x), Y(y), dx * u, -dy * u, nom, c, ou=ou, point=False))
+    o += [H(X(x) + l[1], Y(y) + l[2], l[0], s=13) for (x, y), l in zip(P, lab)]
+    if ech: o.append(T(12, Y(0) + 20, ech, s=12, a='start', w=600))
+    return svg(cols * u + 24, rows * u + (42 if ech else 24), o, leg)
+
+# ---------- Lycée : spectres, prisme, œil réduit ----------
+def _coul(l):
+    """Couleur d'écran proche de celle d'une radiation de longueur d'onde l (nm)."""
+    P = ((400, (92, 0, 150)), (440, (40, 30, 230)), (480, (0, 150, 240)), (510, (0, 200, 90)), (560, (150, 225, 0)), (585, (255, 220, 0)), (610, (255, 130, 0)), (650, (240, 20, 10)), (800, (120, 0, 0)))
+    for (a, c), (b, d) in zip(P, P[1:]):
+        if l <= b: t = max(0, (l - a) / (b - a)); return '#' + ''.join(f'{round(u + (v - u) * t):02X}' for u, v in zip(c, d))
+    return '#780000'
+def spectres(liste, leg='', a=400, b=800, W=400, val=False):
+    """Spectres d'émission l'un sous l'autre : (nom, None) = continu, (nom, (min, max)) = continu entre deux bornes, (nom, [λ, …]) = raies. Axe commun en nm."""
+    x0 = 24 + max([7.3 * len(z[0]) for z in liste] + [0]); X = lambda l: x0 + (l - a) / (b - a) * W; o = []; y = 14
+    for nom, r in liste:
+        o.append(f'<rect x="{x0}" y="{y}" width="{W}" height="34" fill="#0A0F1F"/>')
+        if isinstance(r, list): o += [L(X(l), y, X(l), y + 34, _coul(l), 3) for l in r] + ([T(X(l) + (9 if any(0 < l - q < 22 for q in r) else 0) - (9 if any(0 < q - l < 22 for q in r) else 0), y + 47, str(l), s=11, w=700) for l in r] if val else [])
+        else:
+            u, v = r or (a, b); o += [f'<rect x="{X(l):.1f}" y="{y}" width="{min(W/(b-a)*2+1, x0+W-X(l)):.1f}" height="34" fill="{_coul(l)}"/>' for l in range(u, v, 2)]
+        o.append(T(x0 - 9, y + 21, nom, s=12.5, a='end', w=700)); y += 60 if val else 46
+    o += [fleche(x0, y + 2, x0 + W + 18, y + 2, w=1.4)] + [L(X(l), y - 2, X(l), y + 6, w=1.3) + T(X(l), y + 20, str(l), s=11.5) for l in range(a, b + 1, 50)] + [T(x0 + W + 16, y + 38, 'longueur d’onde (nm)', s=12, a='end', w=600)]
+    return svg(x0 + W + 30, y + 46, o, leg)
+def prisme(leg=''):
+    """Dispersion de la lumière blanche par un prisme (rouge le moins dévié, violet le plus)."""
+    o = [f'<polygon points="170,30 110,150 230,150" fill="#DCEBEA" stroke="{INK}" stroke-width="1.8"/>', rayon(14, 118, 137, 96, '#8A93A8', 3), T(52, 92, 'lumière blanche', s=12.5, w=700)]
+    for i, (c, l) in enumerate(((650, 'rouge'), (600, ''), (580, ''), (520, ''), (470, ''), (410, 'violet'))):
+        y = 98.5 + i * 1.1; x = 170 + (y - 30) / 2; e = y + (380 - x) * math.tan(math.radians(19 + 2 * i))
+        o += [L(137, 96, x, y, _coul(c), 1.6), L(x, y, 380, e, _coul(c), 2.4)]
+        if l: o.append(T(394, e + 4, l, _coul(c), 12.5, 'start', 700))
+    return svg(460, 226, o + [L(384, 140, 384, 216, w=3), T(170, 170, 'prisme', s=12.5, w=700), T(394, 142, 'écran', s=12, a='start', w=600)], leg)
+def oeil_reduit(leg=''):
+    """L'œil réel et l'œil réduit côte à côte, avec leurs légendes."""
+    o = [rnd(110, 96, 62, '#F6F9FF', INK, 2), ch('M56 66Q22 96 56 126', w=2), f'<ellipse cx="68" cy="96" rx="8" ry="21" fill="#BFE0FF" stroke="{INK}" stroke-width="1.7"/>', L(59, 60, 59, 80, MINT, 5), L(59, 112, 59, 132, MINT, 5), ch('M139 41A62 62 0 0 1 139 151', CORAL, 4)]
+    o += [L(64, 62, 78, 22, w=.9), T(80, 18, 'iris (pupille au centre)', s=12, w=600), L(76, 104, 96, 122, w=.9), T(100, 134, 'cristallin', s=12, w=600), L(170, 96, 182, 96, w=.9), T(186, 100, 'rétine', s=12, a='start', w=600), T(110, 186, 'œil réel', s=13, w=700)]
+    x = 330; o += [L(x - 34, 96, x + 130, 96, w=1, d='6 4'), L(x - 8, 48, x - 8, 80, MINT, 5), L(x - 8, 112, x - 8, 144, MINT, 5), fleche(x, 96, x, 50, BLUE, 2.2, 9), fleche(x, 96, x, 142, BLUE, 2.2, 9), L(x + 90, 48, x + 90, 144, CORAL, 4)]
+    o += [T(x - 14, 38, 'diaphragme', s=12, a='end', w=600), T(x + 8, 38, 'lentille', s=12, a='start', w=600), T(x + 98, 72, 'écran', s=12, a='start', w=600), T(x + 40, 186, 'œil réduit', s=13, w=700)]
+    return svg(480, 198, o, leg)
