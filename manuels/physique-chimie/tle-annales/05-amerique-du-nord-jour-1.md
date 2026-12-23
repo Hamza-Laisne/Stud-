@@ -161,7 +161,7 @@ $\tau$ est très inférieur à $1$ : la réaction avec l’eau est très peu ava
 
 **Q.10.**
 
-<figure class="fig off"><svg viewBox="0 0 458.1 68.3" style="width:389pt;max-width:100%;overflow:visible" font-family="Inter"><image href="fig:05-etape1.png" width="458.1" height="68.3"/><defs><marker id="fa5" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#C026D3"/></marker></defs><path d="M94.7 45.9Q145.7 75.9 192.7 44.9" fill="none" stroke="#C026D3" stroke-width="1.5" marker-end="url(#fa5)"/><path d="M177.7 34.9Q168.7 17.9 159.7 30.9" fill="none" stroke="#C026D3" stroke-width="1.5" marker-end="url(#fa5)"/></svg></figure>
+<figure class="fig off"><svg viewBox="0 0 458.1 68.3" style="width:389pt;max-width:100%;overflow:visible" font-family="Inter"><image href="fig:05-etape1.png" width="458.1" height="68.3"/><defs><marker id="fa5" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#C026D3"/></marker></defs><path d="M94.7 45.9Q145.7 75.9 192.7 44.9" fill="none" stroke="#C026D3" stroke-width="1.5" marker-end="url(#fa5)"/><path d="M177.7 34.9Q168.7 17.9 159.7 30.9" fill="none" stroke="#C026D3" stroke-width="1.5" marker-end="url(#fa5)"/></svg></figure>
 
 
 
@@ -175,7 +175,7 @@ On prélève $5{,}0$ mL de solution S avec la **pipette jaugée de 5,0 mL**, ap
 
 **Q.13.** On utilise la courbe de la dérivée $\dfrac{\mathrm{d}(\mathrm{pH})}{\mathrm{d}V}$. Le pH chute brutalement à l’équivalence, donc la dérivée y passe par un minimum. On lit l’abscisse de ce minimum : $V_{\mathrm{E}} \approx 14{,}3$ mL.
 
-<figure class="fig off"><svg viewBox="0 0 524.3 215.7" style="width:341pt;max-width:100%;overflow:visible" font-family="Inter"><image href="fig:05-titrage.png" width="524.3" height="215.7"/><path d="M307.1 9.7L307.1 196.2" fill="none" stroke="#C026D3" stroke-width="1.8" stroke-dasharray="5 3"/><text x="303.1" y="189.7" text-anchor="end" font-size="11" font-weight="700" fill="#C026D3" stroke="#fff" stroke-width="3.5" paint-order="stroke">V<tspan dy="3" font-size="8">E</tspan><tspan dy="-3"> ≈ 14,3 mL</tspan></text></svg></figure>
+<figure class="fig off"><svg viewBox="0 0 524.3 215.7" style="width:341pt;max-width:100%;overflow:visible" font-family="Inter"><image href="fig:05-titrage.png" width="524.3" height="215.7"/><path d="M307.1 9.7L307.1 196.2" fill="none" stroke="#C026D3" stroke-width="1.8" stroke-dasharray="5 3"/><text x="303.1" y="189.7" text-anchor="end" font-size="11" font-weight="700" fill="#C026D3" stroke="#fff" stroke-width="3.5" paint-order="stroke">V<tspan dy="3" font-size="8">E</tspan><tspan dy="-3"> ≈ 14,3 mL</tspan></text></svg></figure>
 
 
 
