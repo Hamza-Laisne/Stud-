@@ -240,7 +240,7 @@ def lentille(f, OA, AB, u=16, x0=None, x1=None, hy=5, leg='', rayons=True, quad_
             q = min(x1, 2.2 * f); o += [rayon(X(OA), Y(AB), X(0), Y(AB)), rayon(X(0), Y(AB), X(q), Y(AB - AB / f * q)), rayon(X(OA), Y(AB), X(q), Y(AB / OA * q), f=.7), L(X(OI), Y(AI), X(0), Y(AB), ORANGE, 1.4, '5 4'), L(X(OI), Y(AI), X(OA), Y(AB), ORANGE, 1.4, '5 4')]
     o += [fleche(X(OA), Y(0), X(OA), Y(AB), INK, 2.6, 9), fleche(X(OI), Y(0), X(OI), Y(AI), CORAL, 2.6, 9)]
     for v, t in ((-f, 'F'), (f, 'F′')): o += [L(X(v), Y(0) - 4, X(v), Y(0) + 4, w=2), H(X(v), Y(0) + 17, t)]
-    o += [H(X(0) - 10, Y(0) + 17, 'O'), H(X(OA), Y(0) + 17, 'A'), H(X(OA), Y(AB) - 6, 'B'), H(X(OI), Y(0) + (-8 if AI < 0 else 17), 'A′', CORAL), H(X(OI), Y(AI) + (17 if AI < 0 else -6), 'B′', CORAL)]
+    o += [H(X(0) - 10, Y(0) + 17, 'O'), H(X(OA), Y(0) + 17, 'A'), H(X(OA) - (11 if OI < 0 else 0), Y(AB) - (0 if OI < 0 else 6), 'B'), H(X(OI), Y(0) + (-8 if AI < 0 else 17), 'A′', CORAL), H(X(OI), Y(AI) + (17 if AI < 0 else -6), 'B′', CORAL)]
     return svg(W, H_, o, leg)
 def refraction(n1, n2, i1, m1='air', m2='eau', leg='', R=92, reflechi=False, noms=('i₁', 'i₂'), monte=False):
     """Rayon qui change de milieu, angles exacts (loi de Snell-Descartes). monte=True : le milieu de départ est en bas, le rayon monte."""
@@ -548,9 +548,11 @@ def gauss(*pics, a=400, b=800, pas=4, f=0): return [(l, f + sum(h * math.exp(-((
 def niveaux(liste, trans=(), leg='', H_=220, W=300, bas=None, haut=0):
     """Diagramme de niveaux d'énergie : liste = [(énergie en eV, nom)] ; trans = [(départ, arrivée, texte)] (indices de liste)."""
     lo = bas if bas is not None else min(e for e, _ in liste); Y = lambda e: 26 + (haut - e) / (haut - lo) * (H_ - 50); o = [fleche(70, H_ - 8, 70, 8, w=1.4), T(78, 14, 'E (eV)', s=12, a='start', w=600)]
-    for e, nom in liste: o += [L(74, Y(e), 74 + W - 90, Y(e), BLUE, 2.2), T(64, Y(e) + 4, n(e), s=12, a='end'), T(74 + W - 82, Y(e) + 4, nom, s=12, a='start', w=600)]
+    et, der = {}, -99
+    for e, nom in sorted(liste, reverse=True): der = max(Y(e), der + 14); et[e] = der
+    for e, nom in liste: o += [L(74, Y(e), 74 + W - 90, Y(e), BLUE, 2.2), L(74 + W - 90, Y(e), 74 + W - 80, et[e], GRIS, 1.1, ''), T(64, et[e] + 4, n(e), s=12, a='end'), T(74 + W - 76, et[e] + 4, nom, s=12, a='start', w=600)]
     for k, (i, j, t) in enumerate(trans): x = 110 + 52 * k; o += [fleche(x, Y(liste[i][0]), x, Y(liste[j][0]), CORAL, 2, 8), H(x + 6, (Y(liste[i][0]) + Y(liste[j][0])) / 2 + 4, t, CORAL, 12, 'start', 700)]
-    return svg(W + 100, H_, o, leg)
+    return svg(max(W + 104, round(W + 6 + 7.3 * max(len(t) for _, t in liste))), H_, o, leg)
 def syntheses(k='add', leg='', lettres=None):
     """Trois disques : synthèse additive (rouge, vert, bleu) ou soustractive (filtres cyan, magenta, jaune). lettres remplace les noms : {région: texte}."""
     N = {'R': ('rouge', '#E8231A'), 'V': ('vert', '#12A84B'), 'B': ('bleu', '#2340E0'), 'J': ('jaune', '#FFE600'), 'M': ('magenta', '#E61CB4'), 'C': ('cyan', '#19C8F0'), 'W': ('blanc', '#FFFFFF'), 'N': ('noir', '#111111')}
@@ -559,7 +561,7 @@ def syntheses(k='add', leg='', lettres=None):
     o = [f'<defs>{cl}</defs>', f'<rect x="8" y="6" width="244" height="208" fill="{"#111" if k == "add" else "#fff"}" stroke="{INK}"/>', C(0, a), C(1, b), C(2, c)]
     o += [f'<g clip-path="url(#{i}0)">{C(1, ab)}{C(2, ca)}</g>', f'<g clip-path="url(#{i}1)">{C(2, bc)}</g>', f'<g clip-path="url(#{i}0)"><g clip-path="url(#{i}1)">{C(2, m)}</g></g>']
     for (x, y), q in zip(((130, 50), (64, 164), (196, 164), (95, 104), (130, 170), (165, 104), (130, 124)), (a, b, c, ab, bc, ca, m)):
-        t = (lettres or {}).get(q, N[q][0]); o.append(T(x, y, t, '#111' if q in 'JCWVM' else '#fff', 11.5, w=700))
+        t = (lettres or {}).get(q, N[q][0]); g = t == 'magenta'; o.append(T(x + (5 if g else 0), y, t, '#111' if q in 'JCWVM' else '#fff', (9 if k == 'add' else 10.5) if g else 11.5, w=700))
     return svg(260, 220, o, leg)
 def _ion(x, y, r, t, c): return [rnd(x, y, r, c, INK, 1.3), T(x, y + 4.5, t, '#fff' if c != '#BFE3C5' else INK, 12.5, w=700)]
 def cristal(plus='Na⁺', moins='Cl⁻', n_=5, m_=4, leg='', signes=False):
@@ -601,3 +603,57 @@ def micelle(leg='', centre='graisse', dehors='eau'):
         a = math.radians(30 * i + 15); c, s = math.cos(a), math.sin(a); p = (-s, c); P = [(x + (28 + 8 * k) * c + (3.5 if k % 2 else -3.5) * p[0], y + (28 + 8 * k) * s + (3.5 if k % 2 else -3.5) * p[1]) for k in range(6)]
         o += [ch('M' + 'L'.join(f'{u:.1f} {v:.1f}' for u, v in P), INK, 1.7), rnd(x + 76 * c, y + 76 * s, 8.5, BLUE, INK, 1.2)]
     return svg(210, 210, o, leg)
+def buchner(leg='', noms=('entonnoir Büchner', 'papier filtre et solide', 'vers la trompe à vide', 'fiole à vide', 'filtrat')):
+    x = 110; o = [ch(f'M{x-34} 14V50H{x+34}V14', f='#fff'), rect(x - 33, 40, 66, 9, YEL), ch(f'M{x-34} 50L{x-7} 72V104M{x+34} 50L{x+7} 72V104'), rect(x - 13, 78, 26, 12, METAL), f'<path d="M{x-46} 160H{x+46}L{x+58} 192H{x-58}Z" fill="#CFE4FF"/>', ch(f'M{x-15} 82V104L{x-58} 192H{x+58}L{x+15} 104V100H{x+46}M{x+15} 82V92H{x+46}'), fleche(x + 48, 96, x + 74, 96, BLUE, 1.8, 6)]
+    o += [L(x + 34, 24, 204, 24, GRIS, 1.2), L(x + 33, 45, 204, 45, GRIS, 1.2), L(x + 33, 142, 204, 142, GRIS, 1.2), L(x + 50, 176, 204, 176, GRIS, 1.2)]
+    o += [T(210 if k != 2 else 190, y + 4, t, s=12, a='start', w=600) for k, (t, y) in enumerate(zip(noms, (24, 45, 96, 142, 176)))]
+    return svg(360, 200, o, leg)
+def distillation(leg='', noms=('thermomètre', 'colonne à distiller', 'réfrigérant', 'ballon', 'mélange', 'chauffe-ballon', 'distillat')):
+    x = 150; o = [rect(x - 8, 66, 16, 78, '#EAF3FF'), *[L(x - 8, 74 + 10 * k, x + (2 if k % 2 else 8), 78 + 10 * k, METAL, 1.4) for k in range(7)], ch(f'M{x-8} 66V34M{x+8} 66V52L{x+20} 56M{x+8} 34V40L{x+22} 45'), rect(x - 2.5, 12, 5, 34, '#fff'), rnd(x, 47, 4, CORAL, CORAL),
+      f'<path d="M{x+20} 42L{x+132} 84L{x+126} 100L{x+14} 58Z" fill="#DCEBFF" stroke="{INK}" stroke-width="1.7"/>', L(x + 18, 50, x + 150, 99.5, INK, 1.3), ch(f'M{x+150} 99.5V112'),
+      f'<path d="M{x-34} 172H{x+34}A34 34 0 0 1 {x-34} 172Z" fill="#FFE3A8"/>', ch(f'M{x-8} 138V139A34 34 0 1 0 {x+8} 139V138'), L(x - 33, 172, x + 33, 172, INK, 1.2), ch(f'M{x-54} 180H{x-39}A39 39 0 0 0 {x+39} 180H{x+54}V222H{x-54}Z', f=METAL), rnd(x - 44, 212, 3.5, CORAL, w=1)]
+    a = x + 150; o += [f'<path d="M{a-14} 170H{a+14}V188H{a-14}Z" fill="#CFE4FF"/>', ch(f'M{a-14} 122V188H{a+14}V122'), L(20, 222.5, a + 46, 222.5, INK, 1.7), rect(a - 20, 189, 40, 33, '#F1F1EC')]
+    lab = [(x - 4, 22, 92, 22), (x - 8, 104, 92, 104), (x + 78, 62, x + 100, 40), (x - 34, 166, 78, 150), (x - 18, 190, 78, 178), (x - 54, 206, 78, 206), (a + 14, 180, a + 28, 180)]
+    for k, (t, (p, q, r_, s_)) in enumerate(zip(noms, lab)):
+        o += [L(p, q, r_, s_, GRIS, 1.2), T(r_ + (6 if k in (2, 6) else -6), s_ + 4, t, s=12, a='start' if k in (2, 6) else 'end', w=600)]
+    return f'{svg(410, 232, ["<g transform=\"translate(30 0) scale(.96)\">", *o, "</g>"], leg)}'
+def _vecnom(x, y, nom, c=MINT, s=13):
+    """Nom de vecteur centré en x, flèche au-dessus ; « _ » sépare l'indice."""
+    m = nom.split('_'); t = m[0] + (f'<tspan dy="4" font-size="74%">{m[1]}</tspan>' if len(m) > 1 else ''); X = x - 5 - 3 * len(m[1] if len(m) > 1 else ''); Y = y
+    return [T(X, Y, t, c, s + 1, 'start', 700), ch(f'M{X-1:.1f} {Y-13:.1f}H{X+11:.1f}M{X+7.5:.1f} {Y-16:.1f}L{X+11:.1f} {Y-13:.1f}L{X+7.5:.1f} {Y-10:.1f}', c, 1.4)]
+def champ(kind='+', leg='', nom=''):
+    """Lignes de champ : '+' (sortant), '-' (rentrant), 'g' (gravitation autour d'un astre), 'u' (uniforme entre deux plaques), 'gu' (pesanteur uniforme)."""
+    o = []
+    if kind in ('u', 'gu'):
+        W = 260
+        if kind == 'u': o += [rect(20, 16, 10, 150, '#FFD9D2'), rect(230, 16, 10, 150, '#D9E3FF')] + [T(25, 32 + 26 * i, '+', CORAL, 14, w=700) for i in range(6)] + [T(235, 32 + 26 * i, '−', BLUE, 14, w=700) for i in range(6)] + [fleche(40, 28 + 26 * i, 222, 28 + 26 * i, INK, 1.8, 8) for i in range(6)] + [T(130, 184, nom, INK, 13, w=700)]
+        else: o += [fleche(40 + 36 * i, 20, 40 + 36 * i, 142, INK, 1.8, 8) for i in range(6)] + [sol(16, 244, 152)]
+        return svg(W, 192 if kind == 'u' and nom else 176, o, leg)
+    x = y = 110; r = {'+': 17, '-': 17, 'g': 30}[kind]
+    for i in range(12):
+        a = math.radians(30 * i); c, s = math.cos(a), math.sin(a)
+        if kind == '+': o += [L(x + r * c, y + r * s, x + 96 * c, y + 96 * s, INK, 1.7, ''), fleche(x + 40 * c, y + 40 * s, x + 66 * c, y + 66 * s, INK, 1.7, 8)]
+        else: o += [L(x + r * c, y + r * s, x + 96 * c, y + 96 * s, INK, 1.7, ''), fleche(x + 80 * c, y + 80 * s, x + (r + 34) * c, y + (r + 34) * s, INK, 1.7, 8)]
+    o += [rnd(x, y, r, {'+': CORAL, '-': BLUE, 'g': '#8FC7F2'}[kind]), T(x, y + 6, nom or {'+': '+', '-': '−', 'g': 'Terre'}[kind], '#fff' if kind != 'g' else INK, 18 if kind != 'g' else 12, w=700)]
+    return svg(220, 220, o, leg)
+def paire(a, b, sens, leg='', d=170, noms=('', ''), long=52, etiq=('', ''), dist='d'):
+    """Deux corps ponctuels A et B et les forces qu'ils exercent l'un sur l'autre ; a, b = '+', '−' ou nom ; sens = 'att' ou 'rep'."""
+    x1, x2, y = 90, 90 + d, 50; col = lambda t: CORAL if t == '+' else BLUE if t == '−' else '#8FC7F2'; k = 1 if sens == 'att' else -1; o = []
+    for x, t, nom, s, e in ((x1, a, noms[0], k, etiq[0]), (x2, b, noms[1], -k, etiq[1])):
+        o += [rnd(x, y, 14, col(t)), T(x, y + 5.5, t, '#fff', 17, w=700), T(x, y - 22, nom, INK, 13, w=700), fleche(x + 14 * s, y, x + (14 + long) * s, y, MINT, 2.6, 9)]
+        if e: o += _vecnom(x + (14 + long / 2) * s, y - 12, e)
+    if dist: o += [fleche(x1 + 40, y + 40, x1 + 2, y + 40, GRIS, 1.4, 7), fleche(x2 - 40, y + 40, x2 - 2, y + 40, GRIS, 1.4, 7), L(x1 + 40, y + 40, x2 - 40, y + 40, GRIS, 1.4, ''), H((x1 + x2) / 2, y + 44, dist, INK, 13)]
+    return svg(180 + d, 104, o, leg)
+def em(leg='', noms=None, visible=True):
+    """Échelle logarithmique des ondes électromagnétiques : longueurs d'onde de 1e-12 m à 1e3 m, fréquences au-dessus. noms : liste des sept noms (None = noms usuels)."""
+    noms = noms or ['rayons γ', 'rayons X', 'UV', 'visible', 'infrarouge', 'micro-ondes', 'ondes radio']; bor = [-12, -11, -8, -6.4, -6.1, -3, 0, 3]; X = lambda p: 24 + (p + 12) * 37.5; o = []
+    col = ['#C9B8F0', '#D9CCF7', '#E9DDFB', None, '#FFD3C4', '#FFE9B8', '#D5EFE0']
+    o.append('<defs><linearGradient id="emv"><stop offset="0" stop-color="#6A2BD9"/><stop offset=".3" stop-color="#2F5BFF"/><stop offset=".5" stop-color="#12A84B"/><stop offset=".7" stop-color="#FFE600"/><stop offset="1" stop-color="#E8231A"/></linearGradient></defs>')
+    for i, t in enumerate(noms):
+        a, b = X(bor[i]), X(bor[i + 1]); o.append(f'<rect x="{a:.1f}" y="52" width="{b-a:.1f}" height="34" fill="{col[i] or "url(#emv)"}" stroke="{INK}" stroke-width="1.1"/>')
+        if i in (0, 3): o += [L((a + b) / 2, 52, (a + b) / 2, 38, INK, 1.1, ''), T((a + b) / 2, 32, t, INK, 12, w=700)]
+        else: o.append(T((a + b) / 2, 73, t, INK, 12, w=700))
+    sup = lambda e: str(e).translate(str.maketrans('-0123456789', '⁻⁰¹²³⁴⁵⁶⁷⁸⁹'))
+    for e in (-12, -9, -6, -3, 0, 3): o += [L(X(e), 86, X(e), 93, INK, 1.2, ''), T(X(e), 108, '1' if e == 0 else '10' + sup(e), INK, 12)]
+    o += [fleche(24, 122, 586, 122, INK, 1.3, 8), T(305, 139, 'longueur d’onde dans le vide λ (m)', INK, 12, w=600), fleche(586, 12, 24, 12, INK, 1.3, 8), T(420, 30, 'fréquence croissante', INK, 12, w=600)]
+    return svg(610, 146, o, leg)
