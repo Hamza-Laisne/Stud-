@@ -319,9 +319,9 @@ def pave3d(X_, Y_, Z_, pts=None, u=34, noms=None, leg=''):
     for p in ((X_,0,0), (0,Y_,0), (0,0,Z_)): o.append(L(*Q(0,0,0), *Q(*p), w=1.3, d='5 4'))
     for p, q, t, dx, dy in (((X_,0,0),(X_+.9,0,0),'x',-9,9), ((0,Y_,0),(0,Y_+.8,0),'y',6,-7), ((0,0,Z_),(0,0,Z_+.6),'z',10,2)): a, b = Q(*p), Q(*q); o += [L(*a, *b, BLUE, 1.8), T(b[0] + dx, b[1] + dy, t, BLUE, 13, w=700, i=True)]
     for ax, N, dx, dy in (('x', X_, -9, 0), ('y', Y_, 3, 14), ('z', Z_, -8, 4)):
-        for i in range(1, N + 1): c = Q(*[(i if ax == k else 0) for k in 'xyz']); o += [f'<circle cx="{c[0]:.1f}" cy="{c[1]:.1f}" r="2.1" fill="{BLUE}"/>', T(c[0] + dx, c[1] + dy, str(i), BLUE, 10.5)]
+        for i in range(1, N + 1): c = Q(*[(i if ax == k else 0) for k in 'xyz']); o += [f'<circle cx="{c[0]:.1f}" cy="{c[1]:.1f}" r="2.1" fill="{BLUE}"/>', T(c[0] + (-7 if ax == 'y' and i < N else dx), c[1] + dy, str(i), BLUE, 10.5)]
     c = Q(0, 0, 0); o.append(T(c[0] - 8, c[1] - 5, 'O', w=700, s=12))
-    for nom, p in (pts or {}).items(): c = Q(*p); o += [f'<circle cx="{c[0]:.1f}" cy="{c[1]:.1f}" r="3.6" fill="{CORAL}"/>', _halo(T(c[0] + 11, c[1] - 9, nom, CORAL, 13.5, w=700))]
+    for nom, p in (pts or {}).items(): c = Q(*p); o += [f'<circle cx="{c[0]:.1f}" cy="{c[1]:.1f}" r="3.6" fill="{CORAL}"/>', _halo(T(c[0] - 13, c[1] + 18, nom, CORAL, 13.5, w=700))]
     return svg(ox + (Y_ + .8) * u + 24, oy + (X_ + .9) * u * .38 + 20, o, leg)
 def quad(W, H, figs=(), fleches=(), noms=(), u=18, leg=''):
     """Quadrillage W×H carreaux (y vers le haut) ; figs = [(points, couleur)], fleches = [(A, B)], noms = [(x, y, texte)]."""

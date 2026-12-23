@@ -40,6 +40,9 @@ const files = [];
       for (const d of document.querySelectorAll('.katex-display')) if (d.scrollWidth > d.clientWidth + 2) out.push('FORMULE COUPÉE : ' + txt(d));
       for (const t of document.querySelectorAll('table')) { const p = t.parentElement; if (t.getBoundingClientRect().right > p.getBoundingClientRect().right + 2) out.push('TABLEAU TROP LARGE : ' + t.textContent.slice(0,60)); }
       for (const s of document.querySelectorAll('svg')) { const p = s.parentElement; if (s.getBoundingClientRect().right > document.body.getBoundingClientRect().right + 2) out.push('FIGURE TROP LARGE'); }
+      // Aucun caractère de formule ne dépasse le bord droit de son bloc (utile dans les séries à deux colonnes).
+      for (let i = 0; i < ks.length; i++) { const z = ks[i].closest('li,td,p,h4,div'); if (!z || !G[i].length) continue;
+        const d = Math.max(...G[i].map(r => r.right)) - z.getBoundingClientRect().right; if (d > 2) out.push('DÉPASSE À DROITE de ' + d.toFixed(0) + ' px : [' + ks[i].textContent.slice(0,30) + '] ' + txt(ks[i])); }
       return out;
     });
     if (pb.length) console.log('## ' + path.basename(f) + '\n  ' + [...new Set(pb)].join('\n  '));
