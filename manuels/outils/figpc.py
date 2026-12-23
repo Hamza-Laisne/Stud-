@@ -616,7 +616,7 @@ def distillation(leg='', noms=('thermomètre', 'colonne à distiller', 'réfrig�
     lab = [(x - 4, 22, 92, 22), (x - 8, 104, 92, 104), (x + 78, 62, x + 100, 40), (x - 34, 166, 78, 150), (x - 18, 190, 78, 178), (x - 54, 206, 78, 206), (a + 14, 180, a + 28, 180)]
     for k, (t, (p, q, r_, s_)) in enumerate(zip(noms, lab)):
         o += [L(p, q, r_, s_, GRIS, 1.2), T(r_ + (6 if k in (2, 6) else -6), s_ + 4, t, s=12, a='start' if k in (2, 6) else 'end', w=600)]
-    return f'{svg(410, 232, ["<g transform=\"translate(30 0) scale(.96)\">", *o, "</g>"], leg)}'
+    return f'{svg(420, 232, ["<g transform=\"translate(40 0) scale(.96)\">", *o, "</g>"], leg)}'
 def _vecnom(x, y, nom, c=MINT, s=13):
     """Nom de vecteur centré en x, flèche au-dessus ; « _ » sépare l'indice."""
     m = nom.split('_'); t = m[0] + (f'<tspan dy="4" font-size="74%">{m[1]}</tspan>' if len(m) > 1 else ''); X = x - 5 - 3 * len(m[1] if len(m) > 1 else ''); Y = y

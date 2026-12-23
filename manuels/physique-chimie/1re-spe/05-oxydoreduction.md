@@ -44,7 +44,8 @@ $$\text{Ox} + n\,\ce{e-} = \text{Red}$$
 :::
 
 ::: exemple Le couple $\ce{MnO4-}/\ce{Mn^2+}$
-1. et 2. $\ce{MnO4- = Mn^2+}$ : le manganèse est équilibré.
+1. $\ce{MnO4- = Mn^2+}$
+2. Un atome de manganèse de chaque côté : il est équilibré.
 3. $\ce{MnO4- = Mn^2+ + 4 H2O}$
 4. $\ce{MnO4- + 8 H+ = Mn^2+ + 4 H2O}$
 5. Charges : $-1 + 8 = +7$ à gauche, $+2$ à droite. Il faut $5$ électrons à gauche :

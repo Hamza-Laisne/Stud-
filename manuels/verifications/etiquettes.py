@@ -21,7 +21,7 @@ for d in sys.argv[1:]:
         for k, sv in enumerate(re.findall(r'<svg.*?</svg>', open(f).read(), re.S), 1):
             W, H = map(float, at(sv, 'viewBox').split()[2:]); seg = []
             for m in re.findall(r'<line[^>]*>', sv):
-                if at(m, 'stroke') not in GRIS: seg.append(((float(at(m,'x1')), float(at(m,'y1'))), (float(at(m,'x2')), float(at(m,'y2')))))
+                if at(m, 'x1') and at(m, 'stroke') not in GRIS: seg.append(((float(at(m,'x1')), float(at(m,'y1'))), (float(at(m,'x2')), float(at(m,'y2')))))
             for m in re.findall(r'<poly(?:line|gon)[^>]*>', sv):
                 if at(m, 'stroke', 'none') in GRIS: continue
                 P = [tuple(map(float, c.split(','))) for c in at(m, 'points').split()]

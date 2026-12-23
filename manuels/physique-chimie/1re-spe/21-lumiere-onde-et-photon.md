@@ -185,8 +185,8 @@ L’atome de sodium a un niveau fondamental $E_{1} = -5{,}14$ eV et un premier n
 
 ::: corrige
 1. Deux traits horizontaux, $-3{,}03$ eV au-dessus de $-5{,}14$ eV, et une flèche vers le **bas**.
-2. $\Delta E = -3{,}03 - (-5{,}14) = 2{,}11$ eV, soit $2{,}11 \times 1{,}60 \times 10^{-19} \approx 3{,}38 \times 10^{-19}$ J.
-3. $\lambda = \dfrac{6{,}63 \times 10^{-34} \times 3{,}00 \times 10^{8}}{3{,}38 \times 10^{-19}} \approx 5{,}89 \times 10^{-7}$ m, soit environ $589$ nm : jaune-orangé.
+2. $\Delta E = -3{,}03 - (-5{,}14) = 2{,}11$ eV, soit $2{,}11 \times 1{,}60 \times 10^{-19} \approx 3{,}376 \times 10^{-19}$ J.
+3. $\lambda = \dfrac{6{,}63 \times 10^{-34} \times 3{,}00 \times 10^{8}}{3{,}376 \times 10^{-19}} \approx 5{,}89 \times 10^{-7}$ m, soit environ $589$ nm : jaune-orangé.
 :::
 
 ### Niveau 3 · Niveaux d’énergie

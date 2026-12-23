@@ -81,9 +81,11 @@ $E$ en J, $m$ en kg, $PC$ en J·kg⁻¹, $E_{r}$ en J·mol⁻¹, $M$ en **kg·mo
 ### 5. Combustions et développement durable
 
 ::: prop
+- **Applications** : chauffage, cuisson, moteurs des véhicules, centrales électriques thermiques.
 - **Combustibles fossiles** (pétrole, gaz naturel, charbon) : leurs réserves sont limitées. Leur combustion rejette du $\ce{CO2}$, gaz à effet de serre, stocké sous terre depuis des millions d’années.
 - **Biomasse et agrocarburants** (bois, bioéthanol, biogaz) : le $\ce{CO2}$ rejeté a été capté récemment par les plantes, mais leur production utilise des terres, de l’eau et de l’énergie.
 - **Risques** : incendie, explosion, intoxication au monoxyde de carbone. Il faut aérer et faire entretenir les appareils.
+- **Pistes de recherche** : agrocarburants issus de déchets ou d’algues, méthanisation des déchets organiques, capture du $\ce{CO2}$.
 :::
 
 ## Exercices

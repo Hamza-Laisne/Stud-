@@ -127,7 +127,7 @@ Dire si chaque phrase est vraie ou fausse. Corriger les phrases fausses.
 1. L’atome d’oxygène de l’eau porte un doublet non liant.
 2. L’ion $\ce{NH4+}$ a la même géométrie que le méthane.
 3. Une molécule qui possède des liaisons polarisées est toujours polaire.
-4. Le fluor est l’élément le plus électronégatif du tableau ci-dessus.
+4. Le fluor est l’élément le plus électronégatif de la liste ci-dessus.
 
 ::: corrige
 1. **Faux.** Il en porte **deux**.

@@ -65,7 +65,7 @@ Il doit :
 ### 5. Les savons
 
 ::: def
-Un **savon** contient des ions carboxylate $\ce{R-COO-}$ où R est une longue chaîne carbonée. La **tête** $\ce{-COO-}$ est hydrophile, la **queue** R est lipophile : cet ion est **amphiphile**.
+Un **savon** contient des ions carboxylate $\ce{R-COO-}$ où R est une longue chaîne carbonée. La **tête** $\ce{-COO^-}$ est hydrophile, la **queue** R est lipophile : cet ion est **amphiphile**.
 :::
 
 <figure class="fig"><svg viewBox="0 0 330 96" width="330" height="96" font-family="Inter"><path d="M40 52L52 40L67 52L82 40L97 52L112 40L127 52L142 40L157 52L172 40L187 52L202 40L217 52L232 40L247 52" fill="none" stroke="#0A0F1F" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/><circle cx="262.0" cy="46.0" r="15.0" fill="#2F5BFF" stroke="#0A0F1F" stroke-width="1.4"/><text x="262.0" y="51.0" fill="#fff" font-size="17" text-anchor="middle" font-weight="700">−</text><text x="276.0" y="82.0" fill="#2F5BFF" font-size="12" text-anchor="middle" font-weight="700">tête hydrophile</text><text x="124.0" y="82.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="700">chaîne carbonée lipophile</text></svg></figure>
@@ -82,6 +82,8 @@ Un **savon** contient des ions carboxylate $\ce{R-COO-}$ où R est une longue ch
 
 ::: def Tensioactif
 Les espèces amphiphiles se placent aussi à la surface de l’eau, têtes dans l’eau et queues dans l’air. Elles diminuent la tension superficielle de l’eau : on dit qu’elles sont **tensioactives**. Elles permettent de former des mousses et de stabiliser des émulsions.
+
+**Applications** : lessives, liquide vaisselle, shampooings, crèmes cosmétiques, mayonnaise (le jaune d’œuf contient des tensioactifs).
 :::
 
 ## Exercices
@@ -206,9 +208,9 @@ L’ion stéarate a pour formule $\ce{CH3-(CH2)16-COO-}$.
 4. Le propanoate de sodium contient l’ion $\ce{CH3-CH2-COO-}$. Pourquoi n’est-ce pas un bon savon ?
 
 ::: corrige
-1. Hydrophile : $\ce{-COO-}$. Lipophile : $\ce{CH3-(CH2)16-}$.
+1. Hydrophile : $\ce{-COO^-}$. Lipophile : $\ce{CH3-(CH2)16}-$.
 2. Il possède à la fois une partie hydrophile et une partie lipophile.
-3. La tête $\ce{-COO-}$ dans l’eau, la chaîne carbonée dans l’air.
+3. La tête $\ce{-COO^-}$ dans l’eau, la chaîne carbonée dans l’air.
 4. Sa chaîne carbonée est trop courte : elle n’est pas assez lipophile pour se fixer dans les graisses.
 :::
 
@@ -303,7 +305,7 @@ L’eugénol, extrait du clou de girofle, est peu soluble dans l’eau et très 
 :::
 
 #### Exercice Contrôle, sujet 2 {Contrôle}
-Un savon contient de l’oléate de sodium, solide ionique formé d’ions $\ce{Na+}$ et d’ions oléate $\ce{C17H33-COO-}$. On note R la chaîne $\ce{C17H33-}$.
+Un savon contient de l’oléate de sodium, solide ionique formé d’ions $\ce{Na+}$ et d’ions oléate $\ce{C17H33-COO-}$. On note R la chaîne $\ce{C17H33}-$.
 1. Écrire l’équation de dissolution du solide $\ce{RCOONa}$ dans l’eau.
 2. Schématiser l’ion oléate et repérer ses deux parties.
 3. Expliquer la formation d’une micelle autour d’une goutte de graisse. Faire un schéma.
@@ -312,7 +314,7 @@ Un savon contient de l’oléate de sodium, solide ionique formé d’ions $\ce{
 
 ::: corrige
 1. $\ce{RCOONa(s) -> RCOO-(aq) + Na+(aq)}$
-2. Une tête hydrophile $\ce{-COO-}$ et une queue lipophile R (voir le cours).
+2. Une tête hydrophile $\ce{-COO^-}$ et une queue lipophile R (voir le cours).
 3. Les queues lipophiles se fixent dans la graisse, les têtes hydrophiles restent dans l’eau (voir le schéma du cours).
 4. Il se place à la surface de l’eau et diminue sa tension superficielle.
 5. $n = \dfrac{15{,}2}{304{,}0} = 0{,}0500$ mol, puis $\dfrac{0{,}0500}{100} = 5{,}00 \times 10^{-4}$ mol·L⁻¹.
