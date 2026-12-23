@@ -166,6 +166,17 @@ def ph(pts=(), leg=''):
     top = max([k for *_, k in niv] or [0]); dy = 17 * max(0, top - 1)
     return f'<figure class="fig"><svg viewBox="0 {-dy} {2*x0+15*u} {112+dy}" width="{2*x0+15*u}" height="{112+dy}" font-family="Inter">{"".join(o)}</svg>' + (f'<figcaption>{leg}</figcaption>' if leg else '') + '</figure>'
 
+def atome(x, y, Z, N, R=62, ne=None, nom=''):
+    """Modèle d’un atome (ou d’un ion si ne ≠ Z) : noyau de Z protons et N neutrons, nuage d’électrons. Pas à l’échelle."""
+    ne = Z if ne is None else ne; o = [f'<circle cx="{x}" cy="{y}" r="{R}" fill="#E8EEFC" stroke="#9FB4E8" stroke-width="1.2" stroke-dasharray="4 4"/>']
+    A = Z + N; r = 6.4; L_ = ['p'] * Z + ['n'] * N; L_ = [L_[(i * 7) % A] if math.gcd(7, A) == 1 else L_[(i * 5) % A] for i in range(A)]
+    for i, k in enumerate(L_):
+        d = 0 if A == 1 else 8 * math.sqrt(i + .35); a = i * 2.39996; X, Y = x + d * math.cos(a), y + d * math.sin(a)
+        o.append(rnd(X, Y, r, CORAL if k == 'p' else '#B9BFCC', w=1) + (T(X, Y + 3.6, '+', '#fff', 10.5, w=700) if k == 'p' else ''))
+    for i in range(ne):
+        a = i * 2.39996 + .5; d = R * (.62 + .24 * ((i * 3) % 4) / 3); X, Y = x + d * math.cos(a), y + d * math.sin(a); o.append(rnd(X, Y, 5.4, BLUE, w=1) + T(X, Y + 3.7, '−', '#fff', 10.5, w=700))
+    return ''.join(o) + (T(x, y + R + 18, nom, s=13, w=700) if nom else '')
+
 # ---------- Énergie ----------
 def chaine(*et, leg=''):
     """Chaîne d'énergie : textes alternés 'R:nom' (réservoir, ovale), 'C:nom' (convertisseur, rectangle), '>texte' (transfert), 'v:texte' (perte vers le bas après un convertisseur). « | » coupe la ligne."""

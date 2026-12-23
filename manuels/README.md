@@ -85,7 +85,7 @@ Chaque niveau suit le programme officiel en vigueur. Les textes de référence u
 
 **4ᵉ** ✅ Masse volumique · ✅ Air et gaz · ✅ Solubilité et miscibilité · ✅ Molécules et atomes · ✅ Transformations et équations · ✅ Combustions et effet de serre · ✅ Structure de l’Univers · ✅ Mouvement et vitesse · ✅ Interactions et forces · ✅ Énergie et conversions · ✅ Lois des tensions · ✅ Lois des intensités · ✅ Loi d’Ohm · ✅ Vitesse et fréquence des sons · ✅ Vitesse de la lumière
 
-**3ᵉ** ⬜ L’atome · ⬜ Ions et pH · ⬜ Réactions acides, métaux, corrosion · ⬜ Matière dans l’Univers · ⬜ Masse volumique · ⬜ Mouvement · ⬜ Interactions et gravitation · ⬜ Poids et masse · ⬜ Énergie cinétique et potentielle · ⬜ Lois de l’électricité et loi d’Ohm · ⬜ Puissance et énergie électriques · ⬜ Rayonnement et effet de serre · ⬜ Signaux · ⬜ Sujets de brevet
+**3ᵉ** ✅ L’atome · ✅ Les ions · ✅ pH, acides et bases · ✅ Acides, métaux et corrosion · ✅ La matière dans l’Univers · ✅ Masse volumique · ✅ Mouvement et vitesse · ✅ Forces · ✅ Gravitation universelle · ✅ Poids et masse · ✅ Énergie cinétique et potentielle · ✅ Sources et conservation de l’énergie · ✅ Lois de l’électricité · ✅ Puissance et énergie électriques · ✅ Signaux et information · ⬜ Sujets de brevet
 
 **2ⁿᵈᵉ** ⬜ Corps purs et mélanges · ⬜ Solutions et concentration · ⬜ L’atome · ⬜ Tableau périodique, ions et molécules · ⬜ La mole · ⬜ Transformations physiques · ⬜ Transformations chimiques · ⬜ Synthèse · ⬜ Transformations nucléaires · ⬜ Mouvement et vitesse · ⬜ Forces et principe d’inertie · ⬜ Ondes sonores · ⬜ Lumière, réfraction, lentilles · ⬜ Circuits électriques
 
