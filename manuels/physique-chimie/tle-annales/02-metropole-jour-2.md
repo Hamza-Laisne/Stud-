@@ -77,6 +77,7 @@ La teneur maximale en ions chlorure permettant l’activité fermentaire des bac
 **Q7.** Déterminer la concentration en masse en ions chlorure de cette eau du robinet et conclure sur son utilisation pour réaliser du kéfir.
 *Le candidat est invité à prendre des initiatives et à présenter sa démarche même si elle n’a pas* *abouti. La démarche suivie est évaluée et nécessite donc d’être correctement présentée.*
 
+
 **2. Évolution de la cinétique de la réaction de fermentation**
 
 Lors du processus de fermentation, le glucose apporté par le sucre est transformé en éthanol et en dioxyde de carbone : le dégagement gazeux qui en résulte est responsable de l’aspect pétillant de cette boisson.
@@ -127,6 +128,7 @@ $$t_{1/2} = \dfrac{\ln 2}{k}$$
 
 
 **Q14.** Déterminer la valeur du temps de demi-réaction à l’aide des résultats expérimentaux. Conclure quant à la recette fournie en début d’énoncé, sachant que la boisson doit encore contenir du sucre pour être agréable au goût.
+
 
 **3. Arôme de la boisson végétale de kéfir**
 
@@ -253,6 +255,7 @@ La préparation de yaourt « maison » à partir de lait est une pratique de plu
 
 Les objectifs de cet exercice sont d’étudier quelques aspects de la fabrication d’un yaourt maison, d’estimer son coût puis de modéliser l’étape finale de refroidissement des yaourts dans le réfrigérateur.
 
+
 **1. Fabrication des yaourts dans la yaourtière**
 
 Certains ferments lactiques utilisés pour la fabrication des yaourts maison contiennent des bactéries alimentaires qui présentent un optimum de croissance à la température de 43 °C.
@@ -291,11 +294,13 @@ On donne des coûts approximatifs ci-dessous :
 
 **Q3.** Estimer le prix de fabrication d’un yaourt fait maison. Discuter si l’argument lié au coût des yaourts maison est vérifié.
 
+
 **2. Refroidissement des yaourts dans le réfrigérateur**
 
 Dans cette partie, on étudie le refroidissement d’un seul pot de yaourt.
 Après avoir passé 8 h dans la yaourtière, le pot de yaourt, avec son couvercle, est d’abord refroidi à l’air jusqu’à atteindre la température de 30 °C. On étudie dans cette partie la seconde phase de refroidissement à partir de l’instant initial où le pot de yaourt est placé dans le réfrigérateur.
 Le système d’étude est noté {P} ; il comprend le pot en verre, le couvercle et le yaourt qu’il contient. On admet que tous ses composants sont à la même température.
+
 **Données :**
 
 - loi de Newton donnant l’expression du flux thermique $Φ$, en watt, cédé par le système {P} de température $θ$, en contact avec l’air intérieur du réfrigérateur de température $θ_{\mathrm{réfri}}$ :
@@ -329,7 +334,9 @@ $$\theta(t) = (\theta_0 - \theta_{\mathrm{réfri}}) \, e^{-\frac{t}{\tau}} + \th
 
 **Q8.** Tracer l’allure de l’évolution de la température $θ$ en fonction du temps en indiquant les températures initiale et finale ; faire apparaître une méthode graphique de détermination du temps caractéristique $\tau$.
 
-**Q9.** Comparer la valeur de $\tau$ à celle de $\Delta t_{0}$ obtenue en **Q7**. Commenter.
+**Q9.** Comparer la valeur de $\tau$ à celle de $\Delta t_{0}$ obtenue en
+
+**Q7**. Commenter.
 
 ::: corrige
 **Q1.** $Q_{\text{chauffage}} = C \cdot (\theta_{\text{fab}} - \theta_{\text{amb}}) = 4{,}0 \times 10^3 \times (43 - 20) = 9{,}2 \times 10^4$ J
@@ -377,6 +384,7 @@ Le satellite TESS « Transiting Exoplanet Survey Satellite » est à la recherch
 
 L’objectif de cet exercice est d’étudier le système planétaire « TOI 270 » pour lequel on supposera que les mouvements des exoplanètes 1 et 2 autour de l’étoile E sont circulaires uniformes.
 L’interaction entre les deux exoplanètes est négligée.
+
 **Données :**
 
 - constante de gravitation universelle : $G = 6{,}67\times 10^{-11}$ m³∙kg⁻¹∙s⁻² ;
@@ -409,6 +417,7 @@ On étudie le mouvement de l’exoplanète 2, de masse $M_2$, en orbite circulai
 **Q4.** Vérifier que la valeur de la masse $M_{E}$ déduite de cette relation est voisine de celle indiquée dans le tableau de données.
 
 **Q5.** En utilisant la troisième loi de Kepler et les données $R_{1}$, $R_{2}$ et $T_{2}$ relatives aux exoplanètes, déterminer la valeur de la période $T_{1}$ exprimée en jours terrestres.
+
 
 **2. Mesure expérimentale de la période de révolution T₁ de l’exoplanète 1**
 

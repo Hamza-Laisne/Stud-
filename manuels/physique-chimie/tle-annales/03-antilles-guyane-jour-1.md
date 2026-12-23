@@ -73,6 +73,7 @@ On admettra par la suite que le volume équivalent vaut $V_{\mathrm{E}} = 12{,}0
 **Q8.** Calculer la valeur de la quantité de matière $n_{1}$ d’ions hydrogénocarbonate titrés dans le volume $V_{1}$.
 
 **Q9.** Montrer que la masse $m_{\mathrm{exp}}$ d’ions hydrogénocarbonate contenus dans une pastille de Vichy vaut $7{,}3\times 10^{-3}$ g.
+
 **Données**
 
 - l’incertitude-type $u(m_{\mathrm{exp}})$, sur la valeur de la masse $m_{\mathrm{exp}}$ d’ions hydrogénocarbonate HCO₃⁻ , obtenue expérimentalement peut être estimée en utilisant la relation :
@@ -110,6 +111,7 @@ La figure 4 présente les caractéristiques de plusieurs indicateurs colorés.
 **Q12.** Choisir, en justifiant, un indicateur coloré adapté au titrage de l’eau de Vichy. Préciser le changement de couleur observé.
 
 **Q13.** Calculer la valeur du volume, noté $V_{\mathrm{Vichy}}$ , d’eau minérale de la station thermale qu’il faut boire pour ingérer la même quantité d’ions hydrogénocarbonate que celle contenue dans une pastille de Vichy. L’exprimer en mL et commenter le résultat.
+
 
 **2. Arôme contenu dans la pastille de Vichy**
 
@@ -151,6 +153,7 @@ Le dépôt 2 est constitué d’une huile essentielle commerciale de menthe vert
 
 
 **Q16.** En déduire la nature probable de l’arôme contenu dans une pastille de Vichy.
+
 
 **3. Composition en sucre d’une boisson à base de pastilles de Vichy**
 
@@ -250,13 +253,14 @@ C’est un volume très faible : une pastille apporte autant d’ions hydrogéno
 *Masse de sucre dans $100$ mL.* $m = c \cdot V = 96 \times 0{,}100 = 9{,}6$ g
 Cette valeur est très proche des $9{,}5$ g annoncés, avec un écart d’environ $1$ %, inférieur à la précision de la lecture. L’information du fabricant est vérifiée.
 
-*À revoir : Terminale, chapitre 1 (acides et bases), chapitre 3 (titrages), chapitre 9 (prédominance) et chapitre 26 (incertitudes) ; 1re, chapitre 11 (synthèse et extraction).*
+*À revoir : Terminale, chapitre 1 (acides et bases), chapitre 3 (titrages), chapitre 9 (prédominance) et chapitre 26 (incertitudes) ; 1re, chapitre 9 (extraction) et chapitre 11 (synthèse organique).*
 :::
 
 #### Exercice Le césium 137 et l’essai Trinity {5 points}
 Trinity est le nom du premier essai nucléaire réalisé le 16 juillet 1945 dans le désert du Nouveau-Mexique aux États-Unis, dans le cadre du projet Manhattan.
 Du fait de la température très élevée lors de l’explosion, le sable présent au sol s’est vitrifié, formant un quasi-cristal appelé « trinitite » contenant un élément radioactif : le césium 137.
 L’objectif de cet exercice est de déterminer l’activité du césium 137 encore présent dans un morceau de trinitite près de 80 ans après sa formation.
+
 
 **1. Étude de la désintégration des noyaux de césium 137**
 
@@ -301,6 +305,7 @@ Le terme « pourcentage » utilisé dans la ligne 9 du programme donné en figur
 
 
 **Q7.** Recopier sur la copie la ligne 9 du programme et la compléter.
+
 
 **2. Activité de la trinitite**
 
@@ -361,6 +366,7 @@ https://www.cite-espace.com/actualites-spatiales/une-seconde-lune-pendant-deux-m
 « Vous vous souvenez certainement de 2024 PT5. Cet astéroïde, découvert en août dernier, est venu orbiter autour de la Terre entre novembre et janvier, au point qu’il a été surnommé la “ Seconde Lune ”. Ce corps rocheux, de la taille d’un bus, a passé plusieurs mois à proximité de notre planète sans jamais être capturé par sa gravité. »
 https://www.cite-espace.com/actualites-spatiales/la-seconde-lune-serait-un-morceau-de-la-lune/, le 29 janvier 2025
 L’objectif de cet exercice est d’expliquer pourquoi l’astéroïde 2024 PT5 n’a pas été « *capturé par la gravité* » de la Terre, puis de justifier l’affirmation selon laquelle on ne pouvait pas le distinguer à l’œil nu.
+
 
 **1. Mouvement autour de la Terre**
 
@@ -431,9 +437,11 @@ avec :
 
 **Q7**. À l’aide de la figure 2 et des réponses précédentes, donner un argument permettant d’expliquer la phrase de l’article « *l’astéroïde est venu orbiter autour de la* *Terre entre novembre et janvier, sans jamais être capturé par sa gravité* ».
 
+
 **2. Observation de l’astéroïde à l’œil nu**
 
 La taille de l’astéroïde est estimée à $d = 11$ m. Le 9 août 2024, il est passé au plus près de la Terre, à une distance $d_{\mathrm{A/T}} = 5{,}67\times 10^{5}$ km.
+
 **Données :**
 
 - un objet AB est vu sous un angle $\theta$ par l’œil (figure 3). Le pouvoir séparateur de l’œil humain, noté $\varepsilon$, est la valeur minimale de l’angle $\theta$ sous lequel les deux points A et B peuvent être vus séparément.
@@ -452,6 +460,7 @@ L’objet AB peut donc être vu distinctement par l’œil si $\theta$ > $\varep
 **Q8**. Montrer que la valeur de l’angle $\theta$ est égale à $1{,}9\times 10^{-8}$ rad lorsque l’observateur cherche à observer à l’œil nu deux points diamétralement opposés de l’astéroïde situé à la distance $d_{\mathrm{A/T}}$.
 
 **Q9**. En ne tenant compte que du pouvoir séparateur de l’œil, commenter la phrase de l’article : « *Une deuxième lune temporaire qu’on ne pourra malheureusement pas* *distinguer à l’œil nu* ».
+
 
 **3. Observation de l’astéroïde avec une lunette astronomique**
 

@@ -71,6 +71,7 @@ Niveaux d’intensité sonore : $L_2 = L_1 - 20 \log\left(\dfrac{d_2}{d_1}\right
 
 **Q3.** Calculer la valeur du niveau d’intensité sonore, noté $L$, mesuré à 2,0 m, du son émis par la sirène à installer, puis déterminer sa classe.
 
+
 **2. Le sprinkler, un dispositif d’extinction automatique**
 
 Un sprinkler est un système fixe d’extinction automatique à eau. Il est constitué d’une ampoule qui obstrue la sortie d’eau d’une canalisation, comme l’indique la photographie de la figure 5.
@@ -150,6 +151,7 @@ Quelques dizaines de secondes après le début d’un violent incendie, des fum�
 **Q10.** En utilisant la solution $\theta(t) = \theta_{\mathrm{ext}} + (\theta_0 - \theta_{\mathrm{ext}}) \cdot e^{-\frac{t}{\tau}}$ de l’équation différentielle, déterminer l’expression de la durée nécessaire, notée $t_{\mathrm{rupt}}$, pour que le sprinkler se déclenche à partir du moment où les fumées arrivent à son contact. On exprimera $t_{\mathrm{rupt}}$ en fonction de $\theta_{\mathrm{rupt}}$, $\theta_0$, $\theta_{\mathrm{ext}}$ et $\tau$. Calculer la valeur de $t_{\mathrm{rupt}}$.
 
 *Le candidat est invité à prendre des initiatives et à présenter correctement sa* *démarche, même non aboutie, car elle sera évaluée.*
+
 
 **3. La lance à incendie**
 
@@ -285,6 +287,7 @@ Le paracétamol a été synthétisé pour la première fois par Harmon Northrop 
 D’après une étude de l’Assurance Maladie, entre juin 2023 et juin 2024, les deux médicaments les plus consommés en France ont pour principe actif le paracétamol. Utilisé pour diminuer les douleurs d’intensité légère à modérée (antalgique) ou faire chuter la fièvre (antipyrétique), le paracétamol peut être conditionné sous diverses formes : comprimés, poudre en sachets, etc.
 
 Le but de cet exercice est de contrôler la teneur de ce principe actif dans un sachet, puis d’étudier la cinétique de sa disparition dans l’organisme.
+
 **Données**
 
 - masse molaire du paracétamol : $M$(C₈H₉NO₂) = 151 g·mol⁻¹ ;
@@ -332,6 +335,7 @@ Le quotient $z = \dfrac{|m_{\mathrm{mes}} - m_{\mathrm{ref}}|}{u(m_{\mathrm{mes}
 notée $m_{\mathrm{mes}}$, à la valeur de référence, notée $m_{\mathrm{ref}}$. Si le quotient $z$ est supérieur à 2, on considère que la valeur mesurée n’est pas compatible avec la valeur de référence.
 
 **Q5.** Discuter de la compatibilité entre la valeur de la masse de paracétamol mesurée, notée $m_{\mathrm{mes}}$, et la valeur de référence, notée $m_{\mathrm{ref}}$, indiquée sur la notice du médicament.
+
 
 **2. Étude cinétique**
 
@@ -416,6 +420,7 @@ Donc $-\dfrac{\mathrm{d}[\ce{C8H9NO2}]}{\mathrm{d}t} = k \cdot [\ce{C8H9NO2}]$, 
 Une piscine nécessite une désinfection continue pour empêcher la croissance des algues et éliminer les bactéries pathogènes. La méthode de désinfection la plus couramment utilisée consiste à introduire dans l’eau de la piscine des ions hypochlorite CℓO⁻(aq) formés par électrolyse. Ces ions coexistent alors avec l’acide hypochloreux HCℓO(aq).
 Dans cet exercice, on souhaite déterminer la durée nécessaire de l’électrolyse pour produire la quantité optimale d’ions hypochlorite.
 
+
 **1. Formation des chloramines**
 
 Les matières biologiques d’origine humaine conduisent à la formation d’ammoniaque NH₃(aq) qui réagit avec l’acide hypochloreux HCℓO(aq) pour former des chloramines à l’origine de l’odeur « de chlore » et des irritations des yeux. Le mécanisme réactionnel de cette transformation se décompose en plusieurs actes élémentaires figurant dans l’**ANNEXE 2 À RENDRE AVEC LA COPIE**.
@@ -424,9 +429,11 @@ Les matières biologiques d’origine humaine conduisent à la formation d’amm
 
 **Q2.** Établir l’équation de la réaction modélisée par le mécanisme réactionnel fourni.
 
+
 **2. L’ion hypochlorite au service de la désinfection**
 
 L’AFSSET (agence française de sécurité sanitaire environnementale et du travail) est chargée d’assurer la sécurité sanitaire des usagers des piscines. Elle recommande une concentration en masse en « chlore libre » comprise entre 2 et 4 mg·L⁻¹.
+
 **Données**
 
 - masses molaires : $M$(HCℓO) = 52,5 g·mol⁻¹ ; $M$(CℓO⁻) = 51,5 g·mol⁻¹ ;
@@ -452,6 +459,7 @@ Dans l’eau de la piscine, à la température de 25 °C, le rapport des concen
 
 
 **Q6.** Montrer que pour atteindre le seuil $c_{\mathrm{m seuil}} = 2$ mg·L⁻¹ de « chlore libre », il est nécessaire que la concentration en quantité de matière en ions hypochlorite [CℓO⁻]<sub>éq</sub> dans l’eau de piscine étudiée soit égale à $1{,}7\times 10^{-5}$ mol·L⁻¹.
+
 
 **3. Obtention des ions hypochlorite par électrolyse**
 
@@ -479,6 +487,7 @@ Les ions hydroxyde OH⁻(aq) et le dichlore Cℓ₂(g) formés réagissent entre
 $$\ce{C\ell_2(g) + 2 OH^-(aq) -> C\ell O^-(aq) + C\ell^-(aq) + H2O(\ell)}$$
 
 Une piscine neuve est équipée d’un électrolyseur fonctionnant sur le même principe que dans le dispositif réalisé au laboratoire. Après le remplissage de la piscine et la dissolution de la quantité adéquate de chlorure de sodium, l’installateur met en fonctionnement l’électrolyseur.
+
 **Données**
 
 - la quantité d’électricité $Q$ (en C) traversant une portion de circuit parcourue par un courant d’intensité constante $I$ (en A) pendant une durée de fonctionnement $\Delta t$ (en s) est donnée par la relation : $Q = I$∙$\Delta t$ ;

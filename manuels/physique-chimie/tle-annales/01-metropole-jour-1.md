@@ -15,6 +15,7 @@ objectifs: Gaz parfait et statique des fluides | Circuit RC | Transferts thermiq
 La maitrise de la durée des différentes étapes du cycle de lavage d’un lave-linge permet de garantir un nettoyage efficace tout en préservant les vêtements. Chaque phase - lavage, rinçage, essorage - est ainsi optimisée, en fonction du type de linge, en termes de consommation d’eau, d’énergie consommée et de durabilité de la machine.
 L’objectif de cet exercice est d’étudier les premières phases du fonctionnement d’un lave-linge, le remplissage de la cuve et le chauffage de l’eau, lors de tests effectués en l’absence de linge.
 
+
 **1. Remplissage de la cuve**
 
 Le lave-linge peut être assimilé à un tambour tournant dans une cuve de forme cubique et de côté $a$. Pour réguler le niveau d’eau dans la cuve d’un lave-linge, un pressostat mesure la pression de l’air dans une chambre de compression cylindrique reliée au bas de la cuve : lorsque le niveau d’eau monte dans la cuve, une partie de cette eau entre dans la chambre de compression et l’air enfermé à l’intérieur est comprimé. Quand la pression atteint une valeur seuil, le pressostat envoie un signal et interrompt le remplissage.
@@ -58,6 +59,7 @@ Lorsque la machine n’est plus en phase de test mais en fonctionnement normal e
 
 **Q7.** Déterminer le volume d’eau contenu dans la cuve en fonctionnement normal et sans linge.
 
+
 **2. Durée de temporisation**
 
 La minuterie d’un lave-linge utilise des circuits électroniques pour activer et désactiver les différentes fonctions du lave-linge. Il est nécessaire d’ajouter une durée de temporisation entre deux étapes d’un cycle pour laisser le temps à la machine de se stabiliser, éviter les chocs mécaniques et garantir que chaque phase démarre dans de bonnes conditions.
@@ -94,7 +96,9 @@ Les solutions de l’équation différentielle précédente sont des fonctions d
 La durée de temporisation, notée $\Delta t_{2}$, est définie par $\Delta t_{2} = t_{\mathrm{seuil}}$. Pour étudier expérimentalement cette durée de temporisation, on réalise au laboratoire le circuit précédent en remplaçant le comparateur par un système d’acquisition. On souhaite obtenir une durée de temporisation $\Delta t_{2}$ voisine de 30 s. On utilise un condensateur de capacité $C = 4{,}70$ mF alimenté par un générateur de tension $E = 4{,}5$ V. On dispose par ailleurs de plusieurs conducteurs ohmiques de résistances $R_{1} = 470$ Ω, $R_{2} = 5{,}0$ kΩ et $R_{3} = 100$ kΩ.
 
 **Q12.** Parmi les valeurs proposées, déterminer la valeur de la résistance du conducteur ohmique à utiliser pour obtenir une durée de temporisation voisine de celle souhaitée.
-On réalise le circuit électrique avec la valeur de la résistance trouvée à la question **Q12**. On charge le condensateur et on bascule l’interrupteur en position 2, puis on suit l’évolution de la tension aux bornes de la résistance lors de la décharge. Le graphique correspondant est présenté sur la figure 3.
+On réalise le circuit électrique avec la valeur de la résistance trouvée à la question
+
+**Q12**. On charge le condensateur et on bascule l’interrupteur en position 2, puis on suit l’évolution de la tension aux bornes de la résistance lors de la décharge. Le graphique correspondant est présenté sur la figure 3.
 
 <figure class="fig off"><svg viewBox="0 0 410.4 265.6" style="width:328pt;max-width:100%;overflow:visible" font-family="Inter"><image href="fig:01-decharge.png" width="410.4" height="265.6"/></svg><figcaption>Figure 3. Évolution de la tension <i>u</i><sub>R</sub>(<i>t</i>) aux bornes de la résistance en fonction du temps</figcaption></figure>
 
@@ -104,6 +108,7 @@ On réalise le circuit électrique avec la valeur de la résistance trouvée à 
 **Q13.** Déterminer graphiquement la valeur initiale $u_{R}(t = 0)$ de la tension aux bornes du conducteur ohmique après avoir basculé l’interrupteur en position 2 et vérifier qu’elle est en accord avec la valeur de $u_{R}(t = 0)$ obtenue en appliquant la loi des mailles.
 
 **Q14.** Déterminer, à l’aide du graphique de la figure 3, la valeur expérimentale $τ_{\mathrm{exp}}$ de la constante de temps du circuit RC. Commenter.
+
 
 **3. Chauffage de l’eau**
 
@@ -154,7 +159,9 @@ La modélisation est réalisée en considérant un brassage efficace de l’eau.
 
 *Note : sur l’axe des temps de la figure 4, la graduation « 20 » est une erreur du sujet officiel. Il faut lire 50.*
 
-**Q19.** En utilisant les figures 4 et 5, déterminer la durée nécessaire au chauffage de l’eau dans le cas où il n’y a pas de tartre sur le thermoplongeur et en déduire la température atteinte par le thermoplongeur à la fin du chauffage. Comparer à la valeur obtenue à la question **Q18.**
+**Q19.** En utilisant les figures 4 et 5, déterminer la durée nécessaire au chauffage de l’eau dans le cas où il n’y a pas de tartre sur le thermoplongeur et en déduire la température atteinte par le thermoplongeur à la fin du chauffage. Comparer à la valeur obtenue à la question
+
+**Q18.**
 L’ADEME (Agence De l’Environnement et de la Maitrise de l’Énergie) recommande de détartrer régulièrement son lave-linge pour éviter une surconsommation énergétique.
 
 **Q20.** En utilisant la figure 4, montrer que la présence de tartre sur le thermoplongeur augmente la consommation énergétique d’environ 15 % lors du cycle de chauffage de l’eau, par rapport à une situation où le tartre est absent.
@@ -230,6 +237,7 @@ L’huile essentielle de jasmin est extraite de la fleur de jasmin. Cette derni�
 L’extraction de cette huile essentielle est difficile et coûteuse. Pour diminuer les prix des produits de consommation comme les désodorisants, les industriels synthétisent des espèces, comme l’éthanoate de benzyle, dont l’odeur est proche de celle de l’huile essentielle de jasmin.
 
 L’objectif de cet exercice est d’étudier la cinétique et le rendement d’une transformation conduisant à la formation de l’éthanoate de benzyle.
+
 **Données :**
 
 - formule semi-développée de l’éthanoate de benzyle :
@@ -341,6 +349,7 @@ Les objectifs de cet exercice sont d’étudier la synthèse d’un colorant ain
 **1. Synthèse d’un « colorant acide »**
 
 Certains colorants utilisés pour teindre la laine sont appelés « colorants acides » car leur fixation est optimisée par un bain de teinture acide. On s’intéresse ici à la synthèse de l’un d’entre eux, largement utilisé dans l’industrie textile.
+
 **Données :**
 
 - masse molaire de l’acide sulfanilique : $M$(acide sulfanilique) = 173,2 g·mol⁻¹ ;
@@ -380,6 +389,7 @@ Après la synthèse, on réalise le spectre d’absorption du produit obtenu à 
 
 
 **Q7.** En utilisant le spectre ci-dessus, déterminer la couleur de ce colorant.
+
 
 **2. Étude du bain de teinture**
 
@@ -453,5 +463,5 @@ La dernière décimale utile est donc la troisième : $C_{\text{moy}} = 1{,}362$
 
 **Q11.** $\dfrac{|1{,}362 - 1{,}360|}{0{,}003} \approx 0{,}7$. Ce quotient est inférieur à $2$ : la concentration mesurée est en accord avec celle de l’étiquette.
 
-*À revoir : 1re, chapitre sur la couleur des solutions ; Terminale, chapitre 3 (titrages), chapitre 5 (mécanismes), chapitre 11 (rendement) et chapitre 26 (incertitudes).*
+*À revoir : 1re, chapitre 3 (absorbance et couleur) ; Terminale, chapitre 3 (titrages), chapitre 5 (mécanismes), chapitre 11 (rendement) et chapitre 26 (incertitudes).*
 :::
