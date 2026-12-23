@@ -105,7 +105,7 @@ On étudie le circuit suivant.
 
 
 1. Combien de branches relient A et B, en comptant celle de la pile ?
-2. Quels dipôles sont en série avec le moteur dans sa branche ?
+2. Quel dipôle est en série avec le moteur dans sa branche ?
 3. L’interrupteur s’ouvre. Que se passe-t-il ?
 4. La lampe est débranchée. Le moteur peut-il encore tourner ?
 

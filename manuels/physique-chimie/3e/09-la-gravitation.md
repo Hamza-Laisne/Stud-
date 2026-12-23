@@ -205,7 +205,7 @@ Le graphique donne la force exercée par la Terre sur une masse de $1$ kg, selon
 #### Exercice Les marées
 1. La Lune est à $3{,}8 \times 10^{8}$ m de la Terre. Calculer la force exercée par la Lune sur $1$ kg d’eau situé sur Terre.
 2. À la nouvelle lune et à la pleine lune, la Lune et le Soleil sont alignés avec la Terre et les marées sont plus fortes. Expliquer.
-3. Autour de son orbite, la Lune s’approche et s’éloigne un peu de la Terre. Quand son attraction est-elle la plus forte ?
+3. Sur son orbite, la Lune s’approche et s’éloigne un peu de la Terre. Quand son attraction est-elle la plus forte ?
 
 ::: corrige
 1. $6{,}67 \times 10^{-11} \times \dfrac{7{,}4 \times 10^{22} \times 1}{(3{,}8 \times 10^{8})^{2}} \approx 3{,}4 \times 10^{-5}$ : environ $3{,}4 \times 10^{-5}$ N.
