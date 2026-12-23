@@ -207,3 +207,8 @@ def clous():
         o.append(leg_(x + 26, 107 if i < 3 else 112, x + 8, 100 if i < 3 else 108, 'clou en fer'))
         for t, yy, yp in {0: [('absorbeur|d’humidité', 142, 148)], 1: [('eau', 144, 138)], 2: [('eau salée', 144, 138)], 3: [('huile', 74, 80), ('eau privée|de dioxygène', 138, 136)]}[i]: o.append(leg_(x + 26, yy, x + 13 if t != 'eau' else x + 12, yp, t))
     return svg(536, 166, o)
+
+def off(nom, w, h, leg='', k=.92, corps=''):
+    """Figure d'origine d'un sujet officiel (image fig/nom.png de w × h points), avec un dessin éventuel par-dessus."""
+    return (f'<figure class="fig off"><svg viewBox="0 0 {w} {h}" style="width:{w*k:.0f}pt;max-width:100%;overflow:visible" font-family="Inter"><image href="fig:{nom}.png" width="{w}" height="{h}"/>{corps}</svg>'
+            + (f'<figcaption>{leg}</figcaption>' if leg else '') + '</figure>')

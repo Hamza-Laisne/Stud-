@@ -275,7 +275,8 @@ async function main() {
     for (const [suffixe, corr] of [['', false], ['-corrige', true]]) {
       const h = path.join(BUILD, base + suffixe + '.html');
       fs.mkdirSync(path.dirname(h), { recursive: true });
-      fs.writeFileSync(h, page(ch, corr, feuille));
+      fs.writeFileSync(h, page(ch, corr, feuille).replace(/href="fig:/g, `href="file://${path.join(RACINE, path.dirname(rel))}/fig/`)
+        .replace(/<p><strong>((?:(?!<\/?strong|<\/p>).)*)<\/strong><\/p>/g, rel.includes('physique-chimie/tle-annales') ? '<p class="sst"><strong>$1</strong></p>' : '$&'));
       const pdf = path.join(SORTIE, base + suffixe + '.pdf');
       fs.mkdirSync(path.dirname(pdf), { recursive: true });
       await p.goto('file://' + h);

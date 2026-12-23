@@ -142,6 +142,10 @@ li:has(>ul>li>.sl):has(.mfrac){line-height:inherit}
 /* Interligne normal ; ce sont les fractions qui prennent leur place */
 .bac p,.bac li,.bac td,.bac li:has(>.sl):has(.mfrac){line-height:1.6!important}.bac li:has(.mfrac){margin:.3em 0}
 .bac .base:has(.mfrac:not(.msupsub .mfrac)){margin:.28em 0}.bac .katex-display .base:has(.mfrac){margin:0}
+p.fleg{text-align:center;font-size:.86em;color:#33406b;margin:.2em 0 .7em}.bac table:has(+.fleg),.bac blockquote:has(+.fleg){break-after:avoid;margin-bottom:.3em}
+/* Figures d’origine des sujets officiels (bac de physique-chimie) */
+.bac ul:has(+.fig),.bac p:has(+.fig),.bac ul:has(+table),.bac p:has(+table),.bac .sst,.bac p:has(+.katex-display),.bac p:has(+p>.katex-display:only-child){break-after:avoid}.bac .fig.off{break-inside:avoid}
+.bac ul:has(+.fig)>li:last-child,.bac ul:has(+table)>li:last-child{break-inside:avoid}
 /* Épreuve de sciences (physique-chimie au brevet) */
 .sciences p,.sciences li,.sciences td,.sciences li:has(>.sl):has(.mfrac){line-height:1.48!important}.sciences li:has(.mfrac){margin:.3em 0}
 .sciences .base:has(.mfrac:not(.msupsub .mfrac)){margin:.28em 0}.sciences .katex-display .base:has(.mfrac){margin:0}
