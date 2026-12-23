@@ -62,7 +62,7 @@ Quand on répète l’expérience **un grand nombre de fois**, la fréquence d�
 :::
 
 ::: exemple
-On lance une pièce $20$ fois : on obtient $13$ fois « pile ». La fréquence de « pile » est $\dfrac{13}{20} = 0{,}65$, alors que la probabilité est $0{,}5$. Avec $1\,000$ lancers, on obtiendrait une fréquence beaucoup plus proche de $0{,}5$.
+On lance une pièce $20$ fois : on obtient $13$ fois « pile ». La fréquence de « pile » est $\dfrac{13}{20} = 0{,}65$, alors que la probabilité est $0{,}5$. Avec $1\,000$ lancers, on obtiendrait très probablement une fréquence beaucoup plus proche de $0{,}5$.
 :::
 
 ## Exercices
@@ -84,7 +84,7 @@ Pour chaque évènement, choisir : impossible, peu probable, une chance sur deux
 3. Certain.
 4. Peu probable ($\frac{1}{6}$).
 5. Très probable.
-6. Très peu probable (mais pas impossible).
+6. Peu probable : c’est même très rare, mais pas impossible.
 :::
 
 #### Exercice Les issues

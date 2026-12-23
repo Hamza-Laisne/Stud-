@@ -275,7 +275,7 @@ Une classe de $26$ élèves et $3$ adultes va au musée. L’entrée coûte $6$ 
 :::
 
 #### Exercice Les jetons {Contrôle}
-On dispose des jetons en forme de « L » : à l’étape $1$, il y a $3$ jetons ; à l’étape $2$, $5$ jetons ; à l’étape $3$, $7$ jetons.
+On place des jetons pour former un « L » : à l’étape $1$, il y a $3$ jetons ; à l’étape $2$, $5$ jetons ; à l’étape $3$, $7$ jetons.
 1. Combien de jetons à l’étape $4$ ?
 2. Écrire une règle donnant le nombre de jetons en fonction du numéro de l’étape, et la vérifier.
 3. Peut-on obtenir exactement $50$ jetons ? Expliquer.

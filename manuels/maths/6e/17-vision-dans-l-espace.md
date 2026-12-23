@@ -104,7 +104,7 @@ Combien de cubes compte chaque assemblage ? (Aucun cube n’est caché, sauf ceu
 - C : $9$ cubes ($6$ en bas, $3$ au-dessus).
 :::
 
-#### Exercice Compléter en cube
+#### Exercice Compléter en pavé
 Combien de petits cubes faut-il ajouter à l’assemblage C de l’exercice précédent pour obtenir un pavé de $3$ cubes de long, $2$ de large et $2$ de haut ?
 
 ::: corrige
@@ -210,7 +210,9 @@ Il faut $2$ faces de $4$ cm sur $2$ cm, $2$ faces de $4$ cm sur $1$ cm et $2$ fa
 
 ::: corrige
 1. $6$ cubes.
-2. <figure class="fig"><div style="display:inline-block;margin:0 14px;vertical-align:bottom;text-align:center"><svg viewBox="0 0 44 64" width="44" height="64"><g stroke="#0A0F1F" stroke-width="1.5"><rect x="22" y="42" width="20" height="20" fill="#2F5BFF"/><rect x="2" y="22" width="20" height="20" fill="#2F5BFF"/><rect x="2" y="2" width="20" height="20" fill="#2F5BFF"/><rect x="2" y="42" width="20" height="20" fill="#2F5BFF"/></g></svg><div style="font-size:9pt">face</div></div><div style="display:inline-block;margin:0 14px;vertical-align:bottom;text-align:center"><svg viewBox="0 0 44 44" width="44" height="44"><g stroke="#0A0F1F" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" fill="#2F5BFF"/><rect x="22" y="2" width="20" height="20" fill="#2F5BFF"/><rect x="2" y="22" width="20" height="20" fill="#2F5BFF"/></g></svg><div style="font-size:9pt">dessus</div></div><div style="display:inline-block;margin:0 14px;vertical-align:bottom;text-align:center"><svg viewBox="0 0 44 64" width="44" height="64"><g stroke="#0A0F1F" stroke-width="1.5"><rect x="2" y="22" width="20" height="20" fill="#2F5BFF"/><rect x="22" y="2" width="20" height="20" fill="#2F5BFF"/><rect x="2" y="42" width="20" height="20" fill="#2F5BFF"/><rect x="22" y="22" width="20" height="20" fill="#2F5BFF"/><rect x="22" y="42" width="20" height="20" fill="#2F5BFF"/></g></svg><div style="font-size:9pt">droite</div></div></figure>
+2. Voici les trois vues :
+
+<figure class="fig"><div style="display:inline-block;margin:0 14px;vertical-align:bottom;text-align:center"><svg viewBox="0 0 44 64" width="44" height="64"><g stroke="#0A0F1F" stroke-width="1.5"><rect x="22" y="42" width="20" height="20" fill="#2F5BFF"/><rect x="2" y="22" width="20" height="20" fill="#2F5BFF"/><rect x="2" y="2" width="20" height="20" fill="#2F5BFF"/><rect x="2" y="42" width="20" height="20" fill="#2F5BFF"/></g></svg><div style="font-size:9pt">face</div></div><div style="display:inline-block;margin:0 14px;vertical-align:bottom;text-align:center"><svg viewBox="0 0 44 44" width="44" height="44"><g stroke="#0A0F1F" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" fill="#2F5BFF"/><rect x="22" y="2" width="20" height="20" fill="#2F5BFF"/><rect x="2" y="22" width="20" height="20" fill="#2F5BFF"/></g></svg><div style="font-size:9pt">dessus</div></div><div style="display:inline-block;margin:0 14px;vertical-align:bottom;text-align:center"><svg viewBox="0 0 44 64" width="44" height="64"><g stroke="#0A0F1F" stroke-width="1.5"><rect x="2" y="22" width="20" height="20" fill="#2F5BFF"/><rect x="22" y="2" width="20" height="20" fill="#2F5BFF"/><rect x="2" y="42" width="20" height="20" fill="#2F5BFF"/><rect x="22" y="22" width="20" height="20" fill="#2F5BFF"/><rect x="22" y="42" width="20" height="20" fill="#2F5BFF"/></g></svg><div style="font-size:9pt">droite</div></div></figure>
 :::
 
 #### Exercice Défi

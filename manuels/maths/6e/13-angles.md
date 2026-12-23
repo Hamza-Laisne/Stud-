@@ -294,10 +294,10 @@ Deux droites $(d_1)$ et $(d_2)$ se coupent en $O$. On appelle $\widehat{1}$, $\w
 :::
 
 #### Exercice Défi
-À quelle(s) heure(s) entre midi et minuit pile (heures entières seulement) les aiguilles d’une horloge forment-elles un angle droit ?
+Entre midi et minuit, à quelles heures pile les aiguilles d’une horloge forment-elles un angle droit ?
 
 ::: corrige
-À $3$ h ($15$ h) et à $9$ h ($21$ h). (À d’autres moments non entiers aussi, mais pas à une heure pile.)
+À $15$ h ($3$ h de l’après-midi) et à $21$ h ($9$ h du soir). Cela arrive aussi à d’autres moments, mais pas à une heure pile.
 :::
 
 ### Niveau 6 · Entraînement intensif
