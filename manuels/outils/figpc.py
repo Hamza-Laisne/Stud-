@@ -262,7 +262,7 @@ def graphe(x, y, series, lx='', ly='', W=360, Hh=170, leg='', etiq=(), points=Tr
     X = lambda v: gx + W * (v - x[0]) / (x[1] - x[0]); Y = lambda v: hy + Hh * (y[1] - v) / (y[1] - y[0]); o = []
     for k in range(round((x[1] - x[0]) / x[2]) + 1): v = round(x[0] + k * x[2], 6); o += [L(X(v), hy, X(v), hy + Hh, GRIS, 1), T(X(v), hy + Hh + 16, n(int(v) if v == int(v) else v), s=12)]
     for k in range(round((y[1] - y[0]) / y[2]) + 1): v = round(y[0] + k * y[2], 6); o += [L(gx, Y(v), gx + W, Y(v), GRIS, 1), T(gx - 6, Y(v) + 4, n(int(v) if v == int(v) else v), s=12, a='end')]
-    base = 0 if y[0] <= 0 <= y[1] else y[0]; o += [fleche(gx, Y(base), gx + W + 14, Y(base)), fleche(gx, hy + Hh, gx, hy - 12), T(gx + 8, hy - 14, ly, s=12, a='start', w=600), T(gx + W + 10, hy + Hh + 33, lx, s=12, a='end', w=600)]
+    base = 0 if y[0] <= 0 <= y[1] else y[0]; o += [fleche(gx, Y(base), gx + W + 14, Y(base)), fleche(gx, hy + Hh, gx, hy - 12), (TT if '_' in ly else T)(gx + 8, hy - 14, ly, s=12, a='start', w=600), (TT if '_' in lx else T)(gx + W + 10, hy + Hh + 33, lx, s=12, a='end', w=600)]
     for i, z in enumerate(series):
         z, op = z if isinstance(z, tuple) and isinstance(z[1], dict) else (z, {}); c = op.get('c', (BLUE, CORAL, MINT)[i % 3])
         if op.get('trait', True): o.append(ch('M' + 'L'.join(f'{X(a):.1f} {Y(b):.1f}' for a, b in z), c, 2.4, dash=op.get('dash', '')))
@@ -731,7 +731,7 @@ def electrolyse(sol_, g='', d='', leg='', noms=('électrode A', 'électrode B'),
     return svg(380, 222, o, leg)
 def sonde(k='pH', leg='', noms=('burette graduée', 'solution titrante', 'becher', 'solution à titrer', 'agitateur magnétique')):
     """Montage de titrage avec pH-mètre (k='pH') ou conductimètre (k='σ')."""
-    x = 170; o = [L(56, 14, 56, 262, METAL, 5), L(24, 263, 330, 263, INK, 1.7), L(56, 60, x - 8, 60, INK, 2), f'<rect x="{x-7}" y="34" width="14" height="86" fill="#C9A2E8"/>', ch(f'M{x-7} 14V122L{x-2} 130V154H{x+2}V130L{x+7} 122V14')] + [L(x - 7, y, x - (0 if (y - 34) % 24 == 0 else 3), y, INK, 1) for y in range(34, 121, 8)]
+    x = 170; o = [L(28, 14, 28, 262, METAL, 5), L(10, 263, 330, 263, INK, 1.7), L(28, 60, x - 8, 60, INK, 2), f'<rect x="{x-7}" y="34" width="14" height="86" fill="#C9A2E8"/>', ch(f'M{x-7} 14V122L{x-2} 130V154H{x+2}V130L{x+7} 122V14')] + [L(x - 7, y, x - (0 if (y - 34) % 24 == 0 else 3), y, INK, 1) for y in range(34, 121, 8)]
     o += [rect(x - 9, 133, 18, 6, INK), f'<rect x="{x-46}" y="196" width="92" height="40" fill="#EAF3FF"/>', ch(f'M{x-46} 170V236H{x+46}V170'), f'<rect x="{x-9}" y="229" width="18" height="5" rx="2.5" fill="{CORAL}"/>', rect(x - 54, 238, 108, 24, METAL), rnd(x + 38, 250, 4, INK)]
     o += [rect(x - 32, 156, 11, 62, '#fff'), rect(x - 32, 208, 11, 10, '#9FB4D8'), ch(f'M{x-26.5} 156V146Q{x-26.5} 136 {x-40} 136H112V150'), rect(74, 150, 44, 30, '#fff'), T(96, 170, k, BLUE, 14, w=700), T(120, 196, {'pH': 'pH-mètre', 'σ': 'conductimètre'}[k], s=11.5, a='end', w=600)]
     for t, y, xa in zip(noms, (24, 84, 180, 216, 250), (x + 8, x + 8, x + 47, x + 30, x + 55)): o += [T(252, y + 4, t, s=12, a='start', w=600), L(xa, y, 246, y, GRIS, 1.2)]
@@ -803,7 +803,7 @@ def orbite(leg='', astre='Terre', sat='S', haut=True, vec=True, r=82, R_=36):
     return svg(280, 214, o + [rnd(mx, my, 5, YEL), T(mx + 11, my + 6, sat, s=13.5, a='start', w=700)], leg)
 def kepler(leg='', aires=True, noms=('Soleil', 'planète'), axe=True):
     """Orbite elliptique, foyers et deux aires égales balayées pendant la même durée (calcul exact)."""
-    A, e = 130, .6; B = A * math.sqrt(1 - e * e); x, y = 160, 118; c = A * e; o = [f'<ellipse cx="{x}" cy="{y}" rx="{A}" ry="{B:.1f}" fill="none" stroke="{INK}" stroke-width="1.7"/>']
+    A, e = 130, .6; B = A * math.sqrt(1 - e * e); x, y = 160, 126; c = A * e; o = [f'<ellipse cx="{x}" cy="{y}" rx="{A}" ry="{B:.1f}" fill="none" stroke="{INK}" stroke-width="1.7"/>']
     pt = lambda E: (x - A * math.cos(E), y - B * math.sin(E)); sx = x - c
     if aires:
         m = lambda E: E - e * math.sin(E)
@@ -817,7 +817,7 @@ def kepler(leg='', aires=True, noms=('Soleil', 'planète'), axe=True):
         o += [TT(sx - 30, y + 5, 'A_1', s=12, w=700), TT(x + 70, y + 5, 'A_2', s=12, w=700)]
     if axe: o += [L(x - A, y + B + 14, x + A, y + B + 14, GRIS, 1.4), fleche(x, y + B + 14, x - A, y + B + 14, INK, 1.2, 7), fleche(x, y + B + 14, x + A, y + B + 14, INK, 1.2, 7), T(x, y + B + 31, 'grand axe 2a', s=12.5, w=600)]
     E = 1.9; px, py = pt(E); o += [rnd(sx, y, 8, YEL), T(sx + 4, y - 15 if not aires else y + 32, noms[0], s=12, w=700), rnd(px, py, 5, BLUE), T(px, py - 12, noms[1], s=12, w=700)]
-    return svg(320, 262 if axe else 236, o, leg)
+    return svg(320, 270 if axe else 244, o, leg)
 def venturi(leg='', h=(60, 24), tubes=None, noms=('S_1', 'S_2'), v=True):
     """Conduite horizontale qui se rétrécit ; tubes = (h1, h2) : hauteurs d'eau dans deux tubes verticaux."""
     a, b = h; y = 130 if tubes else 60; o = [f'<path d="M20 {y-a/2}H140L190 {y-b/2}H340V{y+b/2}H190L140 {y+a/2}H20Z" fill="#CFE4FF"/>', ch(f'M20 {y-a/2}H140L190 {y-b/2}H340M20 {y+a/2}H140L190 {y+b/2}H340')]

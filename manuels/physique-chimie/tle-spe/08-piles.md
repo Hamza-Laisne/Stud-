@@ -219,7 +219,7 @@ Une pile à combustible à hydrogène met en jeu les couples $\ce{H+}/\ce{H2}$ e
 2. $\ce{O2 + 4 H+ + 4 e- -> 2 H2O}$
 3. $\ce{2 H2 + O2 -> 2 H2O}$
 4. Elle ne rejette que de l’eau. Il faut que le dihydrogène soit produit sans émettre de dioxyde de carbone (par exemple par électrolyse de l’eau avec une électricité bas carbone).
-5. $n(\ce{e-}) = \dfrac{20 \times 2{,}0 \times 3\,600}{96\,500} \approx 1{,}49$ mol ; $n(\ce{H2}) = \dfrac{1{,}49}{2} \approx 0{,}746$ mol ; $m \approx 1{,}5$ g.
+5. $n(\ce{e-}) = \dfrac{20 \times 2{,}0 \times 3\,600}{96\,500} \approx 1{,}492$ mol ; $n(\ce{H2}) = \dfrac{1{,}492}{2} = 0{,}746$ mol ; $m \approx 1{,}5$ g.
 :::
 
 #### Exercice Quel est le réactif limitant ?

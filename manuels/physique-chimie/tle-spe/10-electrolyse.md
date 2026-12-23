@@ -221,7 +221,7 @@ Un électrolyseur industriel fonctionne sous une intensité de $4{,}0 \times 10^
 4. À quelle condition ce dihydrogène est-il dit « vert » ?
 
 ::: corrige
-1. $n(\ce{e-}) = \dfrac{4{,}0 \times 10^3 \times 3\,600}{96\,500} \approx 149$ mol ; $n(\ce{H2}) = \dfrac{149}{2} \approx 74{,}6$ mol.
+1. $n(\ce{e-}) = \dfrac{4{,}0 \times 10^3 \times 3\,600}{96\,500} \approx 149{,}2$ mol ; $n(\ce{H2}) = \dfrac{149{,}2}{2} = 74{,}6$ mol.
 2. $m = 74{,}6 \times 2{,}0 \approx 1{,}5 \times 10^2$ g ; $V = 74{,}6 \times 24{,}0 \approx 1{,}8 \times 10^3$ L.
 3. $\dfrac{1\,000}{149} \approx 6{,}7$ h.
 4. Si l’électricité utilisée est d’origine renouvelable.
@@ -283,8 +283,8 @@ L’aluminium est produit par électrolyse de l’alumine fondue : $\ce{2 Al2O3 
 
 ::: corrige
 1. Pour que les ions puissent se déplacer et laisser passer le courant.
-2. $\dfrac{3{,}0 \times 10^5 \times 24 \times 3\,600}{96\,500} \approx 2{,}69 \times 10^5$ mol.
-3. $n(\ce{Al}) = \dfrac{2{,}69 \times 10^5}{3} \approx 8{,}95 \times 10^4$ mol ; $m \approx 2{,}4 \times 10^6$ g, soit $2{,}4$ tonnes.
+2. $\dfrac{3{,}0 \times 10^5 \times 24 \times 3\,600}{96\,500} \approx 2{,}686 \times 10^5$ mol.
+3. $n(\ce{Al}) = \dfrac{2{,}686 \times 10^5}{3} \approx 8{,}95 \times 10^4$ mol ; $m \approx 2{,}4 \times 10^6$ g, soit $2{,}4$ tonnes.
 4. $E = U \times I \times \Delta t = 4{,}0 \times 3{,}0 \times 10^5 \times 24 = 2{,}88 \times 10^7$ W·h, soit $2{,}9 \times 10^4$ kW·h.
 5. Le recyclage économise beaucoup d’énergie et de minerai.
 :::
