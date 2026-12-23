@@ -51,7 +51,7 @@ def circuit(*lignes, volt=(), courant=(), noeuds=(), W=250, h=66, leg='', vh=40)
             if c[0] != i: continue
             sens = -1 if i == 0 else 1  # la borne + est à gauche : le courant part à gauche, revient par la droite
             xf = x0 + 22 if c[1] == 'g' else x1 - 22
-            o += [f'<polygon points="{xf+6*sens:.1f},{Y} {xf-5*sens:.1f},{Y-6} {xf-5*sens:.1f},{Y+6}" fill="{CORAL}"/>', T(xf, Y - 11, c[2], CORAL, 12.5, w=700)]
+            o += [f'<polygon points="{xf+6*sens:.1f},{Y} {xf-5*sens:.1f},{Y-6} {xf-5*sens:.1f},{Y+6}" fill="{CORAL}"/>', T(xf, Y - 11, c[2], CORAL, 12.5, w=700) if len(c[2]) < 6 else T(x0 + 7 if c[1] == 'g' else x1 - 7, Y - 11, c[2], CORAL, 12.5, 'start' if c[1] == 'g' else 'end', 700)]
     if len(ys) > 2 or noeuds:
         for Y in ys[1:-1]: o += [rnd(x0, Y, 3.4, INK), rnd(x1, Y, 3.4, INK)]
         if noeuds: o += [T(x0 - 9, ys[1] + 4, noeuds[0], s=13, a='end', w=700), T(x1 + 9, ys[1] + 4, noeuds[1], s=13, a='start', w=700)]
@@ -169,7 +169,7 @@ def ph(pts=(), leg=''):
 # ---------- Énergie ----------
 def chaine(*et, leg=''):
     """Chaîne d'énergie : textes alternés 'R:nom' (réservoir, ovale), 'C:nom' (convertisseur, rectangle), '>texte' (transfert), 'v:texte' (perte vers le bas après un convertisseur). « | » coupe la ligne."""
-    o = []; x = 8; y = 38; bas = 0; dern = None
+    o = []; x = 8; y = 12 + 13 * max([2] + [e.count('|') + 1 for e in et if e[0] == '>']); bas = 0; dern = None
     for e in et:
         if e[:2] in ('R:', 'C:'):
             li = e[2:].split('|'); w = max(66, max(len(l) for l in li) * 6.7 + 20); hh = 44

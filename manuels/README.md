@@ -83,7 +83,7 @@ Chaque niveau suit le programme officiel en vigueur. Les textes de référence u
 
 **5ᵉ** ✅ États et particules · ✅ Changements d’état · ✅ Masse et volume · ✅ Mélanges et corps purs · ✅ Dissolution et solubilité · ✅ Transformations chimiques · ✅ Mouvement et vitesse · ✅ Actions et interactions · ✅ Énergie · ✅ Température et énergie thermique · ✅ Circuits en série et en dérivation · ✅ Intensité et tension (première approche) · ✅ Lumière et ombres · ✅ Signaux sonores · ✅ Système solaire et Univers
 
-**4ᵉ** ⬜ Masse volumique · ⬜ Molécules et atomes · ⬜ Transformations chimiques et équations · ⬜ Combustions et gaz à effet de serre · ⬜ Mouvement et vitesse · ⬜ Forces · ⬜ Intensité · ⬜ Tension · ⬜ Loi d’Ohm · ⬜ Énergie et puissance · ⬜ Sons · ⬜ Vitesse de la lumière et année-lumière
+**4ᵉ** ✅ Masse volumique · ✅ Air et gaz · ✅ Solubilité et miscibilité · ✅ Molécules et atomes · ✅ Transformations et équations · ✅ Combustions et effet de serre · ✅ Structure de l’Univers · ✅ Mouvement et vitesse · ✅ Interactions et forces · ✅ Énergie et conversions · ✅ Lois des tensions · ✅ Lois des intensités · ✅ Loi d’Ohm · ✅ Vitesse et fréquence des sons · ✅ Vitesse de la lumière
 
 **3ᵉ** ⬜ L’atome · ⬜ Ions et pH · ⬜ Réactions acides, métaux, corrosion · ⬜ Matière dans l’Univers · ⬜ Masse volumique · ⬜ Mouvement · ⬜ Interactions et gravitation · ⬜ Poids et masse · ⬜ Énergie cinétique et potentielle · ⬜ Lois de l’électricité et loi d’Ohm · ⬜ Puissance et énergie électriques · ⬜ Rayonnement et effet de serre · ⬜ Signaux · ⬜ Sujets de brevet
 
