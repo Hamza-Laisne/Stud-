@@ -72,7 +72,7 @@ async function aerer(p, h) {
   await p.setViewportSize({ width: 680, height: 1000 }); await p.emulateMedia({ media: 'print' });
   const n = await p.evaluate(() => {
     const vus = new Set();
-    for (const inter of ['2.6', '3', '3.4']) {
+    for (const inter of document.body.classList.contains('bac') ? ['1.9', '2.2', '2.6', '3'] : ['2.6', '3', '3.4']) {
       const serre = new Set(), ks = [...document.querySelectorAll('.katex')].filter(k => !k.parentElement.closest('.katex'));
       const G = ks.map(k => [...k.querySelectorAll('.katex-html *')].filter(e => !e.children.length && e.textContent.trim()).map(e => e.getBoundingClientRect()).filter(r => r.width > 0));
       ks.forEach((k, i) => { const z = k.closest('li,p'); if (!z || !z.querySelector('.mfrac, .mtable') || k.closest('.katex-display')) return;
@@ -138,7 +138,7 @@ function construireChapitre(fichier) {
   const corriges = [];
   let section = '';
   // Sujets de brevet : la partie 1 porte la lettre A, les exercices de la partie 2 gardent leur numéro officiel.
-  const sujet = meta.type === 'sujet', badge = k => sujet ? (k === 1 ? 'A' : k - 1) : k;
+  const sujet = meta.type === 'sujet', badge = k => sujet && meta.epreuve !== 'bac' ? (k === 1 ? 'A' : k - 1) : k;
 
   // Découpe en lignes pour gérer les blocs ::: et la numérotation des exercices
   const lignes = corps.split('\n');
@@ -232,13 +232,13 @@ function page({ meta, html, htmlCorr, nbEx }, avecCorriges, feuille) {
   const matiere = MATIERES[meta.matiere] || meta.matiere;
   return `<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">
 <title>${meta.titre} · ${meta.niveau} · Stud+</title>
-<style>${feuille}</style></head><body class="${meta.matiere} ${meta.type || ''}">
+<style>${feuille}</style></head><body class="${meta.matiere} ${meta.type || ''}${meta.epreuve ? ' ' + meta.epreuve : ''}">
 <header class="couv">
   <p class="marque">stud<span>+</span></p>
   <p class="niv">${matiere} · ${meta.niveau}</p>
   <h1><small>${meta.type === 'sujet' ? 'Sujet ' + meta.numero : meta.type === 'guide' ? 'Avant de commencer' : 'Chapitre ' + meta.numero}</small>${meta.titre}</h1>
   ${meta.objectifs ? `<ul class="obj">${meta.objectifs.split('|').map(o => `<li>${o.trim()}</li>`).join('')}</ul>` : ''}
-  <p class="compte">${meta.type === 'guide' ? meta.compte : meta.type === 'sujet' ? `2 heures · 20 points · ${nbEx - 1} exercices et une partie d’automatismes${avecCorriges ? ' · corrigé complet' : ''}` : `${nbEx} exercices${avecCorriges ? ', tous corrigés' : ''}`}</p>
+  <p class="compte">${meta.type === 'guide' ? meta.compte : meta.epreuve === 'bac' ? `4 heures · 20 points · ${nbEx} exercices · calculatrice autorisée${avecCorriges ? ' · corrigé complet' : ''}` : meta.type === 'sujet' ? `2 heures · 20 points · ${nbEx - 1} exercices et une partie d’automatismes${avecCorriges ? ' · corrigé complet' : ''}` : `${nbEx} exercices${avecCorriges ? ', tous corrigés' : ''}`}</p>
 </header>
 <main>${html}</main>
 ${avecCorriges && htmlCorr ? `<section class="corriges"><h2>Corrigés<small>${meta.type === 'sujet' ? 'Sujet' : 'Chapitre'} ${meta.numero} : ${meta.titre}</small></h2>${htmlCorr}</section>` : ''}

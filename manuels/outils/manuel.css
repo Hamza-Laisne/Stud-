@@ -122,7 +122,7 @@ thead:not(:has(th:not(:empty))){display:none}
 /* Programmes Python */
 pre{font:9.6pt/1.5 "DejaVu Sans Mono",Menlo,Consolas,monospace;background:var(--paper);border:1.5px solid #C9CFDF;border-radius:10px;padding:8px 14px;margin:.6em 0;break-inside:avoid;white-space:pre-wrap}
 pre code{background:none;padding:0;font:inherit;white-space:pre}
-li:has(>.sl){list-style:none;position:relative}li:has(>.sl):has(.mfrac){line-height:2.6!important}li>.sl{position:absolute;left:-1.35em;font-weight:500}
+li:has(>.sl,>p:first-child>.sl){list-style:none;position:relative}li:has(>.sl):has(.mfrac){line-height:2.6!important}li>.sl,li>p:first-child>.sl{display:inline-block;width:1.1em;margin-left:-1.35em;font-weight:500}
 li:has(>ul>li>.sl):has(.mfrac){line-height:inherit}
 
 /* Barème affiché dans les corrigés des sujets blancs */
@@ -131,3 +131,13 @@ li:has(>ul>li>.sl):has(.mfrac){line-height:inherit}
 .q .qcm{margin:.35em 0}.qf>.tab{flex:none;margin:0}.qf>.fig{line-height:0}
 .sujet .ex:has(.saut){break-before:page}
 .sujet p:has(>strong:only-child):has(+ol){break-after:avoid}
+
+/* Sujets de bac : une question à plusieurs parties peut passer sur deux pages, entre deux sous-questions */
+.bac li:has(>ol,>ul){break-inside:auto}
+.bac p:has(+ol),.bac p:has(+ul){break-after:avoid}
+.bac li>ol>li:first-child,.bac li>ul>li:first-child{break-before:avoid}
+.hf{display:inline-block;padding:.4em 0}
+.bac p:has(+pre){break-after:avoid}.bac p:has(.katex-display){break-inside:avoid}
+/* Interligne normal ; ce sont les fractions qui prennent leur place */
+.bac p,.bac li,.bac td,.bac li:has(>.sl):has(.mfrac){line-height:1.6!important}.bac li:has(.mfrac){margin:.3em 0}
+.bac .base:has(.mfrac:not(.msupsub .mfrac)){margin:.28em 0}.bac .katex-display .base:has(.mfrac){margin:0}

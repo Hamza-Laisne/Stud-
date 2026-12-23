@@ -28,7 +28,7 @@ for corr in (False, True):
     som = ''.join(f'<div class="li"><b>{n or ""}</b><span>{t}</span><i></i><em>{d}</em></div>' for (n, t, _, _), d in zip(L, debuts))
     sous = f'Mathématiques · {len(L) - 1} sujets complets, au format de la session 2027<br>{"Sujets et corrigés détaillés" if corr else "Sujets"}' if BREVET else f'{len(L)} chapitres · {ex} exercices<br>{"Cours, exercices et corrigés" if corr else "Cours et exercices"}'
     if EPREUVE: sous = f'Épreuve anticipée de mathématiques<br>Spécialité · {len(L) - 1} sujets complets' + ('<br>Avec les corrigés et le barème' if corr else '')
-    if ANNALES: sous = f'Épreuve anticipée de mathématiques<br>Spécialité · {len(L) - 1} sujets officiels' + ('<br>Avec les corrigés de Stud+' if corr else '')
+    if ANNALES: sous = ('Baccalauréat général<br>' if niveau.startswith('tle') else 'Épreuve anticipée de mathématiques<br>') + f'Spécialité · {len(L) - 1} sujets officiels' + ('<br>Avec les corrigés de Stud+' if corr else '')
     html = f'''<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">{styles}<style>
 @page{{size:A4;margin:0}}html,body{{margin:0!important;padding:0!important;background:#fff;max-width:none!important}}
 .p{{width:210mm;height:296.5mm;box-sizing:border-box;overflow:hidden;break-after:page;position:relative;font-family:Inter}}.p:last-child{{break-after:auto}}

@@ -7,6 +7,7 @@ def n(x):
     return ('0' if s == '-0' else s).replace('.', ',').replace('-', '−')
 
 def T(x, y, t, c=INK, s=13, a='middle', w=400, i=False):
+    if t.startswith('C_') and len(t) in (3, 4): t = f'<tspan font-style="italic">C</tspan><tspan dy="4" font-size="{s * .75:.0f}" font-style="italic">{t[2:]}</tspan>'
     return f'<text x="{x:.1f}" y="{y:.1f}" fill="{c}" font-size="{s}" text-anchor="{a}" font-weight="{w}"{" font-style=%sitalic%s" % (chr(34), chr(34)) if i else ""}>{t}</text>'
 
 def L(x1, y1, x2, y2, c=INK, w=1.6, d=''):
@@ -639,3 +640,29 @@ def esquisse(f, y0, y1, c=BLUE, x0=-3, x1=3, u=22, leg=''):
     """Allure d'une courbe : axe des abscisses seul, sans graduation."""
     X = lambda v: 10 + (v - x0) * u; Y = lambda v: 10 + (y1 - v) * u; P = [(x0 + (x1 - x0) * i / 300, f(x0 + (x1 - x0) * i / 300)) for i in range(301)]
     return svg(X(x1) + 20, Y(y0) + 10, [fleche(4, Y(0), X(x1) + 14, Y(0)), T(X(x1) + 12, Y(0) + 15, 'x', i=True, s=13), f'<polyline points="{_q([(X(a), Y(b)) for a, b in P if y0 <= b <= y1])}" fill="none" stroke="{c}" stroke-width="2.4"/>'], leg)
+
+def logo(num, u=48):
+    """Logo du sujet de bac Métropole 2026 (jour 2) : f(x) = (2x − 1)e^(3 − 2x) et sa symétrique, de 0,5 à 3,3."""
+    f = lambda x: (2 * x - 1) * math.exp(3 - 2 * x); al = 3.312; N = 120; xs = [.5 + (al - .5) * i / N for i in range(N + 1)]
+    if num == 1:
+        X = lambda x: 14 + (x - .5) * u; Y = lambda y: 14 + (2.75 - y) * u; h, b = [(X(x), Y(f(x))) for x in xs], [(X(x), Y(-f(x))) for x in xs]; o = []
+        o.append(f'<polygon points="{_q(h + b[::-1])}" fill="#E9EDF7" stroke="{CORAL}" stroke-width="2.4" stroke-linejoin="round"/>')
+        xa = X(al) + 13; o += [L(xa, Y(.15), xa, Y(-.15), w=1.4), L(xa - 4, Y(.15), xa + 4, Y(.15), w=1.4), L(xa - 4, Y(-.15), xa + 4, Y(-.15), w=1.4), T(xa + 10, Y(0) + 5, '0,3 cm', s=13, a='start', w=600)]
+        return svg(X(al) + 76, Y(-2.75) + 14, o, 'Fig. 1')
+    X = lambda x: 30 + x * u; Y = lambda y: 22 + (3 - y) * u; o = [f'<polygon points="{_q([(X(x), Y(f(x))) for x in xs] + [(X(x), Y(-f(x))) for x in xs[::-1]])}" fill="#E9EDF7"/>']
+    o += [L(X(i), Y(3), X(i), Y(-3), GRIS, .8) for i in range(5)] + [L(X(0), Y(j), X(4), Y(j), GRIS, .8) for j in range(-3, 4)] + [fleche(X(0) - 8, Y(0), X(4) + 14, Y(0)), fleche(X(0), Y(-3), X(0), Y(3) - 14)]
+    for s, d in ((1, ''), (-1, ' stroke-dasharray="6 5"')): o.append(f'<polyline points="{_q([(X(x), Y(s * f(x))) for x in xs])}" fill="none" stroke="{BLUE}" stroke-width="2.4"{d}/>')
+    o += [T(X(0) - 9, Y(0) + 16, 'O', w=700, s=12), T(X(1), Y(0) + 17, '1', s=12), T(X(0) - 9, Y(1) + 4, '1', s=12), T(X(al) + 4, Y(0) + 24, 'α', s=15, w=700), T(X(2.15), Y(1.55), 'C_f', BLUE, 14, w=700)]
+    return svg(X(4) + 22, Y(-3) + 12, o, 'Fig. 2')
+
+def bezier(*arcs, n_=24):
+    """Points d'une courbe faite d'arcs de Bézier cubiques, pour plan(f=[(bezier(…), couleur)])."""
+    return [tuple(sum(c * P[k][j] for k, c in enumerate(((1 - t)**3, 3 * t * (1 - t)**2, 3 * t * t * (1 - t), t**3))) for j in (0, 1)) for P in arcs for t in [i / n_ for i in range(n_ + 1)]]
+
+def termes(f, u0, n_, ymax, ux=36, uy=46):
+    """Représentation graphique des termes d'une suite récurrente u(n+1) = f(u(n)), pour n de 0 à n_."""
+    u = u0; P = []
+    for i in range(n_ + 1): P.append((i, u)); u = f(u)
+    s = plan(0, n_, 0, ymax, ux=ux, uy=uy, textes=[(n_ - .3, .4, 'n', INK), (.6, ymax - .25, 'uₙ', INK)])
+    X = lambda v: 38 + v * ux; Y = lambda v: 12 + (ymax - v) * uy
+    return s.replace('</svg>', ''.join(f'<circle cx="{X(a):.1f}" cy="{Y(b):.1f}" r="3.6" fill="{CORAL}"/>' for a, b in P) + '</svg>')

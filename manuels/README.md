@@ -11,7 +11,7 @@ Tout le contenu est rédigé pour Stud+, à partir des programmes officiels de l
   - `chapitre.pdf` : version **élève** (cours + exercices, sans les corrigés) ;
   - `chapitre-corrige.pdf` : version **complète**, avec tous les corrigés à la fin.
 - `outils/` : le programme qui fabrique les PDF.
-- `verifications/` : contrôle des calculs (`egalites.py`, `series-2de.py`, `series-1re.py`, `python-1re.py`…) et de la mise en page (`mise-en-page.js`).
+- `verifications/` : contrôle des calculs (`egalites.py`, `series-2de.py`, `series-1re.py`, `python-1re.py`, `sujets-tle.py`…) et de la mise en page (`mise-en-page.js`).
 
 ## Fabriquer les PDF
 
@@ -75,7 +75,7 @@ Chaque niveau suit le programme officiel en vigueur. Les textes de référence u
 
 **1ʳᵉ spécialité** (programme 2026) ✅ Suites numériques · ✅ Suites arithmétiques · ✅ Suites géométriques · ✅ Fonctions du second degré · ✅ Équations et inéquations du second degré · ✅ Nombre dérivé et tangente · ✅ Fonction dérivée · ✅ Variations, parité et optimisation · ✅ Fonction exponentielle · ✅ Trigonométrie · ✅ Produit scalaire · ✅ Géométrie repérée · ✅ Probabilités conditionnelles et indépendance · ✅ Variables aléatoires · ✅ Ensembles, logique et raisonnement · ✅ Algorithmique : les listes en Python · ✅ Automatismes de l’épreuve anticipée
 
-**Terminale spécialité** ⬜ Récurrence · ⬜ Limites de suites · ⬜ Limites de fonctions · ⬜ Continuité · ⬜ Dérivation et convexité · ⬜ Logarithme népérien · ⬜ Fonctions sinus et cosinus · ⬜ Primitives et équations différentielles · ⬜ Intégration · ⬜ Dénombrement · ⬜ Loi binomiale · ⬜ Sommes de variables aléatoires · ⬜ Droites et plans de l’espace · ⬜ Orthogonalité dans l’espace · ⬜ Sujets type bac
+**Terminale spécialité** (programme de 2019, en vigueur jusqu’au bac 2027 ; le nouveau, BO n° 14 du 2 avril 2026, arrive à la rentrée 2027) ✅ Récurrence · ✅ Limites de suites · ✅ Limites de fonctions · ✅ Continuité · ✅ Dérivation et convexité · ✅ Logarithme népérien · ✅ Fonctions sinus et cosinus · ✅ Primitives et équations différentielles · ✅ Calcul intégral · ✅ Combinatoire et dénombrement · ✅ Loi binomiale · ✅ Sommes de variables aléatoires · ✅ Concentration et loi des grands nombres · ✅ Vecteurs droites et plans de l’espace · ✅ Orthogonalité et distances · ✅ Représentations paramétriques et équations cartésiennes · ✅ 12 sujets de bac 2026 (`maths/tle-annales`)
 
 ### Physique-chimie
 
