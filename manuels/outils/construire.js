@@ -112,7 +112,7 @@ function lireFiche(fichier) {
 const typo = src => src.split(/(```[\s\S]*?```|`[^`\n]*`)/).map((m, i) => i % 2 ? m : m.replace(/ ([:;?!»])/g, '\u202F$1').replace(/« /g, '«\u202F')).join('');
 const coller = html => html.replace(/(⟦M\d+⟧)([.,;:!?)\u202F]*[.,;:!?)]+)/g, '<span class="nw">$1$2</span>');
 // L'unité (ou le « e » de 14e) reste sur la même ligne que le nombre : on la place dans le dernier morceau insécable de la formule.
-const UNITE = /⟦M(\d+)⟧(e|[ \u00a0](?:[kcdm]?m[²³]?(?:\/[hs])?|[km]?g(?:\/\S*?[a-zL³])?|[mcd]?L(?:\/\S*?[a-z³])?|h|min|s|€|%|°C|kWh?|t|[mkM]?[VAWJN]|[kM]?Hz|h?Pa|bar|k?Ω|kcal|[mµ]g(?:\/\S*?[a-zL³])?|ms|dB|ppm|al|ua))(?![\p{L}\p{N}’'\/])([\u202F]?[.,;:!?)]*)/gu;
+const UNITE = /⟦M(\d+)⟧(e|[ \u00a0](?:[kcdm]?m[²³]?(?:\/[hs])?|[km]?g(?:\/\S*?[a-zL³])?|[mcd]?L(?:\/\S*?[a-z³])?|h|min|s|€|%|°C|kWh?|t|[mkM]?[VAWJN]|[kM]?Hz|h?Pa|bar|k?Ω|kcal|[mµ]g(?:\/\S*?[a-zL³])?|ms|dB|ppm|al|ua|[mµn]?mol|[nµ]m|[kMGT]?eV|dioptries|(?:[kmµnc]?(?:mol|g|L|m|J|N|V|W|C|s|K))(?:\u2060?·\u2060?[a-zA-Zµ]+(?:⁻?[¹²³])?)+))(?![\p{L}\p{N}’'\/·⁻\u2060])([\u202F]?[.,;:!?)]*)/gu;
 const FIN = '</span></span></span>';
 // Une parenthèse ou un guillemet ouvrant ne reste pas seul en fin de ligne devant une formule courte.
 const ouvrir = (html, maths) => html.replace(/(\(|«[\u202F\u00A0]?)((?:<span class="nw">)?)⟦M(\d+)⟧/g, (tout, o, nw, i) =>

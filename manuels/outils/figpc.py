@@ -464,3 +464,140 @@ def oeil_reduit(leg=''):
     x = 330; o += [L(x - 34, 96, x + 130, 96, w=1, d='6 4'), L(x - 8, 48, x - 8, 80, MINT, 5), L(x - 8, 112, x - 8, 144, MINT, 5), fleche(x, 96, x, 50, BLUE, 2.2, 9), fleche(x, 96, x, 142, BLUE, 2.2, 9), L(x + 90, 48, x + 90, 144, CORAL, 4)]
     o += [T(x - 14, 38, 'diaphragme', s=12, a='end', w=600), T(x + 8, 38, 'lentille', s=12, a='start', w=600), T(x + 98, 72, 'écran', s=12, a='start', w=600), T(x + 40, 186, 'œil réduit', s=13, w=700)]
     return svg(480, 198, o, leg)
+
+# ---------- Première : ions en schéma de Lewis, géométrie, formules, montages ----------
+LEWIS.update({
+ 'H+': ([('H', 0, 0, [])], []), 'Cl-': ([('Cl', 0, 0, [90, 0, -90, 180])], []), 'HO-': ([('O', 0, 0, [90, 180, -90]), ('H', 1, 0, [])], [(0, 1, 1)]),
+ 'O2-': ([('O', 0, 0, [90, 0, -90, 180])], []), 'Na+': ([('Na', 0, 0, [])], []),
+ 'H3O+': ([('H', 0, 0, []), ('O', 1, 0, [90]), ('H', 2, 0, []), ('H', 1, 1, [])], [(0, 1, 1), (1, 2, 1), (1, 3, 1)]),
+ 'NH4+': ([('H', 0, 1, []), ('N', 1, 1, []), ('H', 2, 1, []), ('H', 1, 0, []), ('H', 1, 2, [])], [(0, 1, 1), (1, 2, 1), (1, 3, 1), (1, 4, 1)]),
+ 'BH3': ([('H', 0, 0, []), ('B', 1, 0, []), ('H', 2, 0, []), ('H', 1, 1, [])], [(0, 1, 1), (1, 2, 1), (1, 3, 1)]),
+ 'CCl4': ([('Cl', 0, 1, [90, 180, -90]), ('C', 1, 1, []), ('Cl', 2, 1, [90, 0, -90]), ('Cl', 1, 0, [90, 0, 180]), ('Cl', 1, 2, [0, 180, -90])], [(0, 1, 1), (1, 2, 1), (1, 3, 1), (1, 4, 1)]),
+ 'PH3': ([('H', 0, 0, []), ('P', 1, 0, [90]), ('H', 2, 0, []), ('H', 1, 1, [])], [(0, 1, 1), (1, 2, 1), (1, 3, 1)]),
+ 'H2S': ([('H', 0, 0, []), ('S', 1, 0, [90, -90]), ('H', 2, 0, [])], [(0, 1, 1), (1, 2, 1)]),
+ 'CH3Cl': ([('H', 0, 1, []), ('C', 1, 1, []), ('Cl', 2, 1, [90, 0, -90]), ('H', 1, 0, []), ('H', 1, 2, [])], [(0, 1, 1), (1, 2, 1), (1, 3, 1), (1, 4, 1)])})
+CHARGE = {'H+': (0, '+'), 'Cl-': (0, '−'), 'HO-': (0, '−'), 'O2-': (0, '2−'), 'Na+': (0, '+'), 'H3O+': (1, '+'), 'NH4+': (1, '+')}
+LACUNE = {'H+': (0, 0), 'BH3': (1, 90)}
+_lewis = lewis
+def lewis(noms, leg='', u=46):
+    """Schémas de Lewis (2de) + charges, écrites dans un rond en haut à droite de l'atome, et lacunes, dessinées par un rectangle vide."""
+    s = _lewis(noms, leg, u)
+    if not any(k in CHARGE or k in LACUNE for k, _ in noms): return s
+    o = []; x0 = 34; hm = max(max(a[2] for a in LEWIS[k][0]) for k, _ in noms)
+    for k, nom in noms:
+        at, _ = LEWIS[k]; lx = max(a[1] for a in at); ly = max(a[2] for a in at); l = max(lx * u, 6.6 * len(nom) - 24); dx = x0 + (l - lx * u) / 2; dy = 30 + (hm - ly) * u / 2
+        if k in CHARGE: i, q = CHARGE[k]; x, y = dx + at[i][1] * u + 21, dy + at[i][2] * u - 16; o += [rnd(x + (3 if k == 'H+' else 0), y - (3 if k == 'H+' else 0), 7.5 if len(q) == 1 else 9, '#fff', BLUE, 1.2), T(x + (3 if k == 'H+' else 0), y + 4 - (3 if k == 'H+' else 0), q, BLUE, 11, w=700)]
+        if k in LACUNE: i, g = LACUNE[k]; x, y = dx + at[i][1] * u, dy + at[i][2] * u; o.append(rect(x - 8, y - 19, 16, 6, '#fff') if g == 90 else rect(x + 12, y - 5, 6, 14, '#fff'))
+        x0 += l + 74
+    return s.replace('</svg>', ''.join(o) + '</svg>')
+def _coin(x1, y1, x2, y2, plein=True):
+    """Liaison vers l'avant (triangle plein) ou vers l'arrière (hachures), pointe en (x1, y1)."""
+    d = math.atan2(y2 - y1, x2 - x1); nx, ny = -math.sin(d), math.cos(d)
+    if plein: return f'<polygon points="{x1:.1f},{y1:.1f} {x2+4.5*nx:.1f},{y2+4.5*ny:.1f} {x2-4.5*nx:.1f},{y2-4.5*ny:.1f}" fill="{INK}"/>'
+    return ''.join(L(x1 + (x2 - x1) * t + 4.5 * t * nx, y1 + (y2 - y1) * t + 4.5 * t * ny, x1 + (x2 - x1) * t - 4.5 * t * nx, y1 + (y2 - y1) * t - 4.5 * t * ny, INK, 1.5) for t in (.2, .36, .52, .68, .84, 1))
+def geom(liste, leg='', partielles=False):
+    """Géométrie des entités : liste = [(forme, atome central, atomes liés, nom)] ; formes : lineaire, coudee, pyramide, tetraedre, triangle.
+    partielles=(charge du centre, charge des autres) ajoute δ+ / δ−."""
+    F = {'lineaire': [(-52, 0, 0), (52, 0, 0)], 'coudee': [(-41, 31, 0), (41, 31, 0)], 'triangle': [(0, -50, 0), (-44, 26, 0), (44, 26, 0)],
+         'pyramide': [(-46, 22, 0), (6, 46, 1), (44, 24, 2)], 'tetraedre': [(0, -50, 0), (-46, 18, 0), (12, 44, 1), (46, 16, 2)]}
+    o = []; pas = 150
+    for i, (f, c, ex, nom) in enumerate(liste):
+        x, y = 76 + pas * i, 74; P = F[f]; ex = [ex] * len(P) if isinstance(ex, str) else ex
+        for (a, b, k), e in zip(P, ex):
+            d = math.hypot(a, b); ux, uy = a / d, b / d; x1, y1, x2, y2 = x + 13 * ux, y + 13 * uy, x + a - 13 * ux, y + b - 13 * uy
+            dbl = e.startswith('='); e = e.lstrip('=')
+            if k: o.append(_coin(x1, y1, x2, y2, k == 1))
+            elif dbl: o += [L(x1 - 3 * uy, y1 + 3 * ux, x2 - 3 * uy, y2 + 3 * ux, INK, 2), L(x1 + 3 * uy, y1 - 3 * ux, x2 + 3 * uy, y2 - 3 * ux, INK, 2)]
+            else: o.append(L(x1, y1, x2, y2, INK, 2))
+            o.append(T(x + a, y + b + 6, e, s=17, w=700))
+            if partielles: o.append(T(x + a + (0 if f == 'lineaire' else 16 if a >= 0 else -16), y + b + (-14 if f == 'lineaire' else 0), partielles[1], CORAL, 12.5, w=700))
+        o.append(T(x, y + 6, c, s=17, w=700))
+        if partielles: o.append(T(x + (15 if f == 'tetraedre' else 0), y - (11 if f == 'tetraedre' else 14), partielles[0], CORAL, 12.5, w=700))
+        o.append(T(x, 152, nom, s=12, w=600))
+    return svg(pas * len(liste) + 4, 162, o, leg)
+def _ind(t): return re.sub(r'(\d+)', r'<tspan dy="4" font-size="72%">\1</tspan><tspan dy="-4">​</tspan>', t)
+def fsd(liste, leg='', u=58, v=44):
+    """Formules semi-développées côte à côte : [([(groupe, colonne, ligne)], [(i, j, ordre)], nom)]. Un groupe entouré s'écrit avec * devant."""
+    o = []; x0 = 10; hm = max(max(a[2] for a in z[0]) for z in liste)
+    for at, li, nom in liste:
+        l = max(a[1] for a in at) * u + 50; l = max(l, 6.8 * len(nom)); d0 = x0 + (l - max(a[1] for a in at) * u) / 2
+        P = [(d0 + a[1] * u, 26 + a[2] * v) for a in at]; larg = [(4.6 if len(a[0].lstrip('*')) > 1 else 6) * len(re.sub(r'\d', '', a[0].lstrip('*'))) + 2.6 * len(re.findall(r'\d', a[0])) + 3 for a in at]
+        for i, j, n_ in li:
+            (xa, ya), (xb, yb) = P[i], P[j]; d = math.hypot(xb - xa, yb - ya); ux, uy = (xb - xa) / d, (yb - ya) / d; h = abs(ux) > .5
+            a1 = (larg[i] + 3) if h else 13; b1 = (larg[j] + 3) if h else 13
+            for e in {1: (0,), 2: (-3, 3)}[n_]: o.append(L(xa + a1 * ux - e * uy, ya + a1 * uy + e * ux, xb - b1 * ux - e * uy, yb - b1 * uy + e * ux, INK, 2))
+        for (t, _, _), (x, y) in zip(at, P): o.append(T(x, y + 5.5, _ind(t.lstrip('*')), CORAL if t[0] == '*' else INK, 16, w=700))
+        o.append(T(x0 + l / 2, 26 + hm * v + 36, nom, s=12, w=600)); x0 += l + 34
+    return svg(x0 - 20, 26 + hm * v + 46, o, leg)
+def titrage(leg='', noms=('burette graduée', 'solution titrante', 'erlenmeyer', 'solution à titrer', 'agitateur magnétique'), coul=('#C9A2E8', '#EAF3FF')):
+    """Montage de titrage légendé."""
+    x = 130; o = [L(46, 14, 46, 262, METAL, 5), L(24, 263, 270, 263, INK, 1.7), L(46, 70, x - 8, 70, INK, 2), f'<rect x="{x-7}" y="34" width="14" height="96" fill="{coul[0]}"/>', ch(f'M{x-7} 14V132L{x-2} 140V164H{x+2}V140L{x+7} 132V14')]
+    o += [L(x - 7, y, x - (0 if (y - 34) % 24 == 0 else 3), y, INK, 1) for y in range(34, 131, 8)] + [rect(x - 9, 143, 18, 6, INK), ch(f'M{x-29} 216H{x+29}L{x+38} 236H{x-38}Z', coul[1], 0, coul[1]), ch(f'M{x-11} 172V188L{x-38} 236H{x+38}L{x+11} 188V172'), f'<rect x="{x-9}" y="230" width="18" height="5" rx="2.5" fill="{CORAL}"/>', rect(x - 46, 238, 92, 24, METAL), rnd(x + 30, 250, 4, INK)]
+    for t, y, xa in zip(noms, (30, 90, 186, 226, 252), (x + 8, x + 8, x + 12, x + 32, x + 47)): o += [T(212, y + 4, t, s=12, a='start', w=600)] + ([L(xa, y, 206, y, GRIS, 1.2)])
+    return svg(360, 270, o, leg)
+def ampoule(haut, bas, leg='', c=('#FFE3A8', '#CFE4FF')):
+    """Ampoule à décanter : haut et bas = texte des deux phases."""
+    x = 80; o = [ch(f'M{x-31} 62H{x+31}Q{x+36} 86 {x+27} 104H{x-27}Q{x-36} 86 {x-31} 62Z', c[0], 0, c[0]), ch(f'M{x-27} 104H{x+27}L{x+4} 146V160H{x-4}V146Z', c[1], 0, c[1]), ch(f'M{x-7} 26V34Q{x-36} 46 {x-34} 78Q{x-32} 96 {x-27} 104L{x-4} 146V182L{x+4} 186V146L{x+27} 104Q{x+32} 96 {x+34} 78Q{x+36} 46 {x+7} 34V26'), rect(x - 9, 16, 18, 10, METAL), L(x - 27, 104, x + 27, 104, INK, 1.3), rect(x - 12, 160, 24, 7, INK)]
+    o += [L(x + 32, 82, 136, 82, GRIS, 1.2), T(142, 86, haut, s=12, a='start', w=600), L(x + 16, 124, 136, 124, GRIS, 1.2), T(142, 128, bas, s=12, a='start', w=600), T(142, 168, 'robinet', s=12, a='start', w=600), L(x + 13, 164, 136, 164, GRIS, 1.2)]
+    return svg(150 + 7 * max(len(haut), len(bas)), 194, o, leg)
+def ir(bandes, leg='', W=430, base=95):
+    """Spectre infrarouge schématique : bandes = [(nombre d'onde, demi-largeur, creux en %[, texte])] ; axe décroissant de 4000 à 500 cm⁻¹."""
+    P = [(v, base - max([0] + [d * math.exp(-((v - c) / w) ** 2) for c, w, d, *_ in bandes])) for v in range(4000, 499, -5)]
+    return graphe((4000, 500, -500), (0, 100, 20), [(P, {'pts': False, 'c': INK})], lx='nombre d’onde σ (cm⁻¹)', ly='transmittance (%)', W=W, Hh=150, leg=leg, etiq=[(b[0], max(3, base - b[2] - 13), b[3]) for b in bandes if len(b) > 3])
+def gauss(*pics, a=400, b=800, pas=4, f=0): return [(l, f + sum(h * math.exp(-((l - c) / w) ** 2) for c, w, h in pics)) for l in range(a, b + 1, pas)]
+def niveaux(liste, trans=(), leg='', H_=220, W=300, bas=None, haut=0):
+    """Diagramme de niveaux d'énergie : liste = [(énergie en eV, nom)] ; trans = [(départ, arrivée, texte)] (indices de liste)."""
+    lo = bas if bas is not None else min(e for e, _ in liste); Y = lambda e: 26 + (haut - e) / (haut - lo) * (H_ - 50); o = [fleche(70, H_ - 8, 70, 8, w=1.4), T(78, 14, 'E (eV)', s=12, a='start', w=600)]
+    for e, nom in liste: o += [L(74, Y(e), 74 + W - 90, Y(e), BLUE, 2.2), T(64, Y(e) + 4, n(e), s=12, a='end'), T(74 + W - 82, Y(e) + 4, nom, s=12, a='start', w=600)]
+    for k, (i, j, t) in enumerate(trans): x = 110 + 52 * k; o += [fleche(x, Y(liste[i][0]), x, Y(liste[j][0]), CORAL, 2, 8), H(x + 6, (Y(liste[i][0]) + Y(liste[j][0])) / 2 + 4, t, CORAL, 12, 'start', 700)]
+    return svg(W + 100, H_, o, leg)
+def syntheses(k='add', leg='', lettres=None):
+    """Trois disques : synthèse additive (rouge, vert, bleu) ou soustractive (filtres cyan, magenta, jaune). lettres remplace les noms : {région: texte}."""
+    N = {'R': ('rouge', '#E8231A'), 'V': ('vert', '#12A84B'), 'B': ('bleu', '#2340E0'), 'J': ('jaune', '#FFE600'), 'M': ('magenta', '#E61CB4'), 'C': ('cyan', '#19C8F0'), 'W': ('blanc', '#FFFFFF'), 'N': ('noir', '#111111')}
+    a, b, c, ab, bc, ca, m = ('R', 'V', 'B', 'J', 'C', 'M', 'W') if k == 'add' else ('C', 'M', 'J', 'B', 'R', 'V', 'N'); r = 62; P = [(130, 82), (97, 139), (163, 139)]; i = f's{k}{random.Random(str(lettres)).randrange(9999)}'
+    cl = ''.join(f'<clipPath id="{i}{q}"><circle cx="{x}" cy="{y}" r="{r}"/></clipPath>' for q, (x, y) in enumerate(P)); C = lambda q, col, extra='': f'<circle cx="{P[q][0]}" cy="{P[q][1]}" r="{r}" fill="{N[col][1]}"{extra}/>'
+    o = [f'<defs>{cl}</defs>', f'<rect x="8" y="6" width="244" height="208" fill="{"#111" if k == "add" else "#fff"}" stroke="{INK}"/>', C(0, a), C(1, b), C(2, c)]
+    o += [f'<g clip-path="url(#{i}0)">{C(1, ab)}{C(2, ca)}</g>', f'<g clip-path="url(#{i}1)">{C(2, bc)}</g>', f'<g clip-path="url(#{i}0)"><g clip-path="url(#{i}1)">{C(2, m)}</g></g>']
+    for (x, y), q in zip(((130, 50), (64, 164), (196, 164), (95, 104), (130, 170), (165, 104), (130, 124)), (a, b, c, ab, bc, ca, m)):
+        t = (lettres or {}).get(q, N[q][0]); o.append(T(x, y, t, '#111' if q in 'JCWVM' else '#fff', 11.5, w=700))
+    return svg(260, 220, o, leg)
+def _ion(x, y, r, t, c): return [rnd(x, y, r, c, INK, 1.3), T(x, y + 4.5, t, '#fff' if c != '#BFE3C5' else INK, 12.5, w=700)]
+def cristal(plus='Na⁺', moins='Cl⁻', n_=5, m_=4, leg='', signes=False):
+    """Coupe d'un cristal ionique : les ions de signes contraires alternent."""
+    o = []
+    for j in range(m_):
+        for i in range(n_):
+            p = (i + j) % 2 == 0; o += _ion(30 + i * 38, 28 + j * 38, 14 if p else 21, plus if p else moins, CORAL if p else MINT)
+    return svg(60 + (n_ - 1) * 38, 54 + (m_ - 1) * 38, o, leg)
+def _eau(x, y, ang, r=1, d=False):
+    """Molécule d'eau : ang = direction (degrés) vers laquelle pointe le milieu des deux H."""
+    o = []; P = []
+    for s in (-52, 52): a = math.radians(ang + s); P.append((x + 17 * r * math.cos(a), y + 17 * r * math.sin(a)))
+    for a, b in P: o.append(rnd(a, b, 7.5 * r, '#fff', INK, 1.2))
+    o.append(rnd(x, y, 11.5 * r, CORAL, INK, 1.2))
+    if d:
+        a = math.radians(ang + 180); o.append(T(x + 24 * r * math.cos(a), y + 24 * r * math.sin(a) + 4, 'δ−', CORAL, 11, w=700))
+    return o
+def solvate(leg='', ions=('Na⁺', 'Cl⁻')):
+    """Solvatation : le cation est entouré par les O, l'anion par les H des molécules d'eau."""
+    o = []
+    for k, (t, c, x) in enumerate(((ions[0], MINT, 95), (ions[1], ORANGE, 295))):
+        r0 = 52 if k == 0 else 56
+        for i in range(6): a = 60 * i + 30; o += _eau(x + r0 * math.cos(math.radians(a)), 88 + r0 * math.sin(math.radians(a)), a if k == 0 else a + 180 + 52)
+        o += [rnd(x, 88, 19, c, INK, 1.4), T(x, 92.5, t, '#fff' if k == 0 else INK, 13, w=700)]
+    return svg(390, 172, o, leg)
+def ponth(leg=''):
+    """Liaison hydrogène entre deux molécules d'eau, dessinée avec les atomes et les doublets."""
+    o = [T(60, 85, 'H', s=17, w=700), T(110, 57, 'O', s=17, w=700), T(170, 57, 'H', s=17, w=700), L(70, 72, 98, 57, INK, 2), L(121, 51, 159, 51, INK, 2), L(104, 38, 117, 38, CORAL, 2.4), L(121, 62, 113, 68, CORAL, 2.4),
+         L(182, 51, 252, 51, BLUE, 2.4, '5 5'), T(217, 100, 'liaison hydrogène', BLUE, 12, w=700), T(270, 57, 'O', s=17, w=700), L(257, 45, 257, 58, CORAL, 2.4), L(264, 38, 277, 38, CORAL, 2.4), T(322, 34, 'H', s=17, w=700), T(322, 85, 'H', s=17, w=700), L(282, 46, 311, 32, INK, 2), L(282, 58, 311, 75, INK, 2),
+         T(170, 76, 'δ+', CORAL, 12, w=700), T(268, 80, 'δ−', CORAL, 12, w=700)]
+    return svg(360, 112, o, leg)
+def savon(leg='', noms=('tête hydrophile', 'chaîne carbonée lipophile')):
+    o = [ch('M40 52' + ''.join(f'L{52+i*15} {40 if i % 2 == 0 else 52}' for i in range(14)), INK, 2.2), rnd(262, 46, 15, BLUE, INK, 1.4), T(262, 51, '−', '#fff', 17, w=700), T(276, 82, noms[0], BLUE, 12, w=700), T(124, 82, noms[1], INK, 12, w=700)]
+    return svg(330, 96, o, leg)
+def micelle(leg='', centre='graisse', dehors='eau'):
+    x = y = 105; o = [rect(4, 4, 202, 202, '#EAF3FF'), rnd(x, y, 34, YEL, INK, 1.3), T(x, y + 4, centre, INK, 12, w=700), T(24, 24, dehors, BLUE, 13, w=700, a='start')]
+    for i in range(12):
+        a = math.radians(30 * i + 15); c, s = math.cos(a), math.sin(a); p = (-s, c); P = [(x + (28 + 8 * k) * c + (3.5 if k % 2 else -3.5) * p[0], y + (28 + 8 * k) * s + (3.5 if k % 2 else -3.5) * p[1]) for k in range(6)]
+        o += [ch('M' + 'L'.join(f'{u:.1f} {v:.1f}' for u, v in P), INK, 1.7), rnd(x + 76 * c, y + 76 * s, 8.5, BLUE, INK, 1.2)]
+    return svg(210, 210, o, leg)
