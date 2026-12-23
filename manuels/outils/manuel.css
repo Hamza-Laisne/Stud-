@@ -45,7 +45,7 @@ h2.saut,.corriges{break-before:page}
 .methode{background:#E3F8F1}.methode .bloc-t{color:#0B7A5F}
 .exemple{border-style:dashed}.exemple .bloc-t{color:var(--muted)}
 .attention{background:#FFE8E6}.attention .bloc-t{color:#B3261E}
-.rappel,.astuce{background:var(--paper)}.rappel .bloc-t,.astuce .bloc-t{color:var(--muted)}
+.rappel,.astuce,.classe{background:var(--paper)}.classe .bloc-t{color:var(--muted)}.rappel .bloc-t,.astuce .bloc-t{color:var(--muted)}
 .histoire{background:var(--paper);border-style:dotted}
 
 /* Exercices */

@@ -25,7 +25,7 @@ const KATEX = path.dirname(require.resolve('katex/dist/katex.min.css'));
 const MATIERES = { maths: 'Mathématiques', 'physique-chimie': 'Physique-chimie' };
 const BLOCS = {
   def: 'Définition', prop: 'Propriété', thm: 'Théorème', methode: 'Méthode',
-  exemple: 'Exemple', attention: 'Attention', rappel: 'Rappel', astuce: 'Astuce',
+  exemple: 'Exemple', attention: 'Attention', rappel: 'Rappel', astuce: 'Astuce', classe: 'En classe',
   formule: 'À retenir', histoire: 'Pour aller plus loin'
 };
 

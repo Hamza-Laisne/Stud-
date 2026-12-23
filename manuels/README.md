@@ -79,11 +79,13 @@ Chaque niveau suit le programme officiel en vigueur. Les textes de référence u
 
 ### Physique-chimie
 
-**5ᵉ** ⬜ États de la matière · ⬜ Mélanges et corps purs · ⬜ Masse, volume, masse volumique · ⬜ Circuits électriques · ⬜ Lumière · ⬜ Mouvements · ⬜ Sources d’énergie
+**6ᵉ** (sciences et technologie, cycle 3) ✅ Matière et matériaux · ✅ Changements d’état · ✅ Masse et volume · ✅ Mélanges · ✅ Transformations chimiques et sécurité · ✅ Mouvements et vitesse · ✅ Lumière, ombres et saisons · ✅ Énergie · ✅ Circuits électriques · ✅ Signaux et information · ✅ Terre, système solaire et climat
 
-**4ᵉ** ⬜ Atomes et molécules · ⬜ Transformations chimiques · ⬜ Combustions · ⬜ Circuits en série et en dérivation · ⬜ Intensité et tension · ⬜ Vitesse · ⬜ Son · ⬜ Lumière et couleurs
+**5ᵉ** ✅ États et particules · ✅ Changements d’état · ✅ Masse et volume · ✅ Mélanges et corps purs · ✅ Dissolution et solubilité · ✅ Transformations chimiques · ✅ Mouvement et vitesse · ✅ Actions et interactions · ✅ Énergie · ✅ Température et énergie thermique · ✅ Circuits en série et en dérivation · ✅ Intensité et tension (première approche) · ✅ Lumière et ombres · ✅ Signaux sonores · ✅ Système solaire et Univers
 
-**3ᵉ** ⬜ Atomes, ions et pH · ⬜ Réactions acides et métaux · ⬜ Loi d’Ohm · ⬜ Puissance et énergie électriques · ⬜ Forces et interactions · ⬜ Poids et gravitation · ⬜ Énergie cinétique · ⬜ Signaux sonores et lumineux · ⬜ Sujets type brevet
+**4ᵉ** ⬜ Masse volumique · ⬜ Molécules et atomes · ⬜ Transformations chimiques et équations · ⬜ Combustions et gaz à effet de serre · ⬜ Mouvement et vitesse · ⬜ Forces · ⬜ Intensité · ⬜ Tension · ⬜ Loi d’Ohm · ⬜ Énergie et puissance · ⬜ Sons · ⬜ Vitesse de la lumière et année-lumière
+
+**3ᵉ** ⬜ L’atome · ⬜ Ions et pH · ⬜ Réactions acides, métaux, corrosion · ⬜ Matière dans l’Univers · ⬜ Masse volumique · ⬜ Mouvement · ⬜ Interactions et gravitation · ⬜ Poids et masse · ⬜ Énergie cinétique et potentielle · ⬜ Lois de l’électricité et loi d’Ohm · ⬜ Puissance et énergie électriques · ⬜ Rayonnement et effet de serre · ⬜ Signaux · ⬜ Sujets de brevet
 
 **2ⁿᵈᵉ** ⬜ Corps purs et mélanges · ⬜ Solutions et concentration · ⬜ L’atome · ⬜ Tableau périodique, ions et molécules · ⬜ La mole · ⬜ Transformations physiques · ⬜ Transformations chimiques · ⬜ Synthèse · ⬜ Transformations nucléaires · ⬜ Mouvement et vitesse · ⬜ Forces et principe d’inertie · ⬜ Ondes sonores · ⬜ Lumière, réfraction, lentilles · ⬜ Circuits électriques
 

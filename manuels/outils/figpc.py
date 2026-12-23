@@ -279,3 +279,50 @@ def lune(x, y, r, p):
         d = 1 if p > 0 else 0; rx = abs(2 * k - 1) * r; f = d if k > .5 else 1 - d
         o += f'<path d="M{x} {y-r}A{r} {r} 0 0 {d} {x} {y+r}A{rx:.1f} {r} 0 0 {f} {x} {y-r}Z" fill="{c}"/>'
     return o + f'<circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="{INK}" stroke-width="1.7"/>'
+
+def doi(centre, autres, leg=''):
+    """Diagramme objet-interactions : objet étudié au centre ; autres = [(nom, 'c' contact | 'd' distance)], 1 à 4 objets (gauche, droite, haut, bas)."""
+    n_ = len(autres); haut = n_ > 2; H_ = 70 + (74 if n_ > 2 else 0) + (74 if n_ > 3 else 0); cy = 109 if haut else 35
+    rx = lambda t: max(42, 4.1 * len(t) + 12); noms = [a[0] for a in autres]
+    dg = rx(centre) + rx(noms[0]) + 58; dd = rx(centre) + rx(noms[1]) + 58 if n_ > 1 else 0
+    cx = 8 + dg + rx(noms[0]); W = cx + (dd + rx(noms[1]) if n_ > 1 else rx(centre)) + 8
+    P = [(cx - dg, cy), (cx + dd, cy), (cx, cy - 74), (cx, cy + 74)]; o = []
+    ov = lambda x, y, t, f: f'<ellipse cx="{x:.1f}" cy="{y:.1f}" rx="{max(42, 4.1 * len(t) + 12):.1f}" ry="19" fill="{f}" stroke="{INK}" stroke-width="1.6"/>' + T(x, y + 4.4, t, s=12.5, w=700)
+    for (t, k), (x, y) in zip(autres, P):
+        if y == cy: s = 1 if x > cx else -1; a, b, c, d = cx + s * (rx(centre) + 4), cy, x - s * (rx(t) + 4), cy
+        else: s = 1 if y > cy else -1; a, b, c, d = cx, cy + s * 23, cx, y - s * 23
+        q = CORAL if k == 'c' else BLUE; m = math.atan2(d - b, c - a); f = lambda X, Y, r: f'<polygon points="{X:.1f},{Y:.1f} ' + ' '.join(f'{X + 9 * math.cos(r + z):.1f},{Y + 9 * math.sin(r + z):.1f}' for z in (.42, -.42)) + f'" fill="{q}"/>'
+        e = 7; o += [L(a + e * math.cos(m), b + e * math.sin(m), c - e * math.cos(m), d - e * math.sin(m), q, 2, '5 4' if k == 'd' else ''), f(a, b, m), f(c, d, m + math.pi), ov(x, y, t, '#fff')]
+    return svg(W, H_, o + [ov(cx, cy, centre, YEL)], leg)
+
+def oeil(x, y, d=-1, t=''):
+    """Œil vu de profil, tourné vers la gauche (d = -1) ou la droite (d = 1)."""
+    return ch(f'M{x - 13*d:.0f} {y - 11}Q{x + 6*d:.0f} {y - 9} {x + 13*d:.0f} {y}Q{x + 6*d:.0f} {y + 9} {x - 13*d:.0f} {y + 11}', w=1.9, f='#fff') + f'<ellipse cx="{x + 6*d:.1f}" cy="{y}" rx="3" ry="6" fill="{INK}"/>' + (T(x, y + 28, t, s=12.5, w=600) if t else '')
+
+def ombre(xs=40, xb=200, r=30, xe=400, leg='', noms=True, lettres=('ombre propre', 'cône d’ombre', 'ombre portée'), dy=92):
+    """Ombre d'une balle éclairée par une source ponctuelle S, avec un écran vertical (tangentes exactes)."""
+    a = math.asin(r / (xb - xs)); h = (xe - xs) * math.tan(a); tx, ty = xb - r * math.sin(a), r * math.cos(a); y = dy
+    o = [f'<polygon points="{tx:.1f},{y - ty:.1f} {xe},{y - h:.1f} {xe},{y + h:.1f} {tx:.1f},{y + ty:.1f}" fill="#D5D9E6"/>', rnd(xb, y, r, '#FFF3D0'),
+         f'<path d="M{tx:.1f} {y - ty:.1f}A{r} {r} 0 1 1 {tx:.1f} {y + ty:.1f}Z" fill="#7C859E" stroke="{INK}" stroke-width="1.7"/>',
+         rayon(xs, y, xe, y - h, f=.25), rayon(xs, y, xe, y + h, f=.25), L(xe, y - dy + 12, xe, y + dy - 12, w=3), L(xe, y - h, xe, y + h, '#4A5270', 7), rnd(xs, y, 7, YEL)]
+    if noms: o += [T(xs, y + 27, 'source', s=12.5, w=700), T(xe + 12, y - dy + 22, 'écran', s=12.5, a='start', w=700)]
+    q = lettres
+    o += [L(xb + r * .55, y + 4, xb + 14, y + dy - 14, w=1), T(xb + 14, y + dy - 2, q[0], s=12.5, w=700), T((xb + r + xe) / 2 + 2, y + 4.5, q[1], s=12.5, w=700), T(xe + 12, y + 4.5, q[2], s=12.5, a='start', w=700), T(xb, y - r - 22, 'balle', s=12.5, w=700)]
+    return svg(xe + 110, 2 * dy + 6, o, leg)
+
+def eclipse(k, leg='', noms=('Soleil', 'Lune', 'Terre')):
+    """k = 'soleil' ou 'lune' ; schéma sans échelle, cône d'ombre exact pour les rayons dessinés."""
+    y = 62; S_ = (54, 32); L_, T_ = ((300, 9), (404, 24)) if k == 'soleil' else ((390, 9), (300, 24)); A, B = (L_, T_) if k == 'soleil' else (T_, L_)
+    m = (S_[1] - A[1]) / (A[0] - S_[0]); c = math.sqrt(1 - m * m); tg = m / c
+    px, py = A[0] + A[1] * m, A[1] * c; sx, sy = S_[0] + S_[1] * m, S_[1] * c; X = B[0] - B[1] * .96 if k == 'soleil' else 446
+    q = py - (X - px) * tg; o = [f'<polygon points="{px:.1f},{y - py:.1f} {X:.1f},{y - q:.1f} {X:.1f},{y + q:.1f} {px:.1f},{y + py:.1f}" fill="#AEB5C8"/>', L(sx, y - sy, X, y - q, ORANGE, 1.6), L(sx, y + sy, X, y + q, ORANGE, 1.6), rnd(*S_[:1], y, S_[1], YEL)]
+    d = lambda P, f: rnd(P[0], y, P[1], '#4A5270') if (k == 'lune' and f == 'L') else rnd(P[0], y, P[1], '#FFF8DE' if f == 'L' else '#CFE0FF') + f'<path d="M{P[0]} {y - P[1]}A{P[1]} {P[1]} 0 0 1 {P[0]} {y + P[1]}Z" fill="#7C859E"/>' + f'<circle cx="{P[0]}" cy="{y}" r="{P[1]}" fill="none" stroke="{INK}" stroke-width="1.7"/>'
+    o += [d(L_, 'L'), d(T_, 'T')] + [T(x, 116, t, s=13, w=700) for x, t in ((S_[0], noms[0]), (L_[0], noms[1]), (T_[0], noms[2]))]
+    return svg(470, 124, o, leg)
+
+def decibels(pts, leg=''):
+    """Échelle de niveau sonore de 0 à 140 dB ; pts = [(valeur, texte)]."""
+    X = lambda v: 24 + v * 3.1; o = [f'<rect x="{X(a):.1f}" y="62" width="{X(b) - X(a):.1f}" height="16" fill="{c}"/>' for a, b, c in ((0, 80, '#BFE8D4'), (80, 120, '#FFD98A'), (120, 140, '#FF9C90'))]
+    o += [f'<rect x="{X(0)}" y="62" width="{X(140) - X(0)}" height="16" fill="none" stroke="{INK}" stroke-width="1.6"/>'] + [L(X(v), 78, X(v), 84, w=1.3) + T(X(v), 98, str(v), s=12) for v in range(0, 141, 20)] + [T(X(140) + 12, 98, 'dB', s=12.5, a='start', w=700)]
+    for i, (v, t) in enumerate(pts): h = 14 if i % 2 else 36; o += [L(X(v), h + 5, X(v), 62, w=1.1), T(X(v), h, t, s=12, w=600)]
+    return svg(500, 106, o, leg)
