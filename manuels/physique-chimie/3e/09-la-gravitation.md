@@ -167,7 +167,7 @@ Un robot de $900$ kg est posé sur Mars. Le rayon de Mars est $3{,}4 \times 10^{
 
 ::: corrige
 1. $6{,}67 \times 10^{-11} \times \dfrac{6{,}4 \times 10^{23} \times 900}{(3{,}4 \times 10^{6})^{2}} \approx 3\,323$ : environ $3\,300$ N.
-2. $\dfrac{8\,800}{3\,300} \approx 2{,}7$ : environ $2{,}7$ fois.
+2. $\dfrac{8\,800}{3\,300} \approx 2{,}7$ : environ $2{,}7$ fois. (On trouve $2{,}6$ si on n’arrondit pas la force au départ.)
 :::
 
 ### Niveau 3 · Raisonner sur la distance
@@ -239,7 +239,7 @@ La Station spatiale a une masse de $4{,}2 \times 10^{5}$ kg. Elle tourne à $400
 ::: corrige
 1. $6\,400 + 400 = 6\,800$ : $6\,800$ km, soit $6{,}8 \times 10^{6}$ m.
 2. $6{,}67 \times 10^{-11} \times \dfrac{6 \times 10^{24} \times 4{,}2 \times 10^{5}}{(6{,}8 \times 10^{6})^{2}} \approx 3{,}6 \times 10^{6}$ : environ $3{,}6 \times 10^{6}$ N.
-3. $\dfrac{3{,}6 \times 10^{6}}{4{,}1 \times 10^{6}} \approx 0{,}88$, soit environ $88$ %.
+3. $\dfrac{3{,}6 \times 10^{6}}{4{,}1 \times 10^{6}} \approx 0{,}88$, soit environ $88$ %. (On trouve $89$ % si on n’arrondit pas la force au départ.)
 4. Non : la force est presque aussi grande qu’au sol. C’est elle qui garde la Station autour de la Terre.
 :::
 

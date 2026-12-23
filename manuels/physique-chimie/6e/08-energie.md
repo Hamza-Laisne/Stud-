@@ -86,6 +86,14 @@ Le dihydrogène peut servir de carburant et ne rejette que de l’eau. Mais on n
 L’énergie la moins polluante est celle qu’on ne consomme pas : éteindre les lampes et les appareils, moins chauffer, marcher ou prendre le vélo pour les petits trajets.
 :::
 
+::: methode Vérifier une information
+Sur l’énergie et le climat, on lit de tout. Avant de croire une information, on se demande :
+1. **Qui** l’a écrite ? Un organisme scientifique est plus fiable qu’un message anonyme.
+2. **Quand** ? Une information ancienne peut être dépassée.
+3. Y a-t-il des **preuves** : des mesures, des sources citées ?
+4. Une **autre source fiable** dit-elle la même chose ?
+:::
+
 ## Exercices
 
 ### Niveau 1 · Les formes d’énergie

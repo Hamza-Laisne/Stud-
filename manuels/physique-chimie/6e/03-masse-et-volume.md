@@ -64,6 +64,10 @@ $1$ L $= 1\,000$ mL $\qquad$ $1$ L $= 1$ dm³ $\qquad$ $1$ mL $= 1$ cm³ $\qquad
 3. Le gaz monte et **prend la place de l’eau**. On lit son volume sur les graduations.
 :::
 
+::: methode Répéter une mesure
+Si on mesure plusieurs fois la même grandeur, on ne trouve pas toujours exactement le même résultat : c’est normal. On **répète** la mesure et on compare. Des résultats très proches donnent confiance. Si un résultat est très différent des autres, on recommence la mesure.
+:::
+
 ### 3. Masse et volume sont-ils liés ?
 
 ::: attention À ne pas confondre

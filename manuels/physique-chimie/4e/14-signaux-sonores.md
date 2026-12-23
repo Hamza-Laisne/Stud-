@@ -25,7 +25,7 @@ La vitesse du son dépend du **milieu**. Le plus souvent, elle est plus grande d
 | Milieu | Vitesse du son |
 |---|---|
 | Air à $0$ °C | $331$ m/s |
-| Air à $20$ °C | $340$ m/s |
+| Air à $20$ °C | $340$ m/s environ |
 | Eau | $1\,500$ m/s |
 | Acier | $5\,000$ m/s environ |
 

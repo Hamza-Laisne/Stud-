@@ -36,7 +36,7 @@ L’électricité n’est **pas** une source d’énergie : il faut la produire 
 :::
 
 ::: prop Et le dioxyde de carbone ?
-- La **combustion** des énergies fossiles rejette du $\ce{CO2}$, un gaz à effet de serre.
+- La **combustion** des énergies fossiles rejette du $\ce{CO2}$, un gaz à effet de serre. C’est le cas dans une **centrale thermique** à charbon ou à gaz, un **moteur** à essence ou diesel, une **chaudière** à gaz ou au fioul.
 - Une centrale **nucléaire**, une éolienne ou un barrage n’en rejettent **pas pendant leur fonctionnement**. La centrale nucléaire produit des **déchets radioactifs**.
 :::
 
