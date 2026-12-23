@@ -76,6 +76,7 @@ La lumière met du temps à nous parvenir. Quand on observe un astre situé à $
 ::: prop
 - L’Univers a environ **$13{,}8$ milliards d’années**. Au début, il était extrêmement chaud et dense. Depuis, il **s’étend** et se refroidit : c’est la théorie du **Big Bang**.
 - Le système solaire s’est formé il y a environ **$4{,}6$ milliards d’années**, à partir d’un immense nuage de gaz et de poussières.
+- Sur Terre, les plus anciennes traces de vie bien établies ont environ **$3{,}5$ milliards d’années**. Les grands dinosaures ont disparu il y a **$66$ millions d’années**. Notre espèce, *Homo sapiens*, existe depuis environ **$300\,000$ ans**.
 :::
 
 ::: histoire La Terre au centre ?
