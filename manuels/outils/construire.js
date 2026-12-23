@@ -139,7 +139,7 @@ function construireChapitre(fichier) {
   const corriges = [];
   let section = '';
   // Sujets de brevet : la partie 1 porte la lettre A, les exercices de la partie 2 gardent leur numéro officiel.
-  const sujet = meta.type === 'sujet', badge = k => sujet && meta.epreuve !== 'bac' ? (k === 1 ? 'A' : k - 1) : k;
+  const sujet = meta.type === 'sujet', badge = k => sujet && !meta.epreuve ? (k === 1 ? 'A' : k - 1) : k;
 
   // Découpe en lignes pour gérer les blocs ::: et la numérotation des exercices
   const lignes = corps.split('\n');
@@ -239,7 +239,7 @@ function page({ meta, html, htmlCorr, nbEx }, avecCorriges, feuille) {
   <p class="niv">${matiere} · ${meta.niveau}</p>
   <h1><small>${meta.type === 'sujet' ? 'Sujet ' + meta.numero : meta.type === 'guide' ? 'Avant de commencer' : 'Chapitre ' + meta.numero}</small>${meta.titre}</h1>
   ${meta.objectifs ? `<ul class="obj">${meta.objectifs.split('|').map(o => `<li>${o.trim()}</li>`).join('')}</ul>` : ''}
-  <p class="compte">${meta.type === 'guide' ? meta.compte : meta.epreuve === 'bac' ? `4 heures · 20 points · ${nbEx} exercices · calculatrice autorisée${avecCorriges ? ' · corrigé complet' : ''}` : meta.type === 'sujet' ? `2 heures · 20 points · ${nbEx - 1} exercices et une partie d’automatismes${avecCorriges ? ' · corrigé complet' : ''}` : `${nbEx} exercices${avecCorriges ? ', tous corrigés' : ''}`}</p>
+  <p class="compte">${meta.type === 'guide' ? meta.compte : meta.compte ? meta.compte + (avecCorriges ? ' · corrigé complet' : '') : meta.epreuve === 'bac' ? `4 heures · 20 points · ${nbEx} exercices · calculatrice autorisée${avecCorriges ? ' · corrigé complet' : ''}` : meta.type === 'sujet' ? `2 heures · 20 points · ${nbEx - 1} exercices et une partie d’automatismes${avecCorriges ? ' · corrigé complet' : ''}` : `${nbEx} exercices${avecCorriges ? ', tous corrigés' : ''}`}</p>
 </header>
 <main>${html}</main>
 ${avecCorriges && htmlCorr ? `<section class="corriges"><h2>Corrigés<small>${meta.type === 'sujet' ? 'Sujet' : 'Chapitre'} ${meta.numero} : ${meta.titre}</small></h2>${htmlCorr}</section>` : ''}

@@ -153,12 +153,12 @@ def reaction(gauche, droite, leg='', mots=None):
     cote_(gauche); o.append(fleche(x + 4, y, x + 48, y, w=2.4, t=10)); x += 60; cote_(droite)
     return svg(x + 8, y + 66, o, leg)
 
-def ph(pts=(), leg=''):
+def ph(pts=(), leg='', zones=True):
     """Échelle de pH de 0 à 14 ; pts = [(valeur, nom)]."""
     C = ['#D93A2B', '#E8562C', '#F0742F', '#F59333', '#F9B43B', '#F6D04A', '#DCD94F', '#6FBF56', '#45AE77', '#2F9D94', '#2B86B0', '#2C6CBE', '#3355B8', '#4340A6', '#4F2F92']; u = 36; x0 = 20; y = 58
     X = lambda v: x0 + u * (v + .5); o = [f'<rect x="{x0+u*i}" y="{y}" width="{u}" height="24" fill="{c}"/>' for i, c in enumerate(C)]
     o += [T(X(i), y + 17, str(i), '#fff' if i not in (4, 5, 6) else INK, 13, w=700) for i in range(15)] + [ch(f'M{x0} {y}H{x0+15*u}V{y+24}H{x0}Z')]
-    o += [T(X(3), y + 46, 'solution acide', CORAL, 12.5, w=700), T(X(7), y + 46, 'neutre', MINT, 12.5, w=700), T(X(11), y + 46, 'solution basique', BLUE, 12.5, w=700)]
+    if zones: o += [T(X(3), y + 46, 'solution acide', CORAL, 12.5, w=700), T(X(7), y + 46, 'neutre', MINT, 12.5, w=700), T(X(11), y + 46, 'solution basique', BLUE, 12.5, w=700)]
     niv = []
     for v, t in sorted(pts):
         k = 0; l = len(t) * 3.6 + 5

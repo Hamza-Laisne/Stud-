@@ -142,6 +142,11 @@ li:has(>ul>li>.sl):has(.mfrac){line-height:inherit}
 /* Interligne normal ; ce sont les fractions qui prennent leur place */
 .bac p,.bac li,.bac td,.bac li:has(>.sl):has(.mfrac){line-height:1.6!important}.bac li:has(.mfrac){margin:.3em 0}
 .bac .base:has(.mfrac:not(.msupsub .mfrac)){margin:.28em 0}.bac .katex-display .base:has(.mfrac){margin:0}
+/* Épreuve de sciences (physique-chimie au brevet) */
+.sciences p,.sciences li,.sciences td,.sciences li:has(>.sl):has(.mfrac){line-height:1.48!important}.sciences li:has(.mfrac){margin:.3em 0}
+.sciences .base:has(.mfrac:not(.msupsub .mfrac)){margin:.28em 0}.sciences .katex-display .base:has(.mfrac){margin:0}
+.sciences p{break-inside:avoid;margin-top:.3em;margin-bottom:.3em}.sciences .fig{margin:4px 0;line-height:0}.sciences .fig figcaption{line-height:1.4;margin-top:4px}.sciences .src{margin:-4px 0 8px}
+.sciences .sst{font-weight:700;break-after:avoid}.sciences p:has(+ul){break-after:avoid}
 
 /* Physique-chimie : un tableau ne se coupe pas entre deux pages et reste dans la largeur */
 .physique-chimie table{break-inside:avoid;max-width:calc(100% - 4px)}

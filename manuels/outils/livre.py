@@ -10,6 +10,7 @@ from reportlab.pdfgen import canvas
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); dossier = sys.argv[1].strip('/')
 matiere, niveau = dossier.split('/'); EPREUVE = niveau.endswith('-epreuve'); ANNALES = niveau.endswith('-annales'); BREVET = niveau.endswith('-brevet') or EPREUVE or ANNALES; NOM = {'maths': 'Mathématiques', 'physique-chimie': 'Physique-chimie'}[matiere]
 GROS, NIV, QUOI = ('Sujets blancs', niveau[:-8], 'sujets') if EPREUVE else ('Sujets officiels', 'Bac 2026' if niveau == 'tle-annales' else niveau[:-8], 'sujets') if ANNALES else ('Sujets de brevet', niveau[:-7], 'sujets') if BREVET else (NOM, {'1re-spe': '1re spécialité', 'tle-spe': 'Terminale spécialité'}.get(niveau, niveau), 'chapitres')
+PC = ' – Physique-chimie' if BREVET and matiere == 'physique-chimie' else ''
 fiches = []
 for f in sorted(glob.glob(f'{R}/{dossier}/*.md')):
     t = open(f, encoding='utf-8').read()
@@ -27,6 +28,7 @@ for corr in (False, True):
     total = page - 1; ex = sum(l[3] for l in L)
     som = ''.join(f'<div class="li"><b>{n or ""}</b><span>{t}</span><i></i><em>{d}</em></div>' for (n, t, _, _), d in zip(L, debuts))
     sous = f'Mathématiques · {len(L) - 1} sujets complets, au format de la session 2027<br>{"Sujets et corrigés détaillés" if corr else "Sujets"}' if BREVET else f'{len(L)} chapitres · {ex} exercices<br>{"Cours, exercices et corrigés" if corr else "Cours et exercices"}'
+    if BREVET and matiere == 'physique-chimie': sous = f'Physique-chimie · {len(L) - 1} sujets officiels<br>{"Avec les corrigés de Stud+" if corr else "Épreuve de sciences, série générale"}'
     if EPREUVE: sous = f'Épreuve anticipée de mathématiques<br>Spécialité · {len(L) - 1} sujets complets' + ('<br>Avec les corrigés et le barème' if corr else '')
     if ANNALES: sous = ('Baccalauréat général<br>' if niveau.startswith('tle') else 'Épreuve anticipée de mathématiques<br>') + f'Spécialité · {len(L) - 1} sujets officiels' + ('<br>Avec les corrigés de Stud+' if corr else '')
     html = f'''<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8">{styles}<style>
@@ -54,6 +56,6 @@ for corr in (False, True):
     for (n, t, *_), d, y in zip(L, debuts, ys):
         w.add_outline_item(f'{n}. {t}' if n else t, d - 1); w.add_annotation(1, Link(rect=(55, H - y - 18, 545, H - y + 5), target_page_index=d - 1, fit=Fit.fit()))
     for p in w.pages: p.compress_content_streams(level=9)
-    w.compress_identical_objects(); w.add_metadata({'/Title': f'{GROS} {NIV}{" – corrigé" if corr else ""} · Stud+', '/Author': 'Stud+'})
-    out = f'{R}/pdf/Stud+ {GROS} {NIV}{" (corrigé)" if corr else ""}.pdf'; w.write(out)
+    w.compress_identical_objects(); w.add_metadata({'/Title': f'{GROS} {NIV}{PC}{" – corrigé" if corr else ""} · Stud+', '/Author': 'Stud+'})
+    out = f'{R}/pdf/Stud+ {GROS} {NIV}{PC}{" (corrigé)" if corr else ""}.pdf'; w.write(out)
     print(f'{out} : {total} pages, {len(L)} {QUOI}, {ex} exercices, {os.path.getsize(out) / 1e6:.1f} Mo')
