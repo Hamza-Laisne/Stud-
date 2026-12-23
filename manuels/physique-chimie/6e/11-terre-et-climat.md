@@ -38,7 +38,7 @@ La Terre est à la bonne distance du Soleil : plus près, l’eau s’évaporera
 
 ::: def Ne pas confondre
 - La **météorologie** étudie le temps qu’il fait à **un endroit** et à **un moment** donnés : « Il pleuvra demain à Lille. »
-- Le **climat** décrit le temps **moyen** d’une région sur une **longue période**, au moins $30$ ans : « Le climat de Nice est doux et sec en été. »
+- Le **climat** décrit le temps **moyen** d’une région sur une **longue période**, au moins $30$ ans : « À Nice, les hivers sont doux et les étés sont chauds et secs. »
 :::
 
 ::: attention

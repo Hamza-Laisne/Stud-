@@ -306,12 +306,12 @@ Pour chaque usage, choisir le matériau le mieux adapté dans la liste : verre, 
 #### Exercice Lire un tableau
 Utiliser le tableau des durées de décomposition du cours.
 1. Quel déchet du tableau disparaît le plus vite ? Le plus lentement ?
-2. Un mouchoir en papier est jeté dans la nature le $1$er avril. Vers quelle date aura-t-il disparu ?
+2. Un mouchoir en papier est jeté dans la nature le 1<sup>er</sup> avril. Vers quelle date aura-t-il disparu ?
 3. Une bouteille en verre a été jetée par un Romain il y a $2\,000$ ans. Peut-on encore la retrouver ? Justifier.
 
 ::: corrige
 1. Le plus vite : le mouchoir en papier. Le plus lentement : la bouteille en verre.
-2. Environ $3$ mois plus tard, vers le $1$er juillet.
+2. Environ $3$ mois plus tard, vers le 1<sup>er</sup> juillet.
 3. Oui : il faut environ $4\,000$ ans pour qu’elle se décompose, et $2\,000 < 4\,000$. Les archéologues retrouvent d’ailleurs des objets romains en verre.
 :::
 

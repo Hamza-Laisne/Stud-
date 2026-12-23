@@ -46,7 +46,7 @@ $1$ L $= 1\,000$ mL $\qquad$ $1$ L $= 1$ dm³ $\qquad$ $1$ mL $= 1$ cm³ $\qquad
 ::: methode Mesurer le volume d’un liquide
 1. On verse le liquide dans une **éprouvette graduée** posée sur une table horizontale.
 2. On cherche ce que vaut une petite graduation.
-3. On place l’œil en face de la surface. La surface est un peu creusée au bord : c’est le **ménisque**. On lit le volume au **bas** du ménisque.
+3. On place l’œil en face de la surface. L’eau remonte un peu sur les bords et la surface est creusée au milieu : c’est le **ménisque**. On lit le volume au **bas** du ménisque.
 :::
 
 ::: methode Mesurer le volume d’un solide par déplacement de liquide

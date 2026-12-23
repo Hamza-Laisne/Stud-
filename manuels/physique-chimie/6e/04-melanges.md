@@ -373,7 +373,7 @@ Une marée noire : du pétrole est tombé dans la mer. Le pétrole et l’eau so
 4. Non : elle contient encore des sels dissous.
 :::
 
-#### Exercice Défi : trois poudres blanches {Approfondissement}
+#### Exercice Défi : trois poudres mélangées {Approfondissement}
 Dans un sachet, on a mélangé du sucre, de la craie en poudre et de la limaille de fer. Le sucre est soluble dans l’eau ; la craie ne l’est pas. Proposer une méthode pour récupérer séparément les trois solides.
 
 ::: corrige

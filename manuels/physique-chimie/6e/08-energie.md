@@ -63,7 +63,7 @@ Un convertisseur ne donne pas seulement l’énergie voulue. Une lampe **chauffe
 
 ::: def Renouvelable ou non ?
 - Une ressource est **renouvelable** si la nature la reconstitue assez vite, à l’échelle d’une **vie humaine** : le Soleil, le vent, l’eau en mouvement, la chaleur de la Terre, et le bois si on replante les arbres.
-- Une ressource est **non renouvelable** si elle s’épuise, car elle met des millions d’années à se former : le pétrole, le charbon, le gaz naturel (ce sont les **énergies fossiles**), et l’uranium.
+- Une ressource est **non renouvelable** si elle s’épuise, car la nature ne la reconstitue pas à l’échelle d’une vie humaine. Le pétrole, le charbon et le gaz naturel (les **énergies fossiles**) ont mis des millions d’années à se former. L’uranium est un métal présent en quantité limitée.
 :::
 
 ::: prop L’énergie du Soleil

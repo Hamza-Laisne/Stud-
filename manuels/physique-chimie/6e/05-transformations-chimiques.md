@@ -352,14 +352,14 @@ Un feu de camp : le bois brûle grâce au dioxygène de l’air. Il se forme sur
 2. Citer les réactifs.
 3. Citer deux produits qui sont des gaz.
 4. Pour éteindre le feu, on le recouvre de sable. Expliquer pourquoi cela marche.
-5. Lequel des gaz produits contribue au réchauffement de la Terre ?
+5. La quantité de l’un de ces deux gaz augmente beaucoup dans l’air à cause des activités humaines, et la Terre se réchauffe. Lequel ?
 
 ::: corrige
 1. Une transformation chimique : le bois disparaît et de nouvelles matières se forment.
 2. Le bois et le dioxygène de l’air.
 3. Le dioxyde de carbone et la vapeur d’eau.
 4. Le sable empêche l’air d’arriver au bois : le feu manque de dioxygène, un des réactifs, et s’arrête.
-5. Le dioxyde de carbone : c’est un gaz à effet de serre. (La vapeur d’eau en est un aussi, mais celle du feu ne change presque pas la quantité déjà présente dans l’air.)
+5. Le dioxyde de carbone. C’est un gaz à effet de serre. (La vapeur d’eau en est un aussi, mais ce n’est pas elle que les activités humaines ajoutent en grande quantité et pour longtemps.)
 :::
 
 #### Exercice Défi : le détective {Approfondissement}

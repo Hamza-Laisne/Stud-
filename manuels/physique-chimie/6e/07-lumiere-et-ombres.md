@@ -295,7 +295,7 @@ Entre deux pleines lunes, il s’écoule environ $29{,}5$ jours.
 3. La Lune produit-elle de la lumière ? Pourquoi la voit-on ?
 
 ::: corrige
-1. Environ $29$ ou $30$ jours plus tard : le $1$er ou le $2$ avril (mars compte $31$ jours).
+1. Environ $29$ ou $30$ jours plus tard : le 1<sup>er</sup> ou le $2$ avril (mars compte $31$ jours).
 2. Environ $15$ jours après le $3$ mars : vers le $18$ mars.
 3. Non. On la voit parce qu’elle est éclairée par le Soleil et qu’elle renvoie une partie de cette lumière.
 :::
