@@ -1,5 +1,5 @@
 ---
-titre: Théorème de Thalès et triangles emboîtés
+titre: Théorème de Thalès
 niveau: 4e
 matiere: maths
 numero: 14
