@@ -28,8 +28,8 @@ const CSS = `
 .plus{display:none!important}
 .head img{height:122px!important;margin:-18px 0 -18px -8px!important}
 .signes{position:absolute;inset:0;z-index:0;pointer-events:none}
-*:has(>.hl),*:has(>.marque),.canvas h1{isolation:isolate}
-.canvas .hl,.canvas h1 span:not(.nowrap):not(.hl):not(.k),.canvas .marque{color:#0A0F1F!important;position:relative;z-index:-1;background:none!important;border-image:linear-gradient(transparent 4%,var(--mk) 4%,var(--mk) 92%,transparent 92%) fill 0/0/0 .14em 0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+*:has(>.hl),*:has(>.marque),*:has(>.u-mark),.canvas h1{isolation:isolate}
+.canvas .u-mark,.canvas .hl,.canvas h1 span:not(.nowrap):not(.hl):not(.k),.canvas .marque{padding:0!important;margin:0!important;color:#0A0F1F!important;position:relative;z-index:-1;background:none!important;border-image:linear-gradient(transparent 4%,var(--mk) 4%,var(--mk) 92%,transparent 92%) fill 0/0/0 .14em 0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .canvas.bg-yellow{--mk:#fff}.canvas.bg-paper{--mk:#FFC531}
 .canvas .hl .nowrap,.canvas .nowrap .hl{background-size:auto}
 .canvas .kicker,.canvas .eyebrow{color:#0A0F1F!important;opacity:.72}
@@ -55,7 +55,7 @@ function dansLaPage({ SIGNES, listes, CSS, graine, fond }) {
       const t = EX[m[0]] ? 'sup' : IN[m[0]] ? 'sub' : 0;
       if (t) { const e = document.createElement(t); e.className = 'exp'; e.textContent = [...m].map((x) => EX[x] || IN[x]).join(''); s.append(e); } else if (m) s.append(m);
     }
-    n.replaceWith(...s.childNodes);
+    if (/flex|grid/.test(getComputedStyle(n.parentElement).display)) n.replaceWith(s); else n.replaceWith(...s.childNodes);
   }
   c.classList.remove('bg-blue', 'bg-coral', 'bg-dark', 'bg-yellow', 'bg-paper');
   c.classList.add('bg-' + fond);
