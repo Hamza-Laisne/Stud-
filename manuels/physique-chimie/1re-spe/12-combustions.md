@@ -90,19 +90,19 @@ $E$ en J, $m$ en kg, $PC$ en J·kg⁻¹, $E_{r}$ en J·mol⁻¹, $M$ en **kg·mo
 
 ## Exercices
 
-*Énergies de liaison : tableau du cours. Masses molaires (g·mol⁻¹) : H 1,0 ; C 12,0 ; O 16,0. Volume molaire : 24,0 L·mol⁻¹.*
+*Énergies de liaison : tableau du cours. Masses molaires (g·mol⁻¹) : <span style="white-space:nowrap">H 1,0</span> ; <span style="white-space:nowrap">C 12,0</span> ; <span style="white-space:nowrap">O 16,0</span>. Volume molaire : 24,0 L·mol⁻¹.*
 
 ### Niveau 1 · Connaître
 
 #### Exercice Compléter {Échauffement}
 Recopier et compléter.
-1. Dans une combustion, le dioxygène est l’… (oxydant ou réducteur).
+1. Dans une combustion, le dioxygène est … (l’oxydant ou le réducteur).
 2. Une réaction qui libère de l’énergie est …
 3. Rompre une liaison demande de … de l’énergie.
 4. Le pouvoir calorifique massique s’exprime en …
 
 ::: corrige
-1. oxydant
+1. l’oxydant
 2. exothermique
 3. fournir
 4. J·kg⁻¹ (ou MJ·kg⁻¹)
@@ -197,13 +197,13 @@ Une cartouche contient $230$ g de butane $\ce{C4H10}$. L’énergie molaire de c
 1. Écrire l’équation de combustion complète.
 2. Calculer la quantité de matière de butane.
 3. Calculer l’énergie libérée par la combustion de toute la cartouche.
-4. Pour faire bouillir un litre d’eau, il faut $335$ kJ. Seulement $40$ % de l’énergie du réchaud sert à chauffer l’eau. Combien de litres d’eau peut-on faire bouillir ?
+4. Pour faire bouillir un litre d’eau, il faut $335$ kJ. Seulement $40$ % de l’énergie du réchaud sert à chauffer l’eau. Combien de litres entiers d’eau peut-on faire bouillir ?
 
 ::: corrige
 1. $\ce{2 C4H10 + 13 O2 -> 8 CO2 + 10 H2O}$
 2. $\dfrac{230}{58{,}0} \approx 3{,}97$ mol.
 3. $3{,}97 \times 2\,650 \approx 10\,500$ kJ, soit $10{,}5$ MJ.
-4. Énergie utile : $0{,}40 \times 10\,500 = 4\,200$ kJ. $\dfrac{4\,200}{335} \approx 12{,}5$ : environ $12$ litres.
+4. Énergie utile : $0{,}40 \times 10\,500 = 4\,200$ kJ. $\dfrac{4\,200}{335} \approx 12{,}5$ : on peut faire bouillir $12$ litres entiers.
 :::
 
 #### Exercice Les rejets d’une voiture
@@ -221,7 +221,7 @@ On assimile l’essence à de l’octane $\ce{C8H18}$ ($M = 114{,}0$ g·mol⁻¹
 :::
 
 #### Exercice Mesurer un pouvoir calorifique
-On chauffe $200$ g d’eau avec une lampe à alcool. La température passe de $20{,}0$ °C à $50{,}0$ °C. La masse de la lampe diminue de $1{,}80$ g. Il faut $4{,}18$ J pour élever de $1$ °C la température de $1$ g d’eau.
+On chauffe $200$ g d’eau avec une lampe à alcool. La température passe de $20{,}0$ °C à $50{,}0$ °C. La masse de la lampe diminue de $1{,}90$ g. Il faut $4{,}18$ J pour élever de $1$ °C la température de $1$ g d’eau.
 1. Calculer l’énergie reçue par l’eau.
 2. En déduire une valeur du pouvoir calorifique de l’éthanol.
 3. La valeur de référence est environ $27$ MJ·kg⁻¹. Calculer le pourcentage de l’énergie libérée qui a été reçu par l’eau.
@@ -229,8 +229,8 @@ On chauffe $200$ g d’eau avec une lampe à alcool. La température passe de $2
 
 ::: corrige
 1. $200 \times 4{,}18 \times 30{,}0 = 25\,080$ J : environ $25{,}1$ kJ.
-2. $\dfrac{25{,}08}{1{,}80 \times 10^{-3}} \approx 13\,900$ kJ·kg⁻¹, soit environ $13{,}9$ MJ·kg⁻¹.
-3. $\dfrac{13{,}9}{27} \approx 0{,}51$, soit environ $51$ %.
+2. $\dfrac{25{,}08}{1{,}90 \times 10^{-3}} = 13\,200$ kJ·kg⁻¹, soit $13{,}2$ MJ·kg⁻¹.
+3. $\dfrac{13{,}2}{27} \approx 0{,}49$, soit environ $49$ %.
 4. Elle a chauffé l’air et le récipient. De plus, la combustion n’est peut-être pas complète.
 :::
 
@@ -271,14 +271,14 @@ Le méthanol $\ce{CH3-OH}$ est utilisé comme carburant de compétition. Sa comb
 1. Dans cette réaction, quel est l’oxydant ? Le réducteur ?
 2. Faire le bilan des liaisons rompues et des liaisons formées.
 3. Calculer l’énergie molaire de réaction.
-4. Calculer l’énergie libérée par la combustion de $1{,}00$ kg de méthanol.
+4. Calculer l’énergie libérée par la combustion de $320$ g de méthanol.
 5. Pourquoi une combustion dans une pièce mal aérée est-elle dangereuse ?
 
 ::: corrige
 1. L’oxydant est $\ce{O2}$, le réducteur est le méthanol.
 2. Rompues : $3$ C–H, $1$ C–O, $1$ O–H et $1{,}5$ O=O. Formées : $2$ C=O et $4$ O–H.
 3. Rompues : $3 \times 413 + 360 + 463 + 1{,}5 \times 498 = 2\,809$ kJ·mol⁻¹. Formées : $2 \times 804 + 4 \times 463 = 3\,460$ kJ·mol⁻¹. $E_{r} = 2\,809 - 3\,460 = -651$ kJ·mol⁻¹.
-4. $n = \dfrac{1\,000}{32{,}0} \approx 31{,}3$ mol, donc $E = 31{,}3 \times 651 \approx 20\,400$ kJ, soit environ $20{,}4$ MJ. (On trouve $20{,}3$ MJ si on n’arrondit pas avant la fin.)
+4. $n = \dfrac{320}{32{,}0} = 10{,}0$ mol, donc $E = 10{,}0 \times 651 = 6\,510$ kJ, soit $6{,}51$ MJ.
 5. Le dioxygène manque : la combustion devient incomplète et produit du monoxyde de carbone, gaz mortel et inodore.
 :::
 

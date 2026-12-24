@@ -216,8 +216,8 @@ On reprend la pile $E = 4{,}5$ V, $r = 2{,}0$ Ω, qui débite un courant de $0{,
 5. Le rendement augmente-t-il ou diminue-t-il quand l’intensité augmente ? Justifier.
 
 ::: corrige
-1. $4{,}5 \times 0{,}25 = 1{,}125$ : environ $1{,}1$ W.
-2. $2{,}0 \times 0{,}25^{2} = 0{,}125$ : environ $0{,}13$ W.
+1. $4{,}5 \times 0{,}25 = 1{,}125$ W.
+2. $2{,}0 \times 0{,}25^{2} = 0{,}125$ W.
 3. $1{,}125 - 0{,}125 = 1{,}0$ W, ou $U \times I = 4{,}0 \times 0{,}25 = 1{,}0$ W.
 4. $\dfrac{1{,}0}{1{,}125} \approx 0{,}89$, soit $89$ %.
 5. Il diminue : $\eta = \dfrac{U}{E}$, et $U$ diminue quand $I$ augmente.
@@ -248,13 +248,13 @@ Une centrale fournit une puissance de $10$ MW à une ville par une ligne de rés
 
 ::: corrige
 1. $I = \dfrac{10 \times 10^{6}}{20 \times 10^{3}} = 500$ A.
-2. $P_{J} = 5{,}0 \times 500^{2} = 1{,}25 \times 10^{6}$ W, soit $1{,}25$ MW. $\dfrac{1{,}25}{10} = 0{,}125$ : environ $13$ % de la puissance.
+2. $P_{J} = 5{,}0 \times 500^{2} = 1{,}25 \times 10^{6}$ W, soit $1{,}25$ MW. $\dfrac{1{,}25}{10} = 0{,}125$, soit $12{,}5$ % de la puissance.
 3. $I = 50$ A et $P_{J} = 5{,}0 \times 50^{2} = 1{,}25 \times 10^{4}$ W, soit $0{,}125$ % de la puissance.
 4. À puissance égale, une tension $10$ fois plus grande donne une intensité $10$ fois plus petite et des pertes $100$ fois plus faibles.
 :::
 
 #### Exercice Recharger un téléphone
-La batterie d’un téléphone a une tension de $3{,}8$ V et une capacité de $4\,000$ mA·h : elle peut fournir $4\,000$ mA pendant une heure.
+La batterie d’un téléphone a une tension de $3{,}75$ V et une capacité de $4\,000$ mA·h : elle peut fournir $4\,000$ mA pendant une heure.
 1. Calculer la charge totale, en coulomb.
 2. Calculer l’énergie stockée, en joule puis en Wh.
 3. Le chargeur fournit $5{,}0$ V et $2{,}0$ A. Calculer la durée minimale de la recharge, si toute l’énergie est stockée.
@@ -262,9 +262,9 @@ La batterie d’un téléphone a une tension de $3{,}8$ V et une capacité de $4
 
 ::: corrige
 1. $4{,}0 \times 3\,600 = 14\,400$ : $1{,}44 \times 10^{4}$ C.
-2. $E = U \times Q = 3{,}8 \times 14\,400 = 54\,720$ J : environ $5{,}5 \times 10^{4}$ J. $\dfrac{54\,720}{3\,600} = 15{,}2$ : environ $15$ Wh.
-3. Puissance : $5{,}0 \times 2{,}0 = 10$ W. $\dfrac{15{,}2}{10} = 1{,}52$ h, soit environ $1$ h $31$ min.
-4. Énergie fournie : $10 \times 2{,}0 = 20$ Wh. $\dfrac{15{,}2}{20} = 0{,}76$, soit $76$ %.
+2. $E = U \times Q = 3{,}75 \times 14\,400 = 54\,000$ J, soit $5{,}4 \times 10^{4}$ J. $\dfrac{54\,000}{3\,600} = 15$ : $15$ Wh.
+3. Puissance : $5{,}0 \times 2{,}0 = 10$ W. $\dfrac{15}{10} = 1{,}5$ h, soit $1$ h $30$ min.
+4. Énergie fournie : $10 \times 2{,}0 = 20$ Wh. $\dfrac{15}{20} = 0{,}75$, soit $75$ %.
 :::
 
 ### Niveau 5 · Comme au contrôle

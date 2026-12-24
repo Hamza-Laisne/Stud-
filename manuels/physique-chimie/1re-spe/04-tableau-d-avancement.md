@@ -90,7 +90,7 @@ La fonction `min` choisit le plus petit des deux quotients.
 
 ## Exercices
 
-*Masses molaires (g·mol⁻¹) : H 1,0 ; C 12,0 ; N 14,0 ; O 16,0 ; Mg 24,3 ; Al 27,0 ; Cl 35,5 ; Ca 40,1 ; Fe 55,8. Volume molaire : 24,0 L·mol⁻¹.*
+*Masses molaires (g·mol⁻¹) : <span style="white-space:nowrap">H 1,0</span> ; <span style="white-space:nowrap">C 12,0</span> ; <span style="white-space:nowrap">N 14,0</span> ; <span style="white-space:nowrap">O 16,0</span> ; <span style="white-space:nowrap">Mg 24,3</span> ; <span style="white-space:nowrap">Al 27,0</span> ; <span style="white-space:nowrap">Cl 35,5</span> ; <span style="white-space:nowrap">Ca 40,1</span> ; <span style="white-space:nowrap">Fe 55,8</span>. Volume molaire : 24,0 L·mol⁻¹.*
 
 ### Niveau 1 · Connaître
 
@@ -286,8 +286,8 @@ Un dépôt de calcaire contient $1{,}00$ g de carbonate de calcium. On verse un 
 Pour souder des rails, on fait réagir de l’oxyde de fer et de l’aluminium : $\ce{Fe2O3 + 2 Al -> 2 Fe + Al2O3}$. On utilise $1{,}00$ kg d’oxyde de fer et $300$ g d’aluminium. La transformation est totale.
 1. Calculer les quantités de matière initiales.
 2. Quel est le réactif limitant ?
-3. Calculer la masse de fer obtenue.
-4. Quelle masse d’aluminium faudrait-il pour consommer tout l’oxyde de fer ?
+3. Calculer la masse de fer obtenue. Arrondir à la dizaine de grammes.
+4. Quelle masse d’aluminium faudrait-il pour consommer tout l’oxyde de fer ? Arrondir à la dizaine de grammes.
 
 ::: corrige
 1. $M(\ce{Fe2O3}) = 2 \times 55{,}8 + 3 \times 16{,}0 = 159{,}6$ g·mol⁻¹. $n(\ce{Fe2O3}) = \dfrac{1\,000}{159{,}6} \approx 6{,}27$ mol.
@@ -295,7 +295,7 @@ Pour souder des rails, on fait réagir de l’oxyde de fer et de l’aluminium :
    $n(\ce{Al}) = \dfrac{300}{27{,}0} \approx 11{,}1$ mol.
 2. $\dfrac{6{,}27}{1} = 6{,}27$ et $\dfrac{11{,}1}{2} = 5{,}55$ : l’aluminium est limitant et $x_{\text{max}} = 5{,}55$ mol.
 3. $n(\ce{Fe}) = 2 \times 5{,}55 = 11{,}1$ mol, puis $11{,}1 \times 55{,}8 \approx 619$ g : environ $620$ g.
-4. Il en faut $2 \times 6{,}27 = 12{,}54$ mol, soit $12{,}54 \times 27{,}0 \approx 339$ g.
+4. Il en faut $2 \times 6{,}27 = 12{,}54$ mol, soit $12{,}54 \times 27{,}0 \approx 339$ g : environ $340$ g.
 :::
 
 ### Niveau 5 · Comme au contrôle
@@ -340,7 +340,7 @@ Du bicarbonate de sodium réagit avec l’acide éthanoïque du vinaigre : $\ce{
 :::
 
 #### Exercice Défi : le mélange inconnu {Approfondissement}
-On brûle complètement un mélange de $0{,}50$ mol de méthane $\ce{CH4}$ et d’éthane $\ce{C2H6}$. On recueille $0{,}80$ mol de dioxyde de carbone. On note $y$ la quantité de matière de méthane.
+Un mélange gazeux contient du méthane $\ce{CH4}$ et de l’éthane $\ce{C2H6}$ : $0{,}50$ mol de gaz au total. On le brûle complètement et on recueille $0{,}80$ mol de dioxyde de carbone. On note $y$ la quantité de matière de méthane dans le mélange.
 1. Écrire les équations de combustion du méthane et de l’éthane.
 2. Exprimer la quantité de matière de $\ce{CO2}$ formée en fonction de $y$.
 3. En déduire la composition du mélange.

@@ -48,7 +48,7 @@ Un squelette est **saturé** s’il ne contient que des liaisons **simples** ent
 ### 3. Groupes caractéristiques et familles
 
 ::: def
-Un **groupe caractéristique** est un groupe d’atomes qui donne à la molécule des propriétés particulières. Les molécules qui ont le même groupe forment une **famille fonctionnelle**.
+Un **groupe caractéristique** est un groupe d’atomes qui donne à la molécule des propriétés particulières. Ce groupe, et sa place dans la chaîne, déterminent la **famille fonctionnelle** de la molécule.
 :::
 
 | Famille | Groupe caractéristique | Terminaison |
@@ -310,7 +310,7 @@ On considère l’alcool A : $\ce{CH3-CH2-CH(OH)-CH2-CH3}$.
 1. Nommer A.
 2. Écrire sa formule brute.
 3. Écrire la formule semi-développée et le nom d’un autre alcool à chaîne linéaire de même formule brute.
-4. L’oxydation de A donne une cétone B. Écrire sa formule et son nom.
+4. L’oxydation de A donne une cétone B. Écrire la formule semi-développée et le nom de B.
 5. Comment vérifier avec l’infrarouge que A a été transformé en B ?
 
 ::: corrige

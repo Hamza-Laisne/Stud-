@@ -111,13 +111,13 @@ Un champ est **uniforme** si le vecteur champ est le même en tout point : les l
 
 #### Exercice Compléter {Échauffement}
 Recopier et compléter.
-1. Deux charges de signes contraires s’…
+1. Deux charges de signes contraires exercent l’une sur l’autre des forces … (attractives ou répulsives).
 2. Lors d’une électrisation par frottement, ce sont des … qui passent d’un corps à l’autre.
 3. Si on double la distance entre deux charges, la force est divisée par …
 4. Une ligne de champ est … au vecteur champ en chacun de ses points.
 
 ::: corrige
-1. attirent
+1. attractives
 2. électrons
 3. $4$
 4. tangente
@@ -199,7 +199,7 @@ La Terre a une masse de $5{,}97 \times 10^{24}$ kg et un rayon de $6{,}37 \times
 Une petite sphère porte une charge $Q = 5{,}0 \times 10^{-9}$ C.
 1. Calculer la valeur du champ électrostatique à $3{,}0$ cm de la sphère.
 2. Représenter la sphère et quelques lignes de champ.
-3. On place en ce point une charge $q = -2{,}0 \times 10^{-9}$ C. Calculer la valeur de la force qu’elle subit.
+3. À $3{,}0$ cm de la sphère, on place une charge $q = -2{,}0 \times 10^{-9}$ C. Calculer la valeur de la force qu’elle subit.
 4. Quels sont la direction et le sens de cette force ?
 
 ::: corrige
@@ -276,9 +276,9 @@ Trois charges sont alignées dans l’ordre A, B, C : $q_{A} = +4{,}0$ nC, $q_{B
 :::
 
 #### Exercice Le pendule électrostatique
-Une boule de masse $0{,}50$ g est suspendue à un fil. Elle porte la charge $q = 2{,}0 \times 10^{-8}$ C et se trouve dans un champ uniforme horizontal $E = 5{,}0 \times 10^{4}$ N·C⁻¹. À l’équilibre, le fil fait un angle $\alpha$ avec la verticale.
+Une boule de masse $0{,}50$ g est suspendue à un fil. Elle porte la charge $q = 2{,}0 \times 10^{-8}$ C et se trouve dans un champ uniforme horizontal $E = 1{,}0 \times 10^{5}$ N·C⁻¹. À l’équilibre, le fil fait un angle $\alpha$ avec la verticale.
 
-<figure class="fig"><svg viewBox="0 0 230 190" width="230" height="190" font-family="Inter"><line x1="60.0" y1="18.0" x2="160.0" y2="18.0" stroke="#0A0F1F" stroke-width="2"/><line x1="100.0" y1="18.0" x2="130.0" y2="108.0" stroke="#0A0F1F" stroke-width="1.8"/><line x1="100.0" y1="18.0" x2="100.0" y2="112.0" stroke="#C9CFDF" stroke-width="1.4" stroke-dasharray="5 4"/><text x="110.0" y="88.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="700">α</text><circle cx="131.0" cy="114.0" r="9.0" fill="#FF5A4E" stroke="#0A0F1F" stroke-width="1.7"/><line x1="20.0" y1="60.0" x2="59.0" y2="60.0" stroke="#2F5BFF" stroke-width="2.2"/><polygon points="62.0,60.0 54.7,56.7 54.7,63.3" fill="#2F5BFF"/><line x1="20.0" y1="90.0" x2="59.0" y2="90.0" stroke="#2F5BFF" stroke-width="2.2"/><polygon points="62.0,90.0 54.7,86.7 54.7,93.3" fill="#2F5BFF"/><line x1="20.0" y1="120.0" x2="59.0" y2="120.0" stroke="#2F5BFF" stroke-width="2.2"/><polygon points="62.0,120.0 54.7,116.7 54.7,123.3" fill="#2F5BFF"/><text x="37.0" y="148.0" fill="#2F5BFF" font-size="14" text-anchor="start" font-weight="700">E</text><path d="M36.0 135.0H48.0M44.5 132.0L48.0 135.0L44.5 138.0" fill="none" stroke="#2F5BFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><line x1="131.0" y1="114.0" x2="131.0" y2="167.0" stroke="#0A0F1F" stroke-width="2.6"/><polygon points="131.0,170.0 135.1,160.9 126.9,160.9" fill="#0A0F1F"/><circle cx="131.0" cy="114.0" r="3.0" fill="#0A0F1F" stroke="#0A0F1F" stroke-width="1.7"/><text x="139.0" y="170.0" fill="#0A0F1F" font-size="14" text-anchor="start" font-weight="700">P</text><path d="M138.0 157.0H150.0M146.5 154.0L150.0 157.0L146.5 160.0" fill="none" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><line x1="131.0" y1="114.0" x2="164.0" y2="114.0" stroke="#FF5A4E" stroke-width="2.6"/><polygon points="167.0,114.0 157.9,109.9 157.9,118.1" fill="#FF5A4E"/><circle cx="131.0" cy="114.0" r="3.0" fill="#FF5A4E" stroke="#FF5A4E" stroke-width="1.7"/><text x="171.0" y="110.0" fill="#FF5A4E" font-size="14" text-anchor="start" font-weight="700">F</text><path d="M170.0 97.0H182.0M178.5 94.0L182.0 97.0L178.5 100.0" fill="none" stroke="#FF5A4E" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/></svg></figure>
+<figure class="fig"><svg viewBox="0 0 230 190" width="230" height="190" font-family="Inter"><line x1="60.0" y1="18.0" x2="160.0" y2="18.0" stroke="#0A0F1F" stroke-width="2"/><line x1="100.0" y1="18.0" x2="136.0" y2="107.0" stroke="#0A0F1F" stroke-width="1.8"/><line x1="100.0" y1="18.0" x2="100.0" y2="112.0" stroke="#C9CFDF" stroke-width="1.4" stroke-dasharray="5 4"/><text x="110.0" y="88.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="700">α</text><circle cx="139.0" cy="114.0" r="9.0" fill="#FF5A4E" stroke="#0A0F1F" stroke-width="1.7"/><line x1="20.0" y1="60.0" x2="59.0" y2="60.0" stroke="#2F5BFF" stroke-width="2.2"/><polygon points="62.0,60.0 54.7,56.7 54.7,63.3" fill="#2F5BFF"/><line x1="20.0" y1="90.0" x2="59.0" y2="90.0" stroke="#2F5BFF" stroke-width="2.2"/><polygon points="62.0,90.0 54.7,86.7 54.7,93.3" fill="#2F5BFF"/><line x1="20.0" y1="120.0" x2="59.0" y2="120.0" stroke="#2F5BFF" stroke-width="2.2"/><polygon points="62.0,120.0 54.7,116.7 54.7,123.3" fill="#2F5BFF"/><text x="37.0" y="148.0" fill="#2F5BFF" font-size="14" text-anchor="start" font-weight="700">E</text><path d="M36.0 135.0H48.0M44.5 132.0L48.0 135.0L44.5 138.0" fill="none" stroke="#2F5BFF" stroke-width="1.4" stroke-linejoin="round" stroke-linecap="round"/><line x1="139.0" y1="114.0" x2="139.0" y2="171.0" stroke="#0A0F1F" stroke-width="2.6"/><polygon points="139.0,174.0 143.1,164.9 134.9,164.9" fill="#0A0F1F"/><circle cx="139.0" cy="114.0" r="3.0" fill="#0A0F1F" stroke="#0A0F1F" stroke-width="1.7"/><text x="147.0" y="174.0" fill="#0A0F1F" font-size="14" text-anchor="start" font-weight="700">P</text><path d="M146.0 161.0H158.0M154.5 158.0L158.0 161.0L154.5 164.0" fill="none" stroke="#0A0F1F" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><line x1="139.0" y1="114.0" x2="160.0" y2="114.0" stroke="#FF5A4E" stroke-width="2.6"/><polygon points="163.0,114.0 153.9,109.9 153.9,118.1" fill="#FF5A4E"/><circle cx="139.0" cy="114.0" r="3.0" fill="#FF5A4E" stroke="#FF5A4E" stroke-width="1.7"/><text x="167.0" y="110.0" fill="#FF5A4E" font-size="14" text-anchor="start" font-weight="700">F</text><path d="M166.0 97.0H178.0M174.5 94.0L178.0 97.0L174.5 100.0" fill="none" stroke="#FF5A4E" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/></svg></figure>
 
 
 1. Calculer la valeur du poids $\vec{P}$ et de la force électrostatique $\vec{F}$.
@@ -287,10 +287,10 @@ Une boule de masse $0{,}50$ g est suspendue à un fil. Elle porte la charge $q =
 4. Calculer l’angle $\alpha$.
 
 ::: corrige
-1. $P = 0{,}50 \times 10^{-3} \times 9{,}81 \approx 4{,}9 \times 10^{-3}$ N et $F = 2{,}0 \times 10^{-8} \times 5{,}0 \times 10^{4} = 1{,}0 \times 10^{-3}$ N.
+1. $P = 0{,}50 \times 10^{-3} \times 9{,}81 \approx 4{,}9 \times 10^{-3}$ N et $F = 2{,}0 \times 10^{-8} \times 1{,}0 \times 10^{5} = 2{,}0 \times 10^{-3}$ N.
 2. La tension $\vec{T}$ du fil, dirigée le long du fil, vers le haut.
 3. $\vec{T}$ compense $\vec{P} + \vec{F}$, qui a donc la direction du fil. $\vec{P}$ (vertical) et $\vec{F}$ (horizontal) sont les côtés de l’angle droit d’un triangle rectangle : $\tan \alpha = \dfrac{F}{P}$.
-4. $\tan \alpha = \dfrac{1{,}0 \times 10^{-3}}{4{,}9 \times 10^{-3}} \approx 0{,}20$, donc $\alpha \approx 11{,}5$ : environ $12^\circ$.
+4. $\tan \alpha = \dfrac{2{,}0 \times 10^{-3}}{4{,}9 \times 10^{-3}} \approx 0{,}41$, donc $\alpha$ est d’environ $22^\circ$.
 :::
 
 ### Niveau 5 · Comme au contrôle

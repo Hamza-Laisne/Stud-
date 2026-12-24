@@ -145,7 +145,7 @@ Voici le spectre d’absorption d’une solution.
 1. $\lambda_{\text{max}} = 450$ nm et $A = 0{,}8$.
 2. Bleue.
 3. Jaune, la couleur complémentaire du bleu.
-4. Non : à partir d’environ $600$ nm, l’absorbance est nulle.
+4. Non : au-delà d’environ $550$ nm, l’absorbance est presque nulle, et le rouge est au-delà de $600$ nm.
 :::
 
 #### Exercice Associer spectre et solution
@@ -240,7 +240,7 @@ Un collyre contient un colorant, le bleu de méthylène ($M = 320$ g·mol⁻¹).
 1. $C = \dfrac{0{,}63}{7{,}0 \times 10^{4}} = 9{,}0 \times 10^{-6}$ mol·L⁻¹.
 2. $50 \times 9{,}0 \times 10^{-6} = 4{,}5 \times 10^{-4}$ mol·L⁻¹.
 3. $4{,}5 \times 10^{-4} \times 320 = 0{,}144$ : environ $0{,}14$ g·L⁻¹.
-4. Oui : l’écart est d’environ $4$ %.
+4. Oui : $0{,}14$ g·L⁻¹ est très proche de $0{,}15$ g·L⁻¹. L’écart, $0{,}01$ g·L⁻¹, est faible.
 :::
 
 #### Exercice Préparer la gamme

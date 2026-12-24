@@ -77,7 +77,7 @@ Cette relation est réservée aux **gaz**. Pour un liquide ou un solide, on pass
 
 ## Exercices
 
-*Masses molaires (g·mol⁻¹) : H 1,0 ; C 12,0 ; N 14,0 ; O 16,0 ; Na 23,0 ; Al 27,0 ; Cl 35,5 ; Ca 40,1 ; Fe 55,8 ; Cu 63,5 ; Zn 65,4. Volume molaire : 24,0 L·mol⁻¹. $N_{A} = 6{,}02 \times 10^{23}$ mol⁻¹.*
+*Masses molaires (g·mol⁻¹) : <span style="white-space:nowrap">H 1,0</span> ; <span style="white-space:nowrap">C 12,0</span> ; <span style="white-space:nowrap">N 14,0</span> ; <span style="white-space:nowrap">O 16,0</span> ; <span style="white-space:nowrap">Na 23,0</span> ; <span style="white-space:nowrap">Al 27,0</span> ; <span style="white-space:nowrap">Cl 35,5</span> ; <span style="white-space:nowrap">Ca 40,1</span> ; <span style="white-space:nowrap">Fe 55,8</span> ; <span style="white-space:nowrap">Cu 63,5</span> ; <span style="white-space:nowrap">Zn 65,4</span>. Volume molaire : 24,0 L·mol⁻¹. $N_{A} = 6{,}02 \times 10^{23}$ mol⁻¹.*
 
 ### Niveau 1 · Connaître
 
@@ -158,7 +158,7 @@ Les gaz sont à $20$ °C et à la pression atmosphérique.
 1. Calculer la quantité de matière contenue dans $6{,}0$ L de dioxygène.
 2. Quel volume occupent $0{,}15$ mol de dihydrogène ?
 3. Calculer la masse de $1{,}0$ L de dioxyde de carbone.
-4. Un litre de diazote est-il plus lourd ou plus léger ? Justifier sans calculer sa masse.
+4. Un litre de diazote est-il plus lourd ou plus léger qu’un litre de dioxyde de carbone ? Justifier sans calculer sa masse.
 
 ::: corrige
 1. $\dfrac{6{,}0}{24{,}0} = 0{,}25$ : $0{,}25$ mol.
@@ -196,12 +196,12 @@ L’acétone $\ce{C3H6O}$ a pour masse volumique $0{,}79$ g·mL⁻¹.
 Une poignée de porte en laiton a une masse de $250$ g. Elle contient, en masse, $64$ % de cuivre et $36$ % de zinc.
 1. Calculer la masse de chaque métal.
 2. En déduire la quantité de matière de chaque métal.
-3. Pour $100$ atomes de zinc, combien y a-t-il environ d’atomes de cuivre ?
+3. Pour $100$ atomes de zinc, combien y a-t-il environ d’atomes de cuivre ? Arrondir à la dizaine.
 
 ::: corrige
 1. Cuivre : $0{,}64 \times 250 = 160$ g. Zinc : $0{,}36 \times 250 = 90$ g.
 2. Cuivre : $\dfrac{160}{63{,}5} \approx 2{,}52$ mol. Zinc : $\dfrac{90}{65{,}4} \approx 1{,}38$ mol.
-3. $\dfrac{2{,}52}{1{,}38} \approx 1{,}83$ : environ $183$ atomes de cuivre.
+3. $\dfrac{2{,}52}{1{,}38} \approx 1{,}83$ : environ $180$ atomes de cuivre pour $100$ atomes de zinc.
 :::
 
 #### Exercice Un comprimé

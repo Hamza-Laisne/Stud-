@@ -72,7 +72,7 @@ Pour un solide dissous totalement, à la concentration en soluté apporté $C$, 
 :::
 
 ::: exemple
-On dissout du sulfate de sodium à $C = 0{,}10$ mol·L⁻¹. $[\ce{Na+}] = 2 \times C = 0{,}20$ mol·L⁻¹ et $[\ce{SO4^2-}] = C = 0{,}10$ mol·L⁻¹.
+On dissout du sulfate de sodium à $C = 0{,}10$ mol·L⁻¹. $[\ce{Na+}] = 2 \times C = 0{,}20$ mol·L⁻¹ et <span style="white-space:nowrap">${[\ce{SO4^2-}] = C = 0{,}10}$ mol·L⁻¹</span>.
 
 Vérification : la solution est neutre. $0{,}20 \times 1 = 0{,}10 \times 2$.
 :::
@@ -87,7 +87,7 @@ Une espèce polaire, ou capable de former des liaisons hydrogène, se dissout bi
 
 ## Exercices
 
-*Masses molaires (g·mol⁻¹) : H 1,0 ; C 12,0 ; N 14,0 ; O 16,0 ; Na 23,0 ; Mg 24,3 ; Al 27,0 ; S 32,1 ; Cl 35,5 ; Ca 40,1 ; Fe 55,8. Ions : chlorure $\ce{Cl-}$ ; sulfate $\ce{SO4^2-}$ ; nitrate $\ce{NO3-}$ ; hydroxyde $\ce{HO-}$ ; carbonate $\ce{CO3^2-}$.*
+*Masses molaires (g·mol⁻¹) : <span style="white-space:nowrap">H 1,0</span> ; <span style="white-space:nowrap">C 12,0</span> ; <span style="white-space:nowrap">N 14,0</span> ; <span style="white-space:nowrap">O 16,0</span> ; <span style="white-space:nowrap">Na 23,0</span> ; <span style="white-space:nowrap">Mg 24,3</span> ; <span style="white-space:nowrap">Al 27,0</span> ; <span style="white-space:nowrap">S 32,1</span> ; <span style="white-space:nowrap">Cl 35,5</span> ; <span style="white-space:nowrap">Ca 40,1</span> ; <span style="white-space:nowrap">Fe 55,8</span>. Ions : chlorure $\ce{Cl-}$ ; sulfate $\ce{SO4^2-}$ ; nitrate $\ce{NO3-}$ ; hydroxyde $\ce{HO-}$ ; carbonate $\ce{CO3^2-}$.*
 
 ### Niveau 1 · Connaître
 
@@ -269,13 +269,13 @@ On prépare un engrais en dissolvant du sulfate de fer hydraté $\ce{FeSO4}, 7\,
 1. Écrire l’équation de dissolution du sulfate de fer. L’eau du solide rejoint le solvant.
 2. Calculer la quantité de matière de solide nécessaire.
 3. Calculer la masse à peser.
-4. Une balance est précise à $0{,}1$ g. Convient-elle ?
+4. On dispose d’une balance précise à $0{,}1$ g et d’une autre précise à $0{,}01$ g. Laquelle choisir ? Justifier.
 
 ::: corrige
 1. $\ce{FeSO4(s) -> Fe^2+(aq) + SO4^2-(aq)}$, l’eau du solide se mêlant au solvant.
 2. $5{,}0 \times 10^{-3} \times 2{,}0 = 1{,}0 \times 10^{-2}$ mol.
 3. $1{,}0 \times 10^{-2} \times 277{,}9 \approx 2{,}8$ : environ $2{,}8$ g.
-4. Oui, si on se contente de deux chiffres significatifs : $2{,}8$ g se lit au dixième de gramme. Une balance au centième serait plus précise.
+4. Celle à $0{,}01$ g. Pour une masse aussi petite, une erreur de $0{,}1$ g représente environ $4$ % de $2{,}8$ g ; une erreur de $0{,}01$ g est dix fois plus faible.
 :::
 
 ### Niveau 5 · Comme au contrôle

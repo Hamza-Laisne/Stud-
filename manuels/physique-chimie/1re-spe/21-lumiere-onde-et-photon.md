@@ -88,7 +88,7 @@ Chaque transition donne une radiation de longueur d’onde précise : le spectre
 
 ## Exercices
 
-*$c = 3{,}00 \times 10^{8}$ m·s⁻¹ ; $h = 6{,}63 \times 10^{-34}$ J·s ; $1$ eV $= 1{,}60 \times 10^{-19}$ J ; $N_{A} = 6{,}02 \times 10^{23}$ mol⁻¹.*
+*$c = 3{,}00 \times 10^{8}$ m·s⁻¹ ; $h = 6{,}63 \times 10^{-34}$ J·s ; $1$ eV $= 1{,}60 \times 10^{-19}$ J ; $N_{A} = 6{,}02 \times 10^{23}$ mol⁻¹. Quand un calcul utilise un résultat précédent, garder dans la calculatrice la valeur non arrondie.*
 
 ### Niveau 1 · Connaître
 
@@ -204,10 +204,11 @@ Voici le diagramme des premiers niveaux d’énergie de l’atome d’hydrogène
 
 ::: corrige
 1. Le niveau $n = 1$, d’énergie $-13{,}6$ eV.
-2. $\Delta E = -1{,}51 + 3{,}40 = 1{,}89$ eV, soit $3{,}02 \times 10^{-19}$ J.
+2. $\Delta E = -1{,}51 + 3{,}40 = 1{,}89$ eV, soit $3{,}024 \times 10^{-19}$ J.
 
-   $\lambda = \dfrac{6{,}63 \times 10^{-34} \times 3{,}00 \times 10^{8}}{3{,}02 \times 10^{-19}} \approx 6{,}59 \times 10^{-7}$ m, soit environ $659$ nm : visible (rouge). (On trouve $658$ nm si on n’arrondit pas avant la fin.)
-3. $\Delta E = -0{,}54 + 3{,}40 = 2{,}86$ eV, soit $4{,}58 \times 10^{-19}$ J. $\lambda \approx 4{,}34 \times 10^{-7}$ m, soit environ $434$ nm (violet). (On trouve $435$ nm si on n’arrondit pas avant la fin.)
+   $\lambda = \dfrac{6{,}63 \times 10^{-34} \times 3{,}00 \times 10^{8}}{3{,}024 \times 10^{-19}} \approx 6{,}58 \times 10^{-7}$ m, soit environ $658$ nm : visible (rouge).
+3. $\Delta E = -0{,}54 + 3{,}40 = 2{,}86$ eV, soit $4{,}576 \times 10^{-19}$ J.
+   $\lambda = \dfrac{6{,}63 \times 10^{-34} \times 3{,}00 \times 10^{8}}{4{,}576 \times 10^{-19}} \approx 4{,}35 \times 10^{-7}$ m, soit environ $435$ nm : visible (violet).
 4. $E = \dfrac{6{,}63 \times 10^{-34} \times 3{,}00 \times 10^{8}}{488 \times 10^{-9}} \approx 4{,}08 \times 10^{-19}$ J, soit $2{,}55$ eV. Or $-0{,}85 + 3{,}40 = 2{,}55$ eV : c’est bien la transition de $n = 4$ à $n = 2$.
 :::
 

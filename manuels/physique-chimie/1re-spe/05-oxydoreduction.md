@@ -83,7 +83,7 @@ Les électrons n’existent pas libres en solution : ils n’apparaissent **jama
 
 ## Exercices
 
-*Couples utiles : $\ce{Cu^2+}/\ce{Cu}$ ; $\ce{Ag+}/\ce{Ag}$ ; $\ce{Zn^2+}/\ce{Zn}$ ; $\ce{Fe^2+}/\ce{Fe}$ ; $\ce{Fe^3+}/\ce{Fe^2+}$ ; $\ce{Al^3+}/\ce{Al}$ ; $\ce{Mg^2+}/\ce{Mg}$ ; $\ce{H+}/\ce{H2}$ ; $\ce{I2}/\ce{I-}$ ; $\ce{MnO4-}/\ce{Mn^2+}$ ; $\ce{H2O2}/\ce{H2O}$ ; $\ce{O2}/\ce{H2O2}$ ; $\ce{S4O6^2-}/\ce{S2O3^2-}$. Masses molaires (g·mol⁻¹) : Al 27,0 ; Cu 63,5 ; Zn 65,4 ; Ag 107,9. Volume molaire : 24,0 L·mol⁻¹.*
+*Couples utiles : $\ce{Cu^2+}/\ce{Cu}$ ; $\ce{Ag+}/\ce{Ag}$ ; $\ce{Zn^2+}/\ce{Zn}$ ; $\ce{Fe^2+}/\ce{Fe}$ ; $\ce{Fe^3+}/\ce{Fe^2+}$ ; $\ce{Al^3+}/\ce{Al}$ ; $\ce{Mg^2+}/\ce{Mg}$ ; $\ce{H+}/\ce{H2}$ ; $\ce{I2}/\ce{I-}$ ; $\ce{MnO4-}/\ce{Mn^2+}$ ; $\ce{H2O2}/\ce{H2O}$ ; $\ce{O2}/\ce{H2O2}$ ; $\ce{S4O6^2-}/\ce{S2O3^2-}$. Masses molaires (g·mol⁻¹) : <span style="white-space:nowrap">Al 27,0</span> ; <span style="white-space:nowrap">Cu 63,5</span> ; <span style="white-space:nowrap">Zn 65,4</span> ; <span style="white-space:nowrap">Ag 107,9</span>. Volume molaire : 24,0 L·mol⁻¹.*
 
 ### Niveau 1 · Connaître
 
@@ -91,13 +91,13 @@ Les électrons n’existent pas libres en solution : ils n’apparaissent **jama
 Recopier et compléter.
 1. Un oxydant est une espèce capable de … des électrons.
 2. Une oxydation est une … d’électrons.
-3. Dans un couple, on écrit d’abord l’… puis le …
+3. Dans un couple noté A/B, A est … et B est …
 4. Une réaction d’oxydoréduction est un … d’électrons.
 
 ::: corrige
 1. gagner
 2. perte
-3. oxydant ; réducteur
+3. l’oxydant ; le réducteur
 4. transfert
 :::
 
@@ -264,7 +264,7 @@ En mer, une coque en acier (surtout du fer) rouille. On y fixe des blocs de zinc
 1. Écrire la demi-équation du couple $\ce{O2}/\ce{H2O}$ en milieu acide.
 2. Établir l’équation de la réaction entre $\ce{O2}$ et $\ce{Zn}$ en milieu acide.
 3. Pourquoi doit-on remplacer les blocs de zinc régulièrement ?
-4. Un bloc de zinc de $5{,}0$ kg est usé à $80$ %. Quelle quantité de matière de zinc a été oxydée ? Quelle quantité de matière d’électrons a-t-elle été cédée ?
+4. Un bloc de zinc de $5{,}0$ kg est usé à $80$ %. Quelle quantité de matière de zinc a été oxydée ? Quelle quantité de matière d’électrons a été cédée ?
 
 ::: corrige
 1. $\ce{O2 + 4 H+ + 4 e- = 2 H2O}$

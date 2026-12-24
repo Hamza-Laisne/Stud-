@@ -149,12 +149,12 @@ Une seringue bouchée contient $40$ mL d’air à $1\,013$ hPa. La température 
 #### Exercice En plongée {Échauffement}
 Un plongeur descend à $30$ m sous la surface de la mer.
 1. Calculer la pression de l’eau à cette profondeur.
-2. Calculer la force pressante exercée par l’eau sur la vitre de son masque, de surface $1{,}2 \times 10^{-2}$ m².
+2. Calculer la force pressante exercée par l’eau sur la vitre de son masque, de surface $1{,}5 \times 10^{-2}$ m².
 3. Pourquoi l’air contenu dans le masque doit-il être à la même pression que l’eau ?
 
 ::: corrige
 1. $P = 1{,}013 \times 10^{5} + 1{,}03 \times 10^{3} \times 9{,}81 \times 30 \approx 4{,}04 \times 10^{5}$ Pa.
-2. $F = 4{,}04 \times 10^{5} \times 1{,}2 \times 10^{-2} \approx 4{,}8 \times 10^{3}$ N.
+2. $F = 4{,}04 \times 10^{5} \times 1{,}5 \times 10^{-2} \approx 6{,}1 \times 10^{3}$ N.
 3. Pour que les forces pressantes sur les deux faces de la vitre se compensent. Sinon, le masque est écrasé sur le visage.
 :::
 
@@ -260,13 +260,13 @@ Un sous-marin est à $300$ m de profondeur. Son écoutille est un disque de $60$
 1. Calculer la surface de l’écoutille.
 2. Calculer la pression de l’eau de mer à cette profondeur.
 3. Calculer la valeur des deux forces pressantes qui s’exercent sur l’écoutille.
-4. En déduire la valeur de leur somme. Quelle masse aurait un poids de même valeur ?
+4. En déduire la valeur de leur somme. Quelle masse aurait un poids de même valeur ? Arrondir à la dizaine de tonnes.
 
 ::: corrige
 1. $S = \pi \times 0{,}30^{2} \approx 0{,}283$ m².
 2. $P = 1{,}013 \times 10^{5} + 1{,}03 \times 10^{3} \times 9{,}81 \times 300 \approx 3{,}13 \times 10^{6}$ Pa.
 3. Eau : $3{,}13 \times 10^{6} \times 0{,}283 \approx 8{,}9 \times 10^{5}$ N, vers l’intérieur. Air : $1{,}013 \times 10^{5} \times 0{,}283 \approx 2{,}9 \times 10^{4}$ N, vers l’extérieur.
-4. $8{,}9 \times 10^{5} - 0{,}29 \times 10^{5} \approx 8{,}6 \times 10^{5}$ N, vers l’intérieur. $m = \dfrac{8{,}6 \times 10^{5}}{9{,}81} \approx 8{,}8 \times 10^{4}$ kg, soit environ $88$ t.
+4. $8{,}9 \times 10^{5} - 0{,}29 \times 10^{5} \approx 8{,}6 \times 10^{5}$ N, vers l’intérieur. $m = \dfrac{8{,}6 \times 10^{5}}{9{,}81} \approx 8{,}8 \times 10^{4}$ kg, soit environ $90$ t.
 :::
 
 ### Niveau 5 · Comme au contrôle
@@ -283,8 +283,8 @@ Une bouteille de plongée de $12{,}0$ L contient de l’air à $200$ bar.
 1. À température constante et pour une quantité de matière de gaz donnée, $P \times V$ est constant.
 2. $\dfrac{200 \times 12{,}0}{1{,}00} = 2\,400$ : $2{,}40 \times 10^{3}$ L.
 3. $P = 1{,}013 \times 10^{5} + 1{,}03 \times 10^{3} \times 9{,}81 \times 20{,}0 \approx 3{,}03 \times 10^{5}$ Pa, soit $3{,}03$ bar.
-4. $\dfrac{200 \times 12{,}0}{3{,}03} \approx 792$ : environ $792$ L.
-5. $\dfrac{792}{20} \approx 40$ : environ $40$ minutes. Il faut garder de l’air pour la remontée, les paliers et la sécurité.
+4. $\dfrac{200 \times 12{,}0}{3{,}03} \approx 7{,}9 \times 10^{2}$ : environ $7{,}9 \times 10^{2}$ L.
+5. $\dfrac{7{,}9 \times 10^{2}}{20} \approx 40$ : environ $40$ minutes. Il faut garder de l’air pour la remontée, les paliers et la sécurité.
 :::
 
 #### Exercice Contrôle, sujet 2 {Contrôle}

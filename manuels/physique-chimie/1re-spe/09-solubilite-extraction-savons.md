@@ -234,13 +234,13 @@ Voici trois étapes du lavage d’une tache d’huile, dans le désordre.
 :::
 
 #### Exercice Une solution saturée
-La solubilité du chlorure de sodium dans l’eau est $6{,}1$ mol·L⁻¹ à $20$ °C. ($M = 58{,}5$ g·mol⁻¹)
+La solubilité du chlorure de sodium dans l’eau est $6{,}10$ mol·L⁻¹ à $20$ °C. ($M = 58{,}5$ g·mol⁻¹)
 1. Calculer cette solubilité en g·L⁻¹.
 2. On veut obtenir $250$ mL de solution en y mettant $100$ g de sel. Tout le sel peut-il se dissoudre ?
 3. Quelle masse de sel reste-t-il au fond ? On suppose que le volume de la solution est $250$ mL.
 
 ::: corrige
-1. $6{,}1 \times 58{,}5 \approx 357$ : environ $3{,}6 \times 10^{2}$ g·L⁻¹.
+1. $6{,}10 \times 58{,}5 \approx 357$ : environ $357$ g·L⁻¹.
 2. La masse maximale est $357 \times 0{,}250 \approx 89$ g : non, tout ne se dissout pas.
 3. $100 - 89 = 11$ : environ $11$ g.
 :::

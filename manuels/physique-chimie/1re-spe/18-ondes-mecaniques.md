@@ -190,7 +190,7 @@ On photographie une corde à deux instants séparés de $0{,}20$ s. La perturbat
 
 ::: corrige
 1. $3{,}4 - 0{,}9 = 2{,}5$ m, en repérant par exemple le sommet (ou l’avant : $3{,}6 - 1{,}1 = 2{,}5$ m).
-2. $c = \dfrac{2{,}5}{0{,}20} = 12{,}5$ m·s⁻¹ : environ $13$ m·s⁻¹.
+2. $c = \dfrac{2{,}5}{0{,}20} = 12{,}5$ m·s⁻¹.
 3. $\dfrac{4{,}6 - 1{,}1}{12{,}5} = 0{,}28$ s.
 4. $\dfrac{0{,}60}{12{,}5} = 0{,}048$ s.
 :::
@@ -216,7 +216,7 @@ Un micro capte un son. Voici le signal obtenu. Une division horizontale représe
 ### Niveau 3 · Mesurer
 
 #### Exercice Mesurer une longueur d’onde {Échauffement}
-Un émetteur envoie des ultrasons de fréquence $40{,}0$ kHz vers deux récepteurs placés côte à côte. Les deux signaux coïncident. On éloigne lentement un récepteur : les signaux se décalent, puis coïncident de nouveau. À la dixième coïncidence, le récepteur a reculé de $8{,}5$ cm.
+Un émetteur envoie des ultrasons de fréquence $40{,}0$ kHz vers deux récepteurs placés côte à côte. Les deux signaux coïncident. On éloigne lentement un récepteur : les signaux se décalent, puis coïncident de nouveau. À la dixième nouvelle coïncidence (sans compter celle du départ), le récepteur a reculé de $8{,}5$ cm.
 1. Que vaut la distance entre deux coïncidences successives ?
 2. Calculer la longueur d’onde.
 3. Pourquoi mesure-t-on dix longueurs d’onde plutôt qu’une seule ?

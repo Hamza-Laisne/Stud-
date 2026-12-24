@@ -89,7 +89,7 @@ Une étiquette donne le **pourcentage massique** $w$ et la **masse volumique** $
 
 ## Exercices
 
-*Masses molaires (g·mol⁻¹) : H 1,0 ; C 12,0 ; N 14,0 ; O 16,0 ; Na 23,0 ; S 32,1 ; Cl 35,5 ; K 39,1 ; Mn 54,9 ; Cu 63,5.*
+*Masses molaires (g·mol⁻¹) : <span style="white-space:nowrap">H 1,0</span> ; <span style="white-space:nowrap">C 12,0</span> ; <span style="white-space:nowrap">N 14,0</span> ; <span style="white-space:nowrap">O 16,0</span> ; <span style="white-space:nowrap">Na 23,0</span> ; <span style="white-space:nowrap">S 32,1</span> ; <span style="white-space:nowrap">Cl 35,5</span> ; <span style="white-space:nowrap">K 39,1</span> ; <span style="white-space:nowrap">Mn 54,9</span> ; <span style="white-space:nowrap">Cu 63,5</span>.*
 
 ### Niveau 1 · Connaître
 
@@ -195,7 +195,7 @@ On mélange $50$ mL d’une solution de glucose à $0{,}20$ mol·L⁻¹ et $150$
 :::
 
 #### Exercice Retrouver l’erreur
-Pour préparer $100$ mL de solution de chlorure de sodium à $0{,}20$ mol·L⁻¹, Yanis écrit : « $m = C \times V = 0{,}20 \times 100 = 20$ g ».
+Pour préparer $100$ mL de solution de chlorure de sodium à $0{,}20$ mol·L⁻¹, Yanis écrit : « ${m = C \times V = 0{,}20 \times 100 = 20}$ g ».
 1. Trouver ses deux erreurs.
 2. Calculer la bonne masse. ($M = 58{,}5$ g·mol⁻¹)
 
@@ -235,17 +235,17 @@ Une étiquette indique : acide chlorhydrique, $37$ % en masse de $\ce{HCl}$, mas
 :::
 
 #### Exercice Le vinaigre
-Un vinaigre contient $8{,}0$ g d’acide éthanoïque $\ce{C2H4O2}$ pour $100$ g de vinaigre. Sa masse volumique est $1{,}01$ g·mL⁻¹.
+Un vinaigre contient $8{,}00$ g d’acide éthanoïque $\ce{C2H4O2}$ pour $100$ g de vinaigre. Sa masse volumique est $1{,}01$ g·mL⁻¹.
 1. Calculer la masse d’acide dans $1{,}00$ L de vinaigre.
-2. Calculer la concentration en quantité de matière d’acide éthanoïque.
-3. On dilue ce vinaigre $20$ fois. Quelle est la nouvelle concentration ?
+2. Calculer la concentration en quantité de matière d’acide éthanoïque, avec trois chiffres significatifs.
+3. On dilue ce vinaigre $10$ fois. Quelle est la nouvelle concentration ?
 4. Quel volume de vinaigre faut-il pour préparer $200$ mL de solution diluée ?
 
 ::: corrige
-1. Un litre a une masse de $1\,010$ g. $0{,}080 \times 1\,010 \approx 80{,}8$ g.
-2. $M = 60{,}0$ g·mol⁻¹. $\dfrac{80{,}8}{60{,}0} \approx 1{,}35$ : environ $1{,}3$ mol·L⁻¹ avec deux chiffres significatifs.
-3. $\dfrac{1{,}35}{20} \approx 0{,}067$ : environ $0{,}067$ mol·L⁻¹.
-4. $\dfrac{200}{20} = 10$ : $10$ mL.
+1. Un litre a une masse de $1\,010$ g. $0{,}0800 \times 1\,010 = 80{,}8$ g.
+2. $M = 60{,}0$ g·mol⁻¹. $\dfrac{80{,}8}{60{,}0} \approx 1{,}35$ : environ $1{,}35$ mol·L⁻¹.
+3. $\dfrac{1{,}35}{10} = 0{,}135$ : environ $0{,}135$ mol·L⁻¹.
+4. $\dfrac{200}{10} = 20$ : $20$ mL.
 :::
 
 #### Exercice Une perfusion
@@ -281,17 +281,17 @@ Le permanganate de potassium $\ce{KMnO4}$ est un solide violet.
 :::
 
 #### Exercice Contrôle, sujet 2 {Contrôle}
-Une boisson énergisante contient $80$ mg de caféine ($M = 194{,}0$ g·mol⁻¹) et $27$ g de saccharose ($M = 342{,}0$ g·mol⁻¹) dans une canette de $250$ mL.
+Une boisson énergisante contient $80$ mg de caféine ($M = 194{,}0$ g·mol⁻¹) et $27{,}4$ g de saccharose ($M = 342{,}0$ g·mol⁻¹) dans une canette de $250$ mL.
 1. Calculer la quantité de matière de caféine, puis sa concentration.
 2. Calculer la concentration en quantité de matière de saccharose.
-3. Combien de molécules de saccharose y a-t-il pour une molécule de caféine ? Arrondir à la dizaine.
+3. Combien de molécules de saccharose y a-t-il pour une molécule de caféine ? Arrondir à la centaine.
 4. On verse la canette dans une carafe et on complète à $1{,}0$ L avec de l’eau. Calculer la nouvelle concentration en saccharose.
 
 ::: corrige
 1. $n = \dfrac{0{,}080}{194{,}0} \approx 4{,}1 \times 10^{-4}$ mol, puis $C = \dfrac{4{,}12 \times 10^{-4}}{0{,}250} \approx 1{,}6 \times 10^{-3}$ mol·L⁻¹.
-2. $n = \dfrac{27}{342{,}0} \approx 0{,}0789$ mol, puis $C = \dfrac{0{,}0789}{0{,}250} \approx 0{,}32$ mol·L⁻¹.
-3. $\dfrac{0{,}0789}{4{,}12 \times 10^{-4}} \approx 191{,}5$ : environ $190$.
-4. $\dfrac{0{,}0789}{1{,}0} \approx 0{,}079$ : environ $0{,}079$ mol·L⁻¹.
+2. $n = \dfrac{27{,}4}{342{,}0} \approx 0{,}0801$ mol, puis $C = \dfrac{0{,}0801}{0{,}250} \approx 0{,}32$ mol·L⁻¹.
+3. $\dfrac{0{,}0801}{4{,}12 \times 10^{-4}} \approx 194$ : environ $200$.
+4. $\dfrac{0{,}0801}{1{,}0} \approx 0{,}080$ : environ $0{,}080$ mol·L⁻¹.
 :::
 
 #### Exercice Défi : des dilutions en cascade {Approfondissement}
@@ -299,7 +299,7 @@ Une solution mère a une concentration $C_{0} = 1{,}0$ mol·L⁻¹. On la dilue 
 1. Donner la concentration après $1$, $2$ et $3$ dilutions.
 2. Exprimer la concentration après $k$ dilutions.
 3. Après combien de dilutions la concentration est-elle $10^{-8}$ mol·L⁻¹ ?
-4. Après combien de dilutions trouve-t-on, en moyenne, moins d’une molécule de soluté par litre ? ($N_{A} = 6{,}02 \times 10^{23}$ mol⁻¹)
+4. Après combien de dilutions trouve-t-on, en moyenne, moins d’une molécule de soluté par litre ? <span style="white-space:nowrap">($N_{A} = 6{,}02 \times 10^{23}$ mol⁻¹)</span>
 
 ::: corrige
 1. $0{,}10$ ; $0{,}010$ ; $0{,}0010$ (en mol·L⁻¹).

@@ -241,13 +241,13 @@ Un comprimé contre l’anémie est dissous dans une solution acide ; on obtient
 1. Calculer la quantité de matière d’ions $\ce{Fe^2+}$ dans la prise d’essai de $20{,}0$ mL.
 2. En déduire celle du comprimé.
 3. Calculer la masse de fer du comprimé. ($M = 55{,}8$ g·mol⁻¹)
-4. L’étiquette annonce $40$ mg de fer. Calculer l’écart relatif.
+4. L’étiquette annonce $40$ mg de fer. Le résultat est-il cohérent ?
 
 ::: corrige
 1. $5 \times 2{,}00 \times 10^{-3} \times 14{,}3 \times 10^{-3} = 1{,}43 \times 10^{-4}$ mol.
 2. $\dfrac{100{,}0}{20{,}0} = 5$ fois plus : $7{,}15 \times 10^{-4}$ mol.
 3. $7{,}15 \times 10^{-4} \times 55{,}8 \approx 0{,}0399$ g, soit $39{,}9$ mg.
-4. $\dfrac{40 - 39{,}9}{40} = 0{,}0025$, soit environ $0{,}3$ % : l’accord est très bon.
+4. Oui : $39{,}9$ mg est très proche de $40$ mg, l’écart est inférieur à $1$ %.
 :::
 
 ### Niveau 5 · Comme au contrôle
