@@ -71,17 +71,17 @@ Un générateur de $9$ V alimente en série une lampe de $6$ V et un conducteur 
 ### Niveau 1 · Connaître les lois
 
 #### Exercice Quelle loi ? {Échauffement}
-Recopier et compléter avec « tension » ou « intensité ».
-1. Dans un circuit en série, l’… est la même partout.
-2. Aux bornes de deux lampes en dérivation, la … est la même.
-3. Dans un circuit en série, la … du générateur est la somme des autres.
-4. À un nœud, l’… du courant qui arrive est la somme de celles des courants qui repartent.
+Recopier et compléter avec « tension » ou « intensité », au pluriel si nécessaire.
+1. Grandeur qui est la même partout dans un circuit en série : …
+2. Grandeur qui est la même aux bornes de deux lampes en dérivation : …
+3. Grandeurs qui s’additionnent dans un circuit en série : les …
+4. Grandeurs qui s’additionnent dans un circuit en dérivation : les …
 
 ::: corrige
 1. intensité
 2. tension
-3. tension
-4. intensité
+3. tensions
+4. intensités
 :::
 
 #### Exercice Vrai ou faux ?

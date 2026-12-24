@@ -231,7 +231,7 @@ On suspend des objets à un élastique et on mesure son allongement.
 Deux barques identiques flottent côte à côte. Dans la barque A, Nadia pousse la barque B avec sa rame.
 1. Que fait la barque B ?
 2. Que fait la barque A ? Expliquer avec le mot « interaction ».
-3. Nadia exerce une force de $80$ N sur la barque B. Quelle est la valeur de la force exercée par la barque B ?
+3. Nadia exerce une force de $80$ N sur la barque B. Quelle est la valeur de la force que la barque B exerce en retour ?
 
 ::: corrige
 1. Elle s’éloigne.

@@ -163,11 +163,11 @@ Deux élèves de $60$ kg sont assis à $1$ m l’un de l’autre (distance entre
 #### Exercice Un robot sur Mars
 Un robot de $900$ kg est posé sur Mars. Le rayon de Mars est $3{,}4 \times 10^{6}$ m.
 1. Calculer la force exercée par Mars sur le robot. Arrondir à la centaine de newtons.
-2. Sur Terre, la force exercée sur ce robot est environ $8\,800$ N. Combien de fois est-elle plus grande ? Arrondir au dixième.
+2. Sur Terre, la force exercée sur ce robot est environ $8\,800$ N. Combien de fois est-elle plus grande ? Arrondir à l’unité.
 
 ::: corrige
 1. $6{,}67 \times 10^{-11} \times \dfrac{6{,}4 \times 10^{23} \times 900}{(3{,}4 \times 10^{6})^{2}} \approx 3\,323$ : environ $3\,300$ N.
-2. $\dfrac{8\,800}{3\,300} \approx 2{,}7$ : environ $2{,}7$ fois. (On trouve $2{,}6$ si on n’arrondit pas la force au départ.)
+2. $\dfrac{8\,800}{3\,300} \approx 2{,}7$ : environ $3$ fois.
 :::
 
 ### Niveau 3 · Raisonner sur la distance
@@ -233,13 +233,13 @@ Le graphique donne la force exercée par la Terre sur une masse de $1$ kg, selon
 La Station spatiale a une masse de $4{,}2 \times 10^{5}$ kg. Elle tourne à $400$ km au-dessus du sol. Le rayon de la Terre est $6\,400$ km.
 1. Calculer la distance entre la Station et le centre de la Terre, en mètres.
 2. Calculer la force exercée par la Terre sur la Station.
-3. Au sol, cette force vaudrait environ $4{,}1 \times 10^{6}$ N. Quel pourcentage de cette valeur reste-t-il à $400$ km d’altitude ? Arrondir à l’unité.
+3. Au sol, cette force vaudrait environ $4{,}1 \times 10^{6}$ N. Quel pourcentage de cette valeur reste-t-il à $400$ km d’altitude ? Arrondir à la dizaine.
 4. Peut-on dire qu’« il n’y a plus de gravitation dans l’espace » ?
 
 ::: corrige
 1. $6\,400 + 400 = 6\,800$ : $6\,800$ km, soit $6{,}8 \times 10^{6}$ m.
 2. $6{,}67 \times 10^{-11} \times \dfrac{6 \times 10^{24} \times 4{,}2 \times 10^{5}}{(6{,}8 \times 10^{6})^{2}} \approx 3{,}6 \times 10^{6}$ : environ $3{,}6 \times 10^{6}$ N.
-3. $\dfrac{3{,}6 \times 10^{6}}{4{,}1 \times 10^{6}} \approx 0{,}88$, soit environ $88$ %. (On trouve $89$ % si on n’arrondit pas la force au départ.)
+3. $\dfrac{3{,}6 \times 10^{6}}{4{,}1 \times 10^{6}} \approx 0{,}88$, soit environ $90$ %.
 4. Non : la force est presque aussi grande qu’au sol. C’est elle qui garde la Station autour de la Terre.
 :::
 
@@ -248,7 +248,7 @@ Une sonde de $1\,000$ kg voyage de la Terre vers la Lune. À un moment, elle est
 1. Calculer la force exercée par la Terre sur la sonde. Arrondir au dixième.
 2. Calculer la force exercée par la Lune. Arrondir au dixième.
 3. Quel astre l’attire le plus à cet endroit ?
-4. La Terre est pourtant bien plus lourde. Expliquer.
+4. La masse de la Terre est environ $80$ fois plus grande que celle de la Lune. Pourquoi les deux forces sont-elles pourtant si proches ?
 
 ::: corrige
 1. $6{,}67 \times 10^{-11} \times \dfrac{6 \times 10^{24} \times 1\,000}{(3{,}4 \times 10^{8})^{2}} \approx 3{,}5$ : environ $3{,}5$ N.

@@ -297,7 +297,7 @@ Une statuette est vendue « en argent massif ». On dispose d’une balance, d�
 L’« or 18 carats » contient $75$ % d’or en masse. Le reste est ici du cuivre. On étudie un bijou de $40$ g.
 1. Calculer la masse d’or et la masse de cuivre.
 2. Calculer le volume d’or et le volume de cuivre. Arrondir au centième.
-3. On admet que les volumes s’ajoutent. Calculer la masse volumique de l’alliage. Arrondir au dixième.
+3. On admet que les volumes s’ajoutent. Calculer la masse volumique de l’alliage. Arrondir à l’unité.
 4. Un autre bijou de $40$ g a un volume de $3{,}5$ cm³. Contient-il plus ou moins d’or ?
 
 ::: corrige

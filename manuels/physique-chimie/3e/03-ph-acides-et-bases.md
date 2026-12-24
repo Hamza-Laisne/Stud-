@@ -81,7 +81,7 @@ Le dioxyde de carbone de l’air se dissout en partie dans les océans et les re
 ### Niveau 1 · Lire l’échelle
 
 #### Exercice Classer {Échauffement}
-Classer ces solutions en acides, neutres ou basiques : vinaigre (pH $2{,}8$), eau pure (pH $7$), lessive (pH $11$), soda (pH $2{,}5$), eau de Javel (pH $11{,}5$), lait (pH $6{,}6$), sang (pH $7{,}4$).
+Classer ces solutions en acides, neutres ou basiques : vinaigre <span style="white-space:nowrap">(pH $2{,}8$)</span>, eau pure <span style="white-space:nowrap">(pH $7$)</span>, lessive <span style="white-space:nowrap">(pH $11$)</span>, soda <span style="white-space:nowrap">(pH $2{,}5$)</span>, eau de Javel <span style="white-space:nowrap">(pH $11{,}5$)</span>, lait <span style="white-space:nowrap">(pH $6{,}6$)</span>, sang <span style="white-space:nowrap">(pH $7{,}4$)</span>.
 
 ::: corrige
 - **Acides** : vinaigre, soda, lait.
@@ -118,7 +118,7 @@ Dire si chaque phrase est vraie ou fausse. Corriger les phrases fausses.
 :::
 
 #### Exercice Ranger
-Ranger du plus acide au plus basique : savon (pH $10$), jus d’orange (pH $3{,}5$), eau de mer (pH $8{,}1$), café (pH $5$), suc de l’estomac (pH $1{,}5$).
+Ranger du plus acide au plus basique : savon <span style="white-space:nowrap">(pH $10$)</span>, jus d’orange <span style="white-space:nowrap">(pH $3{,}5$)</span>, eau de mer <span style="white-space:nowrap">(pH $8{,}1$)</span>, café <span style="white-space:nowrap">(pH $5$)</span>, suc de l’estomac <span style="white-space:nowrap">(pH $1{,}5$)</span>.
 
 ::: corrige
 suc de l’estomac ($1{,}5$), jus d’orange ($3{,}5$), café ($5$), eau de mer ($8{,}1$), savon ($10$).

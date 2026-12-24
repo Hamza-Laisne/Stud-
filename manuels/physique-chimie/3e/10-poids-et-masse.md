@@ -80,10 +80,10 @@ Dans la Station spatiale, les astronautes flottent. Pourtant, la Terre les attir
 
 #### Exercice Poids ou masse ? {Échauffement}
 Dire si la phrase parle du poids ou de la masse.
-1. On la mesure avec une balance.
-2. Il change si on va sur la Lune.
+1. Cette grandeur se mesure avec une balance.
+2. Cette grandeur change si on va sur la Lune.
 3. Son unité est le newton.
-4. Elle ne dépend pas du lieu.
+4. Cette grandeur ne dépend pas du lieu.
 
 ::: corrige
 1. La masse.

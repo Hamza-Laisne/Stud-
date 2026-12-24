@@ -81,10 +81,10 @@ Un **signal** (sonore, lumineux, radio, électrique) peut **transporter une info
 
 #### Exercice Son ou lumière ? {Échauffement}
 Dire si la phrase concerne le son, la lumière ou les deux.
-1. Elle se propage dans le vide.
-2. Il a besoin d’un milieu matériel.
-3. Il peut transporter une information.
-4. Sa vitesse dans l’air est environ $340$ m/s.
+1. Se propage dans le vide.
+2. A besoin d’un milieu matériel.
+3. Peut transporter une information.
+4. Se propage dans l’air à environ $340$ m/s.
 
 ::: corrige
 1. La lumière.

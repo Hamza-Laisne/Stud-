@@ -275,14 +275,14 @@ Neptune est à $4{,}5 \times 10^{9}$ km du Soleil. La sonde Voyager 2 a quitté 
 
 #### Exercice Contrôle, sujet 1 {Contrôle}
 1. Quel est l’âge de l’Univers ? Et celui du système solaire ?
-2. Où se sont formés l’hydrogène et l’hélium ? Et l’oxygène ?
+2. Quand l’hydrogène et l’hélium se sont-ils formés ? Où l’oxygène se forme-t-il ?
 3. Donner l’ordre de grandeur de la taille d’un atome, d’un être humain et de la Terre, en mètres.
 4. Bételgeuse est à environ $500$ al. Convertir en kilomètres.
 5. Que voit-on quand on observe Bételgeuse ce soir ?
 
 ::: corrige
 1. Environ $13{,}8$ milliards d’années ; environ $4{,}6$ milliards d’années.
-2. L’hydrogène et l’hélium au début de l’Univers, l’oxygène dans les étoiles.
+2. L’hydrogène et l’hélium se sont formés au début de l’Univers. L’oxygène se forme dans les étoiles.
 3. $10^{-10}$ m ; $10^{0}$ m, soit $1$ m ; $10^{7}$ m.
 4. $500 \times 9{,}5 \times 10^{12} = 4{,}75 \times 10^{15}$ : $4{,}75 \times 10^{15}$ km.
 5. On la voit comme elle était il y a environ $500$ ans.
