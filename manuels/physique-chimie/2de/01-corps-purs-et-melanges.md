@@ -89,6 +89,8 @@ En volume, l’air sec contient environ **$78$ %** de diazote $\ce{N2}$, **$21$ 
 Un bijou de $20$ g contient $15$ g d’or. $\dfrac{15}{20} = 0{,}75$ : il contient $75$ % d’or en masse.
 :::
 
+<div style="break-before:page"></div>
+
 ## Exercices
 
 *Les données utiles sont dans les tableaux du cours.*
@@ -235,13 +237,13 @@ Une salle de classe mesure $10$ m de long, $6{,}0$ m de large et $3{,}0$ m de ha
 1. Calculer le volume d’air de la salle.
 2. Quel volume de dioxygène contient-elle ?
 3. Quelle est la masse de l’air de la salle ?
-4. Comparer la masse volumique de l’air à celle de l’eau.
+4. Combien de fois l’eau est-elle plus dense que l’air ? Arrondir à la dizaine.
 
 ::: corrige
 1. $10 \times 6{,}0 \times 3{,}0 = 180$ : $180$ m³.
 2. $0{,}21 \times 180 = 37{,}8$ : environ $38$ m³.
 3. $1{,}2 \times 180 = 216$ : $216$ kg.
-4. $\dfrac{1\,000}{1{,}2} \approx 833$ : l’eau est environ $800$ fois plus dense que l’air.
+4. $\dfrac{1\,000}{1{,}2} \approx 833$ : l’eau est environ $830$ fois plus dense que l’air.
 :::
 
 #### Exercice Sable et sel

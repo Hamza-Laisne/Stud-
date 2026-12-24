@@ -132,9 +132,9 @@ On dispose d’une solution mère à $10$ g·L⁻¹. On prépare quatre solution
 
 #### Exercice Lire la droite {Échauffement}
 Utiliser la droite d’étalonnage du cours (solutions de sel).
-1. Lire la masse volumique d’une solution à $50$ g·L⁻¹. (La valeur exacte des points est $\rho = 0{,}66 \times C_{m} + 998$.)
+1. Lire la masse volumique d’une solution à $50$ g·L⁻¹. L’équation de la droite est $\rho = 0{,}66 \times C_{m} + 998$ : vérifier la lecture par le calcul.
 2. Une solution a une masse volumique de $1\,100$ g·L⁻¹. Lire sa concentration.
-3. Vérifier par le calcul. Arrondir à l’unité.
+3. Retrouver cette concentration par le calcul. Arrondir à l’unité.
 4. Que représente la valeur $998$ g·L⁻¹ ?
 
 ::: corrige

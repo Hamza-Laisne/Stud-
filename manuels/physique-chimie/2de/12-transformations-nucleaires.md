@@ -197,15 +197,15 @@ La fission de $1{,}0$ g d’uranium 235 libère environ $8{,}0 \times 10^{10}$ J
 :::
 
 #### Exercice La consommation d’une centrale
-Un réacteur fournit une puissance électrique de $900$ MW. Son rendement est $33$ % : l’énergie électrique représente $33$ % de l’énergie nucléaire libérée. ($1$ MW $= 10^{6}$ W)
-1. Calculer la puissance libérée par les fissions, en watts, avec deux chiffres significatifs.
-2. Calculer l’énergie libérée en un jour ($86\,400$ s), avec deux chiffres significatifs.
+Un réacteur fournit une puissance électrique de $1\,000$ MW. Son rendement est $33$ % : l’énergie électrique représente $33$ % de l’énergie nucléaire libérée. ($1$ MW $= 10^{6}$ W)
+1. Calculer la puissance libérée par les fissions, en watts, avec trois chiffres significatifs.
+2. Calculer l’énergie libérée en un jour ($86\,400$ s), avec trois chiffres significatifs.
 3. $1{,}0$ g d’uranium 235 libère $8{,}0 \times 10^{10}$ J. Quelle masse d’uranium 235 est consommée par jour ? Donner le résultat en kilogrammes, avec deux chiffres significatifs.
 
 ::: corrige
-1. $\dfrac{900 \times 10^{6}}{0{,}33} \approx 2{,}7 \times 10^{9}$ : environ $2{,}7 \times 10^{9}$ W.
-2. $2{,}7 \times 10^{9} \times 86\,400 \approx 2{,}3 \times 10^{14}$ : environ $2{,}3 \times 10^{14}$ J. (On trouve $2{,}4 \times 10^{14}$ J si on n’arrondit pas avant la fin.)
-3. $\dfrac{2{,}3 \times 10^{14}}{8{,}0 \times 10^{10}} \approx 2{,}9 \times 10^{3}$ : environ $2\,900$ g, soit $2{,}9$ kg.
+1. $\dfrac{1\,000 \times 10^{6}}{0{,}33} \approx 3{,}03 \times 10^{9}$ : environ $3{,}03 \times 10^{9}$ W.
+2. $3{,}03 \times 10^{9} \times 86\,400 \approx 2{,}62 \times 10^{14}$ : environ $2{,}62 \times 10^{14}$ J.
+3. $\dfrac{2{,}62 \times 10^{14}}{8{,}0 \times 10^{10}} \approx 3{,}3 \times 10^{3}$ : environ $3\,300$ g, soit $3{,}3$ kg.
 :::
 
 ### Niveau 4 · Problèmes

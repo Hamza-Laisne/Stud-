@@ -246,14 +246,14 @@ En $1909$, on envoie des particules ${}^{4}_{2}\text{He}^{2+}$ sur une feuille d
 #### Exercice La densité d’un noyau
 Le noyau d’or ${}^{197}_{79}\text{Au}$ est assimilé à une boule de rayon $7{,}0 \times 10^{-15}$ m. Le volume d’une boule est $V = \dfrac{4}{3} \times \pi \times r^{3}$.
 1. Calculer la masse du noyau, avec trois chiffres significatifs.
-2. Calculer son volume, avec deux chiffres significatifs.
+2. Calculer son volume, avec trois chiffres significatifs.
 3. En déduire sa masse volumique, en kg·m⁻³, avec deux chiffres significatifs.
 4. L’or métallique a une masse volumique de $1{,}93 \times 10^{4}$ kg·m⁻³. Expliquer la différence.
 
 ::: corrige
 1. $197 \times 1{,}67 \times 10^{-27} = 328{,}99 \times 10^{-27}$ : environ $3{,}29 \times 10^{-25}$ kg.
-2. $\dfrac{4}{3} \times \pi \times (7{,}0 \times 10^{-15})^{3} \approx 1{,}4 \times 10^{-42}$ : environ $1{,}4 \times 10^{-42}$ m³.
-3. $\dfrac{3{,}29 \times 10^{-25}}{1{,}4 \times 10^{-42}} \approx 2{,}4 \times 10^{17}$ : environ $2{,}4 \times 10^{17}$ kg·m⁻³. (On trouve $2{,}3 \times 10^{17}$ kg·m⁻³ si on n’arrondit pas avant la fin.)
+2. $\dfrac{4}{3} \times \pi \times (7{,}0 \times 10^{-15})^{3} \approx 1{,}44 \times 10^{-42}$ : environ $1{,}44 \times 10^{-42}$ m³.
+3. $\dfrac{3{,}29 \times 10^{-25}}{1{,}44 \times 10^{-42}} \approx 2{,}3 \times 10^{17}$ : environ $2{,}3 \times 10^{17}$ kg·m⁻³.
 4. L’atome est presque vide : la masse du noyau est répartie dans un volume énormément plus grand.
 :::
 

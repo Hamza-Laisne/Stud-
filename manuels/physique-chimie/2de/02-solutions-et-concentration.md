@@ -136,7 +136,7 @@ Calculer la concentration en masse.
 
 ::: corrige
 1. $8{,}0 \times 0{,}250 = 2{,}0$ : $2{,}0$ g.
-2. $55 \times 1{,}5 = 82{,}5$ : environ $83$ g.
+2. $55 \times 1{,}5 = 82{,}5$ : $82{,}5$ g.
 3. $\dfrac{6{,}0}{40} = 0{,}15$ : $0{,}15$ L, soit $150$ mL.
 :::
 

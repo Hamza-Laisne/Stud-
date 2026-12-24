@@ -256,7 +256,7 @@ On verse une masse $m$ de magnésium dans $100$ mL d’acide chlorhydrique en ex
 1. La transformation est-elle endothermique ou exothermique ?
 2. Quel est le réactif limitant ?
 3. Montrer que $\Delta T$ est proportionnelle à $m$.
-4. Prévoir $\Delta T$ pour $0{,}25$ g.
+4. Prévoir $\Delta T$ pour $0{,}25$ g. Arrondir à l’unité.
 5. Si on ajoute de plus en plus de magnésium, $\Delta T$ augmente-t-elle toujours ? Expliquer.
 
 ::: corrige

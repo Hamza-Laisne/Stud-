@@ -294,7 +294,11 @@ On veut remplir une ampoule à filament avec un gaz qui ne réagit pas avec le f
 :::
 
 #### Exercice Contrôle, sujet 2 {Contrôle}
-*Sans le tableau périodique du cours.* On donne trois configurations : A : $1s^{2}\,2s^{2}\,2p^{6}$ ; B : $1s^{2}\,2s^{2}\,2p^{6}\,3s^{2}\,3p^{5}$ ; C : $1s^{2}\,2s^{2}\,2p^{5}$.
+*Sans le tableau périodique du cours.* On donne les configurations électroniques de trois atomes.
+- Atome A : $1s^{2}\,2s^{2}\,2p^{6}$
+- Atome B : $1s^{2}\,2s^{2}\,2p^{6}\,3s^{2}\,3p^{5}$
+- Atome C : $1s^{2}\,2s^{2}\,2p^{5}$
+
 1. Donner le numéro atomique de chaque élément.
 2. Lesquels appartiennent à la même famille ? Nommer cette famille.
 3. Lequel est chimiquement très stable ? Pourquoi ?

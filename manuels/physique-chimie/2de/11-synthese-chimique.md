@@ -70,13 +70,13 @@ On peut aussi comparer une grandeur mesurée à la valeur de référence : temp�
 
 #### Exercice Compléter {Échauffement}
 Recopier et compléter.
-1. Fabriquer une espèce par une transformation chimique, c’est la …
+1. Fabriquer une espèce par une transformation chimique, c’est en faire la …
 2. Une espèce qui n’existe pas dans la nature est …
 3. Dans un montage à reflux, les vapeurs se … dans le réfrigérant.
 4. L’eau du réfrigérant entre par le …
 
 ::: corrige
-1. synthétiser
+1. synthèse
 2. artificielle
 3. liquéfient
 4. bas

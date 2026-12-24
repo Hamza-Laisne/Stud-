@@ -131,13 +131,13 @@ Dire si chaque phrase est vraie ou fausse. Corriger les phrases fausses.
 
 #### Exercice Fusion ou dissolution ? {Échauffement}
 Dire s’il s’agit d’une fusion ou d’une dissolution.
-1. Un comprimé effervescent disparaît dans un verre d’eau.
+1. Du sucre en poudre disparaît dans un verre d’eau.
 2. Du beurre devient liquide dans une poêle.
 3. La cire d’une bougie coule.
 4. On met du sel dans l’eau des pâtes.
 
 ::: corrige
-1. Dissolution (avec aussi une transformation chimique, qui forme un gaz).
+1. Dissolution.
 2. Fusion.
 3. Fusion.
 4. Dissolution.

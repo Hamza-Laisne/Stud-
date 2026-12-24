@@ -69,14 +69,14 @@ C’est comme les œufs : une douzaine contient $12$ œufs, une mole contient $6
 ::: exemple Quantité de matière dans $36{,}0$ g d’eau
 - $m_{\ce{H2O}} = 2{,}99 \times 10^{-23}$ g
 - $N = \dfrac{36{,}0}{2{,}99 \times 10^{-23}} \approx 1{,}20 \times 10^{24}$
-- $n = \dfrac{1{,}20 \times 10^{24}}{6{,}02 \times 10^{23}} \approx 1{,}99$
+- $n = \dfrac{N}{N_{A}} \approx 2{,}00$, en gardant dans la calculatrice la valeur non arrondie de $N$
 
-L’échantillon contient environ $2{,}0$ mol de molécules d’eau.
+L’échantillon contient environ $2{,}00$ mol de molécules d’eau.
 :::
 
 ## Exercices
 
-*Utiliser les masses d’atomes du cours et $N_{A} = 6{,}02 \times 10^{23}$ mol⁻¹. Donner les résultats avec trois chiffres significatifs, sauf consigne contraire.*
+*Utiliser les masses d’atomes du cours et $N_{A} = 6{,}02 \times 10^{23}$ mol⁻¹. Donner les résultats avec trois chiffres significatifs, sauf consigne contraire. Quand un calcul utilise un résultat précédent, garder dans la calculatrice la valeur non arrondie.*
 
 ### Niveau 1 · Masse d’une entité
 
@@ -157,12 +157,12 @@ Un clou en fer a une masse de $5{,}00$ g.
 
 ::: corrige
 1. $\dfrac{5{,}00}{9{,}27 \times 10^{-23}} \approx 5{,}39 \times 10^{22}$ atomes
-2. $\dfrac{5{,}39 \times 10^{22}}{6{,}02 \times 10^{23}} \approx 0{,}0895$ : environ $0{,}0895$ mol.
-3. $10 \times 0{,}0895 = 0{,}895$ : environ $0{,}895$ mol. (On trouve $0{,}0896$ mol et $0{,}896$ mol si on n’arrondit pas avant la fin.)
+2. $\dfrac{5{,}39 \times 10^{22}}{6{,}02 \times 10^{23}} \approx 0{,}0896$ : environ $0{,}0896$ mol, avec la valeur non arrondie du nombre d’atomes.
+3. $10 \times 0{,}0896 = 0{,}896$ : environ $0{,}896$ mol.
 :::
 
 #### Exercice Un verre d’eau
-Un verre contient $180$ g d’eau.
+Un verre contient $180$ g d’eau. La masse d’une molécule d’eau est $2{,}99 \times 10^{-23}$ g.
 1. Calculer le nombre de molécules d’eau.
 2. Calculer la quantité de matière d’eau.
 3. Combien d’atomes d’hydrogène y a-t-il dans ce verre ?
@@ -210,7 +210,7 @@ On dispose de $10{,}0$ g de fer et de $10{,}0$ g d’aluminium.
 ::: corrige
 1. L’aluminium : ses atomes sont plus légers, il en faut plus pour obtenir la même masse.
 2. Fer : $\dfrac{10{,}0}{9{,}27 \times 10^{-23}} \approx 1{,}08 \times 10^{23}$ atomes. Aluminium : $\dfrac{10{,}0}{4{,}48 \times 10^{-23}} \approx 2{,}23 \times 10^{23}$ atomes.
-3. $1{,}08 \times 10^{23} \times 4{,}48 \times 10^{-23} \approx 4{,}84$ : environ $4{,}84$ g. (On trouve $4{,}83$ g si on n’arrondit pas avant la fin.)
+3. $1{,}08 \times 10^{23} \times 4{,}48 \times 10^{-23} \approx 4{,}83$ : environ $4{,}83$ g, avec la valeur non arrondie du nombre d’atomes.
 :::
 
 ### Niveau 4 · Problèmes
@@ -239,8 +239,8 @@ Une boisson contient du glucose $\ce{C6H12O6}$ à $90{,}0$ g·L⁻¹. On en boit
 ::: corrige
 1. $90{,}0 \times 0{,}250 = 22{,}5$ : $22{,}5$ g.
 2. $6 \times 1{,}99 \times 10^{-23} + 12 \times 1{,}67 \times 10^{-24} + 6 \times 2{,}66 \times 10^{-23} \approx 2{,}99 \times 10^{-22}$ : environ $2{,}99 \times 10^{-22}$ g.
-3. $\dfrac{22{,}5}{2{,}99 \times 10^{-22}} \approx 7{,}53 \times 10^{22}$ molécules
-4. $\dfrac{7{,}53 \times 10^{22}}{6{,}02 \times 10^{23}} \approx 0{,}125$ : environ $0{,}125$ mol.
+3. $\dfrac{22{,}5}{2{,}99 \times 10^{-22}} \approx 7{,}52 \times 10^{22}$ molécules, avec la valeur non arrondie de la masse
+4. $\dfrac{7{,}52 \times 10^{22}}{6{,}02 \times 10^{23}} \approx 0{,}125$ : environ $0{,}125$ mol.
 :::
 
 ### Niveau 5 · Comme au contrôle
@@ -257,8 +257,8 @@ Une bouteille contient $88{,}0$ g de dioxyde de carbone $\ce{CO2}$.
 1. $1{,}99 \times 10^{-23} + 2 \times 2{,}66 \times 10^{-23} = 7{,}31 \times 10^{-23}$ : $7{,}31 \times 10^{-23}$ g.
 2. $\dfrac{88{,}0}{7{,}31 \times 10^{-23}} \approx 1{,}20 \times 10^{24}$ molécules
 3. Une mole est un paquet de $6{,}022\,140\,76 \times 10^{23}$ entités.
-4. $\dfrac{1{,}20 \times 10^{24}}{6{,}02 \times 10^{23}} \approx 1{,}99$ : environ $1{,}99$ mol. (On trouve $2{,}00$ mol si on n’arrondit pas avant la fin.)
-5. Il y a $2$ atomes d’oxygène par molécule : environ $4{,}0$ mol.
+4. $\dfrac{1{,}20 \times 10^{24}}{6{,}02 \times 10^{23}} \approx 2{,}00$ : environ $2{,}00$ mol, avec la valeur non arrondie du nombre de molécules.
+5. Il y a $2$ atomes d’oxygène par molécule : environ $4{,}00$ mol.
 :::
 
 #### Exercice Contrôle, sujet 2 {Contrôle}

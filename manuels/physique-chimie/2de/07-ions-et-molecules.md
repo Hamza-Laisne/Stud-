@@ -96,6 +96,8 @@ L’**énergie de liaison** entre deux atomes est l’énergie qu’il faut four
 Plus l’énergie de liaison est grande, plus la liaison est **solide**. Une molécule est plus stable que ses atomes séparés.
 :::
 
+<div style="break-before:page"></div>
+
 ## Exercices
 
 *Numéros atomiques utiles : H $1$ ; He $2$ ; Li $3$ ; C $6$ ; N $7$ ; O $8$ ; F $9$ ; Ne $10$ ; Na $11$ ; Mg $12$ ; Al $13$ ; S $16$ ; Cl $17$ ; Ar $18$. Les schémas de Lewis sont fournis.*
@@ -299,7 +301,7 @@ Une personne qui a de l’hypertension remplace le sel de table (chlorure de sod
 #### Exercice Contrôle, sujet 1 {Contrôle}
 1. Écrire la configuration électronique de l’atome de lithium.
 2. Quel ion stable forme-t-il ? Justifier avec un gaz noble.
-3. Écrire celle de l’atome de fluor, puis donner la formule de l’ion fluorure.
+3. Écrire la configuration électronique de l’atome de fluor, puis donner la formule de l’ion fluorure.
 4. Écrire la formule du fluorure de lithium.
 5. L’ion oxyde est $\ce{O^2-}$. Écrire la formule de l’oxyde de lithium.
 

@@ -317,7 +317,7 @@ On veut connaître l’indice d’un verre. On trace $\sin i_{1}$ en fonction de
 :::
 
 #### Exercice Défi : quand le rayon ne sort plus {Approfondissement}
-Un rayon se propage dans l’eau et arrive à la surface de l’air avec un angle d’incidence $i_{1}$.
+Un rayon se propage dans l’eau et arrive à la surface qui le sépare de l’air avec un angle d’incidence $i_{1}$.
 1. Calculer l’angle de réfraction pour $i_{1} = 45^\circ$. Arrondir au degré.
 2. Essayer avec $i_{1} = 55^\circ$. Que dit la calculatrice ? Pourquoi ?
 3. Quel est l’angle d’incidence pour lequel $i_{2} = 90^\circ$ ? Arrondir au dixième.
