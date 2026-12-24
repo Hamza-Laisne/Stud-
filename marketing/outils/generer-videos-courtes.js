@@ -115,7 +115,7 @@ ${q4.map((l, k) => `<section style="animation:inn .2s ${n2(A + k * Q)}s both,out
 <p class="a in" style="top:620px"><span style="animation:up .35s ${n2(F + .25)}s both">Combien de</span><span style="animation:up .35s ${n2(F + .95)}s both">bonnes</span><span style="animation:up .35s ${n2(F + 1.2)}s both">réponses&nbsp;?</span><span style="animation:up .4s ${n2(F + 2.2)}s both;font-size:64px;letter-spacing:-.02em;margin-top:44px;white-space:nowrap"><em>Dites-le-nous en commentaire.</em></span></p>`, '', voix);
 };
 SERIES.forEach(ecrireSerie);
-QCM.forEach(([nom, mat, niv, qs], i) => ecrireSerie(['qcm', mat === 'Maths' ? 'Maths' : 'Physique-chimie', qs.map((q) => ['', mat, niv, ...q]), nom], i + 1));
+QCM.forEach(([nom, mat, niv, qs], i) => ecrireSerie(['qcm', mat === 'Maths' ? 'Maths' : 'Physique-chimie', qs.map((q) => ['', ...(q[0] === 'Chimie' ? ['Chimie', niv, ...q.slice(1)] : [mat, niv, ...q])]), nom], i + 1));
 ASTUCES.forEach(([nom, mat, niv, acc, tit, li], i) => {
   const j = i % 3 !== 0, A = 2.6, F = +(A + 1.2 + li.length * 1.6).toFixed(1), D = F + 3.4;
   const s = [[A - .1, 'whoosh', .8, 1.2], ...li.map((_, k) => [A + .5 + k * 1.6, 'pop', .8, 1 + k * .08]), [F, 'ding', .8, 1]];
@@ -124,7 +124,8 @@ ASTUCES.forEach(([nom, mat, niv, acc, tit, li], i) => {
 <div class="a li as"><h2 style="animation:up .35s ${A}s both">${ins(tit)}</h2>${li.map((t, k) => `<div style="animation:up .35s ${(A + .5 + k * 1.6).toFixed(2)}s both"><i>${k + 1}</i><span>${ins(t)}</span></div>`).join('')}</div>`);
 });
 // Textes repris par pack-lancement.py pour les légendes
-const nu = (t) => t.replace(/<br>/g, ' ').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ');
+const HAUT = { 0: '⁰', 1: '¹', 2: '²', 3: '³', '−': '⁻', '+': '⁺', x: 'ˣ', n: 'ⁿ' };
+const nu = (t) => t.replace(/<br>/g, ' ').replace(/<sup>([0-3−+xn]+)<\/sup>/g, (_, u) => [...u].map((k) => HAUT[k]).join('')).replace(/<sub>(\d+)<\/sub>/g, (_, u) => [...u].map((k) => '₀₁₂₃₄₅₆₇₈₉'[k]).join('')).replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ');
 fs.writeFileSync(path.join(__dirname, '../lancement/courtes.json'), JSON.stringify([
   ...VF2.map((l) => ({ nom: l[0], type: 'vf', mat: l[1], niv: nu(l[2]), texte: nu(l[3]) })), ...DUEL.map((l) => ({ nom: l[0], type: 'duel', mat: l[1], niv: nu(l[2]), texte: nu(l[3]), a: nu(l[4]), b: nu(l[5]) })),
   ...ASTUCES.map((l) => ({ nom: l[0], type: 'astuce', mat: l[1], niv: nu(l[2]), texte: nu(l[6]) })), ...PARENTS2.map((l) => ({ nom: l[0], type: 'parents', texte: nu(l[4]), prix: l[5] || 25 })),

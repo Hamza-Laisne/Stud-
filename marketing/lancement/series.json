@@ -503,7 +503,7 @@
    "La limite de 1/x en +∞ est 0",
    "ln(2) + ln(3) = ln(5)",
    "Une primitive de 2x est x²",
-   "L’équation ex = 0 a une solution"
+   "L’équation eˣ = 0 a une solution"
   ]
  },
  {
@@ -526,10 +526,10 @@
   "niv": "collège",
   "classe": "4e",
   "q": [
-   "H2O, c’est la formule de l’eau",
+   "H₂O, c’est la formule de l’eau",
    "L’air contient surtout du dioxygène",
    "Une molécule est faite d’atomes",
-   "CO2, c’est le dioxygène"
+   "CO₂, c’est le dioxygène"
   ]
  },
  {
@@ -607,7 +607,7 @@
    "−3 × 4 : −12 ou 12",
    "4² : 8 ou 16",
    "2x × 3 : 6x ou 5x",
-   "10−1 : −10 ou 0,1"
+   "10⁻¹ : −10 ou 0,1"
   ]
  },
  {
@@ -657,7 +657,7 @@
   "classe": "terminale",
   "q": [
    "ln(e) : 1 ou e",
-   "La limite de ex en +∞ : 0 ou +∞",
+   "La limite de eˣ en +∞ : 0 ou +∞",
    "Une primitive de 3x² : x³ ou 6x",
    "Factorielle 3 : 9 ou 6"
   ]
@@ -682,7 +682,7 @@
   "niv": "collège",
   "classe": "4e",
   "q": [
-   "Le dioxygène : O ou O2",
+   "Le dioxygène : O ou O₂",
    "L’unité de la résistance : Ohm ou Volt",
    "Le plus basique : pH 9 ou pH 12",
    "Pour mesurer une tension : Un voltmètre ou Un ampèremètre"

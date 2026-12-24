@@ -55,7 +55,7 @@ pub('post-11', 'L’épreuve anticipée de maths', f"En première ? L’épreuve
 
 # --- Vidéos
 OUV = ["Tu fais combien sur 4 ? Écris ton score 👇", "4 questions, 5 secondes chacune. Ton score en commentaire 👇", "Sans calculatrice, sans tricher. Tu as combien de bonnes réponses ? 👇",
-       "La dernière est la plus dure. Tu vas jusqu’au bout ? 👇", "Fais le test, puis envoie-le à quelqu’un de ta classe 👇", "Laquelle t’a piégé ? Dis-le en commentaire 👇"]
+       "A, B ou C ? Tu vas jusqu’au 4 sur 4 ? 👇", "Fais le test, puis envoie-le à quelqu’un de ta classe 👇", "Laquelle t’a fait hésiter ? Dis-le en commentaire 👇"]
 NIV = {'6e': ('6e', '6eme'), '5e': ('5e', '5eme'), '4e': ('4e', '4eme'), '3e': ('3e', '3eme'), '2nde': ('seconde', 'seconde'), '1re': ('première', 'premiere'), 'tle': ('terminale', 'terminale')}
 videos = [re.match(r'video-(\d+)-(defis|pc)-(\w+?)(?:-(\d))?\.html', os.path.basename(f)) for f in sorted(glob.glob(f'{R}/videos/src/video-*.html'))]
 def v_medias(n): return [f'{R}/videos/{n}.mp4', f'{R}/videos/{n}-couverture.png']
@@ -64,7 +64,7 @@ for m in videos:
     nom = os.path.splitext(m[0])[0]; nv, h = NIV[c]
     quoi = 'physique-chimie' if mat == 'pc' else 'maths'
     pub(f'video-{n:02d}', f"Quiz {quoi} · {nv}{f' (n° {s})' if s else ''}",
-        f"4 défis de {quoi}, niveau {nv}. {OUV[(n - 1) % 6]}\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\n{COURT}",
+        f"4 questions de {quoi}, niveau {nv}. {OUV[(n - 1) % 6]}\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\n{COURT}",
         ('physiquechimie' if mat == 'pc' else 'maths') + f' {h} quiz ' + ('college revisions' if c in '6e5e4e3e' else 'lycee revisions'), 'élèves', v_medias(nom), 'video')
 VF = {1: ("(a + b)² = a² + b²", 'maths identitesremarquables'), 2: ("+ 20 % puis − 20 % : on retombe sur le même prix", 'maths pourcentages'), 3: ("Sur la Lune, ta masse est 6 fois plus petite", 'physiquechimie sciences'),
       4: ("1 m² = 100 cm²", 'maths college'), 5: ("0,999… = 1", 'maths lycee'), 6: ("Dans le vide, une boule de bowling tombe plus vite qu’une plume", 'physiquechimie sciences'), 7: ("1 est un nombre premier", 'maths college'),
