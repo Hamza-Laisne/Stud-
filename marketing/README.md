@@ -28,7 +28,7 @@
 node marketing/outils/exporter-visuels.js post-12     # posts (expression régulière)
 node marketing/outils/generer-videos.js               # sources des quiz
 node marketing/outils/generer-videos-courtes.js       # sources des vidéos courtes
-node marketing/outils/exporter-videos.js court-       # MP4 et couvertures
+node marketing/outils/exporter-videos.js '(court|serie)-'       # MP4 et couvertures
 node marketing/outils/generer-profils.js              # profils et bannières
 python3 marketing/outils/pack-lancement.py            # légendes et calendrier
 ```

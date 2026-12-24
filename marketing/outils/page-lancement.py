@@ -5,11 +5,12 @@ R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); O = sys.argv
 MANQUE = []; VUS = {}
 def med(f):
     n = os.path.splitext(os.path.basename(f))[0]
-    c = re.match(r'(video|court|post)-(\d+)', n)  # noms courts : court-21.mp4, court-21-couverture.jpg, post-26-3.jpg
+    c = re.match(r'(video|court|serie|post)-(\d+)', n)  # noms courts : court-21.mp4, court-21-couverture.jpg, post-26-3.jpg
     if c: n = c[0] + ('-couverture' if n.endswith('couverture') else ''.join(re.findall(r'-\d+$', n[len(c[0]):])) if c[1] == 'post' else '')
     assert VUS.setdefault(n + f[-4:], f) == f, (n, f, VUS[n + f[-4:]])
     if not os.path.exists(f'{R}/{f}'): MANQUE.append(f); return f'm/{n}' + ('.mp4' if f.endswith('.mp4') else '.jpg')
-    if f.endswith('.mp4'): shutil.copy(f'{R}/{f}', f'{O}/m/{n}.mp4'); return f'm/{n}.mp4'
+    if f.endswith('.mp4'): shutil.copy(next(p for p in (f"{os.environ.get('LEGER', '')}/{n}.mp4", f'{R}/{f}') if os.path.exists(p)), f'{O}/m/{n}.mp4')  # LEGER : dossier de vidéos allégées (la page est limitée à 256 Mo)
+        return f'm/{n}.mp4'
     Image.open(f'{R}/{f}').convert('RGB').save(f'{O}/m/{n}.jpg', quality=90, subsampling=0, optimize=True); return f'm/{n}.jpg'
 D = json.load(open(f'{R}/lancement/publications.json'))
 fiche = lambda i: dict(id=i['id'], t=i['titre'], g=i['genre'], p=i['public'], x=i['texte'], f=[med(m) for m in i['medias']])
