@@ -12,7 +12,7 @@ def med(f):
     if f.endswith('.mp4'):  # LEGER : dossier de vidéos allégées (la page est limitée à 256 Mo)
         shutil.copy(next(p for p in (f"{os.environ.get('LEGER', '')}/{n}.mp4", f'{R}/{f}') if os.path.exists(p)), f'{O}/m/{n}.mp4')
         return f'm/{n}.mp4'
-    Image.open(f'{R}/{f}').convert('RGB').save(f'{O}/m/{n}.jpg', quality=90, subsampling=0, optimize=True); return f'm/{n}.jpg'
+    Image.open(f'{R}/{f}').convert('RGB').save(f'{O}/m/{n}.jpg', quality=84 if n.endswith('couverture') else 90, subsampling=0, optimize=True); return f'm/{n}.jpg'
 D = json.load(open(f'{R}/lancement/publications.json'))
 fiche = lambda i: dict(id=i['id'], t=i['titre'], g=i['genre'], p=i['public'], x=i['texte'], f=[med(m) for m in i['medias']])
 J = dict(f=[fiche(i) for i in D['toutes']], i=[dict(j=d['jour'], i=[[i['id'], i['heure']] for i in d['items']]) for d in D['plan']])
