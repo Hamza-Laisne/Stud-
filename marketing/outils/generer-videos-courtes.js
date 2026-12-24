@@ -24,27 +24,30 @@ const PARENTS = [ // nom, accroche, liste, final
   ['15-parents-mauvaise-note', 'Votre enfant rentre avec <em>un&nbsp;7/20.</em>', 'Ce soir, essayez', ['« Montre-moi comment tu as révisé. »', '« Qu’est-ce que tu as réussi&nbsp;? »', '« Tu n’as pas <u>encore</u> la méthode. »', 'Et on reprend la copie ensemble.'], 'la méthode, ça se travaille'],
   ['16-parents-premier-cours', 'Le premier cours, <em>comment ça se passe&nbsp;?</em>', 'En 4 étapes', ['Vous appelez&nbsp;: on parle de votre enfant', 'On fixe le jour et l’heure', '2 h chez vous, sur ce qui bloque', 'Vous recevez le compte rendu en ligne'], 'sans acompte ni engagement'],
 ];
+const { VF2, DUEL, ASTUCES, PARENTS2 } = require('./courtes-serie2');
+VF.push(...VF2); PARENTS.push(...PARENTS2.map((p) => [p[0], p[1], p[2], p[3], '', p[5]]));
 const PL = [[900, 150, 210, 12], [150, 1730, 290, -12], [560, 1820, 165, 9], [900, 1690, 260, -8], [1000, 400, 150, 14]];
 const decor = (i, pc, j) => { const l = pc ? ['fiole', 'atome', 'eclair', 'regle', 'fois', 'egal'] : ['pi', 'equerre', 'racine', 'rapporteur', 'divise', 'fois', 'regle']; return `<svg class="signes" viewBox="0 0 1080 1920" fill="none" stroke="${j ? '#F2B21C' : '#FFE9B0'}" stroke-linecap="round" stroke-linejoin="round">${PL.map(([x, y, T, r], k) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${T / 100}) translate(-50 -50)" stroke-width="${T > 200 ? 8 : 11}">${SIGNES[l[(k + i) % l.length]]}</g>`).join('')}</svg>`; };
 const CSS = `*{box-sizing:border-box;margin:0;padding:0}html,body{width:1080px;height:1920px;overflow:hidden}body{color:var(--ink);font-family:var(--font-body);position:relative;-webkit-font-smoothing:antialiased}
 body.j{background:var(--yellow);--mk:#fff}body.b{background:#fff;--mk:var(--yellow)}.signes{position:absolute;inset:0;width:1080px;height:1920px}
 .logo{position:absolute;left:72px;top:275px;height:148px}.niv{position:absolute;left:80px;top:470px;background:var(--ink);color:var(--yellow);border-radius:20px;padding:16px 28px 20px;font:800 46px/1 var(--font-display);letter-spacing:-.01em}
 sup{font-size:.55em;vertical-align:.7em;line-height:0}small{font-size:.42em;letter-spacing:-.01em}
-.a{position:absolute;left:80px;width:880px}.ph{top:620px;font:800 200px/1.02 var(--font-display);letter-spacing:-.04em}em{font-style:normal;background:linear-gradient(transparent 56%,var(--mk) 56%,var(--mk) 94%,transparent 94%);-webkit-box-decoration-break:clone;padding:0 .06em;margin-left:-.06em}
+.a{position:absolute;left:80px;width:880px}.ph{top:620px;text-wrap:balance;font:800 200px/1.02 var(--font-display);letter-spacing:-.04em}em{font-style:normal;background:linear-gradient(transparent 56%,var(--mk) 56%,var(--mk) 94%,transparent 94%);-webkit-box-decoration-break:clone;padding:0 .06em;margin-left:-.06em}
 .vf{top:1190px;display:flex;gap:30px}.vf span{font:800 72px/1 var(--font-display);padding:24px 48px 32px;border:5px solid var(--ink);border-radius:24px;background:#fff;box-shadow:9px 9px 0 var(--ink)}
 .t{position:absolute;left:80px;width:860px;top:1400px;height:34px;border:5px solid var(--ink);border-radius:20px;background:#fff;overflow:hidden}.t i{position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(0)}
 .ver{position:absolute;left:80px;top:610px;font:800 190px/1 var(--font-display);letter-spacing:-.03em;padding:14px 48px 34px;border:14px solid;border-radius:36px;background:#fff}.non{color:#D93A2B}.oui{color:#0B7A5C}
 .car{top:960px;background:#fff;border:5px solid var(--ink);border-radius:30px;box-shadow:12px 12px 0 var(--ink);padding:40px 44px 46px}.car b{display:block;font:800 74px/1.06 var(--font-display);letter-spacing:-.03em}.car p{margin-top:22px;font:600 44px/1.3 var(--font-body)}.car p+p{color:var(--muted)}
 .fin{top:1490px;font:800 50px/1.15 var(--font-display)}
 .li{top:640px;display:grid;gap:26px}.li h2{font:800 76px/1.05 var(--font-display);letter-spacing:-.03em;margin-bottom:16px}.li div{display:flex;align-items:center;gap:26px;background:#fff;border:5px solid var(--ink);border-radius:26px;box-shadow:9px 9px 0 var(--ink);padding:24px 30px;font:700 45px/1.18 var(--font-display);letter-spacing:-.015em}.li i{flex:none;width:64px;height:64px;border-radius:50%;background:var(--ink);color:var(--yellow);display:grid;place-items:center;font:800 36px var(--font-display)}
-.px{top:640px}.px b{display:block;font:800 200px/.95 var(--font-display);letter-spacing:-.05em}.px b small{font-size:.42em}.px p{font:700 48px/1.25 var(--font-display);margin-top:20px}.tel{display:inline-block;margin-top:56px;background:var(--ink);color:var(--yellow);border-radius:28px;padding:30px 44px 36px;font:800 82px/1 var(--font-display);letter-spacing:-.02em}
+.as div{font-size:51px;padding:30px 32px}.px{top:640px}.px b{display:block;font:800 200px/.95 var(--font-display);letter-spacing:-.05em}.px b small{font-size:.42em}.px p{font:700 48px/1.25 var(--font-display);margin-top:20px}.tel{display:inline-block;margin-top:56px;background:var(--ink);color:var(--yellow);border-radius:28px;padding:30px 44px 36px;font:800 82px/1 var(--font-display);letter-spacing:-.02em}
 @keyframes up{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}@keyframes pop{0%{opacity:0;transform:scale(.4)}70%{opacity:1;transform:scale(1.08)}100%{opacity:1;transform:none}}@keyframes tam{0%{opacity:0;transform:scale(2.2) rotate(-6deg)}100%{opacity:1;transform:rotate(-6deg)}}@keyframes out{to{opacity:0}}@keyframes bar{to{transform:scaleX(1)}}
-.cache{opacity:0}`;
+.qd{top:600px;font:800 104px/1.04 var(--font-display);letter-spacing:-.035em}.duel{top:760px;display:grid;gap:36px}.dch{display:flex;align-items:center;gap:34px;background:#fff;border:6px solid var(--ink);border-radius:34px;box-shadow:11px 11px 0 var(--ink);padding:30px 38px;font:800 118px/1.05 var(--font-display);letter-spacing:-.035em;min-height:210px;transform-origin:left center}.dch span{white-space:nowrap}.dch i{flex:none;width:104px;height:104px;border-radius:26px;background:var(--ink);color:var(--yellow);display:grid;place-items:center;font:800 66px var(--font-display);letter-spacing:0}.cd{top:1275px;padding:28px 40px 32px}.cd b{font-size:62px}.cd p{margin-top:12px;font-size:39px}
+@keyframes bon{to{background:var(--mint)}}@keyframes mal{to{opacity:.32}}`;
 const html = (nom, titre, duree, cover, sfx, j, corps) => fs.writeFileSync(path.join(SRC, `court-${nom}.html`), `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>${titre}</title>
 <!-- Généré par marketing/outils/generer-videos-courtes.js -->
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400..800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../../brand/tokens.css"><style>${CSS}</style></head>
 <body class="${j ? 'j' : 'b'}" data-duration="${duree}" data-cover="${cover}" data-sfx='${JSON.stringify(sfx)}'>
-<script>addEventListener('DOMContentLoaded',()=>document.fonts.ready.then(()=>{for(const [s,h] of [['.ph',520],['.car',480]])for(const e of document.querySelectorAll(s)){const c=s==='.car'?e.querySelector('b'):e;let p=parseFloat(getComputedStyle(c).fontSize);while((e.offsetHeight>h||c.scrollWidth>c.clientWidth)&&p>48){p-=4;c.style.fontSize=p+'px'}}}))</script>
+<script>addEventListener('DOMContentLoaded',()=>document.fonts.ready.then(()=>{for(const [s,h] of [['.ph',520],['.car',480]])for(const e of document.querySelectorAll(s)){const c=s==='.car'?e.querySelector('b'):e;let p=parseFloat(getComputedStyle(c).fontSize);while((e.offsetHeight>h||c.scrollWidth>c.clientWidth)&&p>48){p-=4;c.style.fontSize=p+'px'}}for(const c of document.querySelectorAll('.dch span')){let p=118;while(c.offsetLeft-c.parentElement.offsetLeft+c.scrollWidth>820&&p>50){p-=4;c.style.fontSize=p+'px'}}}))</script>
 ${corps}</body></html>`);
 const logo = (j) => `<img class="logo" src="../../../brand/${j ? 'logo-stud-plus-sur-jaune' : 'logo-stud-plus'}.svg" alt="Stud+">`;
 // Espaces insécables autour des signes et avant les unités
@@ -61,12 +64,38 @@ VF.forEach((ligne, i) => {
 <div class="a car" style="animation:up .4s ${R + .7}s both"><b>${tit}</b><p>${ex}</p><p>${exe}</p></div>
 <p class="a fin" style="animation:up .4s ${R + 4.6}s both"><em>Tu avais bon&nbsp;?</em> Dis-le en commentaire.</p>`);
 });
-PARENTS.forEach(([nom, acc, tit, li, fin], i) => {
+PARENTS.forEach(([nom, acc, tit, li, , prix], i) => {
   const j = i % 2 === 0, D = 15, A = 2.9, F = 10.6;
   const s = [[A - .1, 'whoosh', .8, 1.2], ...li.map((_, k) => [A + .5 + k * 1.3, 'pop', .8, 1 + k * .08]), [F - .1, 'whoosh', .8, 1], [F + .2, 'ding', .8, 1]];
   html(nom, `Parents · ${nom}`, D, .5, s, j, `${decor(i + 2, i % 2, j)}${logo(j)}<span class="niv">Parents</span>
 <p class="a ph" style="animation:out .15s ${A - .15}s forwards">${acc}</p>
 <div class="a li" style="animation:out .15s ${F - .15}s forwards"><h2 style="animation:up .35s ${A}s both">${tit}</h2>${li.map((t, k) => `<div style="animation:up .35s ${(A + .5 + k * 1.3).toFixed(2)}s both"><i>${k + 1}</i><span>${t}</span></div>`).join('')}</div>
-<div class="a px" style="animation:up .4s ${F}s both"><b>25&nbsp;€<small> de l’heure</small></b><p>après crédit d’impôt immédiat, cours à domicile</p><p>Maths et physique-chimie, de la 6<sup>e</sup> à la terminale, à Paris et en Île-de-France.</p><span class="tel">07&nbsp;82&nbsp;92&nbsp;38&nbsp;89</span></div>`);
+<div class="a px" style="animation:up .4s ${F}s both"><b>${prix || 25}&nbsp;€<small> de l’heure</small></b><p>${prix ? 'pour deux enfants, ' : ''}après crédit d’impôt immédiat, cours à domicile</p><p>Maths et physique-chimie, de la 6<sup>e</sup> à la terminale, à Paris et en Île-de-France.</p><span class="tel">07&nbsp;82&nbsp;92&nbsp;38&nbsp;89</span></div>`);
 });
-console.log(VF.length + PARENTS.length, 'vidéos courtes');
+// Duel « A ou B » : même rythme que les vrai ou faux
+DUEL.forEach((l, i) => {
+  const [nom, mat, niv, qu, a, b, ok, tit, ex, exe] = l.map((x) => (typeof x === 'string' ? ins(x) : x));
+  const j = i % 3 !== 2, D = 12.5, R = 5.2;
+  const s = [[.5, 'pop', .8, 1], [.8, 'pop', .8, 1.15], [1.2, 'tick', 1, 1], [2.2, 'tick', 1, 1], [3.2, 'tick', 1, 1], [4.2, 'tick', 1.3, 1.35], [R, 'ding', 1, 1], [R + .7, 'pop', .7, 1], [R + 4.6, 'pop', .6, 1.1]];
+  const ch = (t, k) => `<div class="dch" style="animation:${k === ok ? 'bon' : 'mal'} .35s ${R}s both"><i>${'AB'[k]}</i><span>${t}</span></div>`;
+  html(nom, `A ou B · ${nom}`, D, 1.1, s, j, `${decor(i + 3, mat !== 'Maths', j)}${logo(j)}<span class="niv">${mat} · ${niv}</span>
+<p class="a qd">${qu}</p><div class="a duel">${ch(a, 0)}${ch(b, 1)}</div>
+<div class="t" style="top:1300px;animation:out .15s ${R - .15}s forwards"><i style="animation:bar 4s 1.2s linear forwards"></i></div>
+<div class="a car cd" style="animation:up .4s ${R + .7}s both"><b>${tit}</b><p>${ex}</p><p>${exe}</p></div>
+<p class="a fin" style="top:1600px;animation:up .4s ${R + 4.6}s both"><em>A ou B&nbsp;?</em> Dis-le en commentaire.</p>`);
+});
+ASTUCES.forEach(([nom, mat, niv, acc, tit, li], i) => {
+  const j = i % 3 !== 0, A = 2.6, F = +(A + 1.2 + li.length * 1.6).toFixed(1), D = F + 3.4;
+  const s = [[A - .1, 'whoosh', .8, 1.2], ...li.map((_, k) => [A + .5 + k * 1.6, 'pop', .8, 1 + k * .08]), [F, 'ding', .8, 1]];
+  html(nom, `Astuce · ${nom}`, D, .5, s, j, `${decor(i + 1, mat === 'Physique', j)}${logo(j)}<span class="niv">${mat === 'Méthode' ? 'Méthode' : 'Astuce ' + (mat === 'Maths' ? 'maths' : 'physique')} · ${niv}</span>
+<p class="a ph" style="animation:out .15s ${A - .15}s forwards">${acc}</p>
+<div class="a li as"><h2 style="animation:up .35s ${A}s both">${ins(tit)}</h2>${li.map((t, k) => `<div style="animation:up .35s ${(A + .5 + k * 1.6).toFixed(2)}s both"><i>${k + 1}</i><span>${ins(t)}</span></div>`).join('')}</div>
+<p class="a fin" style="animation:up .4s ${F}s both"><em>Enregistre-la</em> pour ton contrôle.</p>`);
+});
+// Textes repris par pack-lancement.py pour les légendes
+const nu = (t) => t.replace(/<br>/g, ' ').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ');
+fs.writeFileSync(path.join(__dirname, '../lancement/courtes.json'), JSON.stringify([
+  ...VF2.map((l) => ({ nom: l[0], type: 'vf', mat: l[1], niv: nu(l[2]), texte: nu(l[3]) })), ...DUEL.map((l) => ({ nom: l[0], type: 'duel', mat: l[1], niv: nu(l[2]), texte: nu(l[3]), a: nu(l[4]), b: nu(l[5]) })),
+  ...ASTUCES.map((l) => ({ nom: l[0], type: 'astuce', mat: l[1], niv: nu(l[2]), texte: nu(l[6]) })), ...PARENTS2.map((l) => ({ nom: l[0], type: 'parents', texte: nu(l[4]), prix: l[5] || 25 })),
+], null, 1));
+console.log(DUEL.length + ASTUCES.length + VF.length + PARENTS.length, 'vidéos courtes');

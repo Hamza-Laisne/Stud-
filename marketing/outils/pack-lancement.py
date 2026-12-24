@@ -78,23 +78,41 @@ pub('court-14', 'Parents : « Alors, ce cours ? »', f"« Alors, ce cours ? — 
 pub('court-15', 'Parents : la mauvaise note', f"Votre enfant rentre avec un 7/20. La première phrase compte. 👇\n\nEnvoyez cette vidéo à un parent qui en a besoin cette semaine.\n\n{PRIX}\n{TEL}", 'parents parentalite college lycee iledefrance', 'parents', v_medias(courts[15]), 'video')
 pub('court-16', 'Parents : le premier cours', f"Le premier cours, comment ça se passe ? 👇\n\nOn parle de votre enfant, je viens chez vous 2 h, et vous recevez le compte rendu ensuite. Sans engagement.\n\n{PRIX}\n{TEL}", 'parents coursparticuliers coursadomicile soutienscolaire iledefrance', 'parents', v_medias(courts[16]), 'video')
 
+# --- Deuxième série de vidéos courtes (contenu : outils/courtes-serie2.js)
+S2 = json.load(open(f'{R}/lancement/courtes.json'))
+def tags_s2(x):
+    m = {'Maths': 'maths', 'Physique': 'physiquechimie', 'Chimie': 'physiquechimie', 'Méthode': 'methode'}[x['mat']]
+    n = x['niv']; niv = 'college' if n.startswith(('6e', '5e', 'Collège', '4e à 3e', '3e')) else 'lycee'
+    return f"{m} {niv} {dict(vf='vraioufaux', duel='defi', astuce='astuce')[x['type']]} revisions"
+VFIN = ['Réponds avant le verdict 👇', 'Ta réponse en commentaire, sans tricher 👇', 'Envoie à quelqu’un qui va se tromper 👇', 'Tu en es sûr à combien de % ? 👇']
+for k, x in enumerate(S2):
+    n = f"court-{x['nom'][:2]}"; med = v_medias('court-' + x['nom']); t = x['texte'].rstrip('.')
+    if x['type'] == 'vf': pub(n, f'Vrai ou faux : {t}', f"{t}. Vrai ou faux ?\n{VFIN[k % 4]}\n\n{COURT}", tags_s2(x), 'élèves', med, 'video')
+    elif x['type'] == 'duel': pub(n, f"{x['a']} ou {x['b']} ?", f"{t}\nA. {x['a']}\nB. {x['b']}\n\n{['Ta réponse en commentaire 👇', 'A ou B ? Réponds avant la fin 👇'][k % 2]}\n\n{COURT}", tags_s2(x), 'élèves', med, 'video')
+    elif x['type'] == 'astuce': pub(n, f'Astuce : {t}', f"{t}. 📌\nEnregistre la vidéo, et envoie-la à quelqu’un de ta classe.\n\n{COURT}", tags_s2(x), 'élèves', med, 'video')
+    else:
+        px = PRIX if x['prix'] == 25 else 'Cours de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 35 € de l’heure pour deux enfants, après crédit d’impôt immédiat.'
+        pub(n, 'Parents : ' + t, f"{x['texte']}\n\n{px}\n{TEL}", 'parents coursparticuliers soutienscolaire college iledefrance', 'parents', med, 'video')
+
 pub('story-3', 'Story du stage d’hiver', "À publier en story, avec le sticker « Lien » vers https://wa.me/33782923889 sous le numéro.\n\nTexte du lien : Réserver une semaine", '', 'parents')
 
 # --- Ordre de publication (jour 1 : la grille, puis 3 par jour)
 J1 = 'post-1 post-19 post-18 court-01 post-21 video-04 post-25 court-13 post-30'.split()
 posts = 'post-29 post-3 post-31 post-17 post-32 post-28 post-33 post-36 post-35 post-2 post-34 post-12 post-24 post-5 post-27 post-37 post-15 post-22 post-6 post-26 post-13 post-23 post-7 post-14 post-38 post-16 post-8'.split()
-quiz = [f'video-{n:02d}' for n in (9, 3, 6, 1, 12, 2, 5, 8, 7, 10, 16, 21, 13, 11, 18, 14, 24, 15, 20, 17, 22, 19, 23)]
-crt = [f'court-{n:02d}' for n in (3, 8, 14, 2, 11, 5, 15, 4, 9, 6, 16, 7, 10, 12)]
+# Instagram et Facebook : 48 des 100 vidéos (3 le jour 1, 45 ensuite). TikTok et YouTube ont les 100.
+IGV = 'court-14 video-09 court-05 court-59 court-46 video-06 court-73 court-22 court-51 court-08 video-05 court-61 court-15 court-36 court-50 video-07 court-66 court-16 court-38 court-10 court-65 video-10 court-72 court-53 court-24 court-70 video-01 court-75 court-12 court-52 court-60 court-29 video-12 court-71 court-48 court-19 court-64 video-08 court-74 court-37 court-69 court-55 court-43 court-76 court-45'.split()
 HORS = {'post-9': 'Du 4 au 29 janvier', 'post-20': 'Du 4 janvier au 5 février', 'story-3': 'Même jour que le post du stage', 'post-10': 'Du 18 janvier au 11 mars', 'post-11': 'De janvier à juin'}
 JOURS = [('Jour 1', J1)]
-autres = []  # un post et un quiz par jour, plus une vidéo courte ou un second post
-extra = crt + posts[23:]
-for k in range(23): autres.append([extra[k] if k < len(extra) else None, quiz[k], posts[k]])
-JOURS += [(f'Jour {k + 2}', [x for x in j if x]) for k, j in enumerate(autres)]
+k, iv, ip = 0, list(IGV), list(posts)
+while iv or ip:  # un post par jour, et une ou deux vidéos
+    n = -(-len(iv) // max(len(ip), 1)) if ip else 3
+    j = [iv.pop(0) for _ in range(min(n, len(iv)))]
+    if ip: j.append(ip.pop(0))
+    JOURS.append((f'Jour {k + 2}', j)); k += 1
 tous = [x for _, j in JOURS for x in j] + list(HORS)
-assert sorted(tous) == sorted(P), (set(P) ^ set(tous), [x for x in tous if tous.count(x) > 1])
-HEURES = {9: ['10 h', '10 h 10', '10 h 20', '13 h', '13 h 10', '13 h 20', '18 h', '18 h 10', '18 h 20'], 3: ['12 h 30', '17 h 30', '19 h 30'], 2: ['17 h 30', '19 h 30']}
-INTERDITS = r'100 €|50 €|moitié|acompte de|avis client|mention bien|La Courneuve|-50|2 matières'
+assert len(tous) == len(set(tous)) and not [x for x in P if x not in tous and P[x]['genre'] != 'video'] and len([x for x in tous if P[x]['genre'] == 'video']) == 48
+HEURES = {9: ['10 h', '10 h 10', '10 h 20', '13 h', '13 h 10', '13 h 20', '18 h', '18 h 10', '18 h 20'], 4: ['8 h', '12 h 30', '17 h 30', '19 h 30'], 3: ['12 h 30', '17 h 30', '19 h 30'], 2: ['17 h 30', '19 h 30'], 1: ['19 h 30']}
+INTERDITS = r'100 €|50 €|que la moitié|acompte de|avis client|mention bien|La Courneuve|-50|2 matières'
 sortie = []
 for nom, j in JOURS:
     sortie.append(dict(jour=nom, items=[dict(P[x], heure=HEURES[len(j)][k]) for k, x in enumerate(j)]))
@@ -103,9 +121,29 @@ for x in P.values():
     assert not re.search(INTERDITS, x['texte']), (x['id'], re.search(INTERDITS, x['texte']))
     if '€' in x['texte']: assert 'après crédit d’impôt immédiat' in x['texte'], x['id']
     assert len(x['texte']) <= 2200
-json.dump(sortie, open(f'{R}/lancement/publications.json', 'w'), ensure_ascii=False, indent=1)
+json.dump(dict(plan=sortie, toutes=list(P.values())), open(f'{R}/lancement/publications.json', 'w'), ensure_ascii=False, indent=1)
+# --- TikTok, mode intensif : les 100 vidéos et les 33 posts en mode photo, 8 par jour
+H8 = ['7 h 15', '8 h 30', '12 h 15', '13 h 15', '17 h', '18 h 30', '20 h', '21 h 30']
+QZ = [f'video-{n:02d}' for n in (4, 9, 5, 6, 3, 10, 7, 1, 8, 2, 11, 13, 14, 22, 12, 16, 18, 20, 15, 19, 21, 17, 23, 24)]
+typ = {f"court-{x['nom'][:2]}": x['type'] for x in S2}
+file = {t: [k for k, v in typ.items() if v == t] for t in ('vf', 'duel', 'astuce', 'parents')}
+file['vf'] = [f'court-{n:02d}' for n in (8, 3, 11, 2, 9, 5, 7, 6, 4, 12, 1, 10)] + file['vf']
+file['parents'] = ['court-13', 'court-14', 'court-15', 'court-16'] + file['parents']
+def mele(*ls):  # répartit chaque liste régulièrement
+    return [x for _, x in sorted(((k + .5) / len(l) + i * 1e-4, x) for i, l in enumerate(ls) for k, x in enumerate(l))]
+photos = [x for _, j in JOURS for x in j if x.startswith('post-')]
+flux = mele(file['vf'], QZ, file['duel'], file['astuce'], photos, file['parents'])
+tk = [list(zip(flux[k:k + 8], H8)) for k in range(0, len(flux), 8)]
+vus = [x for j in tk for x, _ in j]
+assert sorted(vus) == sorted(x for x in P if x not in HORS), set(P) - set(HORS) ^ set(vus)
+json.dump([dict(jour=f'Jour {k + 1}', items=[dict(id=x, heure=h) for x, h in j]) for k, j in enumerate(tk)], open(f'{R}/lancement/tiktok.json', 'w'), ensure_ascii=False, indent=1)
+t = ['# TikTok, mode intensif', '', '> 8 publications par jour : les 100 vidéos, et les posts en mode photo. Les espacer dans la journée. Généré par `outils/pack-lancement.py`.', '']
+for k, j in enumerate(tk):
+    t += [f'## Jour {k + 1}', ''] + [f"- **{h}** · {P[x]['titre']} (`{x}`)" for x, h in j] + ['']
+open(f'{R}/lancement/PLAN-TIKTOK.md', 'w').write('\n'.join(t))
+print('TikTok :', len(vus), 'publications en', len(tk), 'jours')
 manque = [m for x in P.values() for m in x['medias'] if not os.path.exists(f'{R}/{m}')]
-l = ['# Plan de lancement des réseaux', '', '> Fichier généré par `outils/pack-lancement.py`. Les légendes complètes sont dans `publications.json`.', '']
+l = ['# Plan de lancement : Instagram et Facebook', '', '> Fichier généré par `outils/pack-lancement.py`. Les légendes complètes sont dans `publications.json`.', '']
 for d in sortie:
     l += [f"## {d['jour']}", '', '| Heure | Publication | Pour | Fichiers |', '|---|---|---|---|'] + [f"| {i['heure']} | {i['titre']} | {i['public']} | `{i['id']}` · {'vidéo' if i['genre'] == 'video' else str(len(i['medias'])) + ' image' + 's' * (len(i['medias']) > 1)} |" for i in d['items']] + ['']
 open(f'{R}/lancement/PLAN.md', 'w').write('\n'.join(l))

@@ -1,0 +1,619 @@
+[
+ {
+  "jour": "Jour 1",
+  "items": [
+   {
+    "id": "court-08",
+    "heure": "7 h 15"
+   },
+   {
+    "id": "post-1",
+    "heure": "8 h 30"
+   },
+   {
+    "id": "video-04",
+    "heure": "12 h 15"
+   },
+   {
+    "id": "court-45",
+    "heure": "13 h 15"
+   },
+   {
+    "id": "court-03",
+    "heure": "17 h"
+   },
+   {
+    "id": "court-59",
+    "heure": "18 h 30"
+   },
+   {
+    "id": "post-19",
+    "heure": "20 h"
+   },
+   {
+    "id": "court-13",
+    "heure": "21 h 30"
+   }
+  ]
+ },
+ {
+  "jour": "Jour 2",
+  "items": [
+   {
+    "id": "court-11",
+    "heure": "7 h 15"
+   },
+   {
+    "id": "video-09",
+    "heure": "8 h 30"
+   },
+   {
+    "id": "post-18",
+    "heure": "12 h 15"
+   },
+   {
+    "id": "court-02",
+    "heure": "13 h 15"
+   },
+   {
+    "id": "video-05",
+    "heure": "17 h"
+   },
+   {
+    "id": "post-21",
+    "heure": "18 h 30"
+   },
+   {
+    "id": "court-46",
+    "heure": "20 h"
+   },
+   {
+    "id": "court-09",
+    "heure": "21 h 30"
+   }
+  ]
+ },
+ {
+  "jour": "Jour 3",
+  "items": [
+   {
+    "id": "court-60",
+    "heure": "7 h 15"
+   },
+   {
+    "id": "post-25",
+    "heure": "8 h 30"
+   },
+   {
+    "id": "court-05",
+    "heure": "12 h 15"
+   },
+   {
+    "id": "video-06",
+    "heure": "13 h 15"
+   },
+   {
+    "id": "court-14",
+    "heure": "17 h"
+   },
+   {
+    "id": "court-07",
+    "heure": "18 h 30"
+   },
+   {
+    "id": "post-30",
+    "heure": "20 h"
+   },
+   {
+    "id": "court-47",
+    "heure": "21 h 30"
+   }
+  ]
+ },
+ {
+  "jour": "Jour 4",
+  "items": [
+   {
+    "id": "court-06",
+    "heure": "7 h 15"
+   },
+   {
+    "id": "video-03",
+    "heure": "8 h 30"
+   },
+   {
+    "id": "post-29",
+    "heure": "12 h 15"
+   },
+   {
+    "id": "court-61",
+    "heure": "13 h 15"
+   },
+   {
+    "id": "court-04",
+    "heure": "17 h"
+   },
+   {
+    "id": "post-3",
+    "heure": "18 h 30"
+   },
+   {
+    "id": "video-10",
+    "heure": "20 h"
+   },
+   {
+    "id": "court-12",
+    "heure": "21 h 30"
+   }
+  ]
+ },
+ {
+  "jour": "Jour 5",
+  "items": [
+   {
+    "id": "court-48",
+    "heure": "7 h 15"
+   },
+   {
+    "id": "court-15",
+    "heure": "8 h 30"
+   },
+   {
+    "id": "post-31",
+    "heure": "12 h 15"
+   },
+   {
+    "id": "court-01",
+    "heure": "13 h 15"
+   },
+   {
+    "id": "video-07",
+    "heure": "17 h"
+   },
+   {
+    "id": "court-10",
+    "heure": "18 h 30"
+   },
+   {
+    "id": "post-17",
+    "heure": "20 h"
+   },
+   {
+    "id": "court-62",
+    "heure": "21 h 30"
+   }
+  ]
+ },
+ {
+  "jour": "Jour 6",
+  "items": [
+   {
+    "id": "court-17",
+    "heure": "7 h 15"
+   },
+   {
+    "id": "video-01",
+    "heure": "8 h 30"
+   },
+   {
+    "id": "post-32",
+    "heure": "12 h 15"
+   },
+   {
+    "id": "court-49",
+    "heure": "13 h 15"
+   },
+   {
+    "id": "court-18",
+    "heure": "17 h"
+   },
+   {
+    "id": "post-28",
+    "heure": "18 h 30"
+   },
+   {
+    "id": "court-16",
+    "heure": "20 h"
+   },
+   {
+    "id": "video-08",
+    "heure": "21 h 30"
+   }
+  ]
+ },
+ {
+  "jour": "Jour 7",
+  "items": [
+   {
+    "id": "court-19",
+    "heure": "7 h 15"
+   },
+   {
+    "id": "court-63",
+    "heure": "8 h 30"
+   },
+   {
+    "id": "post-33",
+    "heure": "12 h 15"
+   },
+   {
+    "id": "court-20",
+    "heure": "13 h 15"
+   },
+   {
+    "id": "court-50",
+    "heure": "17 h"
+   },
+   {
+    "id": "video-02",
+    "heure": "18 h 30"
+   },
+   {
+    "id": "post-36",
+    "heure": "20 h"
+   },
+   {
+    "id": "court-21",
+    "heure": "21 h 30"
+   }
+  ]
+ },
+ {
+  "jour": "Jour 8",
+  "items": [
+   {
+    "id": "court-22",
+    "heure": "7 h 15"
+   },
+   {
+    "id": "video-11",
+    "heure": "8 h 30"
+   },
+   {
+    "id": "post-35",
+    "heure": "12 h 15"
+   },
+   {
+    "id": "court-71",
+    "heure": "13 h 15"
+   },
+   {
+    "id": "court-64",
+    "heure": "17 h"
+   },
+   {
+    "id": "court-23",
+    "heure": "18 h 30"
+   },
+   {
+    "id": "court-51",
+    "heure": "20 h"
+   },
+   {
+    "id": "post-2",
+    "heure": "21 h 30"
+   }
+  ]
+ },
+ {
+  "jour": "Jour 9",
+  "items": [
+   {
+    "id": "video-13",
+    "heure": "7 h 15"
+   },
+   {
+    "id": "court-24",
+    "heure": "8 h 30"
+   },
+   {
+    "id": "post-34",
+    "heure": "12 h 15"
+   },
+   {
+    "id": "court-25",
+    "heure": "13 h 15"
+   },
+   {
+    "id": "video-14",
+    "heure": "17 h"
+   },
+   {
+    "id": "post-12",
+    "heure": "18 h 30"
+   },
+   {
+    "id": "court-52",
+    "heure": "20 h"
+   },
+   {
+    "id": "court-26",
+    "heure": "21 h 30"
+   }
+  ]
+ },
+ {
+  "jour": "Jour 10",
+  "items": [
+   {
+    "id": "court-65",
+    "heure": "7 h 15"
+   },
+   {
+    "id": "court-72",
+    "heure": "8 h 30"
+   },
+   {
+    "id": "post-24",
+    "heure": "12 h 15"
+   },
+   {
+    "id": "court-27",
+    "heure": "13 h 15"
+   },
+   {
+    "id": "video-22",
+    "heure": "17 h"
+   },
+   {
+    "id": "court-28",
+    "heure": "18 h 30"
+   },
+   {
+    "id": "post-5",
+    "heure": "20 h"
+   },
+   {
+    "id": "video-12",
+    "heure": "21 h 30"
+   }
+  ]
+ },
+ {
+  "jour": "Jour 11",
+  "items": [
+   {
+    "id": "court-53",
+    "heure": "7 h 15"
+   },
+   {
+    "id": "court-29",
+    "heure": "8 h 30"
+   },
+   {
+    "id": "post-27",
+    "heure": "12 h 15"
+   },
+   {
+    "id": "court-66",
+    "heure": "13 h 15"
+   },
+   {
+    "id": "court-30",
+    "heure": "17 h"
+   },
+   {
+    "id": "video-16",
+    "heure": "18 h 30"
+   },
+   {
+    "id": "court-73",
+    "heure": "20 h"
+   },
+   {
+    "id": "post-37",
+    "heure": "21 h 30"
+   }
+  ]
+ },
+ {
+  "jour": "Jour 12",
+  "items": [
+   {
+    "id": "court-31",
+    "heure": "7 h 15"
+   },
+   {
+    "id": "court-54",
+    "heure": "8 h 30"
+   },
+   {
+    "id": "post-15",
+    "heure": "12 h 15"
+   },
+   {
+    "id": "court-32",
+    "heure": "13 h 15"
+   },
+   {
+    "id": "video-18",
+    "heure": "17 h"
+   },
+   {
+    "id": "court-67",
+    "heure": "18 h 30"
+   },
+   {
+    "id": "court-33",
+    "heure": "20 h"
+   },
+   {
+    "id": "post-22",
+    "heure": "21 h 30"
+   }
+  ]
+ },
+ {
+  "jour": "Jour 13",
+  "items": [
+   {
+    "id": "video-20",
+    "heure": "7 h 15"
+   },
+   {
+    "id": "court-34",
+    "heure": "8 h 30"
+   },
+   {
+    "id": "post-6",
+    "heure": "12 h 15"
+   },
+   {
+    "id": "court-55",
+    "heure": "13 h 15"
+   },
+   {
+    "id": "court-74",
+    "heure": "17 h"
+   },
+   {
+    "id": "court-35",
+    "heure": "18 h 30"
+   },
+   {
+    "id": "video-15",
+    "heure": "20 h"
+   },
+   {
+    "id": "post-26",
+    "heure": "21 h 30"
+   }
+  ]
+ },
+ {
+  "jour": "Jour 14",
+  "items": [
+   {
+    "id": "court-36",
+    "heure": "7 h 15"
+   },
+   {
+    "id": "court-68",
+    "heure": "8 h 30"
+   },
+   {
+    "id": "post-13",
+    "heure": "12 h 15"
+   },
+   {
+    "id": "court-37",
+    "heure": "13 h 15"
+   },
+   {
+    "id": "video-19",
+    "heure": "17 h"
+   },
+   {
+    "id": "court-56",
+    "heure": "18 h 30"
+   },
+   {
+    "id": "post-23",
+    "heure": "20 h"
+   },
+   {
+    "id": "court-38",
+    "heure": "21 h 30"
+   }
+  ]
+ },
+ {
+  "jour": "Jour 15",
+  "items": [
+   {
+    "id": "court-75",
+    "heure": "7 h 15"
+   },
+   {
+    "id": "video-21",
+    "heure": "8 h 30"
+   },
+   {
+    "id": "court-39",
+    "heure": "12 h 15"
+   },
+   {
+    "id": "post-7",
+    "heure": "13 h 15"
+   },
+   {
+    "id": "court-69",
+    "heure": "17 h"
+   },
+   {
+    "id": "court-40",
+    "heure": "18 h 30"
+   },
+   {
+    "id": "court-57",
+    "heure": "20 h"
+   },
+   {
+    "id": "post-14",
+    "heure": "21 h 30"
+   }
+  ]
+ },
+ {
+  "jour": "Jour 16",
+  "items": [
+   {
+    "id": "video-17",
+    "heure": "7 h 15"
+   },
+   {
+    "id": "court-41",
+    "heure": "8 h 30"
+   },
+   {
+    "id": "post-38",
+    "heure": "12 h 15"
+   },
+   {
+    "id": "court-42",
+    "heure": "13 h 15"
+   },
+   {
+    "id": "video-23",
+    "heure": "17 h"
+   },
+   {
+    "id": "court-76",
+    "heure": "18 h 30"
+   },
+   {
+    "id": "post-16",
+    "heure": "20 h"
+   },
+   {
+    "id": "court-70",
+    "heure": "21 h 30"
+   }
+  ]
+ },
+ {
+  "jour": "Jour 17",
+  "items": [
+   {
+    "id": "court-43",
+    "heure": "7 h 15"
+   },
+   {
+    "id": "court-58",
+    "heure": "8 h 30"
+   },
+   {
+    "id": "video-24",
+    "heure": "12 h 15"
+   },
+   {
+    "id": "post-8",
+    "heure": "13 h 15"
+   },
+   {
+    "id": "court-44",
+    "heure": "17 h"
+   }
+  ]
+ }
+]

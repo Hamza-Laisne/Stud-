@@ -1,0 +1,444 @@
+[
+ {
+  "nom": "17-zero-pair",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "6e à 3e",
+  "texte": "0 est un nombre pair."
+ },
+ {
+  "nom": "18-carre-rectangle",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "6e à 4e",
+  "texte": "Un carré est un rectangle."
+ },
+ {
+  "nom": "19-diviser-demi",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "6e à 4e",
+  "texte": "Diviser par 0,5, c’est multiplier par 2."
+ },
+ {
+  "nom": "20-un-tiers",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "5e à 3e",
+  "texte": "1/3 = 0,33"
+ },
+ {
+  "nom": "21-moitie-puissance",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "4e à terminale",
+  "texte": "La moitié de 2¹⁰, c’est 2⁵."
+ },
+ {
+  "nom": "22-pourcent-inverse",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "5e à terminale",
+  "texte": "30 % de 50, c’est 50 % de 30."
+ },
+ {
+  "nom": "23-angles-obtus",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "5e à 3e",
+  "texte": "Un triangle peut avoir deux angles obtus."
+ },
+ {
+  "nom": "24-racine-somme",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "3e à terminale",
+  "texte": "√(9 + 16) = 3 + 4"
+ },
+ {
+  "nom": "25-coefficient",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "4e à terminale",
+  "texte": "Multiplier par 1,2, c’est augmenter de 20 %."
+ },
+ {
+  "nom": "26-deux-heures-et-demie",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "6e à 4e",
+  "texte": "2,5 h = 2 h 50 min"
+ },
+ {
+  "nom": "27-x-carre",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "4e à 2nde",
+  "texte": "x² = 2x"
+ },
+ {
+  "nom": "28-deux-negatifs",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "4e à 3e",
+  "texte": "Négatif × négatif = positif"
+ },
+ {
+  "nom": "29-pile-face",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "5e à 2nde",
+  "texte": "5 fois pile de suite : face a plus de chances."
+ },
+ {
+  "nom": "30-derivee-produit",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "1re et terminale",
+  "texte": "(uv)′ = u′v′"
+ },
+ {
+  "nom": "31-exp-zero",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "1re et terminale",
+  "texte": "e⁰ = 0"
+ },
+ {
+  "nom": "32-ln-somme",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "Terminale",
+  "texte": "ln(a + b) = ln(a) + ln(b)"
+ },
+ {
+  "nom": "33-suite-croissante",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "1re et terminale",
+  "texte": "Une suite croissante tend toujours vers +∞."
+ },
+ {
+  "nom": "34-kilo-plumes",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "Collège",
+  "texte": "1 kg de plumes a la même masse que 1 kg de plomb."
+ },
+ {
+  "nom": "35-son-vide",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "4e à 2nde",
+  "texte": "On entend une explosion dans l’espace."
+ },
+ {
+  "nom": "36-eclair-tonnerre",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "4e à 2nde",
+  "texte": "Dans l’air, la lumière va plus vite que le son."
+ },
+ {
+  "nom": "37-glace-flotte",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "Collège",
+  "texte": "En gelant, l’eau prend plus de place."
+ },
+ {
+  "nom": "38-metal-froid",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "Collège et lycée",
+  "texte": "Dans une pièce, le métal est plus froid que le bois."
+ },
+ {
+  "nom": "39-atome-vide",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "3e à terminale",
+  "texte": "Un atome est surtout fait de vide."
+ },
+ {
+  "nom": "40-serie-grille",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "5e à 3e",
+  "texte": "En série, si une lampe grille, tout s’éteint."
+ },
+ {
+  "nom": "41-ph-acide",
+  "type": "vf",
+  "mat": "Chimie",
+  "niv": "4e à 3e",
+  "texte": "Une solution acide a un pH plus grand que 7."
+ },
+ {
+  "nom": "42-sucre-dissous",
+  "type": "vf",
+  "mat": "Chimie",
+  "niv": "5e à 3e",
+  "texte": "Le sucre dissous n’a plus de masse."
+ },
+ {
+  "nom": "43-freinage",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "3e à terminale",
+  "texte": "Vitesse × 2 : distance de freinage × 2."
+ },
+ {
+  "nom": "44-cation",
+  "type": "vf",
+  "mat": "Chimie",
+  "niv": "3e à 2nde",
+  "texte": "Un ion positif a perdu des électrons."
+ },
+ {
+  "nom": "45-fractions",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "5e à 3e",
+  "texte": "Le plus grand ?",
+  "a": "3/4",
+  "b": "5/7"
+ },
+ {
+  "nom": "46-puissances",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "4e à terminale",
+  "texte": "Le plus grand ?",
+  "a": "2¹⁰",
+  "b": "10³"
+ },
+ {
+  "nom": "47-demi-carre",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "4e à 2nde",
+  "texte": "Le plus grand ?",
+  "a": "0,5²",
+  "b": "0,5"
+ },
+ {
+  "nom": "48-sept-fois-huit",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "6e à terminale",
+  "texte": "7 × 8 ?",
+  "a": "54",
+  "b": "56"
+ },
+ {
+  "nom": "49-negatifs",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "5e à 4e",
+  "texte": "Le plus grand ?",
+  "a": "−7",
+  "b": "−3"
+ },
+ {
+  "nom": "50-pizza",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "3e à 2nde",
+  "texte": "Le plus à manger ?",
+  "a": "1 pizza de 30 cm",
+  "b": "2 pizzas de 20 cm"
+ },
+ {
+  "nom": "51-soldes",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "3e à terminale",
+  "texte": "Le moins cher ?",
+  "a": "−50 %",
+  "b": "−30 % puis −30 %"
+ },
+ {
+  "nom": "52-vitesses",
+  "type": "duel",
+  "mat": "Physique",
+  "niv": "4e à 2nde",
+  "texte": "Le plus rapide ?",
+  "a": "36 km/h",
+  "b": "12 m/s"
+ },
+ {
+  "nom": "53-durees",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "6e à 4e",
+  "texte": "Le plus long ?",
+  "a": "1 h 20",
+  "b": "1,3 h"
+ },
+ {
+  "nom": "54-tiers",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "6e à 4e",
+  "texte": "Le plus grand ?",
+  "a": "1/3",
+  "b": "0,3"
+ },
+ {
+  "nom": "55-racine-deux",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "3e à 2nde",
+  "texte": "Le plus grand ?",
+  "a": "√2",
+  "b": "1,4"
+ },
+ {
+  "nom": "56-eau-huile",
+  "type": "duel",
+  "mat": "Physique",
+  "niv": "5e à 3e",
+  "texte": "Plus grande masse ?",
+  "a": "1 L d’eau",
+  "b": "1 L d’huile"
+ },
+ {
+  "nom": "57-kelvin",
+  "type": "duel",
+  "mat": "Physique",
+  "niv": "Lycée",
+  "texte": "Le plus chaud ?",
+  "a": "0 °C",
+  "b": "0 K"
+ },
+ {
+  "nom": "58-pourcents",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "5e à 2nde",
+  "texte": "Le plus grand ?",
+  "a": "5 % de 200",
+  "b": "20 % de 60"
+ },
+ {
+  "nom": "59-fois-onze",
+  "type": "astuce",
+  "mat": "Maths",
+  "niv": "6e à 3e",
+  "texte": "Multiplier par 11 de tête, en 3 étapes"
+ },
+ {
+  "nom": "60-quinze-pour-cent",
+  "type": "astuce",
+  "mat": "Maths",
+  "niv": "5e à terminale",
+  "texte": "Calculer 15 % de tête"
+ },
+ {
+  "nom": "61-divisible-trois",
+  "type": "astuce",
+  "mat": "Maths",
+  "niv": "6e à 3e",
+  "texte": "Savoir en 5 secondes si un nombre est divisible par 3"
+ },
+ {
+  "nom": "62-fois-vingt-cinq",
+  "type": "astuce",
+  "mat": "Maths",
+  "niv": "6e à 3e",
+  "texte": "Multiplier par 25 de tête"
+ },
+ {
+  "nom": "63-carre-cinq",
+  "type": "astuce",
+  "mat": "Maths",
+  "niv": "4e à terminale",
+  "texte": "Calculer 35² de tête"
+ },
+ {
+  "nom": "64-kmh-ms",
+  "type": "astuce",
+  "mat": "Physique",
+  "niv": "4e à 2nde",
+  "texte": "Passer des km/h aux m/s sans se tromper"
+ },
+ {
+  "nom": "65-soh-cah-toa",
+  "type": "astuce",
+  "mat": "Maths",
+  "niv": "3e",
+  "texte": "SOH CAH TOA : le mot à écrire en haut de ta copie"
+ },
+ {
+  "nom": "66-verifier-equation",
+  "type": "astuce",
+  "mat": "Maths",
+  "niv": "4e à 2nde",
+  "texte": "Vérifier son équation en 10 secondes"
+ },
+ {
+  "nom": "67-isoler",
+  "type": "astuce",
+  "mat": "Physique",
+  "niv": "4e à terminale",
+  "texte": "Isoler une grandeur dans une formule"
+ },
+ {
+  "nom": "68-unites",
+  "type": "astuce",
+  "mat": "Physique",
+  "niv": "3e à terminale",
+  "texte": "Vérifier une formule avec les unités"
+ },
+ {
+  "nom": "69-vingt-minutes",
+  "type": "astuce",
+  "mat": "Méthode",
+  "niv": "Collège et lycée",
+  "texte": "Contrôle demain : 20 minutes bien utilisées"
+ },
+ {
+  "nom": "70-bloque",
+  "type": "astuce",
+  "mat": "Méthode",
+  "niv": "Collège et lycée",
+  "texte": "Que faire quand tu bloques en plein contrôle"
+ },
+ {
+  "nom": "71-parents-devoirs",
+  "type": "parents",
+  "texte": "Les devoirs durent toute la soirée ? 4 choses simples à essayer.",
+  "prix": 25
+ },
+ {
+  "nom": "72-parents-choisir",
+  "type": "parents",
+  "texte": "Vous cherchez un prof particulier ? 4 questions à poser avant de choisir.",
+  "prix": 25
+ },
+ {
+  "nom": "73-parents-credit",
+  "type": "parents",
+  "texte": "Le crédit d’impôt pour les cours à domicile, sans attendre un an.",
+  "prix": 25
+ },
+ {
+  "nom": "74-parents-fratrie",
+  "type": "parents",
+  "texte": "Deux enfants à la maison ? La formule fratrie, c’est une séance pour les deux.",
+  "prix": 35
+ },
+ {
+  "nom": "75-parents-nul",
+  "type": "parents",
+  "texte": "« Je suis nul en maths. » Que répondre à votre enfant ?",
+  "prix": 25
+ },
+ {
+  "nom": "76-parents-brevet-blanc",
+  "type": "parents",
+  "texte": "Le brevet blanc approche ? Le plan de la semaine, à faire avec votre enfant.",
+  "prix": 25
+ }
+]

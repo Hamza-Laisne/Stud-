@@ -1,6 +1,6 @@
 # Réseaux sociaux : lancement et routine
 
-> Tout est prêt : 78 publications (37 posts, 40 vidéos, 1 story), avec leur légende. L’ordre est dans [`lancement/PLAN.md`](lancement/PLAN.md), les légendes dans `lancement/publications.json`. Rien n’est publié sans Hamza.
+> Tout est prêt : 138 publications (37 posts, 100 vidéos, 1 story), avec leur légende. L’ordre est dans [`lancement/PLAN.md`](lancement/PLAN.md), les légendes dans `lancement/publications.json`. Rien n’est publié sans Hamza.
 > Pour modifier une légende ou l’ordre : `outils/pack-lancement.py`, puis `python3 marketing/outils/pack-lancement.py`.
 
 ## 1. Créer les comptes
@@ -21,11 +21,12 @@
 
 ## 2. Le rythme
 
-- **Jour 1** : 9 publications, en trois fois (matin, midi, soir). Le profil est rempli dès le premier visiteur.
-- **Jours 2 à 24** : 3 par jour, puis 2 les cinq derniers jours.
+- **TikTok, mode intensif** : 8 publications par jour, les 100 vidéos et les posts en mode photo. Voir [`lancement/PLAN-TIKTOK.md`](lancement/PLAN-TIKTOK.md).
+- **Instagram et Facebook, jour 1** : 9 publications, en trois fois (matin, midi, soir). Le profil est rempli dès le premier visiteur.
+- **Instagram et Facebook, ensuite** : un post et une ou deux vidéos par jour. 48 des 100 vidéos, pas toutes.
 - **Publications à date fixe** (sprint de janvier, stage d’hiver, Parcoursup, épreuve anticipée) : à glisser pendant leur période.
-- Les vidéos vont partout (Instagram, TikTok, YouTube Shorts, Facebook). Les posts vont sur Instagram et Facebook, et sur TikTok en mode photo.
-- Un compte neuf qui publie des dizaines de contenus d’un coup risque d’être bridé : on garde ce rythme, sans outil d’abonnement ou de « j’aime » automatique.
+- YouTube Shorts : les mêmes vidéos, dans l’ordre de TikTok.
+- Un compte neuf qui publie des dizaines de contenus d’un coup risque d’être bridé : on espace dans la journée, sans outil d’abonnement ou de « j’aime » automatique.
 - Épingler : Présentation, 25 € de l’heure, Ce que vous voyez après chaque cours.
 - Chaque soir, 10 minutes : répondre aux commentaires (sans donner la réponse des défis) et aux messages.
 

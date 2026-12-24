@@ -27,21 +27,21 @@ section{padding-block:32px}.c{background:var(--f);border:3px solid var(--n);bord
 .a{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}.g .c{margin:0}
 #dit{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--n);color:#fff;padding:12px 18px;border-radius:12px;font-weight:600;max-width:90vw}
 @media(min-width:860px){#jours .c{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:26px;grid-template-rows:auto auto 1fr}.haut{grid-column:1/-1}#jours .m{grid-row:2/4}#jours .t{margin-top:14px;max-height:270px}}
-section{scroll-margin-top:56px}
+section,#jours{scroll-margin-top:56px}
 [hidden]{display:none!important}ol{margin:14px 0 0;padding-left:22px}li{margin-top:6px}
 </style></head><body>
 <header class="tete"><div class="w"><span class="logo">__LOGO__</span><h1>Tout est prêt à publier.</h1><p>Pour chaque publication : enregistre les fichiers, copie la légende, publie, coche. Seul toi vois cette page.</p><div class="barre"><i id="pr"></i></div><p id="nb"></p></div></header>
-<nav><div class="w"><a href="#comptes">Comptes</a><button id="fr" aria-pressed="false">À faire</button><button id="fv" aria-pressed="false">Vidéos</button><button id="fp" aria-pressed="false">Posts</button><a href="#adate">À date fixe</a></div></nav>
+<nav><div class="w"><button id="rt" aria-pressed="true">TikTok</button><button id="ri" aria-pressed="false">Instagram et Facebook</button><a href="#comptes">Comptes</a><button id="fr" aria-pressed="false">À faire</button><button id="fv" aria-pressed="false">Vidéos</button><button id="fp" aria-pressed="false">Posts</button></div></nav>
 <main class="w">
 <section id="comptes"><h2>D’abord, les comptes</h2>
-<ol><li>Même nom partout : <b>studplus.fr</b>. S’il est pris : <b>studplus.cours</b>.</li><li>Instagram et Facebook en compte professionnel, catégorie « Professeur particulier » ou « Éducation ».</li><li>Jour 1 : les 9 publications, en trois fois dans la journée. Ensuite, 2 ou 3 par jour, dans l’ordre.</li><li>Les vidéos vont sur Instagram, TikTok, YouTube Shorts et Facebook. Les posts en images : Instagram et Facebook, et TikTok en mode photo.</li><li>Épingle ces 3 posts sur Instagram : Présentation, 25 € de l’heure, Ce que vous voyez après chaque cours.</li></ol>
+<ol><li>Même nom partout : <b>studplus.fr</b>. S’il est pris : <b>studplus.cours</b>.</li><li>Instagram et Facebook en compte professionnel, catégorie « Professeur particulier » ou « Éducation ».</li><li>TikTok, mode intensif : 8 publications par jour, les 100 vidéos et les posts en mode photo. Respecte les heures, ne lâche pas tout d’un coup.</li><li>Instagram et Facebook : 9 publications le jour 1, en trois fois, puis un post et une ou deux vidéos par jour. Il y a 48 des 100 vidéos, pas toutes.</li><li>YouTube Shorts : mets-y les mêmes vidéos, dans l’ordre de TikTok.</li><li>Épingle ces 3 posts sur Instagram : Présentation, 25 € de l’heure, Ce que vous voyez après chaque cours.</li></ol>
 <div class="g" id="bio" style="margin-top:20px"></div></section>
 <div id="jours"></div></main><div id="dit" role="status" hidden></div>
 <script src="fflate.js"></script>
 <script>{
-const J=__DATA__,B=__BIOS__,CLE='studplus-lancement-1';
+const I=__DATA__,K=__TIKTOK__,B=__BIOS__,CLE='studplus-lancement-1';
 const $=i=>document.getElementById(i),E=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
-let fait={};try{fait=JSON.parse(localStorage.getItem(CLE))||{}}catch{}
+const T=Object.fromEntries(I.f.map(i=>[i.id,i])),plan=(P,p)=>P.map(d=>({j:d.j,i:d.i.map(([id,h])=>({...T[id],h,k:p+id}))})),R={i:plan(I.i,''),t:plan(K,'tt-')};let J=R.t;const cle=i=>i.k||i.id;let fait={};try{fait=JSON.parse(localStorage.getItem(CLE))||{}}catch{}
 let min;const dit=t=>{$('dit').textContent=t;$('dit').hidden=false;clearTimeout(min);min=setTimeout(()=>$('dit').hidden=true,3500)};
 const copier=async t=>{try{await navigator.clipboard.writeText(t);dit('Copié.')}catch{dit('Copie refusée : sélectionne le texte à la main.')}};
 let dl=null;if(self.claude?.use)claude.use('downloads').then(d=>{dl=d;document.body.classList.toggle('sd',!d)});
@@ -50,14 +50,15 @@ const lire=async f=>{const r=await fetch(f);if(!r.ok)throw Error(f);return r.blo
 const un=f=>async()=>{dit('Préparation…');try{await sauver(f.split('/').pop(),await lire(f))}catch{dit('Fichier non chargé. Réessaie.')}};
 const lot=i=>async()=>{dit('Préparation…');try{const z={};for(const f of i.f)z[f.split('/').pop()]=new Uint8Array(await(await lire(f)).arrayBuffer());await sauver(i.id+'.zip',new Blob([fflate.zipSync(z,{level:0})]))}catch{dit('Fichiers non chargés. Réessaie.')}};
 const media=(f,p)=>{const v=f.endsWith('.mp4');return E('figure',{className:v||p==='v'?'v':''},v?E('video',{src:f,poster:p,controls:true,preload:'none',playsInline:true}):E('img',{src:f,loading:'lazy',alt:''}),E('button',{type:'button',textContent:v?'Enregistrer la vidéo':'Enregistrer',onclick:un(f)}))};
-const compte=()=>{const n=J.flatMap(j=>j.i),k=n.filter(i=>fait[i.id]).length;$('pr').style.width=100*k/n.length+'%';$('nb').textContent=k+' sur '+n.length+' publiées'};
+const compte=()=>{const n=J.flatMap(j=>j.i),k=n.filter(i=>fait[cle(i)]).length;$('pr').style.width=100*k/n.length+'%';$('nb').textContent=k+' sur '+n.length+(J===R.t?' publiées sur TikTok':' publiées sur Instagram et Facebook')};
 for(const b of B){const c=E('article',{className:'c'},E('h3',{textContent:b.n}));if(b.t)c.append(E('p',{className:'t',textContent:b.t,style:'margin-top:12px'}),E('div',{className:'a'},E('button',{type:'button',className:'p',textContent:'Copier',onclick:()=>copier(b.t)})));if(b.f)c.append(E('div',{className:'m'},...b.f.map(f=>media(f))));$('bio').append(c)}
-J.forEach((j,x)=>{const s=E('section',{id:j.j==='À date'?'adate':'jour-'+(x+1)},E('h2',{textContent:j.j==='À date'?'À date fixe':j.j}));if(j.j==='À date')s.append(E('p',{textContent:'À glisser dans le planning pendant la période indiquée, pas après.'}));
-for(const i of j.i){const v=i.g==='video',k=E('input',{type:'checkbox',id:'k-'+i.id,checked:!!fait[i.id]}),c=E('article',{className:'c'+(fait[i.id]?' ok':'')});c.dataset.g=i.g;c.dataset.k=i.id;
-k.onchange=()=>{fait[i.id]=k.checked;c.classList.toggle('ok',k.checked);try{localStorage.setItem(CLE,JSON.stringify(fait))}catch{}compte()};
+const dessine=()=>{$('jours').replaceChildren();J.forEach((j,x)=>{const s=E('section',{id:j.j==='À date'?'adate':'jour-'+(x+1)},E('h2',{textContent:j.j==='À date'?'À date fixe':j.j}));if(j.j==='À date')s.append(E('p',{textContent:'À glisser dans le planning pendant la période indiquée, pas après.'}));
+for(const i of j.i){const v=i.g==='video',k=E('input',{type:'checkbox',id:'k-'+cle(i),checked:!!fait[cle(i)]}),c=E('article',{className:'c'+(fait[cle(i)]?' ok':'')});c.dataset.g=i.g;c.dataset.k=cle(i);
+k.onchange=()=>{fait[cle(i)]=k.checked;c.classList.toggle('ok',k.checked);try{localStorage.setItem(CLE,JSON.stringify(fait))}catch{}compte()};
 c.append(E('div',{className:'haut'},E('div',{},E('h3',{textContent:i.t}),E('small',{textContent:i.h+' · '+(v?'vidéo':i.f.length>1?'carrousel de '+i.f.length+' images':'image')+' · pour les '+i.p})),E('label',{},k,'Publié')),
 E('div',{className:'m',tabIndex:0},...(v?[media(i.f[0],i.f[1]),media(i.f[1],'v')]:i.f.map(f=>media(f)))),E('p',{className:'t',textContent:i.x,tabIndex:0}),
-E('div',{className:'a'},E('button',{type:'button',className:'p',textContent:'Copier la légende',onclick:()=>copier(i.x)}),...(i.f.length>1&&!v?[E('button',{type:'button',textContent:'Tout en .zip',onclick:lot(i)})]:[])));s.append(c)}$('jours').append(s)});
+E('div',{className:'a'},E('button',{type:'button',className:'p',textContent:'Copier la légende',onclick:()=>copier(i.x)}),...(i.f.length>1&&!v?[E('button',{type:'button',textContent:'Tout en .zip',onclick:lot(i)})]:[])));s.append(c)}$('jours').append(s)})};
 const F={r:false,g:null},filtre=()=>{for(const c of document.querySelectorAll('#jours .c'))c.hidden=(F.r&&fait[c.dataset.k])||(F.g&&c.dataset.g!==F.g)||false;for(const s of document.querySelectorAll('#jours section'))s.hidden=!s.querySelector('.c:not([hidden])');$('fr').ariaPressed=F.r;$('fv').ariaPressed=F.g==='video';$('fp').ariaPressed=F.g==='post'};
-$('fr').onclick=()=>{F.r=!F.r;filtre()};$('fv').onclick=()=>{F.g=F.g==='video'?null:'video';filtre()};$('fp').onclick=()=>{F.g=F.g==='post'?null:'post';filtre()};compte();
+const reseau=r=>{J=R[r];$('rt').ariaPressed=r==='t';$('ri').ariaPressed=r==='i';dessine();compte();filtre()};$('rt').onclick=()=>{reseau('t');$('jours').scrollIntoView()};$('ri').onclick=()=>{reseau('i');$('jours').scrollIntoView()};
+$('fr').onclick=()=>{F.r=!F.r;filtre()};$('fv').onclick=()=>{F.g=F.g==='video'?null:'video';filtre()};$('fp').onclick=()=>{F.g=F.g==='post'?null:'post';filtre()};reseau('t');
 }</script></body></html>
