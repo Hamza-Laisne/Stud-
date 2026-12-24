@@ -100,8 +100,8 @@ for k, x in enumerate(S2):
 SER = json.load(open(f'{R}/lancement/series.json')); num = {}
 for x in SER:
     n = '-'.join(x['nom'].split('-')[:2]); pc = x['mat'] != 'Maths'; m = 'physique-chimie' if pc else 'maths'
-    quoi = dict(vf='4 vrai ou faux', duel='4 duels A ou B', mix='4 pièges')[x['type']]; num[quoi, m] = num.get((quoi, m), 0) + 1
-    pub(n, f"{quoi} · {m} (n° {num[quoi, m]})", f"{quoi} de {m}, niveau {x['niv']}. Tu fais 4 sur 4 ?\n\n" + '\n'.join(f'{k + 1}. {q}' for k, q in enumerate(x['q'])) + f"\n\n{COURT}",
+    quoi = dict(vf='4 vrai ou faux', duel='4 duels A ou B', mix='4 questions')[x['type']]; num[quoi, m] = num.get((quoi, m), 0) + 1
+    pub(n, f"{quoi} · {m} (n° {num[quoi, m]})", f"{quoi} de {m}, niveau {x['classe']}. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n" + '\n'.join(f'{k + 1}. {q}' for k, q in enumerate(x['q'])) + f"\n\n{COURT}",
         f"{'physiquechimie' if pc else 'maths'} {'lycee' if x['niv'] == 'lycée' else 'college'} {dict(vf='vraioufaux', duel='defi', mix='quiz')[x['type']]} revisions", 'élèves', v_medias(x['nom']), 'video')
 RESERVE = [f'court-{n:02d}' for n in range(1, 13)] + ['court-' + x['nom'].split('-')[0] for x in S2 if x['type'] in ('vf', 'duel')]
 assert len(RESERVE) == 130

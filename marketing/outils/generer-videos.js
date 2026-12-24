@@ -13,8 +13,8 @@ const VOIX_DEBUT = 0.15;
 const MUSIQUE = ''; // pas de musique (choix de Hamza). Une musique reste dispo : '../audio/musique-quiz.mp3'
 const THINK = 5;     // temps pour répondre (compte à rebours 5 → 1)
 const SEG = 11.6;    // durée d'un défi : question, 5 s de réflexion, puis ~4,8 s de correction (voix + explication)
-const OUTRO = 2.1;   // question finale parlée : « Combien avez-vous eu de bonnes réponses ? »
-const VOIX_FIN = '../audio/voix-fin-courte.mp3';
+const OUTRO = 4.4;   // question finale parlée : « Combien avez-vous eu de bonnes réponses ? Dites-le-nous en commentaire ! »
+const VOIX_FIN = '../audio/voix-fin-a.mp3';
 // « La bonne réponse, c'est la A / B / C ! » : 3 prises réutilisées dans toutes les vidéos.
 const VOIX_REPONSE = (k) => `../audio/voix-reponse-${'abc'[k]}.mp3`;
 const VOIX_REPONSE_DELAI = 0.35; // après le passage au vert, pour laisser sonner le « ding »
@@ -496,7 +496,7 @@ ${couverture(v)}
 </section>
 ${segs}
 <section class="outro" style="animation:show .01s ${f(tO)}s both">
-  <p class="big" style="top:520px"><span style="animation:up .35s ${f(tO + 0.25)}s both">Combien de</span><span style="animation:up .35s ${f(tO + 0.95)}s both">bonnes</span><span style="animation:up .35s ${f(tO + 1.2)}s both">réponses&nbsp;?</span></p>
+  <p class="big" style="top:520px"><span style="animation:up .35s ${f(tO + 0.25)}s both">Combien de</span><span style="animation:up .35s ${f(tO + 0.95)}s both">bonnes</span><span style="animation:up .35s ${f(tO + 1.2)}s both">réponses&nbsp;?</span><span style="animation:up .4s ${f(tO + 2.2)}s both;font-size:76px;letter-spacing:-.02em;margin-top:44px"><em>Dites-le-nous en commentaire.</em></span></p>
 </section>
 </body>
 </html>

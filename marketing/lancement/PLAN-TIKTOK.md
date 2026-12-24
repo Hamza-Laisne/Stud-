@@ -121,89 +121,89 @@
 
 ## Jour 10
 
-- **7 h 15** · 4 pièges · maths (n° 1) (`serie-32`)
+- **7 h 15** · 4 questions · maths (n° 1) (`serie-32`)
 - **8 h 30** · Quiz maths · 3e (n° 3) (`video-28`)
-- **10 h** · 4 pièges · maths (n° 2) (`serie-33`)
+- **10 h** · 4 questions · maths (n° 2) (`serie-33`)
 - **12 h 15** · Le parrainage (`post-5`)
 - **13 h 30** · Quiz physique-chimie · seconde (n° 3) (`video-34`)
-- **16 h** · 4 pièges · physique-chimie (n° 1) (`serie-50`)
+- **16 h** · 4 questions · physique-chimie (n° 1) (`serie-50`)
 - **17 h 15** · Parents : Le crédit d’impôt pour les cours à domicile, sans attendre un an (`court-73`)
 - **18 h 30** · Quiz maths · première (n° 3) (`video-30`)
 - **20 h** · L'escalier des unités (`post-27`)
-- **21 h 30** · 4 pièges · maths (n° 3) (`serie-34`)
+- **21 h 30** · 4 questions · maths (n° 3) (`serie-34`)
 
 ## Jour 11
 
 - **7 h 15** · Quiz maths · 5e (n° 3) (`video-26`)
-- **8 h 30** · 4 pièges · maths (n° 4) (`serie-35`)
+- **8 h 30** · 4 questions · maths (n° 4) (`serie-35`)
 - **10 h** · Défi probabilités : le dé (`post-37`)
 - **12 h 15** · Quiz physique-chimie · 4e (n° 3) (`video-32`)
 - **13 h 30** · Astuce : Vérifier son équation en 10 secondes (`court-66`)
-- **16 h** · 4 pièges · maths (n° 5) (`serie-36`)
+- **16 h** · 4 questions · maths (n° 5) (`serie-36`)
 - **17 h 15** · Quiz maths · terminale (n° 3) (`video-31`)
-- **18 h 30** · 4 pièges · physique-chimie (n° 2) (`serie-51`)
+- **18 h 30** · 4 questions · physique-chimie (n° 2) (`serie-51`)
 - **20 h** · La copie corrigée : (x + 3)² (`post-15`)
 - **21 h 30** · Quiz physique-chimie · première (n° 3) (`video-35`)
 
 ## Jour 12
 
-- **7 h 15** · 4 pièges · maths (n° 6) (`serie-37`)
+- **7 h 15** · 4 questions · maths (n° 6) (`serie-37`)
 - **8 h 30** · Astuce : Isoler une grandeur dans une formule (`court-67`)
 - **10 h** · La plume et la boule de bowling (`post-22`)
-- **12 h 15** · 4 pièges · maths (n° 7) (`serie-38`)
+- **12 h 15** · 4 questions · maths (n° 7) (`serie-38`)
 - **13 h 30** · Quiz maths · 6e (n° 3) (`video-25`)
-- **16 h** · 4 pièges · maths (n° 8) (`serie-39`)
+- **16 h** · 4 questions · maths (n° 8) (`serie-39`)
 - **17 h 15** · Quiz physique-chimie · terminale (n° 3) (`video-36`)
 - **18 h 30** · 3 erreurs en physique-chimie (`post-6`)
 - **20 h** · Parents : Deux enfants à la maison ? La formule fratrie, c’est une séance pour les deux (`court-74`)
-- **21 h 30** · 4 pièges · physique-chimie (n° 3) (`serie-52`)
+- **21 h 30** · 4 questions · physique-chimie (n° 3) (`serie-52`)
 
 ## Jour 13
 
 - **7 h 15** · Quiz maths · 4e (n° 4) (`video-39`)
-- **8 h 30** · 4 pièges · maths (n° 9) (`serie-40`)
+- **8 h 30** · 4 questions · maths (n° 9) (`serie-40`)
 - **10 h** · Fiche dérivées (`post-26`)
 - **12 h 15** · Quiz physique-chimie · 3e (n° 4) (`video-45`)
-- **13 h 30** · 4 pièges · maths (n° 10) (`serie-41`)
+- **13 h 30** · 4 questions · maths (n° 10) (`serie-41`)
 - **16 h** · Astuce : Vérifier une formule avec les unités (`court-68`)
 - **17 h 15** · Quiz maths · seconde (n° 4) (`video-41`)
 - **18 h 30** · L’énigme de la semaine : plier une feuille jusqu’à la Lune (`post-13`)
-- **20 h** · 4 pièges · maths (n° 11) (`serie-42`)
+- **20 h** · 4 questions · maths (n° 11) (`serie-42`)
 - **21 h 30** · Quiz maths · 3e (n° 4) (`video-40`)
 
 ## Jour 14
 
-- **7 h 15** · 4 pièges · physique-chimie (n° 4) (`serie-53`)
+- **7 h 15** · 4 questions · physique-chimie (n° 4) (`serie-53`)
 - **8 h 30** · (a + b)² (`post-23`)
 - **10 h** · Parents : « Je suis nul en maths. » Que répondre à votre enfant ? (`court-75`)
 - **12 h 15** · Quiz physique-chimie · seconde (n° 4) (`video-46`)
-- **13 h 30** · 4 pièges · maths (n° 12) (`serie-43`)
-- **16 h** · 4 pièges · maths (n° 13) (`serie-44`)
+- **13 h 30** · 4 questions · maths (n° 12) (`serie-43`)
+- **16 h** · 4 questions · maths (n° 13) (`serie-44`)
 - **17 h 15** · Plan de révision des vacances (`post-7`)
 - **18 h 30** · Quiz maths · première (n° 4) (`video-42`)
-- **20 h** · 4 pièges · maths (n° 14) (`serie-45`)
+- **20 h** · 4 questions · maths (n° 14) (`serie-45`)
 - **21 h 30** · Quiz maths · 5e (n° 4) (`video-38`)
 
 ## Jour 15
 
 - **7 h 15** · Astuce : Contrôle demain : 20 minutes bien utilisées (`court-69`)
 - **8 h 30** · L’énigme de la semaine : le Soleil s’éteint (`post-14`)
-- **10 h** · 4 pièges · physique-chimie (n° 5) (`serie-54`)
+- **10 h** · 4 questions · physique-chimie (n° 5) (`serie-54`)
 - **12 h 15** · Quiz physique-chimie · 4e (n° 4) (`video-44`)
-- **13 h 30** · 4 pièges · maths (n° 15) (`serie-46`)
+- **13 h 30** · 4 questions · maths (n° 15) (`serie-46`)
 - **16 h** · Fiche : le pH en une image (`post-38`)
 - **17 h 15** · Quiz maths · terminale (n° 4) (`video-43`)
 - **18 h 30** · Parents : Le brevet blanc approche ? Le plan de la semaine, à faire avec votre enfant (`court-76`)
-- **20 h** · 4 pièges · maths (n° 16) (`serie-47`)
+- **20 h** · 4 questions · maths (n° 16) (`serie-47`)
 - **21 h 30** · Quiz physique-chimie · première (n° 4) (`video-47`)
 
 ## Jour 16
 
-- **7 h 15** · 4 pièges · maths (n° 17) (`serie-48`)
+- **7 h 15** · 4 questions · maths (n° 17) (`serie-48`)
 - **8 h 30** · La copie corrigée : équilibrer une équation (`post-16`)
 - **10 h** · Quiz maths · 6e (n° 4) (`video-37`)
-- **12 h 15** · 4 pièges · physique-chimie (n° 6) (`serie-55`)
+- **12 h 15** · 4 questions · physique-chimie (n° 6) (`serie-55`)
 - **13 h 30** · Astuce : Que faire quand tu bloques en plein contrôle (`court-70`)
 - **16 h** · Fiche : la tangente en 3 lignes (`post-8`)
 - **17 h 15** · Quiz physique-chimie · terminale (n° 4) (`video-48`)
-- **18 h 30** · 4 pièges · maths (n° 18) (`serie-49`)
+- **18 h 30** · 4 questions · maths (n° 18) (`serie-49`)

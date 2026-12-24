@@ -4,6 +4,7 @@
   "type": "vf",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "6e",
   "q": [
    "1 m² = 100 cm²",
    "3,12 est plus grand que 3,9",
@@ -16,6 +17,7 @@
   "type": "vf",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "6e",
   "q": [
    "Diviser par 0,5, c’est multiplier par 2",
    "2,5 h = 2 h 50 min",
@@ -28,10 +30,11 @@
   "type": "vf",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "6e",
   "q": [
-   "Côté du carré × 2 : aire × 2",
-   "π = 3,14",
-   "Deux droites perpendiculaires à une même droite sont parallèles",
+   "On double le côté d’un carré : son aire double",
+   "π est exactement égal à 3,14",
+   "Dans un plan, deux droites perpendiculaires à une même droite sont parallèles",
    "1 km² = 1 000 000 m²"
   ]
  },
@@ -40,10 +43,11 @@
   "type": "vf",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "5e",
   "q": [
    "1 L = 1 dm³",
    "1 est un nombre premier",
-   "1/3 = 0,33",
+   "1/3 est exactement égal à 0,33",
    "30 % de 50, c’est 50 % de 30"
   ]
  },
@@ -52,9 +56,10 @@
   "type": "vf",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "5e",
   "q": [
    "Un triangle peut avoir deux angles obtus",
-   "5 fois pile de suite : face a plus de chances",
+   "Après 5 piles de suite, face a plus de chances de sortir",
    "2 est le seul nombre premier pair",
    "10 % de 10 %, c’est 1 %"
   ]
@@ -64,6 +69,7 @@
   "type": "vf",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "4e",
   "q": [
    "Augmenter de 100 %, c’est doubler",
    "1/2 + 1/3 = 2/5",
@@ -76,10 +82,11 @@
   "type": "vf",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "4e",
   "q": [
    "La moitié de 2¹⁰, c’est 2⁵",
    "Multiplier par 1,2, c’est augmenter de 20 %",
-   "x² = 2x",
+   "x² = 2x pour tout nombre x",
    "Négatif × négatif = positif"
   ]
  },
@@ -88,11 +95,12 @@
   "type": "vf",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "3e",
   "q": [
    "(−1)¹⁰⁰ = 1",
    "La médiane, c’est la moyenne",
    "0 a un inverse",
-   "(a + b)² = a² + b²"
+   "(a + b)² = a² + b² pour tous les nombres a et b"
   ]
  },
  {
@@ -100,10 +108,11 @@
   "type": "vf",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "3e",
   "q": [
-   "√16 = 4 ou −4",
+   "√16 peut être égal à −4",
    "√(9 + 16) = 3 + 4",
-   "Un carré n’est jamais négatif",
+   "Le carré d’un nombre réel n’est jamais négatif",
    "Une fonction affine est toujours croissante"
   ]
  },
@@ -112,10 +121,11 @@
   "type": "vf",
   "mat": "Maths",
   "niv": "lycée",
+  "classe": "1re",
   "q": [
    "P(A ou B) = P(A) + P(B), toujours",
    "0,999… = 1 avec une infinité de 9",
-   "√(x²) = x",
+   "√(x²) = x pour tout nombre x",
    "(uv)′ = u′v′"
   ]
  },
@@ -124,6 +134,7 @@
   "type": "vf",
   "mat": "Maths",
   "niv": "lycée",
+  "classe": "1re",
   "q": [
    "e⁰ = 0",
    "Une suite croissante tend toujours vers +∞",
@@ -136,11 +147,12 @@
   "type": "vf",
   "mat": "Physique-chimie",
   "niv": "collège",
+  "classe": "5e",
   "q": [
    "En série, si une lampe grille, tout s’éteint",
    "Le sucre dissous n’a plus de masse",
    "La Lune produit sa propre lumière",
-   "Le courant sort par la borne + du générateur"
+   "Par convention, le courant sort par la borne + du générateur"
   ]
  },
  {
@@ -148,8 +160,9 @@
   "type": "vf",
   "mat": "Physique-chimie",
   "niv": "collège",
+  "classe": "4e",
   "q": [
-   "Le sucre fond dans l’eau",
+   "Du sucre qui disparaît dans l’eau, c’est une fusion",
    "L’eau bout toujours à 100 °C",
    "1 kg de plumes a la même masse que 1 kg de plomb",
    "En gelant, l’eau prend plus de place"
@@ -160,11 +173,12 @@
   "type": "vf",
   "mat": "Physique-chimie",
   "niv": "collège",
+  "classe": "4e",
   "q": [
-   "Dans une pièce, le métal est plus froid que le bois",
+   "Dans une même pièce, le métal a une température plus basse que le bois",
    "Une éclipse de Soleil a lieu à la nouvelle Lune",
-   "L’été, la Terre est plus près du Soleil",
-   "L’eau salée bout à plus de 100 °C"
+   "Il fait chaud l’été, car la Terre est plus près du Soleil",
+   "L’eau salée bout à une température plus élevée que l’eau pure"
   ]
  },
  {
@@ -172,9 +186,10 @@
   "type": "vf",
   "mat": "Physique-chimie",
   "niv": "collège",
+  "classe": "4e",
   "q": [
-   "Aller à 60 km/h, retour à 40 : moyenne 50",
-   "On entend une explosion dans l’espace",
+   "Aller à 60 km/h, retour à 40 km/h : vitesse moyenne 50 km/h",
+   "Le son se propage dans le vide",
    "Dans l’air, la lumière va plus vite que le son",
    "Une solution acide a un pH plus grand que 7"
   ]
@@ -184,9 +199,10 @@
   "type": "vf",
   "mat": "Physique-chimie",
   "niv": "collège",
+  "classe": "4e",
   "q": [
    "Le son va plus vite dans l’eau que dans l’air",
-   "L’eau pure a un pH de 7",
+   "À 25 °C, l’eau pure a un pH de 7",
    "Le fer rouille sans air ni eau",
    "La lumière du Soleil met environ 8 minutes à arriver"
   ]
@@ -196,11 +212,12 @@
   "type": "vf",
   "mat": "Physique-chimie",
   "niv": "collège",
+  "classe": "3e",
   "q": [
    "Sur la Lune, ta masse est 6 fois plus petite",
    "Dans le vide, une boule de bowling tombe plus vite qu’une plume",
    "Un atome est surtout fait de vide",
-   "Vitesse × 2 : distance de freinage × 2"
+   "Si la vitesse double, la distance de freinage double"
   ]
  },
  {
@@ -208,6 +225,7 @@
   "type": "vf",
   "mat": "Physique-chimie",
   "niv": "collège",
+  "classe": "3e",
   "q": [
    "Un ion positif a perdu des électrons",
    "Le poids se mesure en kilogrammes",
@@ -220,6 +238,7 @@
   "type": "vf",
   "mat": "Physique-chimie",
   "niv": "lycée",
+  "classe": "1re",
   "q": [
    "Deux isotopes ont le même nombre de protons",
    "Sans aucune force, un objet en mouvement s’arrête",
@@ -232,6 +251,7 @@
   "type": "duel",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "6e",
   "q": [
    "7 × 8 : 54 ou 56",
    "Le plus long : 1 h 20 ou 1,3 h",
@@ -244,6 +264,7 @@
   "type": "duel",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "6e",
   "q": [
    "Le plus petit : 0,1 ou 0,09",
    "La plus grande aire : 5 cm × 5 cm ou 4 cm × 6 cm",
@@ -256,6 +277,7 @@
   "type": "duel",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "5e",
   "q": [
    "0,2 × 0,3 : 0,6 ou 0,06",
    "La moitié de 1/2 : 1/4 ou 1",
@@ -268,6 +290,7 @@
   "type": "duel",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "5e",
   "q": [
    "Le plus grand : −7 ou −3",
    "Le plus grand : 5 % de 200 ou 20 % de 60",
@@ -280,6 +303,7 @@
   "type": "duel",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "4e",
   "q": [
    "5 − 8 : 3 ou −3",
    "3x + 2x : 5x ou 5x²",
@@ -292,6 +316,7 @@
   "type": "duel",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "4e",
   "q": [
    "Le plus grand : 0,5² ou 0,5",
    "Le plus grand : 2³ ou 3²",
@@ -304,11 +329,12 @@
   "type": "duel",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "4e",
   "q": [
    "√81 : 9 ou 40,5",
    "x × x² : 2x² ou x³",
    "−5 × (−6) : −30 ou 30",
-   "Le mieux, pour 3 articles : 3 pour le prix de 2 ou −30 %"
+   "3 articles au même prix : le mieux : 3 pour le prix de 2 ou −30 %"
   ]
  },
  {
@@ -316,11 +342,12 @@
   "type": "duel",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "3e",
   "q": [
-   "Le plus à manger : 1 pizza de 30 cm ou 2 pizzas de 20 cm",
+   "La plus grande surface : 1 pizza de 30 cm ou 2 pizzas de 20 cm",
    "Le moins cher : −50 % ou −30 % puis −30 %",
    "Le plus grand : √2 ou 1,4",
-   "Le plus probable : Un 6 au dé ou 3 fois pile"
+   "Le plus probable : Faire 6 avec un dé ou 3 piles sur 3 lancers"
   ]
  },
  {
@@ -328,6 +355,7 @@
   "type": "duel",
   "mat": "Maths",
   "niv": "lycée",
+  "classe": "1re",
   "q": [
    "Avec 2 dés, le plus probable : Total 12 ou Total 7",
    "La dérivée de x³ : x² ou 3x²",
@@ -340,6 +368,7 @@
   "type": "duel",
   "mat": "Physique-chimie",
   "niv": "collège",
+  "classe": "4e",
   "q": [
    "Plus grande masse : 1 L d’eau ou 1 L d’huile",
    "Plus grande masse : 1 L de mercure ou 10 L d’eau",
@@ -352,6 +381,7 @@
   "type": "duel",
   "mat": "Physique-chimie",
   "niv": "collège",
+  "classe": "4e",
   "q": [
    "Le plus acide : pH 5 ou pH 2",
    "La loi d’Ohm : I = U × R ou U = R × I",
@@ -364,6 +394,7 @@
   "type": "duel",
   "mat": "Physique-chimie",
   "niv": "collège",
+  "classe": "3e",
   "q": [
    "Lumière : de la Lune à la Terre : Environ 1 s ou Environ 8 min",
    "L’unité du poids : Kilogramme ou Newton",
@@ -376,6 +407,7 @@
   "type": "mix",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "6e",
   "q": [
    "1 m² = 100 cm²",
    "7 × 8 : 54 ou 56",
@@ -388,6 +420,7 @@
   "type": "mix",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "6e",
   "q": [
    "0 est un nombre pair",
    "Le plus grand : 1/3 ou 0,3",
@@ -400,6 +433,7 @@
   "type": "mix",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "6e",
   "q": [
    "2,5 h = 2 h 50 min",
    "Le plus petit : 0,1 ou 0,09",
@@ -412,10 +446,11 @@
   "type": "mix",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "6e",
   "q": [
    "Un losange a toujours 4 angles droits",
    "9 × 7 : 63 ou 72",
-   "π = 3,14",
+   "π est exactement égal à 3,14",
    "12 × 12 : 124 ou 144"
   ]
  },
@@ -424,8 +459,9 @@
   "type": "mix",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "6e",
   "q": [
-   "Deux droites perpendiculaires à une même droite sont parallèles",
+   "Dans un plan, deux droites perpendiculaires à une même droite sont parallèles",
    "0,2 × 0,3 : 0,6 ou 0,06",
    "1 km² = 1 000 000 m²",
    "La moitié de 1/2 : 1/4 ou 1"
@@ -436,10 +472,11 @@
   "type": "mix",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "5e",
   "q": [
    "1 est un nombre premier",
    "1/4 en décimal : 1,4 ou 0,25",
-   "1/3 = 0,33",
+   "1/3 est exactement égal à 0,33",
    "Le plus grand : 3/4 ou 5/7"
   ]
  },
@@ -448,6 +485,7 @@
   "type": "mix",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "5e",
   "q": [
    "30 % de 50, c’est 50 % de 30",
    "Le plus grand : −7 ou −3",
@@ -460,6 +498,7 @@
   "type": "mix",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "5e",
   "q": [
    "2 est le seul nombre premier pair",
    "Le plus grand : 2/3 ou 3/5",
@@ -472,6 +511,7 @@
   "type": "mix",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "4e",
   "q": [
    "Augmenter de 100 %, c’est doubler",
    "5 − 8 : 3 ou −3",
@@ -484,6 +524,7 @@
   "type": "mix",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "4e",
   "q": [
    "−3² = 9",
    "Le plus froid : −12 °C ou −8 °C",
@@ -496,8 +537,9 @@
   "type": "mix",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "4e",
   "q": [
-   "x² = 2x",
+   "x² = 2x pour tout nombre x",
    "Le plus grand : 0,5² ou 0,5",
    "Négatif × négatif = positif",
    "Le plus grand : 2³ ou 3²"
@@ -508,6 +550,7 @@
   "type": "mix",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "4e",
   "q": [
    "(−1)¹⁰⁰ = 1",
    "Le plus grand : −2² ou (−2)²",
@@ -520,10 +563,11 @@
   "type": "mix",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "3e",
   "q": [
-   "(a + b)² = a² + b²",
+   "(a + b)² = a² + b² pour tous les nombres a et b",
    "√81 : 9 ou 40,5",
-   "√16 = 4 ou −4",
+   "√16 peut être égal à −4",
    "x × x² : 2x² ou x³"
   ]
  },
@@ -532,11 +576,12 @@
   "type": "mix",
   "mat": "Maths",
   "niv": "collège",
+  "classe": "3e",
   "q": [
    "√(9 + 16) = 3 + 4",
    "−5 × (−6) : −30 ou 30",
    "Une fonction affine est toujours croissante",
-   "Le mieux, pour 3 articles : 3 pour le prix de 2 ou −30 %"
+   "3 articles au même prix : le mieux : 3 pour le prix de 2 ou −30 %"
   ]
  },
  {
@@ -544,9 +589,10 @@
   "type": "mix",
   "mat": "Maths",
   "niv": "lycée",
+  "classe": "1re",
   "q": [
    "P(A ou B) = P(A) + P(B), toujours",
-   "Le plus à manger : 1 pizza de 30 cm ou 2 pizzas de 20 cm",
+   "La plus grande surface : 1 pizza de 30 cm ou 2 pizzas de 20 cm",
    "0,999… = 1 avec une infinité de 9",
    "Le moins cher : −50 % ou −30 % puis −30 %"
   ]
@@ -556,11 +602,12 @@
   "type": "mix",
   "mat": "Maths",
   "niv": "lycée",
+  "classe": "1re",
   "q": [
    "(uv)′ = u′v′",
    "Le plus grand : √2 ou 1,4",
    "e⁰ = 0",
-   "Le plus probable : Un 6 au dé ou 3 fois pile"
+   "Le plus probable : Faire 6 avec un dé ou 3 piles sur 3 lancers"
   ]
  },
  {
@@ -568,6 +615,7 @@
   "type": "mix",
   "mat": "Maths",
   "niv": "lycée",
+  "classe": "1re",
   "q": [
    "Une suite croissante tend toujours vers +∞",
    "Avec 2 dés, le plus probable : Total 12 ou Total 7",
@@ -580,6 +628,7 @@
   "type": "mix",
   "mat": "Maths",
   "niv": "lycée",
+  "classe": "terminale",
   "q": [
    "ln(a + b) = ln(a) + ln(b)",
    "La dérivée de eˣ : eˣ ou x eˣ",
@@ -592,6 +641,7 @@
   "type": "mix",
   "mat": "Physique-chimie",
   "niv": "collège",
+  "classe": "5e",
   "q": [
    "En série, si une lampe grille, tout s’éteint",
    "Plus grande masse : 1 L d’eau ou 1 L d’huile",
@@ -604,10 +654,11 @@
   "type": "mix",
   "mat": "Physique-chimie",
   "niv": "collège",
+  "classe": "4e",
   "q": [
    "L’eau bout toujours à 100 °C",
    "Le plus rapide : 36 km/h ou 12 m/s",
-   "Dans une pièce, le métal est plus froid que le bois",
+   "Dans une même pièce, le métal a une température plus basse que le bois",
    "Le plus rapide : 100 km/h ou 30 m/s"
   ]
  },
@@ -616,10 +667,11 @@
   "type": "mix",
   "mat": "Physique-chimie",
   "niv": "collège",
+  "classe": "4e",
   "q": [
-   "L’eau salée bout à plus de 100 °C",
+   "L’eau salée bout à une température plus élevée que l’eau pure",
    "Le plus acide : pH 5 ou pH 2",
-   "On entend une explosion dans l’espace",
+   "Le son se propage dans le vide",
    "La loi d’Ohm : I = U × R ou U = R × I"
   ]
  },
@@ -628,6 +680,7 @@
   "type": "mix",
   "mat": "Physique-chimie",
   "niv": "collège",
+  "classe": "4e",
   "q": [
    "Le son va plus vite dans l’eau que dans l’air",
    "Le symbole du sodium : So ou Na",
@@ -640,6 +693,7 @@
   "type": "mix",
   "mat": "Physique-chimie",
   "niv": "collège",
+  "classe": "3e",
   "q": [
    "Un atome est surtout fait de vide",
    "Lumière : de la Lune à la Terre : Environ 1 s ou Environ 8 min",
@@ -652,6 +706,7 @@
   "type": "mix",
   "mat": "Physique-chimie",
   "niv": "lycée",
+  "classe": "1re",
   "q": [
    "Le kilowattheure mesure une puissance",
    "Le plus d’énergie : 2 kW, 1 h ou 500 W, 5 h",

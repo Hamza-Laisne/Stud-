@@ -201,7 +201,7 @@
 | Heure | Publication | Pour | Fichiers |
 |---|---|---|---|
 | 8 h | Parents : Deux enfants à la maison ? La formule fratrie, c’est une séance pour les deux | parents | `court-74` · vidéo |
-| 12 h 30 | 4 pièges · maths (n° 1) | élèves | `serie-32` · vidéo |
+| 12 h 30 | 4 questions · maths (n° 1) | élèves | `serie-32` · vidéo |
 | 17 h 30 | Quiz physique-chimie · 3e (n° 4) | élèves | `video-45` · vidéo |
 | 19 h 30 | L’énigme de la semaine : plier une feuille jusqu’à la Lune | élèves | `post-13` · 3 images |
 
@@ -210,8 +210,8 @@
 | Heure | Publication | Pour | Fichiers |
 |---|---|---|---|
 | 8 h | Astuce : Vérifier une formule avec les unités | élèves | `court-68` · vidéo |
-| 12 h 30 | 4 pièges · maths (n° 2) | élèves | `serie-33` · vidéo |
-| 17 h 30 | 4 pièges · physique-chimie (n° 1) | élèves | `serie-50` · vidéo |
+| 12 h 30 | 4 questions · maths (n° 2) | élèves | `serie-33` · vidéo |
+| 17 h 30 | 4 questions · physique-chimie (n° 1) | élèves | `serie-50` · vidéo |
 | 19 h 30 | (a + b)² | élèves | `post-23` · 3 images |
 
 ## Jour 24
@@ -220,14 +220,14 @@
 |---|---|---|---|
 | 8 h | Quiz maths · seconde (n° 4) | élèves | `video-41` · vidéo |
 | 12 h 30 | Parents : « Je suis nul en maths. » Que répondre à votre enfant ? | parents | `court-75` · vidéo |
-| 17 h 30 | 4 pièges · maths (n° 3) | élèves | `serie-34` · vidéo |
+| 17 h 30 | 4 questions · maths (n° 3) | élèves | `serie-34` · vidéo |
 | 19 h 30 | Plan de révision des vacances | élèves | `post-7` · 1 image |
 
 ## Jour 25
 
 | Heure | Publication | Pour | Fichiers |
 |---|---|---|---|
-| 8 h | 4 pièges · maths (n° 4) | élèves | `serie-35` · vidéo |
+| 8 h | 4 questions · maths (n° 4) | élèves | `serie-35` · vidéo |
 | 12 h 30 | Quiz maths · 3e (n° 4) | élèves | `video-40` · vidéo |
 | 17 h 30 | Astuce : Contrôle demain : 20 minutes bien utilisées | élèves | `court-69` · vidéo |
 | 19 h 30 | L’énigme de la semaine : le Soleil s’éteint | élèves | `post-14` · 3 images |
@@ -236,8 +236,8 @@
 
 | Heure | Publication | Pour | Fichiers |
 |---|---|---|---|
-| 8 h | 4 pièges · maths (n° 5) | élèves | `serie-36` · vidéo |
-| 12 h 30 | 4 pièges · physique-chimie (n° 2) | élèves | `serie-51` · vidéo |
+| 8 h | 4 questions · maths (n° 5) | élèves | `serie-36` · vidéo |
+| 12 h 30 | 4 questions · physique-chimie (n° 2) | élèves | `serie-51` · vidéo |
 | 17 h 30 | Quiz physique-chimie · seconde (n° 4) | élèves | `video-46` · vidéo |
 | 19 h 30 | Fiche : le pH en une image | élèves | `post-38` · 2 images |
 
@@ -246,8 +246,8 @@
 | Heure | Publication | Pour | Fichiers |
 |---|---|---|---|
 | 8 h | Parents : Le brevet blanc approche ? Le plan de la semaine, à faire avec votre enfant | parents | `court-76` · vidéo |
-| 12 h 30 | 4 pièges · maths (n° 6) | élèves | `serie-37` · vidéo |
-| 17 h 30 | 4 pièges · maths (n° 7) | élèves | `serie-38` · vidéo |
+| 12 h 30 | 4 questions · maths (n° 6) | élèves | `serie-37` · vidéo |
+| 17 h 30 | 4 questions · maths (n° 7) | élèves | `serie-38` · vidéo |
 | 19 h 30 | La copie corrigée : équilibrer une équation | élèves | `post-16` · 4 images |
 
 ## Jour 28
@@ -256,7 +256,7 @@
 |---|---|---|---|
 | 8 h | Quiz maths · 5e (n° 3) | élèves | `video-26` · vidéo |
 | 12 h 30 | Astuce : Que faire quand tu bloques en plein contrôle | élèves | `court-70` · vidéo |
-| 17 h 30 | 4 pièges · maths (n° 8) | élèves | `serie-39` · vidéo |
+| 17 h 30 | 4 questions · maths (n° 8) | élèves | `serie-39` · vidéo |
 | 19 h 30 | Fiche : la tangente en 3 lignes | élèves | `post-8` · 1 image |
 
 ## À date

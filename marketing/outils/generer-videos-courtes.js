@@ -5,7 +5,7 @@ const path = require('path');
 const { SIGNES, exposants } = require('./habillage');
 const SRC = path.resolve(__dirname, '../videos/src');
 const VF = [ // nom, matière, niveau, phrase, vrai ?, titre de la correction, explication, exemple
-  ['01-carre-somme', 'Maths', '3<sup>e</sup> à terminale', '(a + b)²<br>= a² + b²', 0, '(a + b)² = a² + 2ab + b²', 'On oublie toujours le double produit.', 'Test : (1 + 1)² = 4, pas 2.'],
+  ['01-carre-somme', 'Maths', '3<sup>e</sup> à terminale', '(a + b)²<br>= a² + b²<br><small>pour tous les nombres a et b</small>', 0, '(a + b)² = a² + 2ab + b²', 'On oublie toujours le double produit.', 'Test : (1 + 1)² = 4, pas 2.'],
   ['02-vingt-pour-cent', 'Maths', '4<sup>e</sup> à 1<sup>re</sup>', '+ 20 %<br>puis − 20 % :<br>même prix.', 0, 'On perd 4 %.', '100 € devient 120 €, puis 120 − 24 = 96 €.', 'Les 20 % ne portent pas sur le même prix.'],
   ['03-masse-lune', 'Physique', '3<sup>e</sup>', 'Sur la Lune, ta masse est 6 fois plus petite.', 0, 'La masse ne change pas.', 'C’est le poids qui est environ 6 fois plus petit.', '50 kg sur Terre = 50 kg sur la Lune.'],
   ['04-metre-carre', 'Maths', '6<sup>e</sup> et 5<sup>e</sup>', '1 m² =<br>100 cm²', 0, '1 m² = 10 000 cm²', 'Un carré de 100 cm sur 100 cm.', '100 × 100 = 10 000.'],
@@ -13,10 +13,10 @@ const VF = [ // nom, matière, niveau, phrase, vrai ?, titre de la correction, e
   ['06-plume', 'Physique', '3<sup>e</sup> et 2<sup>nde</sup>', 'Dans le vide, une boule de bowling tombe plus vite qu’une plume.', 0, 'Elles tombent ensemble.', 'Sans air, rien ne freine la plume.', 'La NASA l’a filmé dans une chambre à vide.'],
   ['07-un-premier', 'Maths', '5<sup>e</sup> à 3<sup>e</sup>', '1 est un nombre premier.', 0, '1 n’a qu’un seul diviseur.', 'Un nombre premier en a exactement deux : 1 et lui-même.', 'Le plus petit, c’est 2.'],
   ['08-moins-trois', 'Maths', '4<sup>e</sup> à terminale', '−3² = 9', 0, '−3² = −9', 'Le carré passe avant le signe moins.', 'Avec des parenthèses : (−3)² = 9.'],
-  ['09-racine-seize', 'Maths', '3<sup>e</sup> et 2<sup>nde</sup>', '√16 = 4<br>ou −4', 0, '√16 = 4. Point.', 'Une racine carrée n’est jamais négative.', 'Mais x² = 16 a deux solutions : 4 et −4.'],
+  ['09-racine-seize', 'Maths', '3<sup>e</sup> et 2<sup>nde</sup>', '√16 peut être égal à −4.', 0, '√16 = 4. Point.', 'Une racine carrée n’est jamais négative.', 'Mais x² = 16 a deux solutions : 4 et −4.'],
   ['10-eau-bout', 'Chimie', 'Collège', 'L’eau bout toujours à 100 °C.', 0, 'Ça dépend de la pression.', '100 °C, c’est au niveau de la mer.', 'En haut du mont Blanc : environ 85 °C.'],
   ['11-virgule', 'Maths', '6<sup>e</sup>', '3,12 est plus grand que 3,9', 0, '3,9 est plus grand.', 'On compare les dixièmes d’abord : 9 contre 1.', '3,9 = 3,90. Et 90 > 12.'],
-  ['12-moyenne-vitesse', 'Physique', '4<sup>e</sup> et 3<sup>e</sup>', 'Aller à 60 km/h, retour à 40 : moyenne 50.', 0, 'La moyenne est 48 km/h.', 'On roule plus longtemps à 40 qu’à 60.', '120 km : 2 h + 3 h = 5 h, et 240 ÷ 5 = 48.'],
+  ['12-moyenne-vitesse', 'Physique', '4<sup>e</sup> et 3<sup>e</sup>', 'Aller à 60 km/h, retour à 40 km/h : vitesse moyenne 50 km/h.', 0, 'La moyenne est 48 km/h.', 'On roule plus longtemps à 40 qu’à 60.', '120 km : 2 h + 3 h = 5 h, et 240 ÷ 5 = 48.'],
 ];
 const PARENTS = [ // nom, accroche, liste, final
   ['13-parents-prix', '25 € de l’heure.<br><em>Vraiment.</em>', 'Ce qui est compris', ['Le cours chez vous', 'Des séances de 2 h', 'Un compte rendu après chaque cours', 'Le crédit d’impôt déduit tout de suite'], 'après crédit d’impôt immédiat'],
@@ -84,7 +84,7 @@ PARENTS.forEach(([nom, acc, tit, li, , prix], i) => {
 });
 // Duel « A ou B » : même rythme que les vrai ou faux
 DUEL.forEach((l, i) => { const j = i % 3 !== 2; html(l[0], `A ou B · ${l[0]}`, 12.5, 1.1, sonDuel(), j, `${decor(i + 3, l[1] !== 'Maths', j)}${logo(j)}${corpsDuel(l)}`); });
-// Séries : 4 questions du même type à la suite, de niveaux proches, avec un compteur. Intro validée des quiz (voix du niveau, « Réponds en 5 secondes »), puis 10,2 s par question dont 5 s pour répondre.
+// Séries : 4 questions du même type à la suite, de niveaux proches, avec un compteur. Intro validée des quiz (voix du niveau, « Réponds en 5 secondes »), puis 10,2 s par question dont 5 s pour répondre, puis la question finale parlée.
 const rang = (h) => { const m = h.replace(/<[^>]+>/g, '').match(/^(6|5|4|3)e|^2nde|^1re|^Term|^Coll|^Lyc/); return m ? (m[1] ? 6 - m[1] : { '2nde': 4, '1re': 5, Term: 6, Coll: 1.5, Lyc: 4.5 }[m[0]]) : 9; };
 const paquets = (T) => [['Maths', T.filter((l) => l[1] === 'Maths')], ['Physique-chimie', T.filter((l) => l[1] !== 'Maths')]].flatMap(([m, x]) => { const t = [...x].sort((a, b) => rang(a[2]) - rang(b[2])), r = []; for (let k = 0; k + 4 <= t.length; k += 4) r.push([m, t.slice(k, k + 4)]); return r; });
 // Séries mélangées : vrai ou faux, duel, vrai ou faux, duel. Chaque question revient au plus une fois, dans un autre ordre.
@@ -93,18 +93,20 @@ const melange = ['Maths', 'Physique-chimie'].flatMap((m) => { const de = (T) => 
 const SERIES = [...paquets(VF).map((p) => ['vf', ...p]), ...paquets(DUEL).map((p) => ['duel', ...p]), ...melange.map((p) => ['mix', ...p])];
 const estVF = (l) => l.length === 8;
 SERIES.forEach(([type, mat, qs], i) => {
-  const j = i % 3 !== 1, A = 5.2, Q = 10.2, R = 6.2, D = n2(A + 4 * Q + .4), nom = `serie-${String(i + 1).padStart(2, '0')}-${type}`;
+  const j = i % 3 !== 1, A = 5.2, Q = 10.2, R = 6.2, F = n2(A + 4 * Q), D = n2(F + 4.4), nom = `serie-${String(i + 1).padStart(2, '0')}-${type}`;
   const c = Math.ceil(Math.max(...qs.map((l) => rang(l[2])))), code = ['6e', '5e', '4e', '3e', '2nde', '1re', 'tle'][c]; // le niveau où les 4 questions ont été vues
   const niv = ['6<sup>e</sup>', '5<sup>e</sup>', '4<sup>e</sup>', '3<sup>e</sup>', '2<sup>nde</sup>', '1<sup>re</sup>', 'terminale'][c], q4 = qs.map((l) => [l[0], l[1], c === 6 ? 'Terminale' : niv, ...l.slice(3)]);
   const pts = (k) => `<div class="pts">${[0, 1, 2, 3].map((x) => `<i class="${x === k ? 'ici' : x < k ? 'fait' : ''}">${x + 1}</i>`).join('')}</div>`;
-  const sons = [[.05, 'pop', .8, 1], [1.25, 'pop', 1, .85], [3.35, 'whoosh', .8, 1.2], [A - .1, 'whoosh', .8, 1.1], ...qs.flatMap((l, k) => [...(k ? [[n2(A + k * Q - .1), 'whoosh', .7, 1]] : []), ...(estVF(l) ? sonVF(l[4], A + k * Q, R) : sonDuel(A + k * Q, R))])];
+  const sons = [[.05, 'pop', .8, 1], [1.25, 'pop', 1, .85], [3.35, 'whoosh', .8, 1.2], [A - .1, 'whoosh', .8, 1.1], ...qs.flatMap((l, k) => [...(k ? [[n2(A + k * Q - .1), 'whoosh', .7, 1]] : []), ...(estVF(l) ? sonVF(l[4], A + k * Q, R) : sonDuel(A + k * Q, R))]), [n2(F - .1), 'whoosh', .8, 1], [n2(F + .25), 'pop', .8, 1], [n2(F + 2.2), 'pop', .8, 1.1]];
+  const voix = [[`intro-${code}`, .15], ...qs.map((l, k) => [estVF(l) ? (l[4] ? 'vrai' : 'faux') : `reponse-${'ab'[l[6]]}`, n2(A + k * Q + R + .35)]), ['fin-a', n2(F + .3)]].map(([v, t]) => [`../audio/voix-${v}.mp3`, t]);
   html(nom, `Série · ${nom}`, D, n2(A + 1.1 + (type === 'mix' && SERIES.slice(0, i).some((x) => x[2][0] === qs[0]) ? Q : 0)), sons, j, `${decor(i, mat !== 'Maths', j)}${logo(j)}
 <div style="animation:out .15s ${n2(A - .15)}s forwards"><span class="niv">${mat} · ${c === 6 ? 'Terminale' : niv}</span>
 <p class="a in" style="top:610px;animation:out .15s 3.3s forwards"><span>As-tu vraiment</span><span style="animation:up .3s .95s both"><em>le niveau</em></span><span class="lvw" style="animation:pop .4s 1.25s both"><b class="lv${c === 6 ? ' long' : ''}">${niv}&nbsp;?</b></span></p>
-<div style="animation:out .15s 3.3s forwards"><span class="tag" style="animation:up .35s 1.75s both">${{ vf: '4 vrai ou faux', duel: '4 duels · A ou B&nbsp;?', mix: '4 pièges à éviter' }[type]}</span></div>
+<div style="animation:out .15s 3.3s forwards"><span class="tag" style="animation:up .35s 1.75s both">${{ vf: '4 vrai ou faux', duel: '4 duels · A ou B&nbsp;?', mix: 'Vrai ou faux, A ou B&nbsp;?' }[type]}</span></div>
 <p class="a in" style="top:680px"><span style="animation:up .3s 3.45s both">Réponds en</span><span style="animation:up .3s 3.65s both"><em>5&nbsp;secondes.</em></span></p>
 <div class="t" style="top:1040px;animation:up .3s 3.55s both"><i style="animation:bar 1.5s 3.6s linear forwards"></i></div></div>
-${q4.map((l, k) => `<section style="animation:inn .2s ${n2(A + k * Q)}s both${k < 3 ? `,out .15s ${n2(A + (k + 1) * Q - .15)}s forwards` : ''}">${pts(k)}${(estVF(l) ? corpsVF : corpsDuel)(l, A + k * Q, R)}</section>`).join('\n')}`, '', [[`../audio/voix-intro-${code}.mp3`, .15]]);
+${q4.map((l, k) => `<section style="animation:inn .2s ${n2(A + k * Q)}s both,out .15s ${n2(A + (k + 1) * Q - .15)}s forwards">${pts(k)}${(estVF(l) ? corpsVF : corpsDuel)(l, A + k * Q, R)}</section>`).join('\n')}
+<p class="a in" style="top:620px"><span style="animation:up .35s ${n2(F + .25)}s both">Combien de</span><span style="animation:up .35s ${n2(F + .95)}s both">bonnes</span><span style="animation:up .35s ${n2(F + 1.2)}s both">réponses&nbsp;?</span><span style="animation:up .4s ${n2(F + 2.2)}s both;font-size:64px;letter-spacing:-.02em;margin-top:44px;white-space:nowrap"><em>Dites-le-nous en commentaire.</em></span></p>`, '', voix);
 });
 ASTUCES.forEach(([nom, mat, niv, acc, tit, li], i) => {
   const j = i % 3 !== 0, A = 2.6, F = +(A + 1.2 + li.length * 1.6).toFixed(1), D = F + 3.4;
@@ -119,6 +121,6 @@ fs.writeFileSync(path.join(__dirname, '../lancement/courtes.json'), JSON.stringi
   ...VF2.map((l) => ({ nom: l[0], type: 'vf', mat: l[1], niv: nu(l[2]), texte: nu(l[3]) })), ...DUEL.map((l) => ({ nom: l[0], type: 'duel', mat: l[1], niv: nu(l[2]), texte: nu(l[3]), a: nu(l[4]), b: nu(l[5]) })),
   ...ASTUCES.map((l) => ({ nom: l[0], type: 'astuce', mat: l[1], niv: nu(l[2]), texte: nu(l[6]) })), ...PARENTS2.map((l) => ({ nom: l[0], type: 'parents', texte: nu(l[4]), prix: l[5] || 25 })),
 ], null, 1));
-fs.writeFileSync(path.join(__dirname, '../lancement/series.json'), JSON.stringify(SERIES.map(([type, mat, qs], i) => { const r = qs.map((l) => rang(l[2])); return { nom: `serie-${String(i + 1).padStart(2, '0')}-${type}`, type, mat, niv: Math.max(...r) < 4 ? 'collège' : Math.min(...r) >= 3 ? 'lycée' : 'collège et lycée',
+fs.writeFileSync(path.join(__dirname, '../lancement/series.json'), JSON.stringify(SERIES.map(([type, mat, qs], i) => { const r = qs.map((l) => rang(l[2])); return { nom: `serie-${String(i + 1).padStart(2, '0')}-${type}`, type, mat, niv: Math.max(...r) < 4 ? 'collège' : Math.min(...r) >= 3 ? 'lycée' : 'collège et lycée', classe: ['6e', '5e', '4e', '3e', '2nde', '1re', 'terminale'][Math.ceil(Math.max(...r))],
   q: qs.map((l) => (estVF(l) ? nu(l[3]).replace(/\.$/, '') : `${nu(l[3]).replace(/ \?$/, '')} : ${nu(l[4])} ou ${nu(l[5])}`)) }; }), null, 1));
 console.log(SERIES.length, 'séries ;', DUEL.length + ASTUCES.length + VF.length + PARENTS.length, 'vidéos courtes');
