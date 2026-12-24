@@ -57,13 +57,13 @@ pub('post-11', 'L’épreuve anticipée de maths', f"En première ? L’épreuve
 OUV = ["Tu fais combien sur 4 ? Écris ton score 👇", "4 questions, 5 secondes chacune. Ton score en commentaire 👇", "Sans calculatrice, sans tricher. Tu as combien de bonnes réponses ? 👇",
        "La dernière est la plus dure. Tu vas jusqu’au bout ? 👇", "Fais le test, puis envoie-le à quelqu’un de ta classe 👇", "Laquelle t’a piégé ? Dis-le en commentaire 👇"]
 NIV = {'6e': ('6e', '6eme'), '5e': ('5e', '5eme'), '4e': ('4e', '4eme'), '3e': ('3e', '3eme'), '2nde': ('seconde', 'seconde'), '1re': ('première', 'premiere'), 'tle': ('terminale', 'terminale')}
-videos = [re.match(r'video-(\d+)-(defis|pc)-(\w+?)(-2)?\.html', os.path.basename(f)) for f in sorted(glob.glob(f'{R}/videos/src/video-*.html'))]
+videos = [re.match(r'video-(\d+)-(defis|pc)-(\w+?)(?:-(\d))?\.html', os.path.basename(f)) for f in sorted(glob.glob(f'{R}/videos/src/video-*.html'))]
 def v_medias(n): return [f'{R}/videos/{n}.mp4', f'{R}/videos/{n}-couverture.png']
 for m in videos:
     n, mat, c, s = int(m[1]), m[2], m[3], m[4]
     nom = os.path.splitext(m[0])[0]; nv, h = NIV[c]
     quoi = 'physique-chimie' if mat == 'pc' else 'maths'
-    pub(f'video-{n:02d}', f"Quiz {quoi} · {nv}{' (n° 2)' if s else ''}",
+    pub(f'video-{n:02d}', f"Quiz {quoi} · {nv}{f' (n° {s})' if s else ''}",
         f"4 défis de {quoi}, niveau {nv}. {OUV[(n - 1) % 6]}\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\n{COURT}",
         ('physiquechimie' if mat == 'pc' else 'maths') + f' {h} quiz ' + ('college revisions' if c in '6e5e4e3e' else 'lycee revisions'), 'élèves', v_medias(nom), 'video')
 VF = {1: ("(a + b)² = a² + b²", 'maths identitesremarquables'), 2: ("+ 20 % puis − 20 % : on retombe sur le même prix", 'maths pourcentages'), 3: ("Sur la Lune, ta masse est 6 fois plus petite", 'physiquechimie sciences'),
@@ -86,9 +86,9 @@ def tags_s2(x):
     return f"{m} {niv} {dict(vf='vraioufaux', duel='defi', astuce='astuce')[x['type']]} revisions"
 VFIN = ['Réponds avant le verdict 👇', 'Ta réponse en commentaire, sans tricher 👇', 'Envoie à quelqu’un qui va se tromper 👇', 'Tu en es sûr à combien de % ? 👇']
 for k, x in enumerate(S2):
-    n = f"court-{x['nom'][:2]}"; med = v_medias('court-' + x['nom']); t = x['texte'].rstrip('.')
+    n = 'court-' + x['nom'].split('-')[0]; med = v_medias('court-' + x['nom']); t = x['texte'].rstrip('.')
     if x['type'] == 'vf': pub(n, f'Vrai ou faux : {t}', f"{t}. Vrai ou faux ?\n{VFIN[k % 4]}\n\n{COURT}", tags_s2(x), 'élèves', med, 'video')
-    elif x['type'] == 'duel': pub(n, f"{x['a']} ou {x['b']} ?", f"{t}\nA. {x['a']}\nB. {x['b']}\n\n{['Ta réponse en commentaire 👇', 'A ou B ? Réponds avant la fin 👇'][k % 2]}\n\n{COURT}", tags_s2(x), 'élèves', med, 'video')
+    elif x['type'] == 'duel': pub(n, f"{x['a']} ou {x['b'][0].lower() + x['b'][1:] if x['b'].startswith('Environ') else x['b']} ?", f"{t}\nA. {x['a']}\nB. {x['b']}\n\n{['Ta réponse en commentaire 👇', 'A ou B ? Réponds avant la fin 👇'][k % 2]}\n\n{COURT}", tags_s2(x), 'élèves', med, 'video')
     elif x['type'] == 'astuce': pub(n, f'Astuce : {t}', f"{t}. 📌\nEnregistre la vidéo, et envoie-la à quelqu’un de ta classe.\n\n{COURT}", tags_s2(x), 'élèves', med, 'video')
     else:
         px = PRIX if x['prix'] == 25 else 'Cours de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 35 € de l’heure pour deux enfants, après crédit d’impôt immédiat.'
@@ -99,8 +99,10 @@ pub('story-3', 'Story du stage d’hiver', "À publier en story, avec le sticker
 # --- Ordre de publication (jour 1 : la grille, puis 3 par jour)
 J1 = 'post-1 post-19 post-18 court-01 post-21 video-04 post-25 court-13 post-30'.split()
 posts = 'post-29 post-3 post-31 post-17 post-32 post-28 post-33 post-36 post-35 post-2 post-34 post-12 post-24 post-5 post-27 post-37 post-15 post-22 post-6 post-26 post-13 post-23 post-7 post-14 post-38 post-16 post-8'.split()
-# Instagram et Facebook : 48 des 100 vidéos (3 le jour 1, 45 ensuite). TikTok et YouTube ont les 100.
+# Instagram et Facebook : 84 des 200 vidéos (3 le jour 1, 81 ensuite). TikTok et YouTube ont les 200.
 IGV = 'court-14 video-09 court-05 court-59 court-46 video-06 court-73 court-22 court-51 court-08 video-05 court-61 court-15 court-36 court-50 video-07 court-66 court-16 court-38 court-10 court-65 video-10 court-72 court-53 court-24 court-70 video-01 court-75 court-12 court-52 court-60 court-29 video-12 court-71 court-48 court-19 court-64 video-08 court-74 court-37 court-69 court-55 court-43 court-76 court-45'.split()
+IGS = 'video-27 court-95 court-117 video-33 court-78 court-137 video-29 court-101 court-125 video-34 court-79 court-120 video-28 court-103 court-142 video-31 court-82 court-131 video-39 court-108 court-126 video-45 court-83 court-146 video-41 court-88 court-139 video-40 court-115 court-122 video-46 court-91 court-136 video-26 court-105 court-152'.split()
+IGV = [x for _, x in sorted([((k + .5) / 45, x) for k, x in enumerate(IGV)] + [((k + .5) / 36 + 1e-4, x) for k, x in enumerate(IGS)])]
 HORS = {'post-9': 'Du 4 au 29 janvier', 'post-20': 'Du 4 janvier au 5 février', 'story-3': 'Même jour que le post du stage', 'post-10': 'Du 18 janvier au 11 mars', 'post-11': 'De janvier à juin'}
 JOURS = [('Jour 1', J1)]
 k, iv, ip = 0, list(IGV), list(posts)
@@ -110,7 +112,7 @@ while iv or ip:  # un post par jour, et une ou deux vidéos
     if ip: j.append(ip.pop(0))
     JOURS.append((f'Jour {k + 2}', j)); k += 1
 tous = [x for _, j in JOURS for x in j] + list(HORS)
-assert len(tous) == len(set(tous)) and not [x for x in P if x not in tous and P[x]['genre'] != 'video'] and len([x for x in tous if P[x]['genre'] == 'video']) == 48
+assert len(tous) == len(set(tous)) and not [x for x in P if x not in tous and P[x]['genre'] != 'video'] and len([x for x in tous if P[x]['genre'] == 'video']) == 84
 HEURES = {9: ['10 h', '10 h 10', '10 h 20', '13 h', '13 h 10', '13 h 20', '18 h', '18 h 10', '18 h 20'], 4: ['8 h', '12 h 30', '17 h 30', '19 h 30'], 3: ['12 h 30', '17 h 30', '19 h 30'], 2: ['17 h 30', '19 h 30'], 1: ['19 h 30']}
 INTERDITS = r'100 €|50 €|que la moitié|acompte de|avis client|mention bien|La Courneuve|-50|2 matières'
 sortie = []
@@ -122,22 +124,24 @@ for x in P.values():
     if '€' in x['texte']: assert 'après crédit d’impôt immédiat' in x['texte'], x['id']
     assert len(x['texte']) <= 2200
 json.dump(dict(plan=sortie, toutes=list(P.values())), open(f'{R}/lancement/publications.json', 'w'), ensure_ascii=False, indent=1)
-# --- TikTok, mode intensif : les 100 vidéos et les 33 posts en mode photo, 8 par jour
-H8 = ['7 h 15', '8 h 30', '12 h 15', '13 h 15', '17 h', '18 h 30', '20 h', '21 h 30']
-QZ = [f'video-{n:02d}' for n in (4, 9, 5, 6, 3, 10, 7, 1, 8, 2, 11, 13, 14, 22, 12, 16, 18, 20, 15, 19, 21, 17, 23, 24)]
-typ = {f"court-{x['nom'][:2]}": x['type'] for x in S2}
-file = {t: [k for k, v in typ.items() if v == t] for t in ('vf', 'duel', 'astuce', 'parents')}
+# --- TikTok, mode intensif : les 200 vidéos et les posts en mode photo, 10 par jour
+H8 = ['7 h 15', '8 h 30', '10 h', '12 h 15', '13 h 30', '16 h', '17 h 15', '18 h 30', '20 h', '21 h 30']
+QZ = [f'video-{n:02d}' for n in (4, 9, 5, 6, 3, 10, 7, 1, 8, 2, 11, 13, 14, 22, 12, 16, 18, 20, 15, 19, 21, 17, 23, 24,
+                                   27, 33, 29, 28, 34, 30, 26, 32, 31, 35, 25, 36, 39, 45, 41, 40, 46, 42, 38, 44, 43, 47, 37, 48)]
+typ = {'court-' + x['nom'].split('-')[0]: x['type'] for x in S2}
+def phys(k): return next(x for x in S2 if 'court-' + x['nom'].split('-')[0] == k).get('mat') in ('Physique', 'Chimie')
+def mele(*ls):  # répartit chaque liste régulièrement
+    return [x for _, x in sorted(((k + .5) / len(l) + i * 1e-4, x) for i, l in enumerate(ls) if l for k, x in enumerate(l))]
+file = {t: mele([k for k, v in typ.items() if v == t and not phys(k)], [k for k, v in typ.items() if v == t and phys(k)]) for t in ('vf', 'duel', 'astuce', 'parents')}
 file['vf'] = [f'court-{n:02d}' for n in (8, 3, 11, 2, 9, 5, 7, 6, 4, 12, 1, 10)] + file['vf']
 file['parents'] = ['court-13', 'court-14', 'court-15', 'court-16'] + file['parents']
-def mele(*ls):  # répartit chaque liste régulièrement
-    return [x for _, x in sorted(((k + .5) / len(l) + i * 1e-4, x) for i, l in enumerate(ls) for k, x in enumerate(l))]
 photos = [x for _, j in JOURS for x in j if x.startswith('post-')]
 flux = mele(file['vf'], QZ, file['duel'], file['astuce'], photos, file['parents'])
-tk = [list(zip(flux[k:k + 8], H8)) for k in range(0, len(flux), 8)]
+tk = [list(zip(flux[k:k + 10], H8)) for k in range(0, len(flux), 10)]
 vus = [x for j in tk for x, _ in j]
 assert sorted(vus) == sorted(x for x in P if x not in HORS), set(P) - set(HORS) ^ set(vus)
 json.dump([dict(jour=f'Jour {k + 1}', items=[dict(id=x, heure=h) for x, h in j]) for k, j in enumerate(tk)], open(f'{R}/lancement/tiktok.json', 'w'), ensure_ascii=False, indent=1)
-t = ['# TikTok, mode intensif', '', '> 8 publications par jour : les 100 vidéos, et les posts en mode photo. Les espacer dans la journée. Généré par `outils/pack-lancement.py`.', '']
+t = ['# TikTok, mode intensif', '', '> 10 publications par jour : les 200 vidéos, et les posts en mode photo. Les espacer dans la journée. Généré par `outils/pack-lancement.py`.', '']
 for k, j in enumerate(tk):
     t += [f'## Jour {k + 1}', ''] + [f"- **{h}** · {P[x]['titre']} (`{x}`)" for x, h in j] + ['']
 open(f'{R}/lancement/PLAN-TIKTOK.md', 'w').write('\n'.join(t))

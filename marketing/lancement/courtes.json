@@ -196,6 +196,286 @@
   "texte": "Un ion positif a perdu des électrons."
  },
  {
+  "nom": "77-deux-premier",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "5e à 3e",
+  "texte": "2 est le seul nombre premier pair."
+ },
+ {
+  "nom": "78-dixiemes",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "6e",
+  "texte": "0,10 est plus grand que 0,9."
+ },
+ {
+  "nom": "79-dix-de-dix",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "5e à terminale",
+  "texte": "10 % de 10 %, c’est 1 %."
+ },
+ {
+  "nom": "80-losange",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "6e à 4e",
+  "texte": "Un losange a toujours 4 angles droits."
+ },
+ {
+  "nom": "81-plus-cent",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "5e à terminale",
+  "texte": "Augmenter de 100 %, c’est doubler."
+ },
+ {
+  "nom": "82-aire-double",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "6e à 3e",
+  "texte": "Côté du carré × 2 : aire × 2."
+ },
+ {
+  "nom": "83-moins-un-cent",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "4e à terminale",
+  "texte": "(−1)¹⁰⁰ = 1"
+ },
+ {
+  "nom": "84-pi",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "6e à terminale",
+  "texte": "π = 3,14"
+ },
+ {
+  "nom": "85-perpendiculaires",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "6e à 4e",
+  "texte": "Deux droites perpendiculaires à une même droite sont parallèles."
+ },
+ {
+  "nom": "86-mediane",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "4e à 2nde",
+  "texte": "La médiane, c’est la moyenne."
+ },
+ {
+  "nom": "87-somme-fractions",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "5e à 3e",
+  "texte": "1/2 + 1/3 = 2/5"
+ },
+ {
+  "nom": "88-carre-positif",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "3e à terminale",
+  "texte": "Un carré n’est jamais négatif."
+ },
+ {
+  "nom": "89-racine-carre",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "Lycée",
+  "texte": "√(x²) = x"
+ },
+ {
+  "nom": "90-affine",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "3e à 2nde",
+  "texte": "Une fonction affine est toujours croissante."
+ },
+ {
+  "nom": "91-extremum",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "1re et terminale",
+  "texte": "Si f′(a) = 0, alors f a un extremum en a."
+ },
+ {
+  "nom": "92-derivee-ln",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "Terminale",
+  "texte": "La dérivée de ln(x) est 1/x."
+ },
+ {
+  "nom": "93-exp-negative",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "1re et terminale",
+  "texte": "L’exponentielle peut être négative."
+ },
+ {
+  "nom": "94-suite-bornee",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "Terminale",
+  "texte": "Toute suite bornée converge."
+ },
+ {
+  "nom": "95-proba-ou",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "3e à terminale",
+  "texte": "P(A ou B) = P(A) + P(B), toujours."
+ },
+ {
+  "nom": "96-kilometre-carre",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "6e à 4e",
+  "texte": "1 km² = 1 000 000 m²"
+ },
+ {
+  "nom": "97-litre",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "6e à 4e",
+  "texte": "1 L = 1 dm³"
+ },
+ {
+  "nom": "98-inverse-zero",
+  "type": "vf",
+  "mat": "Maths",
+  "niv": "4e à 2nde",
+  "texte": "0 a un inverse."
+ },
+ {
+  "nom": "99-poids-kilo",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "3e",
+  "texte": "Le poids se mesure en kilogrammes."
+ },
+ {
+  "nom": "100-eclipse",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "Collège",
+  "texte": "Une éclipse de Soleil a lieu à la nouvelle Lune."
+ },
+ {
+  "nom": "101-saisons",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "Collège",
+  "texte": "L’été, la Terre est plus près du Soleil."
+ },
+ {
+  "nom": "102-lune-lumiere",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "5e à 4e",
+  "texte": "La Lune produit sa propre lumière."
+ },
+ {
+  "nom": "103-son-eau",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "4e à 2nde",
+  "texte": "Le son va plus vite dans l’eau que dans l’air."
+ },
+ {
+  "nom": "104-inertie",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "Lycée",
+  "texte": "Sans aucune force, un objet en mouvement s’arrête."
+ },
+ {
+  "nom": "105-eau-ph",
+  "type": "vf",
+  "mat": "Chimie",
+  "niv": "4e à 3e",
+  "texte": "L’eau pure a un pH de 7."
+ },
+ {
+  "nom": "106-diluer",
+  "type": "vf",
+  "mat": "Chimie",
+  "niv": "Lycée",
+  "texte": "Diluer, c’est enlever du soluté."
+ },
+ {
+  "nom": "107-sens-courant",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "5e à 3e",
+  "texte": "Le courant sort par la borne + du générateur."
+ },
+ {
+  "nom": "108-electron-proton",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "3e à 2nde",
+  "texte": "Un électron est plus lourd qu’un proton."
+ },
+ {
+  "nom": "109-fondre",
+  "type": "vf",
+  "mat": "Chimie",
+  "niv": "5e",
+  "texte": "Le sucre fond dans l’eau."
+ },
+ {
+  "nom": "110-rouille",
+  "type": "vf",
+  "mat": "Chimie",
+  "niv": "4e à 3e",
+  "texte": "Le fer rouille sans air ni eau."
+ },
+ {
+  "nom": "111-eau-salee",
+  "type": "vf",
+  "mat": "Chimie",
+  "niv": "Collège",
+  "texte": "L’eau salée bout à plus de 100 °C."
+ },
+ {
+  "nom": "112-kwh",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "3e à 1re",
+  "texte": "Le kilowattheure mesure une puissance."
+ },
+ {
+  "nom": "113-isotopes",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "2nde",
+  "texte": "Deux isotopes ont le même nombre de protons."
+ },
+ {
+  "nom": "114-sommet-lancer",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "Terminale",
+  "texte": "Au sommet d’un lancer vertical, l’accélération est nulle."
+ },
+ {
+  "nom": "115-huit-minutes",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "4e à 2nde",
+  "texte": "La lumière du Soleil met environ 8 minutes à arriver."
+ },
+ {
+  "nom": "116-resistances",
+  "type": "vf",
+  "mat": "Physique",
+  "niv": "Lycée",
+  "texte": "Deux résistances en dérivation : la résistance totale augmente."
+ },
+ {
   "nom": "45-fractions",
   "type": "duel",
   "mat": "Maths",
@@ -320,6 +600,330 @@
   "texte": "Le plus grand ?",
   "a": "5 % de 200",
   "b": "20 % de 60"
+ },
+ {
+  "nom": "117-deux-tiers",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "5e à 3e",
+  "texte": "Le plus grand ?",
+  "a": "2/3",
+  "b": "3/5"
+ },
+ {
+  "nom": "118-carre-cube",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "4e à 3e",
+  "texte": "Le plus grand ?",
+  "a": "2³",
+  "b": "3²"
+ },
+ {
+  "nom": "119-parentheses",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "4e à 2nde",
+  "texte": "Le plus grand ?",
+  "a": "−2²",
+  "b": "(−2)²"
+ },
+ {
+  "nom": "120-vingt-cinq-trente",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "5e à 2nde",
+  "texte": "Le plus grand ?",
+  "a": "25 % de 80",
+  "b": "30 % de 70"
+ },
+ {
+  "nom": "121-cent-minutes",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "6e à 5e",
+  "texte": "Le plus long ?",
+  "a": "100 min",
+  "b": "1 h 30"
+ },
+ {
+  "nom": "122-neuf-centiemes",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "6e",
+  "texte": "Le plus petit ?",
+  "a": "0,1",
+  "b": "0,09"
+ },
+ {
+  "nom": "123-aires",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "6e à 5e",
+  "texte": "La plus grande aire ?",
+  "a": "5 cm × 5 cm",
+  "b": "4 cm × 6 cm"
+ },
+ {
+  "nom": "124-neuf-fois-sept",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "6e à terminale",
+  "texte": "9 × 7 ?",
+  "a": "63",
+  "b": "72"
+ },
+ {
+  "nom": "125-douze-carre",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "6e à terminale",
+  "texte": "12 × 12 ?",
+  "a": "124",
+  "b": "144"
+ },
+ {
+  "nom": "126-deux-dixiemes",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "6e à 5e",
+  "texte": "0,2 × 0,3 ?",
+  "a": "0,6",
+  "b": "0,06"
+ },
+ {
+  "nom": "127-moitie-demi",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "6e à 4e",
+  "texte": "La moitié de 1/2 ?",
+  "a": "1/4",
+  "b": "1"
+ },
+ {
+  "nom": "128-cinq-moins-huit",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "5e à 4e",
+  "texte": "5 − 8 ?",
+  "a": "3",
+  "b": "−3"
+ },
+ {
+  "nom": "129-double-puissance",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "4e à terminale",
+  "texte": "Le double de 2⁵ ?",
+  "a": "2⁶",
+  "b": "4⁵"
+ },
+ {
+  "nom": "130-racine-81",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "4e à 2nde",
+  "texte": "√81 ?",
+  "a": "9",
+  "b": "40,5"
+ },
+ {
+  "nom": "131-un-quart",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "6e",
+  "texte": "1/4 en décimal ?",
+  "a": "1,4",
+  "b": "0,25"
+ },
+ {
+  "nom": "132-reduire",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "5e à 3e",
+  "texte": "3x + 2x ?",
+  "a": "5x",
+  "b": "5x²"
+ },
+ {
+  "nom": "133-x-fois-x2",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "4e à 2nde",
+  "texte": "x × x² ?",
+  "a": "2x²",
+  "b": "x³"
+ },
+ {
+  "nom": "134-moins-par-moins",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "4e à 3e",
+  "texte": "−5 × (−6) ?",
+  "a": "−30",
+  "b": "30"
+ },
+ {
+  "nom": "135-trois-pour-deux",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "4e à terminale",
+  "texte": "Le mieux, pour 3 articles ?",
+  "a": "3 pour le prix de 2",
+  "b": "−30 %"
+ },
+ {
+  "nom": "136-six-ou-pile",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "3e à 2nde",
+  "texte": "Le plus probable ?",
+  "a": "Un 6 au dé",
+  "b": "3 fois pile"
+ },
+ {
+  "nom": "137-somme-des",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "3e à 2nde",
+  "texte": "Avec 2 dés, le plus probable ?",
+  "a": "Total 12",
+  "b": "Total 7"
+ },
+ {
+  "nom": "138-derivee-cube",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "1re et terminale",
+  "texte": "La dérivée de x³ ?",
+  "a": "x²",
+  "b": "3x²"
+ },
+ {
+  "nom": "139-derivee-exp",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "1re et terminale",
+  "texte": "La dérivée de eˣ ?",
+  "a": "eˣ",
+  "b": "x eˣ"
+ },
+ {
+  "nom": "140-ln-e2",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "Terminale",
+  "texte": "ln(e²) ?",
+  "a": "2",
+  "b": "2e"
+ },
+ {
+  "nom": "141-cos-zero",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "1re et terminale",
+  "texte": "cos(0) ?",
+  "a": "0",
+  "b": "1"
+ },
+ {
+  "nom": "142-cent-kmh",
+  "type": "duel",
+  "mat": "Physique",
+  "niv": "4e à 2nde",
+  "texte": "Le plus rapide ?",
+  "a": "100 km/h",
+  "b": "30 m/s"
+ },
+ {
+  "nom": "143-froid",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "5e",
+  "texte": "Le plus froid ?",
+  "a": "−12 °C",
+  "b": "−8 °C"
+ },
+ {
+  "nom": "144-mercure",
+  "type": "duel",
+  "mat": "Physique",
+  "niv": "5e à 3e",
+  "texte": "Plus grande masse ?",
+  "a": "1 L de mercure",
+  "b": "10 L d’eau"
+ },
+ {
+  "nom": "145-plus-acide",
+  "type": "duel",
+  "mat": "Chimie",
+  "niv": "4e à 2nde",
+  "texte": "Le plus acide ?",
+  "a": "pH 5",
+  "b": "pH 2"
+ },
+ {
+  "nom": "146-unite-poids",
+  "type": "duel",
+  "mat": "Physique",
+  "niv": "3e",
+  "texte": "L’unité du poids ?",
+  "a": "Kilogramme",
+  "b": "Newton"
+ },
+ {
+  "nom": "147-energies",
+  "type": "duel",
+  "mat": "Physique",
+  "niv": "3e à 1re",
+  "texte": "Le plus d’énergie ?",
+  "a": "2 kW, 1 h",
+  "b": "500 W, 5 h"
+ },
+ {
+  "nom": "148-neutron",
+  "type": "duel",
+  "mat": "Physique",
+  "niv": "3e à 2nde",
+  "texte": "La charge d’un neutron ?",
+  "a": "Nulle",
+  "b": "Négative"
+ },
+ {
+  "nom": "149-ohm",
+  "type": "duel",
+  "mat": "Physique",
+  "niv": "4e à 3e",
+  "texte": "La loi d’Ohm ?",
+  "a": "I = U × R",
+  "b": "U = R × I"
+ },
+ {
+  "nom": "150-sodium",
+  "type": "duel",
+  "mat": "Chimie",
+  "niv": "4e à 2nde",
+  "texte": "Le symbole du sodium ?",
+  "a": "So",
+  "b": "Na"
+ },
+ {
+  "nom": "151-intensite",
+  "type": "duel",
+  "mat": "Physique",
+  "niv": "4e à 3e",
+  "texte": "L’unité de l’intensité ?",
+  "a": "Ampère",
+  "b": "Volt"
+ },
+ {
+  "nom": "152-terre-lune",
+  "type": "duel",
+  "mat": "Physique",
+  "niv": "4e à 2nde",
+  "texte": "Lumière : de la Lune à la Terre ?",
+  "a": "Environ 1 s",
+  "b": "Environ 8 min"
  },
  {
   "nom": "59-fois-onze",

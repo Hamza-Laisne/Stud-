@@ -317,6 +317,11 @@ SERIE2.forEach(([code, mat, q], i) => VIDEOS.push({
   nom: `video-${13 + i}-${mat === 'p' ? 'pc' : 'defis'}-${code}-2`, titre: `4 défis de ${mat === 'p' ? 'physique-chimie' : 'maths'}, ${code}, n° 2`, niveau: NIV[code], code, q,
   bande: `<b>${code === 'tle' ? 'Terminale' : 'Spécial ' + NIV[code]}</b> · ${mat === 'p' ? '4 défis de physique-chimie' : '4 nouveaux défis de maths'}`,
 }));
+const SERIE3 = require('./quiz-serie3');
+SERIE3.forEach(([code, mat, q], i) => VIDEOS.push({
+  nom: `video-${25 + i}-${mat === 'p' ? 'pc' : 'defis'}-${code}-${i < 12 ? 3 : 4}`, titre: `4 défis de ${mat === 'p' ? 'physique-chimie' : 'maths'}, ${code}, n° ${i < 12 ? 3 : 4}`, niveau: NIV[code], code, q,
+  bande: `<b>${code === 'tle' ? 'Terminale' : 'Spécial ' + NIV[code]}</b> · ${mat === 'p' ? '4 défis de physique-chimie' : '4 défis de maths, n° ' + (i < 12 ? 3 : 4)}`,
+}));
 // Style validé : jaune et blanc en alternance, signes ton sur ton.
 VIDEOS.forEach((v, i) => { v.fond = i % 3 === 2 ? 'paper' : 'yellow'; v.pc = /-pc-/.test(v.nom); v.rang = i; });
 const { SIGNES } = require('./habillage');
