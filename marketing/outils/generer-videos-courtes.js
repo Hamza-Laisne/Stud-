@@ -93,7 +93,7 @@ SERIES.forEach(([type, mat, qs], i) => {
   const j = i % 3 !== 1, A = 1.8, Q = 9.2, D = n2(A + 4 * Q + .4), nom = `serie-${String(i + 1).padStart(2, '0')}-${type}`;
   const pts = (k) => `<div class="pts">${[0, 1, 2, 3].map((x) => `<i class="${x === k ? 'ici' : x < k ? 'fait' : ''}">${x + 1}</i>`).join('')}</div>`;
   const sons = [[A - .1, 'whoosh', .8, 1.1], ...qs.flatMap((l, k) => [...(k ? [[n2(A + k * Q - .1), 'whoosh', .7, 1]] : []), ...(estVF(l) ? sonVF(l[4], A + k * Q) : sonDuel(A + k * Q))])];
-  html(nom, `Série · ${nom}`, D, .5, sons, j, `${decor(i, mat !== 'Maths', j)}${logo(j)}
+  html(nom, `Série · ${nom}`, D, n2(A + 1.1 + (type === 'mix' && SERIES.slice(0, i).some((x) => x[2][0] === qs[0]) ? Q : 0)), sons, j, `${decor(i, mat !== 'Maths', j)}${logo(j)}
 <div style="animation:out .15s ${A - .15}s forwards"><span class="niv">${mat}</span><p class="a ph">${{ vf: '4 vrai<br>ou faux.<br><em>Sans faute&nbsp;?</em>', duel: '4 duels.<br>A ou B&nbsp;?<br><em>Sans faute&nbsp;?</em>', mix: '4 pièges.<br><em>Tu les évites&nbsp;?</em>' }[type]}</p></div>
 ${qs.map((l, k) => `<section style="animation:inn .2s ${n2(A + k * Q)}s both${k < 3 ? `,out .15s ${n2(A + (k + 1) * Q - .15)}s forwards` : ''}">${pts(k)}${(estVF(l) ? corpsVF : corpsDuel)(l, A + k * Q)}</section>`).join('\n')}`, '');
 });
