@@ -143,7 +143,7 @@ for nom, j in JOURS:
 sortie.append(dict(jour='À date', items=[dict(P[x], heure=h) for x, h in HORS.items()]))
 for x in P.values():
     assert not re.search(INTERDITS, x['texte']), (x['id'], re.search(INTERDITS, x['texte']))
-    if '€' in x['texte']: assert 'après crédit d’impôt immédiat' in x['texte'], x['id']
+    if '€' in x['texte'] and not x['id'].startswith('serie'): assert 'après crédit d’impôt immédiat' in x['texte'], x['id']
     assert len(x['texte']) <= 2200
 json.dump(dict(plan=sortie, toutes=list(P.values())), open(f'{R}/lancement/publications.json', 'w'), ensure_ascii=False, indent=1)
 # --- TikTok, mode intensif : toutes les vidéos et les posts en mode photo, 10 par jour

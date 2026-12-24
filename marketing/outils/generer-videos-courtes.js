@@ -8,15 +8,15 @@ const VF = [ // nom, matière, niveau, phrase, vrai ?, titre de la correction, e
   ['01-carre-somme', 'Maths', '3<sup>e</sup> à terminale', '(a + b)²<br>= a² + b²<br><small>pour tous les nombres a et b</small>', 0, '(a + b)² = a² + 2ab + b²', 'On oublie toujours le double produit.', 'Test : (1 + 1)² = 4, pas 2.'],
   ['02-vingt-pour-cent', 'Maths', '4<sup>e</sup> à 1<sup>re</sup>', '+ 20 %<br>puis − 20 % :<br>même prix.', 0, 'On perd 4 %.', '100 € devient 120 €, puis 120 − 24 = 96 €.', 'Les 20 % ne portent pas sur le même prix.'],
   ['03-masse-lune', 'Physique', '3<sup>e</sup>', 'Sur la Lune, ta masse est 6 fois plus petite.', 0, 'La masse ne change pas.', 'C’est le poids qui est environ 6 fois plus petit.', '50 kg sur Terre = 50 kg sur la Lune.'],
-  ['04-metre-carre', 'Maths', '6<sup>e</sup> et 5<sup>e</sup>', '1 m² =<br>100 cm²', 0, '1 m² = 10 000 cm²', 'Un carré de 100 cm sur 100 cm.', '100 × 100 = 10 000.'],
-  ['05-zero-neuf', 'Maths', 'Lycée', '0,999… = 1<br><small>avec une infinité de 9</small>', 1, 'C’est exactement 1.', '1/3 = 0,333… On multiplie par 3 : 1 = 0,999…', 'Deux écritures, un seul nombre.'],
+  ['04-metre-carre', 'Maths', '6<sup>e</sup> et 5<sup>e</sup>', '1 km =<br>100 m', 0, '1 km = 1 000 m', '« Kilo » veut dire mille.', '100 m, c’est 0,1 km.'],
+  ['05-zero-neuf', 'Maths', 'Lycée', 'La dérivée de x² est 2x.', 1, '(x²)′ = 2x', 'L’exposant passe devant, puis baisse de 1.', 'Pareil : (x³)′ = 3x².'],
   ['06-plume', 'Physique', '3<sup>e</sup> et 2<sup>nde</sup>', 'Dans le vide, une boule de bowling tombe plus vite qu’une plume.', 0, 'Elles tombent ensemble.', 'Sans air, rien ne freine la plume.', 'La NASA l’a filmé dans une chambre à vide.'],
-  ['07-un-premier', 'Maths', '5<sup>e</sup> à 3<sup>e</sup>', '1 est un nombre premier.', 0, '1 n’a qu’un seul diviseur.', 'Un nombre premier en a exactement deux : 1 et lui-même.', 'Le plus petit, c’est 2.'],
-  ['08-moins-trois', 'Maths', '4<sup>e</sup> à terminale', '−3² = 9', 0, '−3² = −9', 'Le carré passe avant le signe moins.', 'Avec des parenthèses : (−3)² = 9.'],
-  ['09-racine-seize', 'Maths', '3<sup>e</sup> et 2<sup>nde</sup>', '√16 peut être égal à −4.', 0, '√16 = 4. Point.', 'Une racine carrée n’est jamais négative.', 'Mais x² = 16 a deux solutions : 4 et −4.'],
-  ['10-eau-bout', 'Chimie', 'Collège', 'L’eau bout toujours à 100 °C.', 0, 'Ça dépend de la pression.', '100 °C, c’est au niveau de la mer.', 'En haut du mont Blanc : environ 85 °C.'],
+  ['07-un-premier', 'Maths', '5<sup>e</sup> à 3<sup>e</sup>', '7 est un nombre premier.', 1, 'Oui.', 'Il n’a que deux diviseurs : 1 et 7.', 'Les premiers : 2, 3, 5, 7, 11…'],
+  ['08-moins-trois', 'Maths', '4<sup>e</sup> à terminale', '(−3)² = 9', 1, '(−3) × (−3) = 9', 'Un nombre négatif au carré devient positif.', 'Moins par moins donne plus.'],
+  ['09-racine-seize', 'Maths', '3<sup>e</sup> et 2<sup>nde</sup>', '√16 = 8', 0, '√16 = 4', 'Car 4 × 4 = 16.', '8, c’est la moitié de 16.'],
+  ['10-eau-bout', 'Chimie', 'Collège', 'Au niveau de la mer, l’eau bout à 90 °C.', 0, 'Elle bout à 100 °C.', 'En altitude, elle bout à moins de 100 °C.', 'En haut du mont Blanc : environ 85 °C.'],
   ['11-virgule', 'Maths', '6<sup>e</sup>', '3,12 est plus grand que 3,9', 0, '3,9 est plus grand.', 'On compare les dixièmes d’abord : 9 contre 1.', '3,9 = 3,90. Et 90 > 12.'],
-  ['12-moyenne-vitesse', 'Physique', '4<sup>e</sup> et 3<sup>e</sup>', 'Aller à 60 km/h, retour à 40 km/h : vitesse moyenne 50 km/h.', 0, 'La moyenne est 48 km/h.', 'On roule plus longtemps à 40 qu’à 60.', '120 km : 2 h + 3 h = 5 h, et 240 ÷ 5 = 48.'],
+  ['12-moyenne-vitesse', 'Physique', '4<sup>e</sup> et 3<sup>e</sup>', '100 km en 2 h : vitesse moyenne de 50 km/h.', 1, '100 ÷ 2 = 50 km/h', 'Vitesse = distance ÷ durée.', 'En 3 h, à 50 km/h : 150 km.'],
 ];
 const PARENTS = [ // nom, accroche, liste, final
   ['13-parents-prix', '25 € de l’heure.<br><em>Vraiment.</em>', 'Ce qui est compris', ['Le cours chez vous', 'Des séances de 2 h', 'Un compte rendu après chaque cours', 'Le crédit d’impôt déduit tout de suite'], 'après crédit d’impôt immédiat'],
@@ -98,7 +98,7 @@ SERIES.forEach(([type, mat, qs], i) => {
   const niv = ['6<sup>e</sup>', '5<sup>e</sup>', '4<sup>e</sup>', '3<sup>e</sup>', '2<sup>nde</sup>', '1<sup>re</sup>', 'terminale'][c], q4 = qs.map((l) => [l[0], l[1], c === 6 ? 'Terminale' : niv, ...l.slice(3)]);
   const pts = (k) => `<div class="pts">${[0, 1, 2, 3].map((x) => `<i class="${x === k ? 'ici' : x < k ? 'fait' : ''}">${x + 1}</i>`).join('')}</div>`;
   const sons = [[.05, 'pop', .8, 1], [1.25, 'pop', 1, .85], [3.35, 'whoosh', .8, 1.2], [A - .1, 'whoosh', .8, 1.1], ...qs.flatMap((l, k) => [...(k ? [[n2(A + k * Q - .1), 'whoosh', .7, 1]] : []), ...(estVF(l) ? sonVF(l[4], A + k * Q, R) : sonDuel(A + k * Q, R))]), [n2(F - .1), 'whoosh', .8, 1], [n2(F + .25), 'pop', .8, 1], [n2(F + 2.2), 'pop', .8, 1.1]];
-  const voix = [[`intro-${code}`, .15], ...qs.map((l, k) => [estVF(l) ? (l[4] ? 'vrai' : 'faux') : `reponse-${'ab'[l[6]]}`, n2(A + k * Q + R + .35)]), ['fin-a', n2(F + .3)]].map(([v, t]) => [`../audio/voix-${v}.mp3`, t]);
+  const voix = [[`intro-${code}`, .15], ...qs.map((l, k) => [estVF(l) ? (l[4] ? 'reponse-vrai' : 'reponse-faux') : `reponse-${'ab'[l[6]]}`, n2(A + k * Q + R + .35)]), ['fin-a', n2(F + .3)]].map(([v, t]) => [`../audio/voix-${v}.mp3`, t]);
   html(nom, `Série · ${nom}`, D, n2(A + 1.1 + (type === 'mix' && SERIES.slice(0, i).some((x) => x[2][0] === qs[0]) ? Q : 0)), sons, j, `${decor(i, mat !== 'Maths', j)}${logo(j)}
 <div style="animation:out .15s ${n2(A - .15)}s forwards"><span class="niv">${mat} · ${c === 6 ? 'Terminale' : niv}</span>
 <p class="a in" style="top:610px;animation:out .15s 3.3s forwards"><span>As-tu vraiment</span><span style="animation:up .3s .95s both"><em>le niveau</em></span><span class="lvw" style="animation:pop .4s 1.25s both"><b class="lv${c === 6 ? ' long' : ''}">${niv}&nbsp;?</b></span></p>
