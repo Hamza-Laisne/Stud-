@@ -91,7 +91,7 @@ Trompe à eau (aspiration), pulvérisateur, mesure de débit, cheminée qui tire
 
 ## Exercices
 
-*$g = 9{,}81$ m·s⁻². Masses volumiques (kg·m⁻³) : eau : $1{,}00 \times 10^3$ ; eau de mer : $1{,}03 \times 10^3$ ; air : 1,20. $P_{\text{atm}} = 1{,}01 \times 10^5$ Pa. Relation de Bernoulli : $P + \dfrac{1}{2}\rho v^2 + \rho g z = \text{constante}$.*
+*$g = 9{,}81$ m·s⁻². Masses volumiques (kg·m⁻³) : eau : $1{,}00 \times 10^3$ ; eau de mer : $1{,}03 \times 10^3$ ; air : 1,20. ${P_{\text{atm}} = 1{,}01 \times 10^5}$ Pa. Relation de Bernoulli : $P + \dfrac{1}{2}\rho v^2 + \rho g z = \text{constante}$.*
 
 ### Niveau 1 · Connaître
 
@@ -315,7 +315,7 @@ Un pulvérisateur utilise l’effet Venturi : l’air passe dans un conduit hori
 5. $\rho g h = P_{\text{atm}} - P_2$, donc $h = \dfrac{1{,}44 \times 10^3}{1{,}00 \times 10^3 \times 9{,}81} \approx 0{,}15$ m.
 :::
 
-#### Exercice Défi : la densité d’un liquide {Approfondissement}
+#### Exercice Défi : la masse volumique d’un liquide {Approfondissement}
 Un cylindre de bois de hauteur $H = 10{,}0$ cm flotte verticalement. Dans l’eau, il s’enfonce de $h_1 = 7{,}0$ cm. Dans un autre liquide, il s’enfonce de $h_2 = 8{,}75$ cm.
 1. Montrer que la masse volumique du bois est $\rho_{\text{bois}} = \rho_{\text{eau}} \times \dfrac{h_1}{H}$. La calculer.
 2. Montrer que $\rho_{\text{liquide}} \times h_2 = \rho_{\text{eau}} \times h_1$.

@@ -114,7 +114,7 @@ Un **capteur capacitif** est un condensateur dont la capacité **change** avec l
 
 ## Exercices
 
-*$1$ mF $= 10^{-3}$ F ; $1$ µF $= 10^{-6}$ F ; $1$ nF $= 10^{-9}$ F ; $1$ pF $= 10^{-12}$ F. Charge élémentaire : $e = 1{,}60 \times 10^{-19}$ C. Schéma de référence : le circuit du cours.*
+*$1$ mF $= 10^{-3}$ F ; $1$ µF $= 10^{-6}$ F ; $1$ nF $= 10^{-9}$ F ; $1$ pF $= 10^{-12}$ F. Charge élémentaire : $e = 1{,}60 \times 10^{-19}$ C. Schéma de référence : le circuit du cours. Garder les valeurs non arrondies dans les calculs.*
 
 ### Niveau 1 · Connaître
 

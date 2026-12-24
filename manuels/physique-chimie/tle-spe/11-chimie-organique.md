@@ -17,7 +17,7 @@ Dans une **formule topologique** :
 - les autres atomes (O, N, Cl…) sont écrits, avec les hydrogènes qu’ils portent.
 :::
 
-<figure class="fig"><svg viewBox="0 0 423 145" width="423" height="145" font-family="Inter"><line x1="18.0" y1="62.5" x2="41.4" y2="49.0" stroke="#0A0F1F" stroke-width="2.1"/><line x1="41.4" y1="49.0" x2="64.8" y2="62.5" stroke="#0A0F1F" stroke-width="2.1"/><line x1="64.8" y1="62.5" x2="79.5" y2="54.0" stroke="#0A0F1F" stroke-width="2.1"/><text x="82.6" y="54.2" fill="#0A0F1F" font-size="14.5" text-anchor="start" font-weight="700">OH</text><text x="55.5" y="135.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="600">propan-1-ol</text><line x1="136.2" y1="62.5" x2="159.5" y2="49.0" stroke="#0A0F1F" stroke-width="2.1"/><line x1="157.1" y1="49.0" x2="157.1" y2="32.0" stroke="#0A0F1F" stroke-width="2.1"/><line x1="161.9" y1="49.0" x2="161.9" y2="32.0" stroke="#0A0F1F" stroke-width="2.1"/><line x1="159.5" y1="49.0" x2="182.9" y2="62.5" stroke="#0A0F1F" stroke-width="2.1"/><text x="159.5" y="27.2" fill="#0A0F1F" font-size="14.5" text-anchor="middle" font-weight="700">O</text><text x="159.5" y="135.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="600">propanone</text><line x1="226.1" y1="62.5" x2="249.5" y2="49.0" stroke="#0A0F1F" stroke-width="2.1"/><line x1="250.7" y1="46.9" x2="274.1" y2="60.4" stroke="#0A0F1F" stroke-width="2.1"/><line x1="248.3" y1="51.1" x2="271.7" y2="64.6" stroke="#0A0F1F" stroke-width="2.1"/><line x1="272.9" y1="62.5" x2="296.3" y2="49.0" stroke="#0A0F1F" stroke-width="2.1"/><text x="261.2" y="135.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="600">but-2-ène</text><line x1="369.7" y1="49.0" x2="393.1" y2="62.5" stroke="#0A0F1F" stroke-width="2.1"/><line x1="393.1" y1="62.5" x2="393.1" y2="89.5" stroke="#0A0F1F" stroke-width="2.1"/><line x1="393.1" y1="89.5" x2="369.7" y2="103.0" stroke="#0A0F1F" stroke-width="2.1"/><line x1="369.7" y1="103.0" x2="346.3" y2="89.5" stroke="#0A0F1F" stroke-width="2.1"/><line x1="346.3" y1="89.5" x2="346.3" y2="62.5" stroke="#0A0F1F" stroke-width="2.1"/><line x1="346.3" y1="62.5" x2="369.7" y2="49.0" stroke="#0A0F1F" stroke-width="2.1"/><text x="369.7" y="135.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="600">cyclohexane</text></svg><figcaption>Chaque carbone est lié à quatre liaisons : on retrouve le nombre d’atomes d’hydrogène non écrits.</figcaption></figure>
+<figure class="fig"><svg viewBox="0 0 423 145" width="423" height="145" font-family="Inter"><line x1="18.0" y1="62.5" x2="41.4" y2="49.0" stroke="#0A0F1F" stroke-width="2.1"/><line x1="41.4" y1="49.0" x2="64.8" y2="62.5" stroke="#0A0F1F" stroke-width="2.1"/><line x1="64.8" y1="62.5" x2="79.5" y2="54.0" stroke="#0A0F1F" stroke-width="2.1"/><text x="82.6" y="54.2" fill="#0A0F1F" font-size="14.5" text-anchor="start" font-weight="700">OH</text><text x="55.5" y="135.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="600">propan-1-ol</text><line x1="136.2" y1="62.5" x2="159.5" y2="49.0" stroke="#0A0F1F" stroke-width="2.1"/><line x1="157.1" y1="49.0" x2="157.1" y2="32.0" stroke="#0A0F1F" stroke-width="2.1"/><line x1="161.9" y1="49.0" x2="161.9" y2="32.0" stroke="#0A0F1F" stroke-width="2.1"/><line x1="159.5" y1="49.0" x2="182.9" y2="62.5" stroke="#0A0F1F" stroke-width="2.1"/><text x="159.5" y="27.2" fill="#0A0F1F" font-size="14.5" text-anchor="middle" font-weight="700">O</text><text x="159.5" y="135.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="600">propanone</text><line x1="226.1" y1="62.5" x2="249.5" y2="49.0" stroke="#0A0F1F" stroke-width="2.1"/><line x1="250.7" y1="46.9" x2="274.1" y2="60.4" stroke="#0A0F1F" stroke-width="2.1"/><line x1="248.3" y1="51.1" x2="271.7" y2="64.6" stroke="#0A0F1F" stroke-width="2.1"/><line x1="272.9" y1="62.5" x2="296.3" y2="49.0" stroke="#0A0F1F" stroke-width="2.1"/><text x="261.2" y="135.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="600">but-2-ène</text><line x1="369.7" y1="49.0" x2="393.1" y2="62.5" stroke="#0A0F1F" stroke-width="2.1"/><line x1="393.1" y1="62.5" x2="393.1" y2="89.5" stroke="#0A0F1F" stroke-width="2.1"/><line x1="393.1" y1="89.5" x2="369.7" y2="103.0" stroke="#0A0F1F" stroke-width="2.1"/><line x1="369.7" y1="103.0" x2="346.3" y2="89.5" stroke="#0A0F1F" stroke-width="2.1"/><line x1="346.3" y1="89.5" x2="346.3" y2="62.5" stroke="#0A0F1F" stroke-width="2.1"/><line x1="346.3" y1="62.5" x2="369.7" y2="49.0" stroke="#0A0F1F" stroke-width="2.1"/><text x="369.7" y="135.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="600">cyclohexane</text></svg><figcaption>Chaque carbone forme quatre liaisons : on retrouve le nombre d’atomes d’hydrogène non écrits.</figcaption></figure>
 
 
 ::: methode Retrouver la formule brute
@@ -102,7 +102,7 @@ Dans les deux cas, $Q_r$ devient plus petit que $K$ : le système évolue dans l
 :::
 
 ::: attention
-Un catalyseur et la température d’un chauffage agissent sur la **vitesse**. Un catalyseur ne change **pas** le rendement à l’équilibre.
+Un catalyseur et un chauffage agissent sur la **vitesse**. Un catalyseur ne change **pas** le rendement à l’équilibre.
 :::
 
 ::: rappel
@@ -111,7 +111,7 @@ $$\text{rendement} = \dfrac{n(\text{produit obtenu})}{n(\text{produit maximal})}
 
 ## Exercices
 
-*Masses molaires (g·mol⁻¹) : H : 1,0 ; C : 12,0 ; N : 14,0 ; O : 16,0 ; Cl : 35,5.*
+*Masses molaires (g·mol⁻¹) : <span style="white-space:nowrap">H : 1,0</span> ; <span style="white-space:nowrap">C : 12,0</span> ; <span style="white-space:nowrap">N : 14,0</span> ; <span style="white-space:nowrap">O : 16,0</span> ; <span style="white-space:nowrap">Cl : 35,5</span>.*
 
 ### Niveau 1 · Connaître
 
@@ -278,9 +278,7 @@ Pour chaque modification, dire si elle agit sur la vitesse, sur le rendement d�
 1. Ajouter un catalyseur.
 2. Mettre un des réactifs en large excès.
 3. Retirer l’eau formée avec un appareil adapté.
-4. Diluer le mélange réactionnel dans un solvant inerte.
-
-Pour la dernière question, on ne demande que l’effet sur la vitesse.
+4. Diluer le mélange réactionnel dans un solvant inerte. (Donner seulement l’effet sur la vitesse.)
 
 ::: corrige
 1. La vitesse seulement.

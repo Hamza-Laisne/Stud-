@@ -79,7 +79,7 @@ $\varphi$ : éclairement, puissance lumineuse reçue par unité de surface (W·m
 
 ## Exercices
 
-*$h = 6{,}63 \times 10^{-34}$ J·s ; $c = 3{,}00 \times 10^8$ m·s⁻¹ ; $1$ eV $= 1{,}60 \times 10^{-19}$ J ; masse de l’électron : $m_e = 9{,}11 \times 10^{-31}$ kg.*
+*$h = 6{,}63 \times 10^{-34}$ J·s ; $c = 3{,}00 \times 10^8$ m·s⁻¹ ; $1$ eV $= 1{,}60 \times 10^{-19}$ J ; masse de l’électron : ${m_e = 9{,}11 \times 10^{-31}}$ kg. Garder les valeurs non arrondies dans les calculs.*
 
 ### Niveau 1 · Connaître
 

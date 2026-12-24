@@ -223,7 +223,7 @@ Une luge de masse totale $70$ kg glisse sans frottement sur une piste rectiligne
 1. Le poids $\vec{P}$ et la réaction $\vec{R}$, perpendiculaire à la piste. Même schéma que dans le cours.
 2. $m g\sin\alpha = m a$, donc $a = g\sin\alpha = 9{,}81 \times \sin(12^\circ) \approx 2{,}0$ m·s⁻².
 3. Non : $m$ se simplifie.
-4. $v = 2{,}04 \times 5{,}0 \approx 10$ m·s⁻¹ ; $d = \dfrac{1}{2} \times 2{,}04 \times 5{,}0^2 = 25{,}5$ m.
+4. $v = 2{,}04 \times 5{,}0 \approx 10$ m·s⁻¹ ; $d = \dfrac{1}{2} \times 2{,}04 \times 5{,}0^2 \approx 25$ m.
 :::
 
 #### Exercice Équilibre sur un plan incliné

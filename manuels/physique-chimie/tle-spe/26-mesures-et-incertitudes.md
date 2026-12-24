@@ -103,7 +103,7 @@ $$z = \dfrac{\left|x_{\text{mes}} - x_{\text{réf}}\right|}{u(x)}$$
 
 ## Exercices
 
-*Formules : type A : $u(\overline{x}) = \dfrac{s}{\sqrt{n}}$ ; graduation : $u = \dfrac{\text{graduation}}{\sqrt{12}}$ ; tolérance $\pm t$ : $u = \dfrac{t}{\sqrt{3}}$ ; formules composées du cours.*
+*Formules : type A : $u(\overline{x}) = \dfrac{s}{\sqrt{n}}$ ; graduation : $u = \dfrac{\text{graduation}}{\sqrt{12}}$ ; tolérance $\pm t$ : $u = \dfrac{t}{\sqrt{3}}$ ; formules composées du cours. Garder les valeurs non arrondies dans les calculs.*
 
 ### Niveau 1 · Connaître
 
@@ -311,7 +311,7 @@ On prépare une solution fille en prélevant $V_0 = 10{,}0$ mL d’une solution 
 1. $c = \dfrac{c_0 V_0}{V} = \dfrac{0{,}200 \times 10{,}0}{100{,}0} = 2{,}00 \times 10^{-2}$ mol·L⁻¹.
 2. $u(V) = \dfrac{0{,}1}{\sqrt{3}} \approx 0{,}058$ mL ; pipette : $\dfrac{0{,}02}{\sqrt{3}} \approx 0{,}012$ mL ; éprouvette : $\dfrac{0{,}5}{\sqrt{3}} \approx 0{,}29$ mL.
 3. $\dfrac{u(c)}{c} = \sqrt{0{,}010^2 + 0{,}0012^2 + 0{,}00058^2} \approx 0{,}010$, donc $u(c) \approx 2{,}0 \times 10^{-4}$ mol·L⁻¹.
-4. $\dfrac{u(c)}{c} = \sqrt{0{,}010^2 + 0{,}029^2 + 0{,}00058^2} \approx 0{,}031$, donc $u(c) \approx 6{,}1 \times 10^{-4}$ mol·L⁻¹.
+4. $\dfrac{u(c)}{c} = \sqrt{0{,}010^2 + 0{,}029^2 + 0{,}00058^2} \approx 0{,}0306$, donc $u(c) \approx 6{,}1 \times 10^{-4}$ mol·L⁻¹.
 5. Avec l’éprouvette, l’incertitude est trois fois plus grande : il faut une pipette jaugée.
 :::
 

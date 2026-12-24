@@ -98,7 +98,7 @@ Couleurs des bulles de savon et des films d’huile, casques à réduction de br
 
 ## Exercices
 
-*Célérité de la lumière dans le vide et dans l’air : $3{,}00 \times 10^8$ m·s⁻¹. Les angles sont petits : $\tan\theta \approx \sin\theta \approx \theta$ (en radians). Fente : $\theta = \dfrac{\lambda}{a}$. Trous d’Young : $\delta = \dfrac{b\,x}{D}$.*
+*Célérité de la lumière dans le vide et dans l’air : $3{,}00 \times 10^8$ m·s⁻¹. Les angles sont petits : ${\tan\theta \approx \sin\theta \approx \theta}$ (en radians). Fente : $\theta = \dfrac{\lambda}{a}$. Trous d’Young : $\delta = \dfrac{b\,x}{D}$.*
 
 ### Niveau 1 · Connaître
 
@@ -227,13 +227,13 @@ Une porte de largeur $80$ cm est ouverte. Célérité du son : $340$ m·s⁻¹.
 1. Calculer la longueur d’onde d’un son grave de $200$ Hz et d’un son aigu de $8{,}0$ kHz.
 2. Lequel est le plus diffracté par la porte ?
 3. Quelqu’un parle derrière le mur, à côté de la porte. On l’entend sans le voir. Expliquer.
-4. De quels sons la voix paraît-elle appauvrie ?
+4. Quels sons de la voix entend-on moins bien : les graves ou les aigus ? Justifier.
 
 ::: corrige
 1. $\lambda = \dfrac{340}{200} = 1{,}7$ m et $\dfrac{340}{8{,}0 \times 10^3} \approx 4{,}3 \times 10^{-2}$ m.
 2. Le son grave : sa longueur d’onde est du même ordre de grandeur que la porte.
 3. Le son est diffracté par la porte. La lumière ne l’est pas : sa longueur d’onde (moins de $1$ µm) est bien trop petite devant $80$ cm.
-4. Des sons aigus, moins diffractés.
+4. Les aigus : leur longueur d’onde est petite devant la largeur de la porte, ils sont moins diffractés.
 :::
 
 #### Exercice Établir l’expression de l’interfrange

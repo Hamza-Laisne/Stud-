@@ -11,13 +11,13 @@ objectifs: Définir les vecteurs vitesse et accélération | Dériver des coordo
 ### 1. Position, vitesse, accélération
 
 ::: def
-Dans un référentiel donné, un point mobile M est repéré par son **vecteur position** $\vec{OM}$. Dans un repère cartésien $(O\,;\,\vec{i},\,\vec{j})$, ses coordonnées $x(t)$ et $y(t)$ sont les **équations horaires**.
+Dans un référentiel donné, un point mobile M est repéré par son **vecteur position** $\overrightarrow{OM}$. Dans un repère cartésien $(O\,;\,\vec{i},\,\vec{j})$, ses coordonnées $x(t)$ et $y(t)$ sont les **équations horaires**.
 :::
 
 ::: formule Vecteur vitesse
 Le vecteur vitesse est la **dérivée du vecteur position** par rapport au temps :
 
-$$\vec{v} = \dfrac{\mathrm{d}\vec{OM}}{\mathrm{d}t} \qquad v_x = \dfrac{\mathrm{d}x}{\mathrm{d}t} \qquad v_y = \dfrac{\mathrm{d}y}{\mathrm{d}t}$$
+$$\vec{v} = \dfrac{\mathrm{d}\overrightarrow{OM}}{\mathrm{d}t} \qquad v_x = \dfrac{\mathrm{d}x}{\mathrm{d}t} \qquad v_y = \dfrac{\mathrm{d}y}{\mathrm{d}t}$$
 
 Il est **tangent** à la trajectoire, dans le sens du mouvement. Sa norme est $v = \sqrt{v_x^2 + v_y^2}$, en m·s⁻¹.
 :::
@@ -44,7 +44,7 @@ Alors $v_x = 3$ et $v_y = 4t$, puis $a_x = 0$ et $a_y = 4$. À $t = 1$ s : $v = 
 
 ::: methode Vecteurs approchés au point $M_i$
 Les positions sont séparées par la durée $\tau$.
-1. Vitesse : $\vec{v}_i \approx \dfrac{\vec{M_{i-1}M_{i+1}}}{2\tau}$.
+1. Vitesse : $\vec{v}_i \approx \dfrac{\overrightarrow{M_{i-1}M_{i+1}}}{2\tau}$.
 2. Accélération : $\vec{a}_i \approx \dfrac{\vec{v}_{i+1} - \vec{v}_{i-1}}{2\tau}$.
 3. Pour tracer $\vec{a}_i$, on construit $\Delta\vec{v} = \vec{v}_{i+1} - \vec{v}_{i-1}$ au point $M_i$, puis on divise par $2\tau$.
 :::
@@ -327,7 +327,7 @@ Une skieuse descend une piste rectiligne. Sa position sur l’axe $(Ox)$ est $x(
 :::
 
 #### Exercice Contrôle, sujet 2 {Contrôle}
-Une nacelle de grande roue décrit un cercle de rayon $60$ m. Elle fait un tour en $30$ min, à vitesse de valeur constante.
+Une nacelle de grande roue décrit un cercle de rayon $40$ m. Elle fait un tour en $20$ min, à vitesse de valeur constante.
 1. Quel est le référentiel d’étude ? Quel est le mouvement de la nacelle ?
 2. Calculer la valeur de sa vitesse.
 3. Faire un schéma avec le repère de Frenet, le vecteur vitesse et le vecteur accélération.
@@ -336,9 +336,9 @@ Une nacelle de grande roue décrit un cercle de rayon $60$ m. Elle fait un tour 
 
 ::: corrige
 1. Le référentiel terrestre. Mouvement circulaire uniforme.
-2. $v = \dfrac{2\pi \times 60}{30 \times 60} \approx 0{,}21$ m·s⁻¹.
+2. $v = \dfrac{2\pi \times 40}{20 \times 60} \approx 0{,}21$ m·s⁻¹.
 3. Schéma du cours : $\vec{v}$ est tangent au cercle, dans le sens de $\vec{u}_t$ ; $\vec{a}$ est dirigé vers le centre, comme $\vec{u}_n$.
-4. $a = \dfrac{v^2}{R} = \dfrac{0{,}209^2}{60} \approx 7{,}3 \times 10^{-4}$ m·s⁻² : elle est négligeable devant $g$.
+4. $a = \dfrac{v^2}{R} = \dfrac{0{,}209^2}{40} \approx 1{,}1 \times 10^{-3}$ m·s⁻² : elle est négligeable devant $g$.
 5. Non : il a aussi une composante tangentielle, de sens opposé à la vitesse.
 :::
 
@@ -346,12 +346,12 @@ Une nacelle de grande roue décrit un cercle de rayon $60$ m. Elle fait un tour 
 Un point M décrit un cercle de centre O et de rayon $R$ : $x(t) = R\cos(\omega t)$ et $y(t) = R\sin(\omega t)$, où $\omega$ est une constante. On rappelle que la dérivée de $\cos(\omega t)$ est $-\omega\sin(\omega t)$ et que celle de $\sin(\omega t)$ est $\omega\cos(\omega t)$.
 1. Établir les coordonnées de la vitesse, puis montrer que sa norme est $v = R\,\omega$.
 2. Établir les coordonnées de l’accélération.
-3. Montrer que $\vec{a} = -\omega^2\,\vec{OM}$. En déduire son sens.
+3. Montrer que $\vec{a} = -\omega^2\,\overrightarrow{OM}$. En déduire son sens.
 4. Retrouver la formule $a = \dfrac{v^2}{R}$.
 
 ::: corrige
 1. $v_x = -R\,\omega\sin(\omega t)$ et $v_y = R\,\omega\cos(\omega t)$. $v = \sqrt{R^2\omega^2(\sin^2(\omega t) + \cos^2(\omega t))} = R\,\omega$.
 2. $a_x = -R\,\omega^2\cos(\omega t)$ et $a_y = -R\,\omega^2\sin(\omega t)$.
-3. $a_x = -\omega^2 x$ et $a_y = -\omega^2 y$, donc $\vec{a} = -\omega^2\,\vec{OM}$ : l’accélération est dirigée de M vers O.
+3. $a_x = -\omega^2 x$ et $a_y = -\omega^2 y$, donc $\vec{a} = -\omega^2\,\overrightarrow{OM}$ : l’accélération est dirigée de M vers O.
 4. $a = \omega^2 R$ et $\omega = \dfrac{v}{R}$, donc $a = \dfrac{v^2}{R^2} \times R = \dfrac{v^2}{R}$.
 :::

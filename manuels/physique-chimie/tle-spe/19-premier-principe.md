@@ -53,7 +53,7 @@ $C$ : **capacité thermique** (J·K⁻¹) ; $c$ : **capacité thermique massique
 :::
 
 ::: exemple
-Chauffer $1{,}5$ kg d’eau de $20$ °C à $100$ °C ($c = 4{,}18 \times 10^3$ J·kg⁻¹·K⁻¹) : $\Delta U = 1{,}5 \times 4{,}18 \times 10^3 \times 80 \approx 5{,}0 \times 10^5$ J.
+Chauffer $1{,}5$ kg d’eau de $20$ °C à $100$ °C ($c = 4{,}18 \times 10^3$ J·kg⁻¹·K⁻¹) : ${\Delta U = 1{,}5 \times 4{,}18 \times 10^3 \times 80 \approx 5{,}0 \times 10^5}$ J.
 :::
 
 ::: methode Faire un bilan d’énergie
@@ -95,9 +95,11 @@ $R_{th}$ : **résistance thermique** (K·W⁻¹) ; $e$ : épaisseur (m) ; $S$ : 
 - Pour des couches superposées, les résistances thermiques **s’ajoutent**.
 :::
 
+<div style="break-before:page"></div>
+
 ## Exercices
 
-*Capacités thermiques massiques (J·kg⁻¹·K⁻¹) : eau : $4{,}18 \times 10^3$ ; aluminium : $9{,}0 \times 10^2$ ; cuivre : $3{,}9 \times 10^2$ ; fer : $4{,}5 \times 10^2$. Les systèmes sont fermés et immobiles.*
+*Capacités thermiques massiques (J·kg⁻¹·K⁻¹) : eau : $4{,}18 \times 10^3$ ; aluminium : $9{,}0 \times 10^2$ ; cuivre : $3{,}9 \times 10^2$ ; fer : $4{,}5 \times 10^2$. Les systèmes sont fermés et immobiles. Garder les valeurs non arrondies dans les calculs.*
 
 ### Niveau 1 · Connaître
 
@@ -147,7 +149,7 @@ Donner le mode de transfert thermique principal.
 Pour chaque système, donner le signe de $W$ et de $Q$ (positif, négatif ou nul).
 1. L’eau d’une casserole posée sur une plaque chaude
 2. Une boisson chaude qui refroidit
-3. Un gaz comprimé très vite par un piston, sans avoir le temps d’échanger de transfert thermique
+3. Un gaz comprimé très vite par un piston, sans transfert thermique avec l’extérieur
 4. La résistance d’un grille-pain en fonctionnement, qui reste à température constante
 
 ::: corrige
@@ -244,7 +246,7 @@ On chauffe un bloc de métal de $1{,}00$ kg avec une résistance électrique de 
 #### Exercice Le double vitrage
 Un double vitrage de $1{,}5$ m² est formé de deux vitres de $4{,}0$ mm ($\lambda = 1{,}0$ W·m⁻¹·K⁻¹) séparées par $16$ mm d’argon immobile ($\lambda = 0{,}017$ W·m⁻¹·K⁻¹). On donne $R_{th} = \dfrac{e}{\lambda S}$.
 
-<figure class="fig"><svg viewBox="0 0 392 166" width="392" height="166" font-family="Inter"><rect x="130.0" y="20.0" width="136.0" height="110.0" fill="#fff" stroke="#0A0F1F" stroke-width="1.7"/><rect x="130.0" y="20.0" width="45.3" height="110.0" fill="#E9DCC8" stroke="#0A0F1F" stroke-width="1.7"/><rect x="175.3" y="20.0" width="45.3" height="110.0" fill="#FFF0B0" stroke="#0A0F1F" stroke-width="1.7"/><rect x="220.7" y="20.0" width="45.3" height="110.0" fill="#DCE3EF" stroke="#0A0F1F" stroke-width="1.7"/><text x="60.0" y="60.0" fill="#FF5A4E" font-size="15" text-anchor="middle" font-weight="700">T<tspan dy="4" font-size="74%">1</tspan><tspan dy="-4">​</tspan></text><text x="60.0" y="122.0" fill="#0A0F1F" font-size="12.5" text-anchor="middle" font-weight="600">intérieur</text><text x="336.0" y="60.0" fill="#2F5BFF" font-size="15" text-anchor="middle" font-weight="700">T<tspan dy="4" font-size="74%">2</tspan><tspan dy="-4">​</tspan></text><text x="336.0" y="122.0" fill="#0A0F1F" font-size="12.5" text-anchor="middle" font-weight="600">extérieur</text><line x1="94.0" y1="88.0" x2="305.0" y2="88.0" stroke="#FF5A4E" stroke-width="3"/><polygon points="308.0,88.0 298.0,83.5 298.0,92.5" fill="#FF5A4E"/><text x="104.0" y="80.0" fill="#FF5A4E" font-size="15" text-anchor="middle" font-weight="700">Φ</text><line x1="130.0" y1="142.0" x2="266.0" y2="142.0" stroke="#0A0F1F" stroke-width="1.3"/><text x="198.0" y="158.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="700">e</text></svg></figure>
+<figure class="fig"><svg viewBox="0 0 392 166" width="392" height="166" font-family="Inter"><rect x="130.0" y="20.0" width="136.0" height="110.0" fill="#fff" stroke="#0A0F1F" stroke-width="1.7"/><rect x="130.0" y="20.0" width="45.3" height="110.0" fill="#DCE9F7" stroke="#0A0F1F" stroke-width="1.7"/><rect x="175.3" y="20.0" width="45.3" height="110.0" fill="#FFF0B0" stroke="#0A0F1F" stroke-width="1.7"/><rect x="220.7" y="20.0" width="45.3" height="110.0" fill="#DCE9F7" stroke="#0A0F1F" stroke-width="1.7"/><text x="60.0" y="60.0" fill="#FF5A4E" font-size="15" text-anchor="middle" font-weight="700">T<tspan dy="4" font-size="74%">1</tspan><tspan dy="-4">​</tspan></text><text x="60.0" y="122.0" fill="#0A0F1F" font-size="12.5" text-anchor="middle" font-weight="600">intérieur</text><text x="336.0" y="60.0" fill="#2F5BFF" font-size="15" text-anchor="middle" font-weight="700">T<tspan dy="4" font-size="74%">2</tspan><tspan dy="-4">​</tspan></text><text x="336.0" y="122.0" fill="#0A0F1F" font-size="12.5" text-anchor="middle" font-weight="600">extérieur</text><line x1="94.0" y1="88.0" x2="305.0" y2="88.0" stroke="#FF5A4E" stroke-width="3"/><polygon points="308.0,88.0 298.0,83.5 298.0,92.5" fill="#FF5A4E"/><text x="104.0" y="80.0" fill="#FF5A4E" font-size="15" text-anchor="middle" font-weight="700">Φ</text><line x1="130.0" y1="142.0" x2="266.0" y2="142.0" stroke="#0A0F1F" stroke-width="1.3"/><text x="198.0" y="158.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="700">e</text></svg></figure>
 
 
 1. Calculer la résistance thermique d’une vitre et celle de la couche d’argon.

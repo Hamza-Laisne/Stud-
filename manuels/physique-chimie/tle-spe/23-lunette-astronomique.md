@@ -79,7 +79,7 @@ Un objectif de grand diamètre collecte plus de lumière (on voit des astres moi
 
 ## Exercices
 
-*Les lunettes sont afocales. Les angles sont petits : $\tan\alpha \approx \alpha$, avec $\alpha$ en radians. $1^\circ = 60'$ (minutes d’angle) et $180^\circ = \pi$ rad. Relation de conjugaison : $\dfrac{1}{\overline{OA'}} - \dfrac{1}{\overline{OA}} = \dfrac{1}{f'}$.*
+*Les lunettes sont afocales. Les angles sont petits : $\tan\alpha \approx \alpha$, avec $\alpha$ en radians. $1^\circ = 60'$ (minutes d’angle) et $180^\circ = \pi$ rad. Relation de conjugaison : $\dfrac{1}{\overline{OA'}} - \dfrac{1}{\overline{OA}} = \dfrac{1}{f'}$. Garder les valeurs non arrondies dans les calculs.*
 
 ### Niveau 1 · Connaître
 

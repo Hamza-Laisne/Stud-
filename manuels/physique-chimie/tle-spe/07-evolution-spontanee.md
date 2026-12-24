@@ -265,7 +265,7 @@ On plonge un fil de cuivre dans $100$ mL de solution contenant des ions $\ce{Ag+
 ### Niveau 4 · Problèmes
 
 #### Exercice Suivre un équilibre par conductimétrie
-Une solution d’acide méthanoïque $\ce{HCOOH}$ a pour concentration apportée $c = 5{,}0 \times 10^{-3}$ mol·L⁻¹. Sa conductivité à l’équilibre est $\sigma = 3{,}5 \times 10^{-2}$ S·m⁻¹. On donne $\lambda(\ce{H3O+}) = 35{,}0$ et $\lambda(\ce{HCOO-}) = 5{,}5$ mS·m²·mol⁻¹.
+Une solution d’acide méthanoïque $\ce{HCOOH}$ a pour concentration apportée $c = 5{,}0 \times 10^{-3}$ mol·L⁻¹. Sa conductivité à l’équilibre est $\sigma = 3{,}5 \times 10^{-2}$ S·m⁻¹. On donne $\lambda(\ce{H3O+}) = 35{,}0$ et <span style="white-space:nowrap">$\lambda(\ce{HCOO-}) = 5{,}5$ mS·m²·mol⁻¹</span>.
 1. Écrire l’équation de la réaction avec l’eau. Quelles espèces conduisent le courant ?
 2. Exprimer $\sigma$ en fonction de $[\ce{H3O+}]_f$.
 3. Calculer $[\ce{H3O+}]_f$ en mol·m⁻³, puis en mol·L⁻¹.

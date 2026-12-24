@@ -188,13 +188,13 @@ La concentration d’un produit P évolue ainsi.
 <figure class="fig"><svg viewBox="0 0 420 244" width="420" height="244" font-family="Inter"><line x1="34.0" y1="34.0" x2="34.0" y2="204.0" stroke="#C9CFDF" stroke-width="1"/><text x="34.0" y="220.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="400">0</text><line x1="64.0" y1="34.0" x2="64.0" y2="204.0" stroke="#C9CFDF" stroke-width="1"/><text x="64.0" y="220.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="400">5</text><line x1="94.0" y1="34.0" x2="94.0" y2="204.0" stroke="#C9CFDF" stroke-width="1"/><text x="94.0" y="220.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="400">10</text><line x1="124.0" y1="34.0" x2="124.0" y2="204.0" stroke="#C9CFDF" stroke-width="1"/><text x="124.0" y="220.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="400">15</text><line x1="154.0" y1="34.0" x2="154.0" y2="204.0" stroke="#C9CFDF" stroke-width="1"/><text x="154.0" y="220.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="400">20</text><line x1="184.0" y1="34.0" x2="184.0" y2="204.0" stroke="#C9CFDF" stroke-width="1"/><text x="184.0" y="220.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="400">25</text><line x1="214.0" y1="34.0" x2="214.0" y2="204.0" stroke="#C9CFDF" stroke-width="1"/><text x="214.0" y="220.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="400">30</text><line x1="244.0" y1="34.0" x2="244.0" y2="204.0" stroke="#C9CFDF" stroke-width="1"/><text x="244.0" y="220.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="400">35</text><line x1="274.0" y1="34.0" x2="274.0" y2="204.0" stroke="#C9CFDF" stroke-width="1"/><text x="274.0" y="220.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="400">40</text><line x1="304.0" y1="34.0" x2="304.0" y2="204.0" stroke="#C9CFDF" stroke-width="1"/><text x="304.0" y="220.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="400">45</text><line x1="334.0" y1="34.0" x2="334.0" y2="204.0" stroke="#C9CFDF" stroke-width="1"/><text x="334.0" y="220.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="400">50</text><line x1="364.0" y1="34.0" x2="364.0" y2="204.0" stroke="#C9CFDF" stroke-width="1"/><text x="364.0" y="220.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="400">55</text><line x1="394.0" y1="34.0" x2="394.0" y2="204.0" stroke="#C9CFDF" stroke-width="1"/><text x="394.0" y="220.0" fill="#0A0F1F" font-size="12" text-anchor="middle" font-weight="400">60</text><line x1="34.0" y1="204.0" x2="394.0" y2="204.0" stroke="#C9CFDF" stroke-width="1"/><text x="28.0" y="208.0" fill="#0A0F1F" font-size="12" text-anchor="end" font-weight="400">0</text><line x1="34.0" y1="170.0" x2="394.0" y2="170.0" stroke="#C9CFDF" stroke-width="1"/><text x="28.0" y="174.0" fill="#0A0F1F" font-size="12" text-anchor="end" font-weight="400">2</text><line x1="34.0" y1="136.0" x2="394.0" y2="136.0" stroke="#C9CFDF" stroke-width="1"/><text x="28.0" y="140.0" fill="#0A0F1F" font-size="12" text-anchor="end" font-weight="400">4</text><line x1="34.0" y1="102.0" x2="394.0" y2="102.0" stroke="#C9CFDF" stroke-width="1"/><text x="28.0" y="106.0" fill="#0A0F1F" font-size="12" text-anchor="end" font-weight="400">6</text><line x1="34.0" y1="68.0" x2="394.0" y2="68.0" stroke="#C9CFDF" stroke-width="1"/><text x="28.0" y="72.0" fill="#0A0F1F" font-size="12" text-anchor="end" font-weight="400">8</text><line x1="34.0" y1="34.0" x2="394.0" y2="34.0" stroke="#C9CFDF" stroke-width="1"/><text x="28.0" y="38.0" fill="#0A0F1F" font-size="12" text-anchor="end" font-weight="400">10</text><line x1="34.0" y1="204.0" x2="405.0" y2="204.0" stroke="#0A0F1F" stroke-width="1.6"/><polygon points="408.0,204.0 401.6,201.1 401.6,206.9" fill="#0A0F1F"/><line x1="34.0" y1="204.0" x2="34.0" y2="25.0" stroke="#0A0F1F" stroke-width="1.6"/><polygon points="34.0,22.0 31.1,28.4 36.9,28.4" fill="#0A0F1F"/><text x="42.0" y="20.0" fill="#0A0F1F" font-size="12" text-anchor="start" font-weight="600">[P] (mmol·L⁻¹)</text><text x="404.0" y="237.0" fill="#0A0F1F" font-size="12" text-anchor="end" font-weight="600">t (s)</text><path d="M34.0 204.0L37.0 199.4L40.0 194.9L43.0 190.6L46.0 186.4L49.0 182.4L52.0 178.5L55.0 174.7L58.0 171.1L61.0 167.6L64.0 164.2L67.0 160.9L70.0 157.7L73.0 154.7L76.0 151.7L79.0 148.9L82.0 146.1L85.0 143.5L88.0 140.9L91.0 138.4L94.0 136.0L97.0 133.7L100.0 131.4L103.0 129.3L106.0 127.2L109.0 125.2L112.0 123.2L115.0 121.4L118.0 119.5L121.0 117.8L124.0 116.1L127.0 114.4L130.0 112.9L133.0 111.3L136.0 109.9L139.0 108.4L142.0 107.1L145.0 105.7L148.0 104.4L151.0 103.2L154.0 102.0L157.0 100.8L160.0 99.7L163.0 98.6L166.0 97.6L169.0 96.6L172.0 95.6L175.0 94.7L178.0 93.8L181.0 92.9L184.0 92.0L187.0 91.2L190.0 90.4L193.0 89.7L196.0 88.9L199.0 88.2L202.0 87.5L205.0 86.9L208.0 86.2L211.0 85.6L214.0 85.0L217.0 84.4L220.0 83.9L223.0 83.3L226.0 82.8L229.0 82.3L232.0 81.8L235.0 81.3L238.0 80.9L241.0 80.4L244.0 80.0L247.0 79.6L250.0 79.2L253.0 78.8L256.0 78.5L259.0 78.1L262.0 77.8L265.0 77.4L268.0 77.1L271.0 76.8L274.0 76.5L277.0 76.2L280.0 75.9L283.0 75.7L286.0 75.4L289.0 75.1L292.0 74.9L295.0 74.7L298.0 74.4L301.0 74.2L304.0 74.0L307.0 73.8L310.0 73.6L313.0 73.4L316.0 73.2L319.0 73.1L322.0 72.9L325.0 72.7L328.0 72.6L331.0 72.4L334.0 72.2L337.0 72.1L340.0 72.0L343.0 71.8L346.0 71.7L349.0 71.6L352.0 71.5L355.0 71.3L358.0 71.2L361.0 71.1L364.0 71.0L367.0 70.9L370.0 70.8L373.0 70.7L376.0 70.6L379.0 70.5L382.0 70.4L385.0 70.4L388.0 70.3L391.0 70.2L394.0 70.1" fill="none" stroke="#2F5BFF" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/><path d="M34.0 204.0L120.6 68.0" fill="none" stroke="#FF5A4E" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 4"/><text paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round" x="124.0" y="56.1" fill="#FF5A4E" font-size="12.5" text-anchor="start" font-weight="700">tangente à t = 0</text></svg></figure>
 
 
-1. Lire la concentration finale en P.
+1. Vers quelle valeur la concentration en P tend-elle ?
 2. Déterminer le temps de demi-réaction.
 3. Calculer la vitesse volumique d’apparition de P à $t = 0$. La tangente passe par l’origine et par le point d’abscisse $14{,}4$ s et d’ordonnée $8{,}0$ mmol·L⁻¹.
 4. La vitesse à $t = 30$ s est-elle plus grande ou plus petite ? Justifier avec le graphique.
 
 ::: corrige
-1. $8{,}0$ mmol·L⁻¹.
+1. La courbe se rapproche de $8{,}0$ mmol·L⁻¹ : c’est la concentration finale.
 2. $[\text{P}] = 4{,}0$ mmol·L⁻¹ pour $t_{1/2} = 10$ s.
 3. $v = \dfrac{8{,}0}{14{,}4} \approx 0{,}56$ mmol·L⁻¹·s⁻¹.
 4. Plus petite : la tangente à la courbe est moins inclinée.
@@ -220,7 +220,7 @@ On mesure la concentration d’un réactif R.
 #### Exercice Une loi d’ordre 1
 La décomposition d’un médicament dans le sang suit une loi de vitesse d’ordre 1, avec $k = 0{,}116$ h⁻¹. La concentration initiale est $6{,}0$ mg·L⁻¹.
 1. Calculer le temps de demi-réaction.
-2. Calculer la concentration au bout de $6{,}0$ h, de $12$ h et de $24$ h.
+2. Avec l’expression de la concentration en fonction du temps, calculer sa valeur au bout de $6{,}0$ h, de $12$ h et de $24$ h.
 3. Le médicament n’est plus efficace en dessous de $1{,}0$ mg·L⁻¹. À quelle date cette valeur est-elle atteinte ?
 
 ::: corrige
@@ -266,7 +266,7 @@ On mesure les temps de demi-réaction de deux réactions pour deux concentration
 
 | $[\text{R}]_0$ (mol·L⁻¹) | 0,10 | 0,20 |
 |---|---|---|
-| **Réaction A : $t_{1/2}$ (s)** | 45 | 45 |
+| **Réaction A : $t_{1/2}$ (s)** | 35 | 35 |
 | **Réaction B : $t_{1/2}$ (s)** | 80 | 40 |
 
 1. Laquelle peut suivre une loi d’ordre 1 ? Justifier.
@@ -275,8 +275,8 @@ On mesure les temps de demi-réaction de deux réactions pour deux concentration
 
 ::: corrige
 1. La réaction A : son temps de demi-réaction ne dépend pas de la concentration initiale.
-2. $k = \dfrac{\ln 2}{45} \approx 1{,}5 \times 10^{-2}$ s⁻¹.
-3. $v = k \times [\text{R}]_0 = 1{,}54 \times 10^{-2} \times 0{,}20 \approx 3{,}1 \times 10^{-3}$ mol·L⁻¹·s⁻¹.
+2. $k = \dfrac{\ln 2}{35} \approx 2{,}0 \times 10^{-2}$ s⁻¹.
+3. $v = k \times [\text{R}]_0 = 2{,}0 \times 10^{-2} \times 0{,}20 = 4{,}0 \times 10^{-3}$ mol·L⁻¹·s⁻¹.
 :::
 
 #### Exercice Établir la solution
@@ -349,7 +349,7 @@ L’eau oxygénée se décompose en présence d’un catalyseur : $\ce{2 H2O2 ->
 :::
 
 #### Exercice Contrôle, sujet 2 {Contrôle}
-On suit la disparition d’un colorant E en présence d’eau de Javel en excès. On calcule la vitesse volumique de disparition à plusieurs dates.
+On suit la disparition d’un colorant E, seule espèce colorée du mélange, en présence d’eau de Javel en excès. On calcule la vitesse volumique de disparition à plusieurs dates.
 
 | $[\text{E}]$ (µmol·L⁻¹) | 8,0 | 6,0 | 4,0 | 2,0 |
 |---|---|---|---|---|

@@ -105,7 +105,7 @@ La dose reçue dépend aussi de l’**activité** de la source et de la **nature
 
 ## Exercices
 
-*Extrait de la classification : $_{2}$He, $_{6}$C, $_{7}$N, $_{8}$O, $_{9}$F, $_{26}$Fe, $_{27}$Co, $_{28}$Ni, $_{42}$Mo, $_{43}$Tc, $_{44}$Ru, $_{52}$Te, $_{53}$I, $_{54}$Xe, $_{82}$Pb, $_{84}$Po, $_{86}$Rn, $_{88}$Ra, $_{90}$Th, $_{92}$U. $1$ an $= 365{,}25$ jours. $N_A = 6{,}02 \times 10^{23}$ mol⁻¹.*
+*Extrait de la classification : <span style="white-space:nowrap">$_{2}$He</span>, <span style="white-space:nowrap">$_{6}$C</span>, <span style="white-space:nowrap">$_{7}$N</span>, <span style="white-space:nowrap">$_{8}$O</span>, <span style="white-space:nowrap">$_{9}$F</span>, <span style="white-space:nowrap">$_{26}$Fe</span>, <span style="white-space:nowrap">$_{27}$Co</span>, <span style="white-space:nowrap">$_{28}$Ni</span>, <span style="white-space:nowrap">$_{42}$Mo</span>, <span style="white-space:nowrap">$_{43}$Tc</span>, <span style="white-space:nowrap">$_{44}$Ru</span>, <span style="white-space:nowrap">$_{52}$Te</span>, <span style="white-space:nowrap">$_{53}$I</span>, <span style="white-space:nowrap">$_{54}$Xe</span>, <span style="white-space:nowrap">$_{82}$Pb</span>, <span style="white-space:nowrap">$_{84}$Po</span>, <span style="white-space:nowrap">$_{86}$Rn</span>, <span style="white-space:nowrap">$_{88}$Ra</span>, <span style="white-space:nowrap">$_{90}$Th</span>, <span style="white-space:nowrap">$_{92}$U</span>. $1$ an $= 365{,}25$ jours. $N_A = 6{,}02 \times 10^{23}$ mol⁻¹.*
 
 ### Niveau 1 · Connaître
 
@@ -254,7 +254,7 @@ Un manipulateur travaille à $1{,}0$ m d’une source $\gamma$. À $1{,}0$ m, le
 1. Calculer le débit de dose à $2{,}0$ m.
 2. Calculer la dose reçue en $30$ min à $1{,}0$ m, puis en $30$ min à $2{,}0$ m.
 3. Une plaque de plomb de $1{,}2$ cm divise le débit de dose par $2$. Que vaut-il derrière une plaque de $3{,}6$ cm, à $1{,}0$ m ?
-4. Citer les trois moyens de protection utilisés dans cet exercice.
+4. Citer trois moyens de réduire la dose reçue.
 
 ::: corrige
 1. La distance est multipliée par $2$ : $\dfrac{40}{2^2} = 10$ µSv par heure.
@@ -330,7 +330,7 @@ Le fluor 18 est utilisé en TEP. Sa demi-vie est $110$ min.
 :::
 
 #### Exercice Défi : l’âge d’une roche {Approfondissement}
-Le potassium 40 se désintègre avec une demi-vie de $1{,}25 \times 10^9$ ans. Une partie des désintégrations donne de l’argon 40, un gaz piégé dans la roche solidifiée. À la solidification, la roche ne contient pas d’argon. On admet que $10{,}7$ % des désintégrations donnent de l’argon. On mesure aujourd’hui $N_{\text{K}} = 5{,}00 \times 10^{18}$ noyaux de potassium 40 et $N_{\text{Ar}} = 1{,}07 \times 10^{17}$ noyaux d’argon 40.
+Le potassium 40 se désintègre avec une demi-vie de $1{,}25 \times 10^9$ ans. Une partie des désintégrations donne de l’argon 40, un gaz piégé dans la roche solidifiée. À la solidification, la roche ne contient pas d’argon. On admet que $10{,}7$ % des désintégrations donnent de l’argon. On mesure aujourd’hui ${N_{\text{K}} = 5{,}00 \times 10^{18}}$ noyaux de potassium 40 et ${N_{\text{Ar}} = 1{,}07 \times 10^{17}}$ noyaux d’argon 40.
 1. Calculer le nombre de noyaux de potassium désintégrés depuis la solidification.
 2. En déduire le nombre initial $N_0$ de noyaux de potassium 40.
 3. Calculer l’âge de la roche.

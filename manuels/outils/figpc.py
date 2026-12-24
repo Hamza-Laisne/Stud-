@@ -826,9 +826,9 @@ def venturi(leg='', h=(60, 24), tubes=None, noms=('S_1', 'S_2'), v=True):
     for x, w, t in ((46, a, noms[0]), (312, b, noms[1])): o += [L(x, y - w / 2, x, y + w / 2, CORAL, 1.8, '4 3'), TT(x, y + w / 2 + 18, t, CORAL, 13.5, w=700)]
     if v: o += [force(56, y, 34, 0, 'v_1', BLUE, ou=(4, 5), point=False), force(206, y, 62, 0, 'v_2', BLUE, ou=(4, 5), point=False)]
     return svg(360, y + a / 2 + 28, o, leg)
-def mur(leg='', t=('T_1', 'T_2'), couches=1, noms=('intérieur', 'extérieur'), phi='Φ', ep='e'):
+def mur(leg='', t=('T_1', 'T_2'), couches=1, noms=('intérieur', 'extérieur'), phi='Φ', ep='e', coul=('#E9DCC8', '#FFF0B0', '#DCE3EF')):
     """Paroi plane traversée par un flux thermique."""
-    w = 40 * couches + 16; x = 130; C_ = ('#E9DCC8', '#FFF0B0', '#DCE3EF'); o = [rect(x, 20, w, 110, '#fff')] + [rect(x + w / couches * i, 20, w / couches, 110, C_[i % 3]) for i in range(couches)]
+    w = 40 * couches + 16; x = 130; C_ = coul; o = [rect(x, 20, w, 110, '#fff')] + [rect(x + w / couches * i, 20, w / couches, 110, C_[i % 3]) for i in range(couches)]
     o += [TT(60, 60, t[0], CORAL, 15, w=700), T(60, 122, noms[0], s=12.5, w=600), TT(x + w + 70, 60, t[1], BLUE, 15, w=700), T(x + w + 70, 122, noms[1], s=12.5, w=600), fleche(94, 88, x + w + 42, 88, CORAL, 3, 11), T(104, 80, phi, CORAL, 15, w=700)]
     if ep: o += [L(x, 142, x + w, 142, INK, 1.3), T(x + w / 2, 158, ep, s=13, w=700)]
     return svg(x + w + 126, 166, o, leg)

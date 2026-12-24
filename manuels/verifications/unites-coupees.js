@@ -3,7 +3,7 @@
 const { chromium } = require(require.resolve('playwright', { paths: [__dirname + '/../outils'] }));
 const fs = require('fs'), path = require('path');
 const files = fs.readdirSync(process.argv[2]).filter(f => f.endsWith('-corrige.html')).sort();
-const UNITES = /^(tonnes?|hectares?|mol|mmol|litres?|mètres?|secondes?|minutes?|heures?|jours?|ans|années|euros?|fois|millions?|milliards?|nœuds|degrés|carreaux|°\S*|%|lx|lux|[kMGTcdmµnh]?(?:m|g|L|s|Pa|V|A|W|J|N|Hz|eV|Wh|Bq|C|K|mol|bar|T)[²³]?(?:[·/]\S+)?|Ω|kΩ|min|h|kcal|u)[.,;:)]*$/;
+const UNITES = /^(tonnes?|hectares?|mol|mmol|litres?|mètres?|secondes?|minutes?|heures?|jours?|ans|années|euros?|fois|millions?|milliards?|nœuds|degrés|carreaux|°\S*|%|lx|lux|[kMGTcdmµnph]?(?:m|g|L|s|S|F|H|dB|lm|Pa|V|A|W|J|N|Hz|eV|Wh|Bq|C|K|mol|bar|T)[²³]?(?:[·/]\S+)?|Ω|kΩ|min|h|kcal|u|δ|kΩ|MΩ|rad|km·\S+)[.,;:)]*$/;
 (async () => {
   const b = await chromium.launch(); const pg = await b.newPage({ viewport: { width: 680, height: 1000 } });
   await pg.emulateMedia({ media: 'print' });

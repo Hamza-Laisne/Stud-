@@ -78,7 +78,7 @@ Le modèle convient bien aux gaz à **faible pression** (quelques bars au plus).
 
 ## Exercices
 
-*$R = 8{,}314$ Pa·m³·mol⁻¹·K⁻¹. $T(\text{K}) = \theta(^\circ\text{C}) + 273$. Masses molaires (g·mol⁻¹) : He : 4,0 ; $\ce{N2}$ : 28,0 ; $\ce{O2}$ : 32,0 ; $\ce{CO2}$ : 44,0 ; air : 29,0. Les gaz sont supposés parfaits.*
+*$R = 8{,}314$ Pa·m³·mol⁻¹·K⁻¹. $T(\text{K}) = \theta(^\circ\text{C}) + 273$. Masses molaires (g·mol⁻¹) : <span style="white-space:nowrap">He : 4,0</span> ; <span style="white-space:nowrap">$\ce{N2}$ : 28,0</span> ; <span style="white-space:nowrap">$\ce{O2}$ : 32,0</span> ; <span style="white-space:nowrap">$\ce{CO2}$ : 44,0</span> ; <span style="white-space:nowrap">air : 29,0</span>. Les gaz sont supposés parfaits.*
 
 ### Niveau 1 · Connaître
 

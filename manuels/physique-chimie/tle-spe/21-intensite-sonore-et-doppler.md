@@ -82,7 +82,7 @@ Recopier et compléter.
 1. Le niveau d’intensité sonore s’exprime en …
 2. Quand l’émetteur se rapproche, la fréquence reçue est plus … que la fréquence émise.
 3. Un mur épais provoque une atténuation par …
-4. En s’éloignant de la source, l’atténuation est …
+4. L’atténuation due à l’éloignement de la source est dite …
 
 ::: corrige
 1. décibels (dB)
@@ -217,8 +217,8 @@ Un émetteur E, de période $T_E$, s’éloigne à la vitesse $v$ d’un récept
 4. $f_R = \dfrac{f_E}{1 + \dfrac{v}{c}} = f_E \times \dfrac{c}{c + v}$ ; $\Delta f = f_E \times \dfrac{c - (c + v)}{c + v} = -f_E \times \dfrac{v}{c + v}$.
 :::
 
-#### Exercice Une galaxie qui s’éloigne
-Dans le spectre d’une galaxie, une raie de l’hydrogène est mesurée à $\lambda' = 669{,}4$ nm. En laboratoire, sa longueur d’onde est $\lambda = 656{,}3$ nm. Pour une vitesse $v$ petite devant $c$, on donne $v = c \times \dfrac{\lambda' - \lambda}{\lambda}$ pour une source qui s’éloigne.
+#### Exercice Le spectre d’une galaxie
+Dans le spectre d’une galaxie, une raie de l’hydrogène est mesurée à $\lambda' = 669{,}4$ nm. En laboratoire, sa longueur d’onde est $\lambda = 656{,}3$ nm. Pour une vitesse $v$ petite devant $c$, l’écart entre les deux longueurs d’onde vérifie $\dfrac{|\lambda' - \lambda|}{\lambda} = \dfrac{v}{c}$.
 1. La galaxie s’éloigne-t-elle ou se rapproche-t-elle ? Justifier.
 2. Calculer sa vitesse.
 3. Vérifier que cette vitesse est petite devant $c$.
@@ -274,7 +274,7 @@ Lors d’un feu d’artifice, une fusée éclate à $150$ m d’un spectateur. L
 ::: corrige
 1. $I = 1{,}0 \times 10^{-12} \times 10^{10} = 1{,}0 \times 10^{-2}$ W·m⁻².
 2. $P = I \times 4\pi d^2 = 1{,}0 \times 10^{-2} \times 4\pi \times 150^2 \approx 2{,}8 \times 10^3$ W.
-3. $110$ dB correspond à $I = 0{,}10$ W·m⁻², $10$ fois plus : $d = \dfrac{150}{\sqrt{10}} \approx 47$ m.
+3. $110$ dB correspond à $I = 0{,}10$ W·m⁻², $10$ fois plus : $d = \dfrac{150}{\sqrt{10}} \approx 47{,}4$ m, donc au moins $48$ m.
 4. $80$ dB ; l’intensité est divisée par $10^2 = 100$.
 5. L’atténuation géométrique (distance) et l’atténuation par absorption (bouchons).
 :::

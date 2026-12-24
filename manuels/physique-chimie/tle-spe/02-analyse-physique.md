@@ -98,7 +98,7 @@ Elle est valable pour un gaz à **basse pression** (pression atmosphérique et e
 
 ## Exercices
 
-*Conductivités ioniques molaires, en mS·m²·mol⁻¹ (c’est-à-dire $10^{-3}$ S·m²·mol⁻¹) : $\ce{H3O+}$ : 35,0 ; $\ce{HO-}$ : 19,9 ; $\ce{Na+}$ : 5,0 ; $\ce{K+}$ : 7,4 ; $\ce{Cl-}$ : 7,6 ; $\ce{Ca^2+}$ : 11,9. $R = 8{,}31$ J·mol⁻¹·K⁻¹.*
+*Conductivités ioniques molaires, en mS·m²·mol⁻¹ (c’est-à-dire $10^{-3}$ S·m²·mol⁻¹) : <span style="white-space:nowrap">$\ce{H3O+}$ : 35,0</span> ; <span style="white-space:nowrap">$\ce{HO-}$ : 19,9</span> ; <span style="white-space:nowrap">$\ce{Na+}$ : 5,0</span> ; <span style="white-space:nowrap">$\ce{K+}$ : 7,4</span> ; <span style="white-space:nowrap">$\ce{Cl-}$ : 7,6</span> ; <span style="white-space:nowrap">$\ce{Ca^2+}$ : 11,9</span>. $R = 8{,}31$ J·mol⁻¹·K⁻¹.*
 
 ### Niveau 1 · Connaître
 
@@ -182,12 +182,12 @@ Une solution de chlorure de calcium $(\ce{Ca^2+}, 2\,\ce{Cl-})$ a une concentrat
 Un ballon de volume $5{,}0$ L contient de l’hélium à $20$ °C, sous une pression de $1{,}05 \times 10^5$ Pa.
 1. Convertir le volume et la température dans les unités de la formule.
 2. Calculer la quantité de matière d’hélium.
-3. Calculer la masse d’hélium. ($M = 4{,}0$ g·mol⁻¹)
+3. Calculer la masse d’hélium, au dixième de gramme. ($M = 4{,}0$ g·mol⁻¹)
 
 ::: corrige
 1. $V = 5{,}0 \times 10^{-3}$ m³ ; $T = 293$ K.
 2. $n = \dfrac{P \times V}{R \times T} = \dfrac{1{,}05 \times 10^5 \times 5{,}0 \times 10^{-3}}{8{,}31 \times 293} \approx 0{,}22$ mol.
-3. $0{,}216 \times 4{,}0 \approx 0{,}86$ g.
+3. $0{,}216 \times 4{,}0 \approx 0{,}9$ g.
 :::
 
 #### Exercice Une droite d’étalonnage
@@ -330,6 +330,6 @@ Un pH-mètre affiche $\text{pH} = 3{,}50$, avec une incertitude-type de $0{,}05$
 ::: corrige
 1. $10^{-3{,}50} \approx 3{,}16 \times 10^{-4}$ mol·L⁻¹.
 2. $10^{-3{,}45} \approx 3{,}55 \times 10^{-4}$ mol·L⁻¹ et $10^{-3{,}55} \approx 2{,}82 \times 10^{-4}$ mol·L⁻¹.
-3. $\dfrac{3{,}55 - 3{,}16}{3{,}16} \approx 0{,}12$ et $\dfrac{3{,}16 - 2{,}82}{3{,}16} \approx 0{,}11$ : l’écart est d’environ $12$ %.
+3. $\dfrac{3{,}55 - 3{,}16}{3{,}16} \approx 0{,}12$ et $\dfrac{3{,}16 - 2{,}82}{3{,}16} \approx 0{,}11$ : l’écart est de $11$ à $12$ %.
 4. Un ou deux au plus : $3{,}2 \times 10^{-4}$ mol·L⁻¹.
 :::

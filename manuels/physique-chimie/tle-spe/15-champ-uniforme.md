@@ -169,7 +169,7 @@ Deux plaques parallèles sont distantes de $4{,}0$ cm. La tension entre elles es
 :::
 
 #### Exercice Dans quel sens ? {Échauffement}
-Une particule entre entre les plaques d’un condensateur. La plaque du haut est négative.
+Une particule pénètre entre les plaques d’un condensateur. La plaque du haut est négative.
 
 <figure class="fig"><svg viewBox="0 0 350 200" width="350" height="200" font-family="Inter"><rect x="70.0" y="32.0" width="220.0" height="8.0" fill="#D9DEEA" stroke="#0A0F1F" stroke-width="1.7"/><rect x="70.0" y="150.0" width="220.0" height="8.0" fill="#D9DEEA" stroke="#0A0F1F" stroke-width="1.7"/><text x="90.0" y="27.0" fill="#2F5BFF" font-size="16" text-anchor="middle" font-weight="700">−</text><text x="126.0" y="27.0" fill="#2F5BFF" font-size="16" text-anchor="middle" font-weight="700">−</text><text x="162.0" y="27.0" fill="#2F5BFF" font-size="16" text-anchor="middle" font-weight="700">−</text><text x="198.0" y="27.0" fill="#2F5BFF" font-size="16" text-anchor="middle" font-weight="700">−</text><text x="234.0" y="27.0" fill="#2F5BFF" font-size="16" text-anchor="middle" font-weight="700">−</text><text x="270.0" y="27.0" fill="#2F5BFF" font-size="16" text-anchor="middle" font-weight="700">−</text><text x="90.0" y="174.0" fill="#FF5A4E" font-size="16" text-anchor="middle" font-weight="700">+</text><text x="126.0" y="174.0" fill="#FF5A4E" font-size="16" text-anchor="middle" font-weight="700">+</text><text x="162.0" y="174.0" fill="#FF5A4E" font-size="16" text-anchor="middle" font-weight="700">+</text><text x="198.0" y="174.0" fill="#FF5A4E" font-size="16" text-anchor="middle" font-weight="700">+</text><text x="234.0" y="174.0" fill="#FF5A4E" font-size="16" text-anchor="middle" font-weight="700">+</text><text x="270.0" y="174.0" fill="#FF5A4E" font-size="16" text-anchor="middle" font-weight="700">+</text><line x1="108.0" y1="136.0" x2="108.0" y2="57.0" stroke="#B9C2D6" stroke-width="1.4"/><polygon points="108.0,54.0 105.1,60.4 110.9,60.4" fill="#B9C2D6"/><line x1="162.0" y1="136.0" x2="162.0" y2="57.0" stroke="#B9C2D6" stroke-width="1.4"/><polygon points="162.0,54.0 159.1,60.4 164.9,60.4" fill="#B9C2D6"/><line x1="240.0" y1="136.0" x2="240.0" y2="88.2" stroke="#0E8F70" stroke-width="2.6"/><polygon points="240.0,85.2 235.9,94.3 244.1,94.3" fill="#0E8F70"/><text x="248.0" y="107.2" fill="#0E8F70" font-size="14" text-anchor="start" font-weight="700">E</text><path d="M247.0 94.2H259.0M255.5 91.2L259.0 94.2L255.5 97.2" fill="none" stroke="#0E8F70" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><line x1="70.0" y1="95.0" x2="111.0" y2="95.0" stroke="#FF5A4E" stroke-width="2.6"/><polygon points="114.0,95.0 104.9,90.9 104.9,99.1" fill="#FF5A4E"/><circle cx="70.0" cy="95.0" r="3.0" fill="#FF5A4E" stroke="#FF5A4E" stroke-width="1.7"/><text x="78.0" y="87.0" fill="#FF5A4E" font-size="14" text-anchor="start" font-weight="700">v<tspan dy="4" font-size="74%">0</tspan></text><path d="M77.0 74.0H89.0M85.5 71.0L89.0 74.0L85.5 77.0" fill="none" stroke="#FF5A4E" stroke-width="1.3" stroke-linejoin="round" stroke-linecap="round"/><text x="62.0" y="113.0" fill="#0A0F1F" font-size="13" text-anchor="middle" font-weight="700">O</text><line x1="306.0" y1="40.0" x2="306.0" y2="150.0" stroke="#C9CFDF" stroke-width="1.3"/><text x="316.0" y="119.0" fill="#0A0F1F" font-size="14" text-anchor="start" font-weight="700">d</text><text x="180.0" y="192.0" fill="#0A0F1F" font-size="14" text-anchor="middle" font-weight="700">L</text><line x1="70.0" y1="180.0" x2="290.0" y2="180.0" stroke="#C9CFDF" stroke-width="1.3"/></svg></figure>
 
@@ -259,7 +259,7 @@ Au basket, le ballon part de la hauteur $h = 2{,}10$ m avec $v_0 = 7{,}3$ m·s�
 1. Établir les équations horaires.
 2. Montrer que $z(x) = -\dfrac{g}{2 v_0^2\cos^2\alpha}\,x^2 + (\tan\alpha)\,x + h$.
 3. Calculer la hauteur du ballon pour $x = 4{,}20$ m.
-4. Le panier est-il réussi ? On admet qu’il l’est si le centre du ballon passe à moins de $10$ cm du centre du panier, en descendant.
+4. Le panier est-il réussi ? On admet qu’il l’est si, pour $x = 4{,}20$ m, le ballon descend et si sa hauteur diffère de celle du panier de moins de $10$ cm.
 
 ::: corrige
 1. $a_x = 0$, $a_z = -g$ ; $v_x = v_0\cos\alpha$, $v_z = -g\,t + v_0\sin\alpha$ ; $x = (v_0\cos\alpha)\,t$, $z = -\dfrac{1}{2}g\,t^2 + (v_0\sin\alpha)\,t + h$.
@@ -361,7 +361,7 @@ Un canon à électrons accélère des électrons, sans vitesse initiale, sous un
 1. Montrer que la vitesse à l’entrée des plaques est $v_0 \approx 2{,}65 \times 10^7$ m·s⁻¹.
 2. Calculer la valeur du champ $\vec{E}$ entre les plaques. Donner sa direction et son sens.
 3. Établir les équations horaires, l’axe $(Oy)$ étant vertical et orienté vers le haut.
-4. Montrer que la trajectoire est $y = \dfrac{U}{4\,d\,U_0}\,x^2$. Quelle grandeur n’intervient pas ?
+4. Montrer que la trajectoire est $y = \dfrac{U}{4\,d\,U_0}\,x^2$. Quelles caractéristiques de l’électron n’interviennent pas ?
 5. Calculer la déviation à la sortie.
 
 ::: corrige

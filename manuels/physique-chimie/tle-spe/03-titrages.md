@@ -119,7 +119,7 @@ Les courbes changent de pente au volume équivalent, $10{,}0$ mL.
 
 ## Exercices
 
-*Conductivités ioniques molaires, en mS·m²·mol⁻¹ : $\ce{H3O+}$ : 35,0 ; $\ce{HO-}$ : 19,9 ; $\ce{Na+}$ : 5,0 ; $\ce{Cl-}$ : 7,6 ; $\ce{Ag+}$ : 6,2 ; $\ce{NO3-}$ : 7,1 ; $\ce{CH3COO-}$ : 4,1.*
+*Conductivités ioniques molaires, en mS·m²·mol⁻¹ : <span style="white-space:nowrap">$\ce{H3O+}$ : 35,0</span> ; <span style="white-space:nowrap">$\ce{HO-}$ : 19,9</span> ; <span style="white-space:nowrap">$\ce{Na+}$ : 5,0</span> ; <span style="white-space:nowrap">$\ce{Cl-}$ : 7,6</span> ; <span style="white-space:nowrap">$\ce{Ag+}$ : 6,2</span> ; <span style="white-space:nowrap">$\ce{NO3-}$ : 7,1</span> ; <span style="white-space:nowrap">$\ce{CH3COO-}$ : 4,1</span>.*
 
 ### Niveau 1 · Connaître
 
@@ -141,7 +141,7 @@ Recopier et compléter.
 Dire si chaque phrase est vraie ou fausse. Corriger les phrases fausses.
 1. À l’équivalence d’un titrage, le pH vaut toujours $7$.
 2. Ajouter de l’eau distillée dans le becher ne change pas le volume équivalent.
-3. Un titrage conductimétrique est possible si aucun ion ne participe à la réaction ou n’est apporté.
+3. Un titrage conductimétrique est possible même sans aucun ion dans le becher ni dans la burette.
 4. Une solution de densité $1{,}20$ a une masse volumique de $1\,200$ g·L⁻¹.
 
 ::: corrige
@@ -312,13 +312,13 @@ Un produit nettoyant contient de l’ammoniac. On titre $20{,}0$ mL de produit d
 On dissout un comprimé d’aspirine « $500$ mg » dans de l’eau pour obtenir $500{,}0$ mL de solution. On titre $100{,}0$ mL de cette solution par de la soude à $2{,}50 \times 10^{-2}$ mol·L⁻¹, avec un suivi conductimétrique. $V_E = 21{,}8$ mL. On note l’aspirine $\ce{AH}$. ($M = 180$ g·mol⁻¹)
 1. Écrire l’équation de la réaction support.
 2. Calculer la quantité de matière d’aspirine dans la prise d’essai, puis dans le comprimé.
-3. En déduire la masse d’aspirine et l’écart relatif avec l’étiquette.
+3. En déduire la masse d’aspirine, puis l’écart relatif avec l’étiquette, arrondi à l’unité.
 4. Avant l’équivalence, la conductivité augmente. Expliquer, sachant que l’acide $\ce{AH}$ réagit peu avec l’eau.
 
 ::: corrige
 1. $\ce{AH + HO- -> A- + H2O}$
 2. $2{,}50 \times 10^{-2} \times 21{,}8 \times 10^{-3} = 5{,}45 \times 10^{-4}$ mol ; comprimé : $5 \times 5{,}45 \times 10^{-4} = 2{,}73 \times 10^{-3}$ mol.
-3. $2{,}725 \times 10^{-3} \times 180 \approx 0{,}491$ g, soit $491$ mg. Écart : $\dfrac{500 - 491}{500} \approx 0{,}018$, soit $1{,}8$ %.
+3. $2{,}725 \times 10^{-3} \times 180 \approx 0{,}491$ g, soit $491$ mg. Écart : $\dfrac{500 - 491}{500} \approx 0{,}02$, soit $2$ %.
 4. L’acide $\ce{AH}$, moléculaire, ne conduit pas. En réagissant, il est remplacé par des ions $\ce{A-}$, et des ions $\ce{Na+}$ sont apportés : le nombre d’ions augmente.
 :::
 

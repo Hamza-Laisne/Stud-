@@ -89,7 +89,7 @@ $$\ce{6 CO2 + 6 H2O -> C6H12O6 + 6 O2}$$
 
 ## Exercices
 
-*$F = 96\,500$ C·mol⁻¹. Masses molaires (g·mol⁻¹) : H : 1,0 ; C : 12,0 ; O : 16,0 ; Al : 27,0 ; Cl : 35,5 ; Cu : 63,5 ; Zn : 65,4 ; Ag : 107,9.*
+*$F = 96\,500$ C·mol⁻¹. Masses molaires (g·mol⁻¹) : <span style="white-space:nowrap">H : 1,0</span> ; <span style="white-space:nowrap">C : 12,0</span> ; <span style="white-space:nowrap">O : 16,0</span> ; <span style="white-space:nowrap">Al : 27,0</span> ; <span style="white-space:nowrap">Cl : 35,5</span> ; <span style="white-space:nowrap">Cu : 63,5</span> ; <span style="white-space:nowrap">Zn : 65,4</span> ; <span style="white-space:nowrap">Ag : 107,9</span>.*
 
 ### Niveau 1 · Connaître
 
@@ -126,7 +126,7 @@ Dire si le dispositif fonctionne comme une pile ou comme un électrolyseur.
 1. La batterie d’un téléphone utilisé en promenade
 2. La batterie d’une voiture électrique branchée à une borne
 3. Un appareil relié au secteur qui produit du dihydrogène à partir d’eau
-4. Une lampe de poche allumée : l’élément qui l’alimente
+4. L’élément qui alimente une lampe de poche allumée
 
 ::: corrige
 1. Pile (décharge).
@@ -178,7 +178,7 @@ On veut déposer $5{,}0$ g de zinc sur une pièce en acier avec un courant de $2
 ::: corrige
 1. $\dfrac{5{,}0}{65{,}4} \approx 7{,}65 \times 10^{-2}$ mol.
 2. $2 \times 7{,}65 \times 10^{-2} \approx 0{,}153$ mol.
-3. $\Delta t = \dfrac{0{,}153 \times 96\,500}{2{,}0} \approx 7{,}4 \times 10^3$ s, soit environ $2{,}0$ h.
+3. $\Delta t = \dfrac{0{,}153 \times 96\,500}{2{,}0} \approx 7{,}4 \times 10^3$ s, soit environ $2$ h.
 :::
 
 #### Exercice L’électrolyse de l’eau
@@ -198,7 +198,7 @@ Dans un électrolyseur en milieu acide, on recueille du dihydrogène à une éle
 :::
 
 #### Exercice Des conversions d’énergie
-Recopier et compléter chaque phrase avec : chimique, électrique, lumineuse.
+Pour les questions 1 à 3, recopier et compléter la phrase avec : chimique, électrique, lumineuse.
 1. Une feuille d’arbre convertit de l’énergie … en énergie …
 2. Une pile qui débite convertit de l’énergie … en énergie …
 3. Un accumulateur en charge convertit de l’énergie … en énergie …
@@ -246,13 +246,13 @@ On réalise l’électrolyse d’une solution de sulfate de cuivre pendant $20{,
 1. Calculer la quantité de matière de cuivre déposée.
 2. En déduire la quantité de matière d’électrons échangés.
 3. Calculer la charge qui a circulé, puis la constante de Faraday mesurée.
-4. Calculer l’écart relatif avec la valeur de référence.
+4. Calculer l’écart relatif avec la valeur de référence, arrondi à l’unité (en %).
 
 ::: corrige
 1. $\dfrac{0{,}155}{63{,}5} \approx 2{,}44 \times 10^{-3}$ mol.
 2. $2 \times 2{,}441 \times 10^{-3} \approx 4{,}88 \times 10^{-3}$ mol.
 3. $Q = 0{,}400 \times 20{,}0 \times 60 = 480$ C ; $\dfrac{480}{4{,}882 \times 10^{-3}} \approx 9{,}83 \times 10^4$ C·mol⁻¹.
-4. $\dfrac{9{,}83 \times 10^4 - 9{,}65 \times 10^4}{9{,}65 \times 10^4} \approx 0{,}019$, soit $1{,}9$ %.
+4. $\dfrac{9{,}83 \times 10^4 - 9{,}65 \times 10^4}{9{,}65 \times 10^4} \approx 0{,}02$, soit $2$ %.
 :::
 
 ### Niveau 4 · Problèmes

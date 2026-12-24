@@ -302,13 +302,13 @@ On titre de l’acide éthanoïque par de la soude. Le pH à l’équivalence es
 
 #### Exercice La glycine
 Les $\text{p}K_A$ de la glycine sont $2{,}3$ et $9{,}6$.
-1. Donner les formules des trois formes : $\ce{H3N+-CH2-COOH}$, l’amphion et l’anion.
+1. Le cation a pour formule $\ce{H3N+-CH2-COOH}$. Donner les formules de l’amphion et de l’anion.
 2. Quelle forme prédomine dans l’estomac ($\text{pH} = 1{,}5$) ? Dans le sang ($\text{pH} = 7{,}4$) ?
 3. Dans quel domaine de pH l’anion prédomine-t-il ?
 4. L’amphion est globalement neutre. Migre-t-il si on le place entre deux plaques chargées ?
 
 ::: corrige
-1. Cation $\ce{H3N+-CH2-COOH}$ ; amphion $\ce{H3N+-CH2-COO-}$ ; anion $\ce{H2N-CH2-COO-}$.
+1. Amphion $\ce{H3N+-CH2-COO-}$ ; anion $\ce{H2N-CH2-COO-}$.
 2. Dans l’estomac : le cation ($1{,}5 < 2{,}3$). Dans le sang : l’amphion ($2{,}3 < 7{,}4 < 9{,}6$).
 3. $\text{pH} > 9{,}6$.
 4. Non : sa charge totale est nulle.
@@ -373,7 +373,7 @@ L’acide fluorhydrique $\ce{HF}$ est utilisé pour graver le verre. Une solutio
 ::: corrige
 1. Un acide fort à la même concentration donnerait $\text{pH} = 2{,}0$. Le pH est plus grand : l’acide est faible.
 2. $\ce{HF + H2O <=> F- + H3O+}$ ; $K_A = \dfrac{[\ce{F-}] \times [\ce{H3O+}]}{[\ce{HF}] \times c^\circ}$.
-3. $[\ce{H3O+}] = [\ce{F-}] = 10^{-2{,}6} \approx 2{,}5 \times 10^{-3}$ mol·L⁻¹ ; $[\ce{HF}] \approx 7{,}5 \times 10^{-3}$ mol·L⁻¹. $K_A \approx 8{,}4 \times 10^{-4}$ et $\text{p}K_A \approx 3{,}1$ : proche de $3{,}2$.
+3. $[\ce{H3O+}] = [\ce{F-}] = 10^{-2{,}6} \approx 2{,}5 \times 10^{-3}$ mol·L⁻¹ ; $[\ce{HF}] \approx 7{,}5 \times 10^{-3}$ mol·L⁻¹. $K_A \approx 8{,}4 \times 10^{-4}$ ($8{,}3 \times 10^{-4}$ avec les valeurs arrondies) et $\text{p}K_A \approx 3{,}1$ : proche de $3{,}2$.
 4. $\ce{HF}$ prédomine si $\text{pH} < 3{,}2$, $\ce{F-}$ si $\text{pH} > 3{,}2$. À $2{,}6$, c’est $\ce{HF}$.
 5. Plus faible : son $\text{p}K_A$ est plus grand ($4{,}8 > 3{,}2$).
 :::

@@ -94,7 +94,7 @@ $\ce{I-}$ est consommé puis régénéré : c’est le catalyseur. $\ce{IO-}$ es
 
 ## Exercices
 
-*Électronégativités : H : 2,2 ; C : 2,6 ; N : 3,0 ; O : 3,4 ; Cl : 3,2 ; Br : 3,0. Dans les corrigés, les flèches sont décrites par « du doublet … vers … ».*
+*Électronégativités : H : 2,2 ; C : 2,6 ; N : 3,0 ; O : 3,4 ; Cl : 3,2 ; Br : 3,0. Une flèche courbe peut se décrire par une phrase : « du doublet … vers … ».*
 
 ### Niveau 1 · Connaître
 
@@ -235,7 +235,7 @@ On modélise une réaction entre des entités A et B dans trois enceintes de mê
 
 1. Comparer la fréquence des chocs entre A et B dans les enceintes 1 et 2.
 2. En déduire dans laquelle la réaction est la plus rapide au départ.
-3. Comparer les enceintes 1 et 3 : donner les deux raisons pour lesquelles la réaction y est plus rapide.
+3. Comparer les enceintes 1 et 3 : donner les deux raisons pour lesquelles la réaction est plus rapide dans l’enceinte 3.
 4. Un choc entre A et B conduit-il toujours à une réaction ?
 
 ::: corrige
@@ -246,9 +246,9 @@ On modélise une réaction entre des entités A et B dans trois enceintes de mê
 :::
 
 #### Exercice Hydratation d’un alcène
-L’hydratation du but-2-ène, notée ici avec trois actes élémentaires, se fait en milieu acide.
+L’hydratation du but-2-ène, modélisée ici par trois actes élémentaires, se fait en milieu acide.
 
-Acte 1 : $\ce{C4H8 + H+ -> C4H9+}$ ; acte 2 : $\ce{C4H9+ + H2O -> C4H9OH2+}$ ; acte 3 : $\ce{C4H9OH2+ -> C4H9OH + H+}$.
+Acte 1 : $\ce{C4H8 + H+ -> C4H9+}$ ; acte 2 : $\ce{C4H9+ + H2O -> C4H9OH2+}$ ; <span style="white-space:nowrap">acte 3 : $\ce{C4H9OH2+ -> C4H9OH + H+}$.</span>
 1. Identifier les deux intermédiaires réactionnels.
 2. Quel est le rôle de $\ce{H+}$ ?
 3. Établir l’équation de la réaction.

@@ -93,14 +93,14 @@ Pour réduire l’impact d’une synthèse, on peut :
 ::: formule Un indicateur : l’économie d’atomes
 $$EA = \dfrac{a \times M(\text{produit voulu})}{\text{somme des } (\text{nombre stœchiométrique} \times M) \text{ des réactifs}}$$
 
-$a$ est le nombre stœchiométrique du produit voulu. Plus $EA$ est proche de $1$, moins la réaction produit de déchets. Cette formule est rappelée dans les énoncés.
+$a$ est le nombre stœchiométrique du produit voulu. Plus $EA$ est proche de $1$, moins la réaction produit de déchets.
 :::
 
 ## Exercices
 
 *Banque de réactions, à utiliser quand l’énoncé le demande :*
 
-| | Réactif de départ | Réactifs | Produit |
+| | Espèce de départ | Réactifs et conditions | Produit |
 |---|---|---|---|
 | **R1** | alcène | eau, catalyse acide | alcool |
 | **R2** | alcool | chauffage, catalyse acide | alcène + eau |
@@ -111,7 +111,7 @@ $a$ est le nombre stœchiométrique du produit voulu. Plus $EA$ est proche de $1
 | **R7** | acide + alcool | catalyse acide | ester + eau |
 | **R8** | alcool $\ce{R-OH}$ | $\ce{HBr}$ | bromoalcane $\ce{R-Br}$ + eau |
 
-*Masses molaires (g·mol⁻¹) : H : 1,0 ; C : 12,0 ; N : 14,0 ; O : 16,0 ; Na : 23,0 ; Br : 79,9.*
+*Masses molaires (g·mol⁻¹) : <span style="white-space:nowrap">H : 1,0</span> ; <span style="white-space:nowrap">C : 12,0</span> ; <span style="white-space:nowrap">N : 14,0</span> ; <span style="white-space:nowrap">O : 16,0</span> ; <span style="white-space:nowrap">Na : 23,0</span> ; <span style="white-space:nowrap">Br : 79,9</span>.*
 
 ### Niveau 1 · Connaître
 
@@ -267,7 +267,7 @@ On veut assembler deux acides aminés, la glycine $\ce{H2N-CH2-COOH}$ et l’ala
 4. Deux protections et deux déprotections, soit quatre étapes.
 :::
 
-#### Exercice Une cible, deux voies
+#### Exercice Un seul réactif de départ
 On veut préparer l’éthanoate d’éthyle $\ce{CH3-CO-O-CH2-CH3}$ en partant uniquement d’éthanol.
 1. Quels sont les deux réactifs de la réaction R7 qui donnent cet ester ?
 2. Proposer une séquence complète à partir de l’éthanol.
@@ -292,7 +292,7 @@ L’ibuprofène ($M = 206{,}0$ g·mol⁻¹) a d’abord été produit par un pro
 | **Somme des masses molaires des réactifs (g·mol⁻¹)** | 514,5 | 266,0 |
 | **Rendement moyen par étape** | 90 % | 95 % |
 
-1. Calculer l’économie d’atomes de chaque procédé.
+1. Calculer l’économie d’atomes de chaque procédé (formule du cours).
 2. Calculer le rendement global de chaque procédé.
 3. Le procédé 2 produit de l’acide éthanoïque, vendu à d’autres industries. Comment appelle-t-on cette démarche ?
 4. Donner trois raisons de préférer le procédé 2.
@@ -352,7 +352,7 @@ Le paracétamol $\ce{HO-C6H4-NH-CO-CH3}$ ($M = 151{,}0$ g·mol⁻¹) est prépar
 1. Quel groupe caractéristique du 4-aminophénol est modifié ? Quel groupe est formé ?
 2. L’anhydride éthanoïque peut aussi réagir avec le groupe $\ce{-OH}$. Dans les conditions choisies, il ne le fait pas. Que peut-on dire du réactif ?
 3. Écrire l’équation de la réaction.
-4. Calculer l’économie d’atomes.
+4. Calculer l’économie d’atomes (formule du cours).
 5. Le solvant est l’eau. Pourquoi est-ce un bon choix ?
 6. On obtient $11{,}3$ g de paracétamol à partir de $10{,}9$ g de 4-aminophénol, l’anhydride étant en excès. Calculer le rendement.
 

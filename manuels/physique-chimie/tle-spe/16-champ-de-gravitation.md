@@ -258,7 +258,7 @@ Voici les données de quatre planètes.
 
 #### Exercice Altitude d’un satellite géostationnaire
 1. Quelle est la période d’un satellite géostationnaire ?
-2. Exprimer le rayon de l’orbite en fonction de $G$, $M$ et $T$.
+2. Exprimer le rayon de l’orbite en fonction de $G$, de la masse $M$ de la Terre et de la période $T$.
 3. Calculer ce rayon, puis l’altitude du satellite.
 4. Calculer sa vitesse.
 5. Peut-on placer un satellite géostationnaire à la verticale de Paris ? Justifier.
@@ -266,7 +266,7 @@ Voici les données de quatre planètes.
 ::: corrige
 1. $T = 86\,164$ s, la période de rotation de la Terre.
 2. $r = \left(\dfrac{G M T^2}{4\pi^2}\right)^{1/3}$
-3. $r = \left(\dfrac{6{,}67 \times 10^{-11} \times 5{,}97 \times 10^{24} \times 86\,164^2}{4\pi^2}\right)^{1/3} \approx 4{,}21 \times 10^7$ m. (On trouve $4{,}215 \times 10^7$ m avant d’arrondir.) $h = r - R \approx 3{,}58 \times 10^7$ m, soit environ $36\,000$ km.
+3. $r = \left(\dfrac{6{,}67 \times 10^{-11} \times 5{,}97 \times 10^{24} \times 86\,164^2}{4\pi^2}\right)^{1/3} \approx 4{,}215 \times 10^7$ m, soit environ $4{,}2 \times 10^7$ m. ${h = r - R \approx 3{,}58 \times 10^7}$ m, soit environ $36\,000$ km.
 4. $v = \dfrac{2\pi r}{T} \approx 3{,}07 \times 10^3$ m·s⁻¹.
 5. Non : l’orbite doit être dans le plan de l’équateur et Paris n’est pas sur l’équateur.
 :::
@@ -340,7 +340,7 @@ Un satellite d’observation de $1{,}2 \times 10^3$ kg est en orbite circulaire 
 :::
 
 #### Exercice Contrôle, sujet 2 {Contrôle}
-Titan, une lune de Saturne, a une orbite presque circulaire de rayon $1{,}22 \times 10^9$ m et une période de $15{,}9$ jours.
+Titan, une lune de Saturne, a une orbite presque circulaire de rayon $1{,}22 \times 10^9$ m et une période de <span style="white-space:nowrap">$15{,}9$ jours</span>.
 1. Établir l’expression de la période $T$ d’un satellite en fonction de $r$, $G$ et de la masse $M$ de la planète, sachant que $v = \sqrt{\dfrac{G M}{r}}$.
 2. En déduire la troisième loi de Kepler.
 3. Calculer la masse de Saturne.
@@ -359,7 +359,7 @@ Titan, une lune de Saturne, a une orbite presque circulaire de rayon $1{,}22 \ti
 La comète de Halley a une période de $76$ ans. Au plus près du Soleil (périhélie), elle passe à $0{,}59$ ua de lui.
 1. Calculer le demi-grand axe de son orbite, en ua.
 2. Le Soleil est un foyer de l’ellipse : la somme de la distance la plus petite et de la distance la plus grande est égale au grand axe. Calculer la distance la plus grande.
-3. Avec la loi des aires, on montre qu’en ces deux points le produit de la distance au Soleil par la vitesse est le même. Calculer le rapport des vitesses.
+3. Avec la loi des aires, on montre qu’en ces deux points le produit de la distance au Soleil par la vitesse est le même. Calculer le rapport de la plus grande vitesse à la plus petite.
 
 ::: corrige
 1. $a = \sqrt[3]{76^2} \approx 17{,}9$ ua.
