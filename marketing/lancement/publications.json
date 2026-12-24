@@ -44,14 +44,14 @@
      "heure": "10 h 20"
     },
     {
-     "id": "court-01",
-     "titre": "Vrai ou faux : (a + b)² = a² + b²",
+     "id": "serie-01",
+     "titre": "4 vrai ou faux · maths (n° 1)",
      "genre": "video",
      "public": "élèves",
-     "texte": "(a + b)² = a² + b². Vrai ou faux ?\nRéponds avant le verdict 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #identitesremarquables #vraioufaux #revisions",
+     "texte": "4 vrai ou faux de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 1 m² = 100 cm²\n2. 3,12 est plus grand que 3,9\n3. 0 est un nombre pair\n4. Un carré est un rectangle\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
      "medias": [
-      "videos/court-01-carre-somme.mp4",
-      "videos/court-01-carre-somme-couverture.png"
+      "videos/serie-01-vf.mp4",
+      "videos/serie-01-vf-couverture.png"
      ],
      "heure": "13 h"
     },
@@ -131,26 +131,26 @@
    "jour": "Jour 2",
    "items": [
     {
-     "id": "court-14",
-     "titre": "Parents : « Alors, ce cours ? »",
+     "id": "serie-12",
+     "titre": "4 vrai ou faux · physique-chimie (n° 1)",
      "genre": "video",
-     "public": "parents",
-     "texte": "« Alors, ce cours ? — Bien. » Vous aussi, vous n’en saurez pas plus ? 😅\n\nAvec Stud+, vous recevez un compte rendu dans les 24 h après chaque séance.\n\nCours particuliers de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 25 € de l’heure, après crédit d’impôt immédiat.\n📲 07 82 92 38 89 (appel ou WhatsApp)\n🌐 studplus.fr\n\n#parents #suiviscolaire #coursparticuliers #college #iledefrance",
+     "public": "élèves",
+     "texte": "4 vrai ou faux de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. En série, si une lampe grille, tout s’éteint\n2. Le sucre dissous n’a plus de masse\n3. La Lune produit sa propre lumière\n4. Le courant sort par la borne + du générateur\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
      "medias": [
-      "videos/court-14-parents-ce-cours.mp4",
-      "videos/court-14-parents-ce-cours-couverture.png"
+      "videos/serie-12-vf.mp4",
+      "videos/serie-12-vf-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "video-27",
-     "titre": "Quiz maths · 4e (n° 3)",
+     "id": "court-59",
+     "titre": "Astuce : Multiplier par 11 de tête, en 3 étapes",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 défis de maths, niveau 4e. Sans calculatrice, sans tricher. Tu as combien de bonnes réponses ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #4eme #quiz #college #revisions",
+     "texte": "Multiplier par 11 de tête, en 3 étapes. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #astuce #revisions",
      "medias": [
-      "videos/video-27-defis-4e-3.mp4",
-      "videos/video-27-defis-4e-3-couverture.png"
+      "videos/court-59-fois-onze.mp4",
+      "videos/court-59-fois-onze-couverture.png"
      ],
      "heure": "12 h 30"
     },
@@ -186,38 +186,38 @@
    "jour": "Jour 3",
    "items": [
     {
-     "id": "court-95",
-     "titre": "Vrai ou faux : P(A ou B) = P(A) + P(B), toujours",
+     "id": "serie-02",
+     "titre": "4 vrai ou faux · maths (n° 2)",
      "genre": "video",
      "public": "élèves",
-     "texte": "P(A ou B) = P(A) + P(B), toujours. Vrai ou faux ?\nÀ revoir la veille du contrôle 📌\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "texte": "4 vrai ou faux de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Diviser par 0,5, c’est multiplier par 2\n2. 2,5 h = 2 h 50 min\n3. 0,10 est plus grand que 0,9\n4. Un losange a toujours 4 angles droits\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
      "medias": [
-      "videos/court-95-proba-ou.mp4",
-      "videos/court-95-proba-ou-couverture.png"
+      "videos/serie-02-vf.mp4",
+      "videos/serie-02-vf-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-05",
-     "titre": "Vrai ou faux : 0,999… = 1",
+     "id": "serie-13",
+     "titre": "4 vrai ou faux · physique-chimie (n° 2)",
      "genre": "video",
      "public": "élèves",
-     "texte": "0,999… = 1. Vrai ou faux ?\nÀ revoir la veille du contrôle 📌\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
+     "texte": "4 vrai ou faux de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Le sucre fond dans l’eau\n2. L’eau bout toujours à 100 °C\n3. 1 kg de plumes a la même masse que 1 kg de plomb\n4. En gelant, l’eau prend plus de place\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
      "medias": [
-      "videos/court-05-zero-neuf.mp4",
-      "videos/court-05-zero-neuf-couverture.png"
+      "videos/serie-13-vf.mp4",
+      "videos/serie-13-vf-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-117",
-     "titre": "2/3 ou 3/5 ?",
+     "id": "court-14",
+     "titre": "Parents : « Alors, ce cours ? »",
      "genre": "video",
-     "public": "élèves",
-     "texte": "Le plus grand ?\nA. 2/3\nB. 3/5\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+     "public": "parents",
+     "texte": "« Alors, ce cours ? — Bien. » Vous aussi, vous n’en saurez pas plus ? 😅\n\nAvec Stud+, vous recevez un compte rendu dans les 24 h après chaque séance.\n\nCours particuliers de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 25 € de l’heure, après crédit d’impôt immédiat.\n📲 07 82 92 38 89 (appel ou WhatsApp)\n🌐 studplus.fr\n\n#parents #suiviscolaire #coursparticuliers #college #iledefrance",
      "medias": [
-      "videos/court-117-deux-tiers.mp4",
-      "videos/court-117-deux-tiers-couverture.png"
+      "videos/court-14-parents-ce-cours.mp4",
+      "videos/court-14-parents-ce-cours-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -238,38 +238,38 @@
    "jour": "Jour 4",
    "items": [
     {
-     "id": "court-59",
-     "titre": "Astuce : Multiplier par 11 de tête, en 3 étapes",
+     "id": "video-06",
+     "titre": "Quiz maths · première",
      "genre": "video",
      "public": "élèves",
-     "texte": "Multiplier par 11 de tête, en 3 étapes. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #astuce #revisions",
+     "texte": "4 défis de maths, niveau première. Laquelle t’a piégé ? Dis-le en commentaire 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #premiere #quiz #lycee #revisions",
      "medias": [
-      "videos/court-59-fois-onze.mp4",
-      "videos/court-59-fois-onze-couverture.png"
+      "videos/video-06-defis-1re.mp4",
+      "videos/video-06-defis-1re-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "video-33",
-     "titre": "Quiz physique-chimie · 3e (n° 3)",
+     "id": "serie-03",
+     "titre": "4 vrai ou faux · maths (n° 3)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 défis de physique-chimie, niveau 3e. Sans calculatrice, sans tricher. Tu as combien de bonnes réponses ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #3eme #quiz #college #revisions",
+     "texte": "4 vrai ou faux de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Côté du carré × 2 : aire × 2\n2. π = 3,14\n3. Deux droites perpendiculaires à une même droite sont parallèles\n4. 1 km² = 1 000 000 m²\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
      "medias": [
-      "videos/video-33-pc-3e-3.mp4",
-      "videos/video-33-pc-3e-3-couverture.png"
+      "videos/serie-03-vf.mp4",
+      "videos/serie-03-vf-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-46",
-     "titre": "2¹⁰ ou 10³ ?",
+     "id": "serie-14",
+     "titre": "4 vrai ou faux · physique-chimie (n° 3)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Le plus grand ?\nA. 2¹⁰\nB. 10³\n\nTa réponse, sans calculatrice 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #defi #revisions",
+     "texte": "4 vrai ou faux de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Dans une pièce, le métal est plus froid que le bois\n2. Une éclipse de Soleil a lieu à la nouvelle Lune\n3. L’été, la Terre est plus près du Soleil\n4. L’eau salée bout à plus de 100 °C\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
      "medias": [
-      "videos/court-46-puissances.mp4",
-      "videos/court-46-puissances-couverture.png"
+      "videos/serie-14-vf.mp4",
+      "videos/serie-14-vf-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -291,38 +291,38 @@
    "jour": "Jour 5",
    "items": [
     {
-     "id": "video-06",
-     "titre": "Quiz maths · première",
+     "id": "court-60",
+     "titre": "Astuce : Calculer 15 % de tête",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 défis de maths, niveau première. Laquelle t’a piégé ? Dis-le en commentaire 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #premiere #quiz #lycee #revisions",
+     "texte": "Calculer 15 % de tête. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #astuce #revisions",
      "medias": [
-      "videos/video-06-defis-1re.mp4",
-      "videos/video-06-defis-1re-couverture.png"
+      "videos/court-60-quinze-pour-cent.mp4",
+      "videos/court-60-quinze-pour-cent-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-78",
-     "titre": "Vrai ou faux : 0,10 est plus grand que 0,9",
+     "id": "video-27",
+     "titre": "Quiz maths · 4e (n° 3)",
      "genre": "video",
      "public": "élèves",
-     "texte": "0,10 est plus grand que 0,9. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "texte": "4 défis de maths, niveau 4e. Sans calculatrice, sans tricher. Tu as combien de bonnes réponses ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #4eme #quiz #college #revisions",
      "medias": [
-      "videos/court-78-dixiemes.mp4",
-      "videos/court-78-dixiemes-couverture.png"
+      "videos/video-27-defis-4e-3.mp4",
+      "videos/video-27-defis-4e-3-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-73",
-     "titre": "Parents : Le crédit d’impôt pour les cours à domicile, sans attendre un an",
+     "id": "serie-04",
+     "titre": "4 vrai ou faux · maths (n° 4)",
      "genre": "video",
-     "public": "parents",
-     "texte": "Le crédit d’impôt pour les cours à domicile, sans attendre un an.\n\nCours particuliers de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 25 € de l’heure, après crédit d’impôt immédiat.\n📲 07 82 92 38 89 (appel ou WhatsApp)\n🌐 studplus.fr\n\n#parents #coursparticuliers #soutienscolaire #college #iledefrance",
+     "public": "élèves",
+     "texte": "4 vrai ou faux de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 1 L = 1 dm³\n2. 1 est un nombre premier\n3. 1/3 = 0,33\n4. 30 % de 50, c’est 50 % de 30\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
      "medias": [
-      "videos/court-73-parents-credit.mp4",
-      "videos/court-73-parents-credit-couverture.png"
+      "videos/serie-04-vf.mp4",
+      "videos/serie-04-vf-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -349,38 +349,38 @@
    "jour": "Jour 6",
    "items": [
     {
-     "id": "court-137",
-     "titre": "Total 12 ou Total 7 ?",
+     "id": "serie-05",
+     "titre": "4 vrai ou faux · maths (n° 5)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Avec 2 dés, le plus probable ?\nA. Total 12\nB. Total 7\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 vrai ou faux de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Un triangle peut avoir deux angles obtus\n2. 5 fois pile de suite : face a plus de chances\n3. 2 est le seul nombre premier pair\n4. 10 % de 10 %, c’est 1 %\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
      "medias": [
-      "videos/court-137-somme-des.mp4",
-      "videos/court-137-somme-des-couverture.png"
+      "videos/serie-05-vf.mp4",
+      "videos/serie-05-vf-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-22",
-     "titre": "Vrai ou faux : 30 % de 50, c’est 50 % de 30",
+     "id": "court-15",
+     "titre": "Parents : la mauvaise note",
      "genre": "video",
-     "public": "élèves",
-     "texte": "30 % de 50, c’est 50 % de 30. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "public": "parents",
+     "texte": "Votre enfant rentre avec un 7/20. La première phrase compte. 👇\n\nEnvoyez cette vidéo à un parent qui en a besoin cette semaine.\n\nCours particuliers de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 25 € de l’heure, après crédit d’impôt immédiat.\n📲 07 82 92 38 89 (appel ou WhatsApp)\n🌐 studplus.fr\n\n#parents #parentalite #college #lycee #iledefrance",
      "medias": [
-      "videos/court-22-pourcent-inverse.mp4",
-      "videos/court-22-pourcent-inverse-couverture.png"
+      "videos/court-15-parents-mauvaise-note.mp4",
+      "videos/court-15-parents-mauvaise-note-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "video-29",
-     "titre": "Quiz maths · seconde (n° 3)",
+     "id": "video-05",
+     "titre": "Quiz maths · seconde",
      "genre": "video",
      "public": "élèves",
      "texte": "4 défis de maths, niveau seconde. Fais le test, puis envoie-le à quelqu’un de ta classe 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #seconde #quiz #lycee #revisions",
      "medias": [
-      "videos/video-29-defis-2nde-3.mp4",
-      "videos/video-29-defis-2nde-3-couverture.png"
+      "videos/video-05-defis-2nde.mp4",
+      "videos/video-05-defis-2nde-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -402,38 +402,38 @@
    "jour": "Jour 7",
    "items": [
     {
-     "id": "court-51",
-     "titre": "−50 % ou −30 % puis −30 % ?",
+     "id": "serie-15",
+     "titre": "4 vrai ou faux · physique-chimie (n° 4)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Le moins cher ?\nA. −50 %\nB. −30 % puis −30 %\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 vrai ou faux de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Aller à 60 km/h, retour à 40 : moyenne 50\n2. On entend une explosion dans l’espace\n3. Dans l’air, la lumière va plus vite que le son\n4. Une solution acide a un pH plus grand que 7\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
      "medias": [
-      "videos/court-51-soldes.mp4",
-      "videos/court-51-soldes-couverture.png"
+      "videos/serie-15-vf.mp4",
+      "videos/serie-15-vf-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-101",
-     "titre": "Vrai ou faux : L’été, la Terre est plus près du Soleil",
+     "id": "serie-06",
+     "titre": "4 vrai ou faux · maths (n° 6)",
      "genre": "video",
      "public": "élèves",
-     "texte": "L’été, la Terre est plus près du Soleil. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+     "texte": "4 vrai ou faux de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Augmenter de 100 %, c’est doubler\n2. 1/2 + 1/3 = 2/5\n3. + 20 % puis − 20 % : même prix\n4. −3² = 9\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
      "medias": [
-      "videos/court-101-saisons.mp4",
-      "videos/court-101-saisons-couverture.png"
+      "videos/serie-06-vf.mp4",
+      "videos/serie-06-vf-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-08",
-     "titre": "Vrai ou faux : −3² = 9",
+     "id": "court-61",
+     "titre": "Astuce : Savoir en 5 secondes si un nombre est divisible par 3",
      "genre": "video",
      "public": "élèves",
-     "texte": "−3² = 9. Vrai ou faux ?\nÀ revoir la veille du contrôle 📌\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #calculmental #vraioufaux #revisions",
+     "texte": "Savoir en 5 secondes si un nombre est divisible par 3. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #astuce #revisions",
      "medias": [
-      "videos/court-08-moins-trois.mp4",
-      "videos/court-08-moins-trois-couverture.png"
+      "videos/court-61-divisible-trois.mp4",
+      "videos/court-61-divisible-trois-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -457,38 +457,38 @@
    "jour": "Jour 8",
    "items": [
     {
-     "id": "video-05",
-     "titre": "Quiz maths · seconde",
+     "id": "video-33",
+     "titre": "Quiz physique-chimie · 3e (n° 3)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 défis de maths, niveau seconde. Fais le test, puis envoie-le à quelqu’un de ta classe 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #seconde #quiz #lycee #revisions",
+     "texte": "4 défis de physique-chimie, niveau 3e. Sans calculatrice, sans tricher. Tu as combien de bonnes réponses ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #3eme #quiz #college #revisions",
      "medias": [
-      "videos/video-05-defis-2nde.mp4",
-      "videos/video-05-defis-2nde-couverture.png"
+      "videos/video-33-pc-3e-3.mp4",
+      "videos/video-33-pc-3e-3-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-125",
-     "titre": "124 ou 144 ?",
+     "id": "serie-16",
+     "titre": "4 vrai ou faux · physique-chimie (n° 5)",
      "genre": "video",
      "public": "élèves",
-     "texte": "12 × 12 ?\nA. 124\nB. 144\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 vrai ou faux de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Le son va plus vite dans l’eau que dans l’air\n2. L’eau pure a un pH de 7\n3. Le fer rouille sans air ni eau\n4. La lumière du Soleil met environ 8 minutes à arriver\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
      "medias": [
-      "videos/court-125-douze-carre.mp4",
-      "videos/court-125-douze-carre-couverture.png"
+      "videos/serie-16-vf.mp4",
+      "videos/serie-16-vf-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-61",
-     "titre": "Astuce : Savoir en 5 secondes si un nombre est divisible par 3",
+     "id": "court-16",
+     "titre": "Parents : le premier cours",
      "genre": "video",
-     "public": "élèves",
-     "texte": "Savoir en 5 secondes si un nombre est divisible par 3. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #astuce #revisions",
+     "public": "parents",
+     "texte": "Le premier cours, comment ça se passe ? 👇\n\nOn parle de votre enfant, je viens chez vous 2 h, et vous recevez le compte rendu ensuite. Sans engagement.\n\nCours particuliers de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 25 € de l’heure, après crédit d’impôt immédiat.\n📲 07 82 92 38 89 (appel ou WhatsApp)\n🌐 studplus.fr\n\n#parents #coursparticuliers #coursadomicile #soutienscolaire #iledefrance",
      "medias": [
-      "videos/court-61-divisible-trois.mp4",
-      "videos/court-61-divisible-trois-couverture.png"
+      "videos/court-16-parents-premier-cours.mp4",
+      "videos/court-16-parents-premier-cours-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -510,38 +510,38 @@
    "jour": "Jour 9",
    "items": [
     {
-     "id": "video-34",
-     "titre": "Quiz physique-chimie · seconde (n° 3)",
+     "id": "serie-07",
+     "titre": "4 vrai ou faux · maths (n° 7)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 défis de physique-chimie, niveau seconde. La dernière est la plus dure. Tu vas jusqu’au bout ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #seconde #quiz #lycee #revisions",
+     "texte": "4 vrai ou faux de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. La moitié de 2¹⁰, c’est 2⁵\n2. Multiplier par 1,2, c’est augmenter de 20 %\n3. x² = 2x\n4. Négatif × négatif = positif\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
      "medias": [
-      "videos/video-34-pc-2nde-3.mp4",
-      "videos/video-34-pc-2nde-3-couverture.png"
+      "videos/serie-07-vf.mp4",
+      "videos/serie-07-vf-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-15",
-     "titre": "Parents : la mauvaise note",
+     "id": "video-07",
+     "titre": "Quiz maths · terminale",
      "genre": "video",
-     "public": "parents",
-     "texte": "Votre enfant rentre avec un 7/20. La première phrase compte. 👇\n\nEnvoyez cette vidéo à un parent qui en a besoin cette semaine.\n\nCours particuliers de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 25 € de l’heure, après crédit d’impôt immédiat.\n📲 07 82 92 38 89 (appel ou WhatsApp)\n🌐 studplus.fr\n\n#parents #parentalite #college #lycee #iledefrance",
+     "public": "élèves",
+     "texte": "4 défis de maths, niveau terminale. Tu fais combien sur 4 ? Écris ton score 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #terminale #quiz #lycee #revisions",
      "medias": [
-      "videos/court-15-parents-mauvaise-note.mp4",
-      "videos/court-15-parents-mauvaise-note-couverture.png"
+      "videos/video-07-defis-tle.mp4",
+      "videos/video-07-defis-tle-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-79",
-     "titre": "Vrai ou faux : 10 % de 10 %, c’est 1 %",
+     "id": "serie-08",
+     "titre": "4 vrai ou faux · maths (n° 8)",
      "genre": "video",
      "public": "élèves",
-     "texte": "10 % de 10 %, c’est 1 %. Vrai ou faux ?\nRéponds avant le verdict 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "texte": "4 vrai ou faux de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. (−1)¹⁰⁰ = 1\n2. La médiane, c’est la moyenne\n3. 0 a un inverse\n4. (a + b)² = a² + b²\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
      "medias": [
-      "videos/court-79-dix-de-dix.mp4",
-      "videos/court-79-dix-de-dix-couverture.png"
+      "videos/serie-08-vf.mp4",
+      "videos/serie-08-vf-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -564,38 +564,38 @@
    "jour": "Jour 10",
    "items": [
     {
-     "id": "court-36",
-     "titre": "Vrai ou faux : Dans l’air, la lumière va plus vite que le son",
+     "id": "court-62",
+     "titre": "Astuce : Multiplier par 25 de tête",
      "genre": "video",
      "public": "élèves",
-     "texte": "Dans l’air, la lumière va plus vite que le son. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #vraioufaux #revisions",
+     "texte": "Multiplier par 25 de tête. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #astuce #revisions",
      "medias": [
-      "videos/court-36-eclair-tonnerre.mp4",
-      "videos/court-36-eclair-tonnerre-couverture.png"
+      "videos/court-62-fois-vingt-cinq.mp4",
+      "videos/court-62-fois-vingt-cinq-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-120",
-     "titre": "25 % de 80 ou 30 % de 70 ?",
+     "id": "serie-17",
+     "titre": "4 vrai ou faux · physique-chimie (n° 6)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Le plus grand ?\nA. 25 % de 80\nB. 30 % de 70\n\nTa réponse, sans calculatrice 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 vrai ou faux de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Sur la Lune, ta masse est 6 fois plus petite\n2. Dans le vide, une boule de bowling tombe plus vite qu’une plume\n3. Un atome est surtout fait de vide\n4. Vitesse × 2 : distance de freinage × 2\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
      "medias": [
-      "videos/court-120-vingt-cinq-trente.mp4",
-      "videos/court-120-vingt-cinq-trente-couverture.png"
+      "videos/serie-17-vf.mp4",
+      "videos/serie-17-vf-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-50",
-     "titre": "1 pizza de 30 cm ou 2 pizzas de 20 cm ?",
+     "id": "video-29",
+     "titre": "Quiz maths · seconde (n° 3)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Le plus à manger ?\nA. 1 pizza de 30 cm\nB. 2 pizzas de 20 cm\n\nChoisis avant la fin du chrono ⏱️\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 défis de maths, niveau seconde. Fais le test, puis envoie-le à quelqu’un de ta classe 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #seconde #quiz #lycee #revisions",
      "medias": [
-      "videos/court-50-pizza.mp4",
-      "videos/court-50-pizza-couverture.png"
+      "videos/video-29-defis-2nde-3.mp4",
+      "videos/video-29-defis-2nde-3-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -617,38 +617,38 @@
    "jour": "Jour 11",
    "items": [
     {
-     "id": "video-07",
-     "titre": "Quiz maths · terminale",
+     "id": "serie-09",
+     "titre": "4 vrai ou faux · maths (n° 9)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 défis de maths, niveau terminale. Tu fais combien sur 4 ? Écris ton score 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #terminale #quiz #lycee #revisions",
+     "texte": "4 vrai ou faux de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. √16 = 4 ou −4\n2. √(9 + 16) = 3 + 4\n3. Un carré n’est jamais négatif\n4. Une fonction affine est toujours croissante\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
      "medias": [
-      "videos/video-07-defis-tle.mp4",
-      "videos/video-07-defis-tle-couverture.png"
+      "videos/serie-09-vf.mp4",
+      "videos/serie-09-vf-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "video-28",
-     "titre": "Quiz maths · 3e (n° 3)",
+     "id": "court-63",
+     "titre": "Astuce : Calculer 35² de tête",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 défis de maths, niveau 3e. La dernière est la plus dure. Tu vas jusqu’au bout ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #3eme #quiz #college #revisions",
+     "texte": "Calculer 35² de tête. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #astuce #revisions",
      "medias": [
-      "videos/video-28-defis-3e-3.mp4",
-      "videos/video-28-defis-3e-3-couverture.png"
+      "videos/court-63-carre-cinq.mp4",
+      "videos/court-63-carre-cinq-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-66",
-     "titre": "Astuce : Vérifier son équation en 10 secondes",
+     "id": "serie-18",
+     "titre": "4 vrai ou faux · physique-chimie (n° 7)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Vérifier son équation en 10 secondes. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #astuce #revisions",
+     "texte": "4 vrai ou faux de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Un ion positif a perdu des électrons\n2. Le poids se mesure en kilogrammes\n3. Un électron est plus lourd qu’un proton\n4. Le kilowattheure mesure une puissance\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
      "medias": [
-      "videos/court-66-verifier-equation.mp4",
-      "videos/court-66-verifier-equation-couverture.png"
+      "videos/serie-18-vf.mp4",
+      "videos/serie-18-vf-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -669,38 +669,38 @@
    "jour": "Jour 12",
    "items": [
     {
-     "id": "court-103",
-     "titre": "Vrai ou faux : Le son va plus vite dans l’eau que dans l’air",
+     "id": "video-10",
+     "titre": "Quiz physique-chimie · seconde",
      "genre": "video",
      "public": "élèves",
-     "texte": "Le son va plus vite dans l’eau que dans l’air. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #vraioufaux #revisions",
+     "texte": "4 défis de physique-chimie, niveau seconde. La dernière est la plus dure. Tu vas jusqu’au bout ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #seconde #quiz #lycee #revisions",
      "medias": [
-      "videos/court-103-son-eau.mp4",
-      "videos/court-103-son-eau-couverture.png"
+      "videos/video-10-pc-2nde.mp4",
+      "videos/video-10-pc-2nde-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-16",
-     "titre": "Parents : le premier cours",
+     "id": "serie-10",
+     "titre": "4 vrai ou faux · maths (n° 10)",
      "genre": "video",
-     "public": "parents",
-     "texte": "Le premier cours, comment ça se passe ? 👇\n\nOn parle de votre enfant, je viens chez vous 2 h, et vous recevez le compte rendu ensuite. Sans engagement.\n\nCours particuliers de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 25 € de l’heure, après crédit d’impôt immédiat.\n📲 07 82 92 38 89 (appel ou WhatsApp)\n🌐 studplus.fr\n\n#parents #coursparticuliers #coursadomicile #soutienscolaire #iledefrance",
+     "public": "élèves",
+     "texte": "4 vrai ou faux de maths, niveau lycée. Tu fais 4 sur 4 ?\n\n1. P(A ou B) = P(A) + P(B), toujours\n2. 0,999… = 1 avec une infinité de 9\n3. √(x²) = x\n4. (uv)′ = u′v′\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
      "medias": [
-      "videos/court-16-parents-premier-cours.mp4",
-      "videos/court-16-parents-premier-cours-couverture.png"
+      "videos/serie-10-vf.mp4",
+      "videos/serie-10-vf-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-142",
-     "titre": "100 km/h ou 30 m/s ?",
+     "id": "court-71",
+     "titre": "Parents : Les devoirs durent toute la soirée ? 4 choses simples à essayer",
      "genre": "video",
-     "public": "élèves",
-     "texte": "Le plus rapide ?\nA. 100 km/h\nB. 30 m/s\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #defi #revisions",
+     "public": "parents",
+     "texte": "Les devoirs durent toute la soirée ? 4 choses simples à essayer.\n\nCours particuliers de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 25 € de l’heure, après crédit d’impôt immédiat.\n📲 07 82 92 38 89 (appel ou WhatsApp)\n🌐 studplus.fr\n\n#parents #coursparticuliers #soutienscolaire #college #iledefrance",
      "medias": [
-      "videos/court-142-cent-kmh.mp4",
-      "videos/court-142-cent-kmh-couverture.png"
+      "videos/court-71-parents-devoirs.mp4",
+      "videos/court-71-parents-devoirs-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -722,38 +722,38 @@
    "jour": "Jour 13",
    "items": [
     {
-     "id": "court-38",
-     "titre": "Vrai ou faux : Dans une pièce, le métal est plus froid que le bois",
+     "id": "serie-19",
+     "titre": "4 vrai ou faux · physique-chimie (n° 8)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Dans une pièce, le métal est plus froid que le bois. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+     "texte": "4 vrai ou faux de physique-chimie, niveau lycée. Tu fais 4 sur 4 ?\n\n1. Deux isotopes ont le même nombre de protons\n2. Sans aucune force, un objet en mouvement s’arrête\n3. Diluer, c’est enlever du soluté\n4. Deux résistances en dérivation : la résistance totale augmente\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #vraioufaux #revisions",
      "medias": [
-      "videos/court-38-metal-froid.mp4",
-      "videos/court-38-metal-froid-couverture.png"
+      "videos/serie-19-vf.mp4",
+      "videos/serie-19-vf-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "video-31",
-     "titre": "Quiz maths · terminale (n° 3)",
+     "id": "video-34",
+     "titre": "Quiz physique-chimie · seconde (n° 3)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 défis de maths, niveau terminale. Tu fais combien sur 4 ? Écris ton score 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #terminale #quiz #lycee #revisions",
+     "texte": "4 défis de physique-chimie, niveau seconde. La dernière est la plus dure. Tu vas jusqu’au bout ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #seconde #quiz #lycee #revisions",
      "medias": [
-      "videos/video-31-defis-tle-3.mp4",
-      "videos/video-31-defis-tle-3-couverture.png"
+      "videos/video-34-pc-2nde-3.mp4",
+      "videos/video-34-pc-2nde-3-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-10",
-     "titre": "Vrai ou faux : L’eau bout toujours à 100 °C",
+     "id": "serie-11",
+     "titre": "4 vrai ou faux · maths (n° 11)",
      "genre": "video",
      "public": "élèves",
-     "texte": "L’eau bout toujours à 100 °C. Vrai ou faux ?\nRéponds avant le verdict 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#chimie #sciences #vraioufaux #revisions",
+     "texte": "4 vrai ou faux de maths, niveau lycée. Tu fais 4 sur 4 ?\n\n1. e⁰ = 0\n2. Une suite croissante tend toujours vers +∞\n3. Si f′(a) = 0, alors f a un extremum en a\n4. L’exponentielle peut être négative\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
      "medias": [
-      "videos/court-10-eau-bout.mp4",
-      "videos/court-10-eau-bout-couverture.png"
+      "videos/serie-11-vf.mp4",
+      "videos/serie-11-vf-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -776,38 +776,38 @@
    "jour": "Jour 14",
    "items": [
     {
-     "id": "court-65",
-     "titre": "Astuce : SOH CAH TOA : le mot à écrire en haut de ta copie",
+     "id": "court-64",
+     "titre": "Astuce : Passer des km/h aux m/s sans se tromper",
      "genre": "video",
      "public": "élèves",
-     "texte": "SOH CAH TOA : le mot à écrire en haut de ta copie. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #astuce #revisions",
+     "texte": "Passer des km/h aux m/s sans se tromper. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #astuce #revisions",
      "medias": [
-      "videos/court-65-soh-cah-toa.mp4",
-      "videos/court-65-soh-cah-toa-couverture.png"
+      "videos/court-64-kmh-ms.mp4",
+      "videos/court-64-kmh-ms-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-82",
-     "titre": "Vrai ou faux : Côté du carré × 2 : aire × 2",
+     "id": "serie-20",
+     "titre": "4 duels A ou B · maths (n° 1)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Côté du carré × 2 : aire × 2. Vrai ou faux ?\nTu en es sûr à combien de % ? 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "texte": "4 duels A ou B de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 7 × 8 : 54 ou 56\n2. Le plus long : 1 h 20 ou 1,3 h\n3. Le plus grand : 1/3 ou 0,3\n4. Le plus long : 100 min ou 1 h 30\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
      "medias": [
-      "videos/court-82-aire-double.mp4",
-      "videos/court-82-aire-double-couverture.png"
+      "videos/serie-20-duel.mp4",
+      "videos/serie-20-duel-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "video-10",
-     "titre": "Quiz physique-chimie · seconde",
+     "id": "video-01",
+     "titre": "Quiz maths · 5e",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 défis de physique-chimie, niveau seconde. La dernière est la plus dure. Tu vas jusqu’au bout ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #seconde #quiz #lycee #revisions",
+     "texte": "4 défis de maths, niveau 5e. Tu fais combien sur 4 ? Écris ton score 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #5eme #quiz #college #revisions",
      "medias": [
-      "videos/video-10-pc-2nde.mp4",
-      "videos/video-10-pc-2nde-couverture.png"
+      "videos/video-01-defis-5e.mp4",
+      "videos/video-01-defis-5e-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -836,14 +836,14 @@
    "jour": "Jour 15",
    "items": [
     {
-     "id": "court-131",
-     "titre": "1,4 ou 0,25 ?",
+     "id": "serie-21",
+     "titre": "4 duels A ou B · maths (n° 2)",
      "genre": "video",
      "public": "élèves",
-     "texte": "1/4 en décimal ?\nA. 1,4\nB. 0,25\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 duels A ou B de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Le plus petit : 0,1 ou 0,09\n2. La plus grande aire : 5 cm × 5 cm ou 4 cm × 6 cm\n3. 9 × 7 : 63 ou 72\n4. 12 × 12 : 124 ou 144\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
      "medias": [
-      "videos/court-131-un-quart.mp4",
-      "videos/court-131-un-quart-couverture.png"
+      "videos/serie-21-duel.mp4",
+      "videos/serie-21-duel-couverture.png"
      ],
      "heure": "8 h"
     },
@@ -860,14 +860,14 @@
      "heure": "12 h 30"
     },
     {
-     "id": "video-39",
-     "titre": "Quiz maths · 4e (n° 4)",
+     "id": "serie-29",
+     "titre": "4 duels A ou B · physique-chimie (n° 1)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 défis de maths, niveau 4e. Sans calculatrice, sans tricher. Tu as combien de bonnes réponses ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #4eme #quiz #college #revisions",
+     "texte": "4 duels A ou B de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Plus grande masse : 1 L d’eau ou 1 L d’huile\n2. Plus grande masse : 1 L de mercure ou 10 L d’eau\n3. Le plus rapide : 36 km/h ou 12 m/s\n4. Le plus rapide : 100 km/h ou 30 m/s\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #defi #revisions",
      "medias": [
-      "videos/video-39-defis-4e-4.mp4",
-      "videos/video-39-defis-4e-4-couverture.png"
+      "videos/serie-29-duel.mp4",
+      "videos/serie-29-duel-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -888,38 +888,38 @@
    "jour": "Jour 16",
    "items": [
     {
-     "id": "court-53",
-     "titre": "1 h 20 ou 1,3 h ?",
+     "id": "video-28",
+     "titre": "Quiz maths · 3e (n° 3)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Le plus long ?\nA. 1 h 20\nB. 1,3 h\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 défis de maths, niveau 3e. La dernière est la plus dure. Tu vas jusqu’au bout ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #3eme #quiz #college #revisions",
      "medias": [
-      "videos/court-53-durees.mp4",
-      "videos/court-53-durees-couverture.png"
+      "videos/video-28-defis-3e-3.mp4",
+      "videos/video-28-defis-3e-3-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-108",
-     "titre": "Vrai ou faux : Un électron est plus lourd qu’un proton",
+     "id": "serie-22",
+     "titre": "4 duels A ou B · maths (n° 3)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Un électron est plus lourd qu’un proton. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+     "texte": "4 duels A ou B de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 0,2 × 0,3 : 0,6 ou 0,06\n2. La moitié de 1/2 : 1/4 ou 1\n3. 1/4 en décimal : 1,4 ou 0,25\n4. Le plus grand : 3/4 ou 5/7\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
      "medias": [
-      "videos/court-108-electron-proton.mp4",
-      "videos/court-108-electron-proton-couverture.png"
+      "videos/serie-22-duel.mp4",
+      "videos/serie-22-duel-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-24",
-     "titre": "Vrai ou faux : √(9 + 16) = 3 + 4",
+     "id": "court-65",
+     "titre": "Astuce : SOH CAH TOA : le mot à écrire en haut de ta copie",
      "genre": "video",
      "public": "élèves",
-     "texte": "√(9 + 16) = 3 + 4. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "texte": "SOH CAH TOA : le mot à écrire en haut de ta copie. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #astuce #revisions",
      "medias": [
-      "videos/court-24-racine-somme.mp4",
-      "videos/court-24-racine-somme-couverture.png"
+      "videos/court-65-soh-cah-toa.mp4",
+      "videos/court-65-soh-cah-toa-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -941,38 +941,38 @@
    "jour": "Jour 17",
    "items": [
     {
-     "id": "court-70",
-     "titre": "Astuce : Que faire quand tu bloques en plein contrôle",
+     "id": "serie-23",
+     "titre": "4 duels A ou B · maths (n° 4)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Que faire quand tu bloques en plein contrôle. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#methode #college #astuce #revisions",
+     "texte": "4 duels A ou B de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Le plus grand : −7 ou −3\n2. Le plus grand : 5 % de 200 ou 20 % de 60\n3. Le plus grand : 2/3 ou 3/5\n4. Le plus grand : 25 % de 80 ou 30 % de 70\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
      "medias": [
-      "videos/court-70-bloque.mp4",
-      "videos/court-70-bloque-couverture.png"
+      "videos/serie-23-duel.mp4",
+      "videos/serie-23-duel-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-126",
-     "titre": "0,6 ou 0,06 ?",
+     "id": "video-12",
+     "titre": "Quiz physique-chimie · terminale",
      "genre": "video",
      "public": "élèves",
-     "texte": "0,2 × 0,3 ?\nA. 0,6\nB. 0,06\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 défis de physique-chimie, niveau terminale. Laquelle t’a piégé ? Dis-le en commentaire 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #terminale #quiz #lycee #revisions",
      "medias": [
-      "videos/court-126-deux-dixiemes.mp4",
-      "videos/court-126-deux-dixiemes-couverture.png"
+      "videos/video-12-pc-tle.mp4",
+      "videos/video-12-pc-tle-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "video-01",
-     "titre": "Quiz maths · 5e",
+     "id": "serie-24",
+     "titre": "4 duels A ou B · maths (n° 5)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 défis de maths, niveau 5e. Tu fais combien sur 4 ? Écris ton score 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #5eme #quiz #college #revisions",
+     "texte": "4 duels A ou B de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 5 − 8 : 3 ou −3\n2. 3x + 2x : 5x ou 5x²\n3. Le plus froid : −12 °C ou −8 °C\n4. Le plus grand : 2¹⁰ ou 10³\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
      "medias": [
-      "videos/video-01-defis-5e.mp4",
-      "videos/video-01-defis-5e-couverture.png"
+      "videos/serie-24-duel.mp4",
+      "videos/serie-24-duel-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -994,38 +994,38 @@
    "jour": "Jour 18",
    "items": [
     {
-     "id": "video-45",
-     "titre": "Quiz physique-chimie · 3e (n° 4)",
+     "id": "court-73",
+     "titre": "Parents : Le crédit d’impôt pour les cours à domicile, sans attendre un an",
      "genre": "video",
-     "public": "élèves",
-     "texte": "4 défis de physique-chimie, niveau 3e. Sans calculatrice, sans tricher. Tu as combien de bonnes réponses ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #3eme #quiz #college #revisions",
+     "public": "parents",
+     "texte": "Le crédit d’impôt pour les cours à domicile, sans attendre un an.\n\nCours particuliers de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 25 € de l’heure, après crédit d’impôt immédiat.\n📲 07 82 92 38 89 (appel ou WhatsApp)\n🌐 studplus.fr\n\n#parents #coursparticuliers #soutienscolaire #college #iledefrance",
      "medias": [
-      "videos/video-45-pc-3e-4.mp4",
-      "videos/video-45-pc-3e-4-couverture.png"
+      "videos/court-73-parents-credit.mp4",
+      "videos/court-73-parents-credit-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-75",
-     "titre": "Parents : « Je suis nul en maths. » Que répondre à votre enfant ?",
+     "id": "serie-30",
+     "titre": "4 duels A ou B · physique-chimie (n° 2)",
      "genre": "video",
-     "public": "parents",
-     "texte": "« Je suis nul en maths. » Que répondre à votre enfant ?\n\nCours particuliers de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 25 € de l’heure, après crédit d’impôt immédiat.\n📲 07 82 92 38 89 (appel ou WhatsApp)\n🌐 studplus.fr\n\n#parents #coursparticuliers #soutienscolaire #college #iledefrance",
+     "public": "élèves",
+     "texte": "4 duels A ou B de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Le plus acide : pH 5 ou pH 2\n2. La loi d’Ohm : I = U × R ou U = R × I\n3. Le symbole du sodium : So ou Na\n4. L’unité de l’intensité : Ampère ou Volt\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #defi #revisions",
      "medias": [
-      "videos/court-75-parents-nul.mp4",
-      "videos/court-75-parents-nul-couverture.png"
+      "videos/serie-30-duel.mp4",
+      "videos/serie-30-duel-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-83",
-     "titre": "Vrai ou faux : (−1)¹⁰⁰ = 1",
+     "id": "video-31",
+     "titre": "Quiz maths · terminale (n° 3)",
      "genre": "video",
      "public": "élèves",
-     "texte": "(−1)¹⁰⁰ = 1. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
+     "texte": "4 défis de maths, niveau terminale. Tu fais combien sur 4 ? Écris ton score 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #terminale #quiz #lycee #revisions",
      "medias": [
-      "videos/court-83-moins-un-cent.mp4",
-      "videos/court-83-moins-un-cent-couverture.png"
+      "videos/video-31-defis-tle-3.mp4",
+      "videos/video-31-defis-tle-3-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -1049,38 +1049,38 @@
    "jour": "Jour 19",
    "items": [
     {
-     "id": "court-12",
-     "titre": "Vrai ou faux : 60 km/h à l’aller, 40 km/h au retour : 50 de moyenne",
+     "id": "serie-25",
+     "titre": "4 duels A ou B · maths (n° 6)",
      "genre": "video",
      "public": "élèves",
-     "texte": "60 km/h à l’aller, 40 km/h au retour : 50 de moyenne. Vrai ou faux ?\nTa réponse en commentaire AVANT la fin de la vidéo 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #maths #vraioufaux #revisions",
+     "texte": "4 duels A ou B de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Le plus grand : 0,5² ou 0,5\n2. Le plus grand : 2³ ou 3²\n3. Le plus grand : −2² ou (−2)²\n4. Le double de 2⁵ : 2⁶ ou 4⁵\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
      "medias": [
-      "videos/court-12-moyenne-vitesse.mp4",
-      "videos/court-12-moyenne-vitesse-couverture.png"
+      "videos/serie-25-duel.mp4",
+      "videos/serie-25-duel-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-146",
-     "titre": "Kilogramme ou Newton ?",
+     "id": "court-66",
+     "titre": "Astuce : Vérifier son équation en 10 secondes",
      "genre": "video",
      "public": "élèves",
-     "texte": "L’unité du poids ?\nA. Kilogramme\nB. Newton\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #defi #revisions",
+     "texte": "Vérifier son équation en 10 secondes. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #astuce #revisions",
      "medias": [
-      "videos/court-146-unite-poids.mp4",
-      "videos/court-146-unite-poids-couverture.png"
+      "videos/court-66-verifier-equation.mp4",
+      "videos/court-66-verifier-equation-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-52",
-     "titre": "36 km/h ou 12 m/s ?",
+     "id": "serie-26",
+     "titre": "4 duels A ou B · maths (n° 7)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Le plus rapide ?\nA. 36 km/h\nB. 12 m/s\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #defi #revisions",
+     "texte": "4 duels A ou B de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. √81 : 9 ou 40,5\n2. x × x² : 2x² ou x³\n3. −5 × (−6) : −30 ou 30\n4. Le mieux, pour 3 articles : 3 pour le prix de 2 ou −30 %\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
      "medias": [
-      "videos/court-52-vitesses.mp4",
-      "videos/court-52-vitesses-couverture.png"
+      "videos/serie-26-duel.mp4",
+      "videos/serie-26-duel-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -1103,38 +1103,38 @@
    "jour": "Jour 20",
    "items": [
     {
-     "id": "court-60",
-     "titre": "Astuce : Calculer 15 % de tête",
+     "id": "video-08",
+     "titre": "Quiz physique-chimie · 4e",
      "genre": "video",
      "public": "élèves",
-     "texte": "Calculer 15 % de tête. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #astuce #revisions",
+     "texte": "4 défis de physique-chimie, niveau 4e. 4 questions, 5 secondes chacune. Ton score en commentaire 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #4eme #quiz #college #revisions",
      "medias": [
-      "videos/court-60-quinze-pour-cent.mp4",
-      "videos/court-60-quinze-pour-cent-couverture.png"
+      "videos/video-08-pc-4e.mp4",
+      "videos/video-08-pc-4e-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "video-41",
-     "titre": "Quiz maths · seconde (n° 4)",
+     "id": "serie-27",
+     "titre": "4 duels A ou B · maths (n° 8)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 défis de maths, niveau seconde. Fais le test, puis envoie-le à quelqu’un de ta classe 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #seconde #quiz #lycee #revisions",
+     "texte": "4 duels A ou B de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Le plus à manger : 1 pizza de 30 cm ou 2 pizzas de 20 cm\n2. Le moins cher : −50 % ou −30 % puis −30 %\n3. Le plus grand : √2 ou 1,4\n4. Le plus probable : Un 6 au dé ou 3 fois pile\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
      "medias": [
-      "videos/video-41-defis-2nde-4.mp4",
-      "videos/video-41-defis-2nde-4-couverture.png"
+      "videos/serie-27-duel.mp4",
+      "videos/serie-27-duel-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-29",
-     "titre": "Vrai ou faux : 5 fois pile de suite : face a plus de chances",
+     "id": "court-67",
+     "titre": "Astuce : Isoler une grandeur dans une formule",
      "genre": "video",
      "public": "élèves",
-     "texte": "5 fois pile de suite : face a plus de chances. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "texte": "Isoler une grandeur dans une formule. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #astuce #revisions",
      "medias": [
-      "videos/court-29-pile-face.mp4",
-      "videos/court-29-pile-face-couverture.png"
+      "videos/court-67-isoler.mp4",
+      "videos/court-67-isoler-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -1155,38 +1155,38 @@
    "jour": "Jour 21",
    "items": [
     {
-     "id": "court-88",
-     "titre": "Vrai ou faux : Un carré n’est jamais négatif",
+     "id": "serie-31",
+     "titre": "4 duels A ou B · physique-chimie (n° 3)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Un carré n’est jamais négatif. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "texte": "4 duels A ou B de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Lumière : de la Lune à la Terre : Environ 1 s ou Environ 8 min\n2. L’unité du poids : Kilogramme ou Newton\n3. Le plus d’énergie : 2 kW, 1 h ou 500 W, 5 h\n4. La charge d’un neutron : Nulle ou Négative\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #defi #revisions",
      "medias": [
-      "videos/court-88-carre-positif.mp4",
-      "videos/court-88-carre-positif-couverture.png"
+      "videos/serie-31-duel.mp4",
+      "videos/serie-31-duel-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "video-12",
-     "titre": "Quiz physique-chimie · terminale",
+     "id": "video-39",
+     "titre": "Quiz maths · 4e (n° 4)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 défis de physique-chimie, niveau terminale. Laquelle t’a piégé ? Dis-le en commentaire 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #terminale #quiz #lycee #revisions",
+     "texte": "4 défis de maths, niveau 4e. Sans calculatrice, sans tricher. Tu as combien de bonnes réponses ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #4eme #quiz #college #revisions",
      "medias": [
-      "videos/video-12-pc-tle.mp4",
-      "videos/video-12-pc-tle-couverture.png"
+      "videos/video-39-defis-4e-4.mp4",
+      "videos/video-39-defis-4e-4-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-139",
-     "titre": "eˣ ou x eˣ ?",
+     "id": "serie-28",
+     "titre": "4 duels A ou B · maths (n° 9)",
      "genre": "video",
      "public": "élèves",
-     "texte": "La dérivée de eˣ ?\nA. eˣ\nB. x eˣ\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #defi #revisions",
+     "texte": "4 duels A ou B de maths, niveau lycée. Tu fais 4 sur 4 ?\n\n1. Avec 2 dés, le plus probable : Total 12 ou Total 7\n2. La dérivée de x³ : x² ou 3x²\n3. La dérivée de eˣ : eˣ ou x eˣ\n4. cos(0) : 0 ou 1\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #defi #revisions",
      "medias": [
-      "videos/court-139-derivee-exp.mp4",
-      "videos/court-139-derivee-exp-couverture.png"
+      "videos/serie-28-duel.mp4",
+      "videos/serie-28-duel-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -1214,38 +1214,38 @@
    "jour": "Jour 22",
    "items": [
     {
-     "id": "court-71",
-     "titre": "Parents : Les devoirs durent toute la soirée ? 4 choses simples à essayer",
+     "id": "court-74",
+     "titre": "Parents : Deux enfants à la maison ? La formule fratrie, c’est une séance pour les deux",
      "genre": "video",
      "public": "parents",
-     "texte": "Les devoirs durent toute la soirée ? 4 choses simples à essayer.\n\nCours particuliers de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 25 € de l’heure, après crédit d’impôt immédiat.\n📲 07 82 92 38 89 (appel ou WhatsApp)\n🌐 studplus.fr\n\n#parents #coursparticuliers #soutienscolaire #college #iledefrance",
+     "texte": "Deux enfants à la maison ? La formule fratrie, c’est une séance pour les deux.\n\nCours de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 35 € de l’heure pour deux enfants, après crédit d’impôt immédiat.\n📲 07 82 92 38 89 (appel ou WhatsApp)\n🌐 studplus.fr\n\n#parents #coursparticuliers #soutienscolaire #college #iledefrance",
      "medias": [
-      "videos/court-71-parents-devoirs.mp4",
-      "videos/court-71-parents-devoirs-couverture.png"
+      "videos/court-74-parents-fratrie.mp4",
+      "videos/court-74-parents-fratrie-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "video-40",
-     "titre": "Quiz maths · 3e (n° 4)",
+     "id": "serie-32",
+     "titre": "4 pièges · maths (n° 1)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 défis de maths, niveau 3e. La dernière est la plus dure. Tu vas jusqu’au bout ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #3eme #quiz #college #revisions",
+     "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 1 m² = 100 cm²\n2. 7 × 8 : 54 ou 56\n3. 3,12 est plus grand que 3,9\n4. Le plus long : 1 h 20 ou 1,3 h\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
      "medias": [
-      "videos/video-40-defis-3e-4.mp4",
-      "videos/video-40-defis-3e-4-couverture.png"
+      "videos/serie-32-mix.mp4",
+      "videos/serie-32-mix-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-48",
-     "titre": "54 ou 56 ?",
+     "id": "video-45",
+     "titre": "Quiz physique-chimie · 3e (n° 4)",
      "genre": "video",
      "public": "élèves",
-     "texte": "7 × 8 ?\nA. 54\nB. 56\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 défis de physique-chimie, niveau 3e. Sans calculatrice, sans tricher. Tu as combien de bonnes réponses ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #3eme #quiz #college #revisions",
      "medias": [
-      "videos/court-48-sept-fois-huit.mp4",
-      "videos/court-48-sept-fois-huit-couverture.png"
+      "videos/video-45-pc-3e-4.mp4",
+      "videos/video-45-pc-3e-4-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -1268,38 +1268,38 @@
    "jour": "Jour 23",
    "items": [
     {
-     "id": "court-19",
-     "titre": "Vrai ou faux : Diviser par 0,5, c’est multiplier par 2",
+     "id": "court-68",
+     "titre": "Astuce : Vérifier une formule avec les unités",
      "genre": "video",
      "public": "élèves",
-     "texte": "Diviser par 0,5, c’est multiplier par 2. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "texte": "Vérifier une formule avec les unités. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #astuce #revisions",
      "medias": [
-      "videos/court-19-diviser-demi.mp4",
-      "videos/court-19-diviser-demi-couverture.png"
+      "videos/court-68-unites.mp4",
+      "videos/court-68-unites-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-115",
-     "titre": "Vrai ou faux : La lumière du Soleil met environ 8 minutes à arriver",
+     "id": "serie-33",
+     "titre": "4 pièges · maths (n° 2)",
      "genre": "video",
      "public": "élèves",
-     "texte": "La lumière du Soleil met environ 8 minutes à arriver. Vrai ou faux ?\nÀ revoir la veille du contrôle 📌\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #vraioufaux #revisions",
+     "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 0 est un nombre pair\n2. Le plus grand : 1/3 ou 0,3\n3. Un carré est un rectangle\n4. Le plus long : 100 min ou 1 h 30\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
      "medias": [
-      "videos/court-115-huit-minutes.mp4",
-      "videos/court-115-huit-minutes-couverture.png"
+      "videos/serie-33-mix.mp4",
+      "videos/serie-33-mix-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-64",
-     "titre": "Astuce : Passer des km/h aux m/s sans se tromper",
+     "id": "serie-50",
+     "titre": "4 pièges · physique-chimie (n° 1)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Passer des km/h aux m/s sans se tromper. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #astuce #revisions",
+     "texte": "4 pièges de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. En série, si une lampe grille, tout s’éteint\n2. Plus grande masse : 1 L d’eau ou 1 L d’huile\n3. La Lune produit sa propre lumière\n4. Plus grande masse : 1 L de mercure ou 10 L d’eau\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #quiz #revisions",
      "medias": [
-      "videos/court-64-kmh-ms.mp4",
-      "videos/court-64-kmh-ms-couverture.png"
+      "videos/serie-50-mix.mp4",
+      "videos/serie-50-mix-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -1322,38 +1322,38 @@
    "jour": "Jour 24",
    "items": [
     {
-     "id": "court-122",
-     "titre": "0,1 ou 0,09 ?",
+     "id": "video-41",
+     "titre": "Quiz maths · seconde (n° 4)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Le plus petit ?\nA. 0,1\nB. 0,09\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 défis de maths, niveau seconde. Fais le test, puis envoie-le à quelqu’un de ta classe 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #seconde #quiz #lycee #revisions",
      "medias": [
-      "videos/court-122-neuf-centiemes.mp4",
-      "videos/court-122-neuf-centiemes-couverture.png"
+      "videos/video-41-defis-2nde-4.mp4",
+      "videos/video-41-defis-2nde-4-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "video-08",
-     "titre": "Quiz physique-chimie · 4e",
+     "id": "court-75",
+     "titre": "Parents : « Je suis nul en maths. » Que répondre à votre enfant ?",
      "genre": "video",
-     "public": "élèves",
-     "texte": "4 défis de physique-chimie, niveau 4e. 4 questions, 5 secondes chacune. Ton score en commentaire 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #4eme #quiz #college #revisions",
+     "public": "parents",
+     "texte": "« Je suis nul en maths. » Que répondre à votre enfant ?\n\nCours particuliers de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 25 € de l’heure, après crédit d’impôt immédiat.\n📲 07 82 92 38 89 (appel ou WhatsApp)\n🌐 studplus.fr\n\n#parents #coursparticuliers #soutienscolaire #college #iledefrance",
      "medias": [
-      "videos/video-08-pc-4e.mp4",
-      "videos/video-08-pc-4e-couverture.png"
+      "videos/court-75-parents-nul.mp4",
+      "videos/court-75-parents-nul-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "video-46",
-     "titre": "Quiz physique-chimie · seconde (n° 4)",
+     "id": "serie-34",
+     "titre": "4 pièges · maths (n° 3)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 défis de physique-chimie, niveau seconde. La dernière est la plus dure. Tu vas jusqu’au bout ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #seconde #quiz #lycee #revisions",
+     "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 2,5 h = 2 h 50 min\n2. Le plus petit : 0,1 ou 0,09\n3. 0,10 est plus grand que 0,9\n4. La plus grande aire : 5 cm × 5 cm ou 4 cm × 6 cm\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
      "medias": [
-      "videos/video-46-pc-2nde-4.mp4",
-      "videos/video-46-pc-2nde-4-couverture.png"
+      "videos/serie-34-mix.mp4",
+      "videos/serie-34-mix-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -1374,38 +1374,38 @@
    "jour": "Jour 25",
    "items": [
     {
-     "id": "court-74",
-     "titre": "Parents : Deux enfants à la maison ? La formule fratrie, c’est une séance pour les deux",
+     "id": "serie-35",
+     "titre": "4 pièges · maths (n° 4)",
      "genre": "video",
-     "public": "parents",
-     "texte": "Deux enfants à la maison ? La formule fratrie, c’est une séance pour les deux.\n\nCours de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 35 € de l’heure pour deux enfants, après crédit d’impôt immédiat.\n📲 07 82 92 38 89 (appel ou WhatsApp)\n🌐 studplus.fr\n\n#parents #coursparticuliers #soutienscolaire #college #iledefrance",
+     "public": "élèves",
+     "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Un losange a toujours 4 angles droits\n2. 9 × 7 : 63 ou 72\n3. π = 3,14\n4. 12 × 12 : 124 ou 144\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
      "medias": [
-      "videos/court-74-parents-fratrie.mp4",
-      "videos/court-74-parents-fratrie-couverture.png"
+      "videos/serie-35-mix.mp4",
+      "videos/serie-35-mix-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-91",
-     "titre": "Vrai ou faux : Si f′(a) = 0, alors f a un extremum en a",
+     "id": "video-40",
+     "titre": "Quiz maths · 3e (n° 4)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Si f′(a) = 0, alors f a un extremum en a. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
+     "texte": "4 défis de maths, niveau 3e. La dernière est la plus dure. Tu vas jusqu’au bout ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #3eme #quiz #college #revisions",
      "medias": [
-      "videos/court-91-extremum.mp4",
-      "videos/court-91-extremum-couverture.png"
+      "videos/video-40-defis-3e-4.mp4",
+      "videos/video-40-defis-3e-4-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-37",
-     "titre": "Vrai ou faux : En gelant, l’eau prend plus de place",
+     "id": "court-69",
+     "titre": "Astuce : Contrôle demain : 20 minutes bien utilisées",
      "genre": "video",
      "public": "élèves",
-     "texte": "En gelant, l’eau prend plus de place. Vrai ou faux ?\nRéponds avant le verdict 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+     "texte": "Contrôle demain : 20 minutes bien utilisées. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#methode #college #astuce #revisions",
      "medias": [
-      "videos/court-37-glace-flotte.mp4",
-      "videos/court-37-glace-flotte-couverture.png"
+      "videos/court-69-vingt-minutes.mp4",
+      "videos/court-69-vingt-minutes-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -1428,38 +1428,38 @@
    "jour": "Jour 26",
    "items": [
     {
-     "id": "court-69",
-     "titre": "Astuce : Contrôle demain : 20 minutes bien utilisées",
+     "id": "serie-36",
+     "titre": "4 pièges · maths (n° 5)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Contrôle demain : 20 minutes bien utilisées. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#methode #college #astuce #revisions",
+     "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Deux droites perpendiculaires à une même droite sont parallèles\n2. 0,2 × 0,3 : 0,6 ou 0,06\n3. 1 km² = 1 000 000 m²\n4. La moitié de 1/2 : 1/4 ou 1\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
      "medias": [
-      "videos/court-69-vingt-minutes.mp4",
-      "videos/court-69-vingt-minutes-couverture.png"
+      "videos/serie-36-mix.mp4",
+      "videos/serie-36-mix-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-136",
-     "titre": "Un 6 au dé ou 3 fois pile ?",
+     "id": "serie-51",
+     "titre": "4 pièges · physique-chimie (n° 2)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Le plus probable ?\nA. Un 6 au dé\nB. 3 fois pile\n\nTa réponse, sans calculatrice 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 pièges de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. L’eau bout toujours à 100 °C\n2. Le plus rapide : 36 km/h ou 12 m/s\n3. Dans une pièce, le métal est plus froid que le bois\n4. Le plus rapide : 100 km/h ou 30 m/s\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #quiz #revisions",
      "medias": [
-      "videos/court-136-six-ou-pile.mp4",
-      "videos/court-136-six-ou-pile-couverture.png"
+      "videos/serie-51-mix.mp4",
+      "videos/serie-51-mix-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-55",
-     "titre": "√2 ou 1,4 ?",
+     "id": "video-46",
+     "titre": "Quiz physique-chimie · seconde (n° 4)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Le plus grand ?\nA. √2\nB. 1,4\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 défis de physique-chimie, niveau seconde. La dernière est la plus dure. Tu vas jusqu’au bout ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #seconde #quiz #lycee #revisions",
      "medias": [
-      "videos/court-55-racine-deux.mp4",
-      "videos/court-55-racine-deux-couverture.png"
+      "videos/video-46-pc-2nde-4.mp4",
+      "videos/video-46-pc-2nde-4-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -1481,38 +1481,38 @@
    "jour": "Jour 27",
    "items": [
     {
-     "id": "video-26",
-     "titre": "Quiz maths · 5e (n° 3)",
+     "id": "court-76",
+     "titre": "Parents : Le brevet blanc approche ? Le plan de la semaine, à faire avec votre enfant",
      "genre": "video",
-     "public": "élèves",
-     "texte": "4 défis de maths, niveau 5e. 4 questions, 5 secondes chacune. Ton score en commentaire 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #5eme #quiz #college #revisions",
+     "public": "parents",
+     "texte": "Le brevet blanc approche ? Le plan de la semaine, à faire avec votre enfant.\n\nCours particuliers de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 25 € de l’heure, après crédit d’impôt immédiat.\n📲 07 82 92 38 89 (appel ou WhatsApp)\n🌐 studplus.fr\n\n#parents #coursparticuliers #soutienscolaire #college #iledefrance",
      "medias": [
-      "videos/video-26-defis-5e-3.mp4",
-      "videos/video-26-defis-5e-3-couverture.png"
+      "videos/court-76-parents-brevet-blanc.mp4",
+      "videos/court-76-parents-brevet-blanc-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-43",
-     "titre": "Vrai ou faux : Vitesse × 2 : distance de freinage × 2",
+     "id": "serie-37",
+     "titre": "4 pièges · maths (n° 6)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Vitesse × 2 : distance de freinage × 2. Vrai ou faux ?\nÀ revoir la veille du contrôle 📌\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+     "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 1 est un nombre premier\n2. 1/4 en décimal : 1,4 ou 0,25\n3. 1/3 = 0,33\n4. Le plus grand : 3/4 ou 5/7\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
      "medias": [
-      "videos/court-43-freinage.mp4",
-      "videos/court-43-freinage-couverture.png"
+      "videos/serie-37-mix.mp4",
+      "videos/serie-37-mix-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-105",
-     "titre": "Vrai ou faux : L’eau pure a un pH de 7",
+     "id": "serie-38",
+     "titre": "4 pièges · maths (n° 7)",
      "genre": "video",
      "public": "élèves",
-     "texte": "L’eau pure a un pH de 7. Vrai ou faux ?\nÀ revoir la veille du contrôle 📌\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+     "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 30 % de 50, c’est 50 % de 30\n2. Le plus grand : −7 ou −3\n3. Un triangle peut avoir deux angles obtus\n4. Le plus grand : 5 % de 200 ou 20 % de 60\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
      "medias": [
-      "videos/court-105-eau-ph.mp4",
-      "videos/court-105-eau-ph-couverture.png"
+      "videos/serie-38-mix.mp4",
+      "videos/serie-38-mix-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -1536,38 +1536,38 @@
    "jour": "Jour 28",
    "items": [
     {
-     "id": "court-76",
-     "titre": "Parents : Le brevet blanc approche ? Le plan de la semaine, à faire avec votre enfant",
+     "id": "video-26",
+     "titre": "Quiz maths · 5e (n° 3)",
      "genre": "video",
-     "public": "parents",
-     "texte": "Le brevet blanc approche ? Le plan de la semaine, à faire avec votre enfant.\n\nCours particuliers de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 25 € de l’heure, après crédit d’impôt immédiat.\n📲 07 82 92 38 89 (appel ou WhatsApp)\n🌐 studplus.fr\n\n#parents #coursparticuliers #soutienscolaire #college #iledefrance",
+     "public": "élèves",
+     "texte": "4 défis de maths, niveau 5e. 4 questions, 5 secondes chacune. Ton score en commentaire 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #5eme #quiz #college #revisions",
      "medias": [
-      "videos/court-76-parents-brevet-blanc.mp4",
-      "videos/court-76-parents-brevet-blanc-couverture.png"
+      "videos/video-26-defis-5e-3.mp4",
+      "videos/video-26-defis-5e-3-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-152",
-     "titre": "Environ 1 s ou environ 8 min ?",
+     "id": "court-70",
+     "titre": "Astuce : Que faire quand tu bloques en plein contrôle",
      "genre": "video",
      "public": "élèves",
-     "texte": "Lumière : de la Lune à la Terre ?\nA. Environ 1 s\nB. Environ 8 min\n\nTa réponse, sans calculatrice 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #defi #revisions",
+     "texte": "Que faire quand tu bloques en plein contrôle. 📌\nÀ garder pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#methode #college #astuce #revisions",
      "medias": [
-      "videos/court-152-terre-lune.mp4",
-      "videos/court-152-terre-lune-couverture.png"
+      "videos/court-70-bloque.mp4",
+      "videos/court-70-bloque-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-45",
-     "titre": "3/4 ou 5/7 ?",
+     "id": "serie-39",
+     "titre": "4 pièges · maths (n° 8)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Le plus grand ?\nA. 3/4\nB. 5/7\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 2 est le seul nombre premier pair\n2. Le plus grand : 2/3 ou 3/5\n3. 10 % de 10 %, c’est 1 %\n4. Le plus grand : 25 % de 80 ou 30 % de 70\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
      "medias": [
-      "videos/court-45-fractions.mp4",
-      "videos/court-45-fractions-couverture.png"
+      "videos/serie-39-mix.mp4",
+      "videos/serie-39-mix-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -2618,138 +2618,6 @@
    ]
   },
   {
-   "id": "court-01",
-   "titre": "Vrai ou faux : (a + b)² = a² + b²",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "(a + b)² = a² + b². Vrai ou faux ?\nRéponds avant le verdict 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #identitesremarquables #vraioufaux #revisions",
-   "medias": [
-    "videos/court-01-carre-somme.mp4",
-    "videos/court-01-carre-somme-couverture.png"
-   ]
-  },
-  {
-   "id": "court-02",
-   "titre": "Vrai ou faux : + 20 % puis − 20 % : on retombe sur le même prix",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "+ 20 % puis − 20 % : on retombe sur le même prix. Vrai ou faux ?\nÀ revoir la veille du contrôle 📌\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #pourcentages #vraioufaux #revisions",
-   "medias": [
-    "videos/court-02-vingt-pour-cent.mp4",
-    "videos/court-02-vingt-pour-cent-couverture.png"
-   ]
-  },
-  {
-   "id": "court-03",
-   "titre": "Vrai ou faux : Sur la Lune, ta masse est 6 fois plus petite",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Sur la Lune, ta masse est 6 fois plus petite. Vrai ou faux ?\nTa réponse en commentaire AVANT la fin de la vidéo 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #sciences #vraioufaux #revisions",
-   "medias": [
-    "videos/court-03-masse-lune.mp4",
-    "videos/court-03-masse-lune-couverture.png"
-   ]
-  },
-  {
-   "id": "court-04",
-   "titre": "Vrai ou faux : 1 m² = 100 cm²",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "1 m² = 100 cm². Vrai ou faux ?\nRéponds avant le verdict 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-04-metre-carre.mp4",
-    "videos/court-04-metre-carre-couverture.png"
-   ]
-  },
-  {
-   "id": "court-05",
-   "titre": "Vrai ou faux : 0,999… = 1",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "0,999… = 1. Vrai ou faux ?\nÀ revoir la veille du contrôle 📌\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-05-zero-neuf.mp4",
-    "videos/court-05-zero-neuf-couverture.png"
-   ]
-  },
-  {
-   "id": "court-06",
-   "titre": "Vrai ou faux : Dans le vide, une boule de bowling tombe plus vite qu’une plume",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Dans le vide, une boule de bowling tombe plus vite qu’une plume. Vrai ou faux ?\nTa réponse en commentaire AVANT la fin de la vidéo 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #sciences #vraioufaux #revisions",
-   "medias": [
-    "videos/court-06-plume.mp4",
-    "videos/court-06-plume-couverture.png"
-   ]
-  },
-  {
-   "id": "court-07",
-   "titre": "Vrai ou faux : 1 est un nombre premier",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "1 est un nombre premier. Vrai ou faux ?\nRéponds avant le verdict 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-07-un-premier.mp4",
-    "videos/court-07-un-premier-couverture.png"
-   ]
-  },
-  {
-   "id": "court-08",
-   "titre": "Vrai ou faux : −3² = 9",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "−3² = 9. Vrai ou faux ?\nÀ revoir la veille du contrôle 📌\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #calculmental #vraioufaux #revisions",
-   "medias": [
-    "videos/court-08-moins-trois.mp4",
-    "videos/court-08-moins-trois-couverture.png"
-   ]
-  },
-  {
-   "id": "court-09",
-   "titre": "Vrai ou faux : √16 = 4 ou −4",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "√16 = 4 ou −4. Vrai ou faux ?\nTa réponse en commentaire AVANT la fin de la vidéo 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #seconde #vraioufaux #revisions",
-   "medias": [
-    "videos/court-09-racine-seize.mp4",
-    "videos/court-09-racine-seize-couverture.png"
-   ]
-  },
-  {
-   "id": "court-10",
-   "titre": "Vrai ou faux : L’eau bout toujours à 100 °C",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "L’eau bout toujours à 100 °C. Vrai ou faux ?\nRéponds avant le verdict 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#chimie #sciences #vraioufaux #revisions",
-   "medias": [
-    "videos/court-10-eau-bout.mp4",
-    "videos/court-10-eau-bout-couverture.png"
-   ]
-  },
-  {
-   "id": "court-11",
-   "titre": "Vrai ou faux : 3,12 est plus grand que 3,9",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "3,12 est plus grand que 3,9. Vrai ou faux ?\nÀ revoir la veille du contrôle 📌\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #6eme #vraioufaux #revisions",
-   "medias": [
-    "videos/court-11-virgule.mp4",
-    "videos/court-11-virgule-couverture.png"
-   ]
-  },
-  {
-   "id": "court-12",
-   "titre": "Vrai ou faux : 60 km/h à l’aller, 40 km/h au retour : 50 de moyenne",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "60 km/h à l’aller, 40 km/h au retour : 50 de moyenne. Vrai ou faux ?\nTa réponse en commentaire AVANT la fin de la vidéo 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #maths #vraioufaux #revisions",
-   "medias": [
-    "videos/court-12-moyenne-vitesse.mp4",
-    "videos/court-12-moyenne-vitesse-couverture.png"
-   ]
-  },
-  {
    "id": "court-13",
    "titre": "Parents : 25 € de l’heure",
    "genre": "video",
@@ -2791,1304 +2659,6 @@
    "medias": [
     "videos/court-16-parents-premier-cours.mp4",
     "videos/court-16-parents-premier-cours-couverture.png"
-   ]
-  },
-  {
-   "id": "court-17",
-   "titre": "Vrai ou faux : 0 est un nombre pair",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "0 est un nombre pair. Vrai ou faux ?\nRéponds avant le verdict 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-17-zero-pair.mp4",
-    "videos/court-17-zero-pair-couverture.png"
-   ]
-  },
-  {
-   "id": "court-18",
-   "titre": "Vrai ou faux : Un carré est un rectangle",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Un carré est un rectangle. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-18-carre-rectangle.mp4",
-    "videos/court-18-carre-rectangle-couverture.png"
-   ]
-  },
-  {
-   "id": "court-19",
-   "titre": "Vrai ou faux : Diviser par 0,5, c’est multiplier par 2",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Diviser par 0,5, c’est multiplier par 2. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-19-diviser-demi.mp4",
-    "videos/court-19-diviser-demi-couverture.png"
-   ]
-  },
-  {
-   "id": "court-20",
-   "titre": "Vrai ou faux : 1/3 = 0,33",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "1/3 = 0,33. Vrai ou faux ?\nTu en es sûr à combien de % ? 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-20-un-tiers.mp4",
-    "videos/court-20-un-tiers-couverture.png"
-   ]
-  },
-  {
-   "id": "court-21",
-   "titre": "Vrai ou faux : La moitié de 2¹⁰, c’est 2⁵",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "La moitié de 2¹⁰, c’est 2⁵. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-21-moitie-puissance.mp4",
-    "videos/court-21-moitie-puissance-couverture.png"
-   ]
-  },
-  {
-   "id": "court-22",
-   "titre": "Vrai ou faux : 30 % de 50, c’est 50 % de 30",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "30 % de 50, c’est 50 % de 30. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-22-pourcent-inverse.mp4",
-    "videos/court-22-pourcent-inverse-couverture.png"
-   ]
-  },
-  {
-   "id": "court-23",
-   "titre": "Vrai ou faux : Un triangle peut avoir deux angles obtus",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Un triangle peut avoir deux angles obtus. Vrai ou faux ?\nÀ revoir la veille du contrôle 📌\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-23-angles-obtus.mp4",
-    "videos/court-23-angles-obtus-couverture.png"
-   ]
-  },
-  {
-   "id": "court-24",
-   "titre": "Vrai ou faux : √(9 + 16) = 3 + 4",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "√(9 + 16) = 3 + 4. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-24-racine-somme.mp4",
-    "videos/court-24-racine-somme-couverture.png"
-   ]
-  },
-  {
-   "id": "court-25",
-   "titre": "Vrai ou faux : Multiplier par 1,2, c’est augmenter de 20 %",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Multiplier par 1,2, c’est augmenter de 20 %. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-25-coefficient.mp4",
-    "videos/court-25-coefficient-couverture.png"
-   ]
-  },
-  {
-   "id": "court-26",
-   "titre": "Vrai ou faux : 2,5 h = 2 h 50 min",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "2,5 h = 2 h 50 min. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-26-deux-heures-et-demie.mp4",
-    "videos/court-26-deux-heures-et-demie-couverture.png"
-   ]
-  },
-  {
-   "id": "court-27",
-   "titre": "Vrai ou faux : x² = 2x",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "x² = 2x. Vrai ou faux ?\nRéponds avant le verdict 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-27-x-carre.mp4",
-    "videos/court-27-x-carre-couverture.png"
-   ]
-  },
-  {
-   "id": "court-28",
-   "titre": "Vrai ou faux : Négatif × négatif = positif",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Négatif × négatif = positif. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-28-deux-negatifs.mp4",
-    "videos/court-28-deux-negatifs-couverture.png"
-   ]
-  },
-  {
-   "id": "court-29",
-   "titre": "Vrai ou faux : 5 fois pile de suite : face a plus de chances",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "5 fois pile de suite : face a plus de chances. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-29-pile-face.mp4",
-    "videos/court-29-pile-face-couverture.png"
-   ]
-  },
-  {
-   "id": "court-30",
-   "titre": "Vrai ou faux : (uv)′ = u′v′",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "(uv)′ = u′v′. Vrai ou faux ?\nTu en es sûr à combien de % ? 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-30-derivee-produit.mp4",
-    "videos/court-30-derivee-produit-couverture.png"
-   ]
-  },
-  {
-   "id": "court-31",
-   "titre": "Vrai ou faux : e⁰ = 0",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "e⁰ = 0. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-31-exp-zero.mp4",
-    "videos/court-31-exp-zero-couverture.png"
-   ]
-  },
-  {
-   "id": "court-32",
-   "titre": "Vrai ou faux : ln(a + b) = ln(a) + ln(b)",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "ln(a + b) = ln(a) + ln(b). Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-32-ln-somme.mp4",
-    "videos/court-32-ln-somme-couverture.png"
-   ]
-  },
-  {
-   "id": "court-33",
-   "titre": "Vrai ou faux : Une suite croissante tend toujours vers +∞",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Une suite croissante tend toujours vers +∞. Vrai ou faux ?\nÀ revoir la veille du contrôle 📌\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-33-suite-croissante.mp4",
-    "videos/court-33-suite-croissante-couverture.png"
-   ]
-  },
-  {
-   "id": "court-34",
-   "titre": "Vrai ou faux : 1 kg de plumes a la même masse que 1 kg de plomb",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "1 kg de plumes a la même masse que 1 kg de plomb. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-34-kilo-plumes.mp4",
-    "videos/court-34-kilo-plumes-couverture.png"
-   ]
-  },
-  {
-   "id": "court-35",
-   "titre": "Vrai ou faux : On entend une explosion dans l’espace",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "On entend une explosion dans l’espace. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-35-son-vide.mp4",
-    "videos/court-35-son-vide-couverture.png"
-   ]
-  },
-  {
-   "id": "court-36",
-   "titre": "Vrai ou faux : Dans l’air, la lumière va plus vite que le son",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Dans l’air, la lumière va plus vite que le son. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-36-eclair-tonnerre.mp4",
-    "videos/court-36-eclair-tonnerre-couverture.png"
-   ]
-  },
-  {
-   "id": "court-37",
-   "titre": "Vrai ou faux : En gelant, l’eau prend plus de place",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "En gelant, l’eau prend plus de place. Vrai ou faux ?\nRéponds avant le verdict 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-37-glace-flotte.mp4",
-    "videos/court-37-glace-flotte-couverture.png"
-   ]
-  },
-  {
-   "id": "court-38",
-   "titre": "Vrai ou faux : Dans une pièce, le métal est plus froid que le bois",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Dans une pièce, le métal est plus froid que le bois. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-38-metal-froid.mp4",
-    "videos/court-38-metal-froid-couverture.png"
-   ]
-  },
-  {
-   "id": "court-39",
-   "titre": "Vrai ou faux : Un atome est surtout fait de vide",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Un atome est surtout fait de vide. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-39-atome-vide.mp4",
-    "videos/court-39-atome-vide-couverture.png"
-   ]
-  },
-  {
-   "id": "court-40",
-   "titre": "Vrai ou faux : En série, si une lampe grille, tout s’éteint",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "En série, si une lampe grille, tout s’éteint. Vrai ou faux ?\nTu en es sûr à combien de % ? 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-40-serie-grille.mp4",
-    "videos/court-40-serie-grille-couverture.png"
-   ]
-  },
-  {
-   "id": "court-41",
-   "titre": "Vrai ou faux : Une solution acide a un pH plus grand que 7",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Une solution acide a un pH plus grand que 7. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-41-ph-acide.mp4",
-    "videos/court-41-ph-acide-couverture.png"
-   ]
-  },
-  {
-   "id": "court-42",
-   "titre": "Vrai ou faux : Le sucre dissous n’a plus de masse",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le sucre dissous n’a plus de masse. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-42-sucre-dissous.mp4",
-    "videos/court-42-sucre-dissous-couverture.png"
-   ]
-  },
-  {
-   "id": "court-43",
-   "titre": "Vrai ou faux : Vitesse × 2 : distance de freinage × 2",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Vitesse × 2 : distance de freinage × 2. Vrai ou faux ?\nÀ revoir la veille du contrôle 📌\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-43-freinage.mp4",
-    "videos/court-43-freinage-couverture.png"
-   ]
-  },
-  {
-   "id": "court-44",
-   "titre": "Vrai ou faux : Un ion positif a perdu des électrons",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Un ion positif a perdu des électrons. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-44-cation.mp4",
-    "videos/court-44-cation-couverture.png"
-   ]
-  },
-  {
-   "id": "court-77",
-   "titre": "Vrai ou faux : 2 est le seul nombre premier pair",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "2 est le seul nombre premier pair. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-77-deux-premier.mp4",
-    "videos/court-77-deux-premier-couverture.png"
-   ]
-  },
-  {
-   "id": "court-78",
-   "titre": "Vrai ou faux : 0,10 est plus grand que 0,9",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "0,10 est plus grand que 0,9. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-78-dixiemes.mp4",
-    "videos/court-78-dixiemes-couverture.png"
-   ]
-  },
-  {
-   "id": "court-79",
-   "titre": "Vrai ou faux : 10 % de 10 %, c’est 1 %",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "10 % de 10 %, c’est 1 %. Vrai ou faux ?\nRéponds avant le verdict 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-79-dix-de-dix.mp4",
-    "videos/court-79-dix-de-dix-couverture.png"
-   ]
-  },
-  {
-   "id": "court-80",
-   "titre": "Vrai ou faux : Un losange a toujours 4 angles droits",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Un losange a toujours 4 angles droits. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-80-losange.mp4",
-    "videos/court-80-losange-couverture.png"
-   ]
-  },
-  {
-   "id": "court-81",
-   "titre": "Vrai ou faux : Augmenter de 100 %, c’est doubler",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Augmenter de 100 %, c’est doubler. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-81-plus-cent.mp4",
-    "videos/court-81-plus-cent-couverture.png"
-   ]
-  },
-  {
-   "id": "court-82",
-   "titre": "Vrai ou faux : Côté du carré × 2 : aire × 2",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Côté du carré × 2 : aire × 2. Vrai ou faux ?\nTu en es sûr à combien de % ? 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-82-aire-double.mp4",
-    "videos/court-82-aire-double-couverture.png"
-   ]
-  },
-  {
-   "id": "court-83",
-   "titre": "Vrai ou faux : (−1)¹⁰⁰ = 1",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "(−1)¹⁰⁰ = 1. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-83-moins-un-cent.mp4",
-    "videos/court-83-moins-un-cent-couverture.png"
-   ]
-  },
-  {
-   "id": "court-84",
-   "titre": "Vrai ou faux : π = 3,14",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "π = 3,14. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-84-pi.mp4",
-    "videos/court-84-pi-couverture.png"
-   ]
-  },
-  {
-   "id": "court-85",
-   "titre": "Vrai ou faux : Deux droites perpendiculaires à une même droite sont parallèles",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Deux droites perpendiculaires à une même droite sont parallèles. Vrai ou faux ?\nÀ revoir la veille du contrôle 📌\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-85-perpendiculaires.mp4",
-    "videos/court-85-perpendiculaires-couverture.png"
-   ]
-  },
-  {
-   "id": "court-86",
-   "titre": "Vrai ou faux : La médiane, c’est la moyenne",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "La médiane, c’est la moyenne. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-86-mediane.mp4",
-    "videos/court-86-mediane-couverture.png"
-   ]
-  },
-  {
-   "id": "court-87",
-   "titre": "Vrai ou faux : 1/2 + 1/3 = 2/5",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "1/2 + 1/3 = 2/5. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-87-somme-fractions.mp4",
-    "videos/court-87-somme-fractions-couverture.png"
-   ]
-  },
-  {
-   "id": "court-88",
-   "titre": "Vrai ou faux : Un carré n’est jamais négatif",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Un carré n’est jamais négatif. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-88-carre-positif.mp4",
-    "videos/court-88-carre-positif-couverture.png"
-   ]
-  },
-  {
-   "id": "court-89",
-   "titre": "Vrai ou faux : √(x²) = x",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "√(x²) = x. Vrai ou faux ?\nRéponds avant le verdict 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-89-racine-carre.mp4",
-    "videos/court-89-racine-carre-couverture.png"
-   ]
-  },
-  {
-   "id": "court-90",
-   "titre": "Vrai ou faux : Une fonction affine est toujours croissante",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Une fonction affine est toujours croissante. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-90-affine.mp4",
-    "videos/court-90-affine-couverture.png"
-   ]
-  },
-  {
-   "id": "court-91",
-   "titre": "Vrai ou faux : Si f′(a) = 0, alors f a un extremum en a",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Si f′(a) = 0, alors f a un extremum en a. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-91-extremum.mp4",
-    "videos/court-91-extremum-couverture.png"
-   ]
-  },
-  {
-   "id": "court-92",
-   "titre": "Vrai ou faux : La dérivée de ln(x) est 1/x",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "La dérivée de ln(x) est 1/x. Vrai ou faux ?\nTu en es sûr à combien de % ? 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-92-derivee-ln.mp4",
-    "videos/court-92-derivee-ln-couverture.png"
-   ]
-  },
-  {
-   "id": "court-93",
-   "titre": "Vrai ou faux : L’exponentielle peut être négative",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "L’exponentielle peut être négative. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-93-exp-negative.mp4",
-    "videos/court-93-exp-negative-couverture.png"
-   ]
-  },
-  {
-   "id": "court-94",
-   "titre": "Vrai ou faux : Toute suite bornée converge",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Toute suite bornée converge. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-94-suite-bornee.mp4",
-    "videos/court-94-suite-bornee-couverture.png"
-   ]
-  },
-  {
-   "id": "court-95",
-   "titre": "Vrai ou faux : P(A ou B) = P(A) + P(B), toujours",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "P(A ou B) = P(A) + P(B), toujours. Vrai ou faux ?\nÀ revoir la veille du contrôle 📌\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-95-proba-ou.mp4",
-    "videos/court-95-proba-ou-couverture.png"
-   ]
-  },
-  {
-   "id": "court-96",
-   "titre": "Vrai ou faux : 1 km² = 1 000 000 m²",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "1 km² = 1 000 000 m². Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-96-kilometre-carre.mp4",
-    "videos/court-96-kilometre-carre-couverture.png"
-   ]
-  },
-  {
-   "id": "court-97",
-   "titre": "Vrai ou faux : 1 L = 1 dm³",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "1 L = 1 dm³. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-97-litre.mp4",
-    "videos/court-97-litre-couverture.png"
-   ]
-  },
-  {
-   "id": "court-98",
-   "titre": "Vrai ou faux : 0 a un inverse",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "0 a un inverse. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-98-inverse-zero.mp4",
-    "videos/court-98-inverse-zero-couverture.png"
-   ]
-  },
-  {
-   "id": "court-99",
-   "titre": "Vrai ou faux : Le poids se mesure en kilogrammes",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le poids se mesure en kilogrammes. Vrai ou faux ?\nRéponds avant le verdict 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-99-poids-kilo.mp4",
-    "videos/court-99-poids-kilo-couverture.png"
-   ]
-  },
-  {
-   "id": "court-100",
-   "titre": "Vrai ou faux : Une éclipse de Soleil a lieu à la nouvelle Lune",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Une éclipse de Soleil a lieu à la nouvelle Lune. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-100-eclipse.mp4",
-    "videos/court-100-eclipse-couverture.png"
-   ]
-  },
-  {
-   "id": "court-101",
-   "titre": "Vrai ou faux : L’été, la Terre est plus près du Soleil",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "L’été, la Terre est plus près du Soleil. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-101-saisons.mp4",
-    "videos/court-101-saisons-couverture.png"
-   ]
-  },
-  {
-   "id": "court-102",
-   "titre": "Vrai ou faux : La Lune produit sa propre lumière",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "La Lune produit sa propre lumière. Vrai ou faux ?\nTu en es sûr à combien de % ? 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-102-lune-lumiere.mp4",
-    "videos/court-102-lune-lumiere-couverture.png"
-   ]
-  },
-  {
-   "id": "court-103",
-   "titre": "Vrai ou faux : Le son va plus vite dans l’eau que dans l’air",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le son va plus vite dans l’eau que dans l’air. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-103-son-eau.mp4",
-    "videos/court-103-son-eau-couverture.png"
-   ]
-  },
-  {
-   "id": "court-104",
-   "titre": "Vrai ou faux : Sans aucune force, un objet en mouvement s’arrête",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Sans aucune force, un objet en mouvement s’arrête. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-104-inertie.mp4",
-    "videos/court-104-inertie-couverture.png"
-   ]
-  },
-  {
-   "id": "court-105",
-   "titre": "Vrai ou faux : L’eau pure a un pH de 7",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "L’eau pure a un pH de 7. Vrai ou faux ?\nÀ revoir la veille du contrôle 📌\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-105-eau-ph.mp4",
-    "videos/court-105-eau-ph-couverture.png"
-   ]
-  },
-  {
-   "id": "court-106",
-   "titre": "Vrai ou faux : Diluer, c’est enlever du soluté",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Diluer, c’est enlever du soluté. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-106-diluer.mp4",
-    "videos/court-106-diluer-couverture.png"
-   ]
-  },
-  {
-   "id": "court-107",
-   "titre": "Vrai ou faux : Le courant sort par la borne + du générateur",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le courant sort par la borne + du générateur. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-107-sens-courant.mp4",
-    "videos/court-107-sens-courant-couverture.png"
-   ]
-  },
-  {
-   "id": "court-108",
-   "titre": "Vrai ou faux : Un électron est plus lourd qu’un proton",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Un électron est plus lourd qu’un proton. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-108-electron-proton.mp4",
-    "videos/court-108-electron-proton-couverture.png"
-   ]
-  },
-  {
-   "id": "court-109",
-   "titre": "Vrai ou faux : Le sucre fond dans l’eau",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le sucre fond dans l’eau. Vrai ou faux ?\nRéponds avant le verdict 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-109-fondre.mp4",
-    "videos/court-109-fondre-couverture.png"
-   ]
-  },
-  {
-   "id": "court-110",
-   "titre": "Vrai ou faux : Le fer rouille sans air ni eau",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le fer rouille sans air ni eau. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-110-rouille.mp4",
-    "videos/court-110-rouille-couverture.png"
-   ]
-  },
-  {
-   "id": "court-111",
-   "titre": "Vrai ou faux : L’eau salée bout à plus de 100 °C",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "L’eau salée bout à plus de 100 °C. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-111-eau-salee.mp4",
-    "videos/court-111-eau-salee-couverture.png"
-   ]
-  },
-  {
-   "id": "court-112",
-   "titre": "Vrai ou faux : Le kilowattheure mesure une puissance",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le kilowattheure mesure une puissance. Vrai ou faux ?\nTu en es sûr à combien de % ? 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-   "medias": [
-    "videos/court-112-kwh.mp4",
-    "videos/court-112-kwh-couverture.png"
-   ]
-  },
-  {
-   "id": "court-113",
-   "titre": "Vrai ou faux : Deux isotopes ont le même nombre de protons",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Deux isotopes ont le même nombre de protons. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-113-isotopes.mp4",
-    "videos/court-113-isotopes-couverture.png"
-   ]
-  },
-  {
-   "id": "court-114",
-   "titre": "Vrai ou faux : Au sommet d’un lancer vertical, l’accélération est nulle",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Au sommet d’un lancer vertical, l’accélération est nulle. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-114-sommet-lancer.mp4",
-    "videos/court-114-sommet-lancer-couverture.png"
-   ]
-  },
-  {
-   "id": "court-115",
-   "titre": "Vrai ou faux : La lumière du Soleil met environ 8 minutes à arriver",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "La lumière du Soleil met environ 8 minutes à arriver. Vrai ou faux ?\nÀ revoir la veille du contrôle 📌\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-115-huit-minutes.mp4",
-    "videos/court-115-huit-minutes-couverture.png"
-   ]
-  },
-  {
-   "id": "court-116",
-   "titre": "Vrai ou faux : Deux résistances en dérivation : la résistance totale augmente",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Deux résistances en dérivation : la résistance totale augmente. Vrai ou faux ?\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #vraioufaux #revisions",
-   "medias": [
-    "videos/court-116-resistances.mp4",
-    "videos/court-116-resistances-couverture.png"
-   ]
-  },
-  {
-   "id": "court-45",
-   "titre": "3/4 ou 5/7 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus grand ?\nA. 3/4\nB. 5/7\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-45-fractions.mp4",
-    "videos/court-45-fractions-couverture.png"
-   ]
-  },
-  {
-   "id": "court-46",
-   "titre": "2¹⁰ ou 10³ ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus grand ?\nA. 2¹⁰\nB. 10³\n\nTa réponse, sans calculatrice 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #defi #revisions",
-   "medias": [
-    "videos/court-46-puissances.mp4",
-    "videos/court-46-puissances-couverture.png"
-   ]
-  },
-  {
-   "id": "court-47",
-   "titre": "0,5² ou 0,5 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus grand ?\nA. 0,5²\nB. 0,5\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #defi #revisions",
-   "medias": [
-    "videos/court-47-demi-carre.mp4",
-    "videos/court-47-demi-carre-couverture.png"
-   ]
-  },
-  {
-   "id": "court-48",
-   "titre": "54 ou 56 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "7 × 8 ?\nA. 54\nB. 56\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-48-sept-fois-huit.mp4",
-    "videos/court-48-sept-fois-huit-couverture.png"
-   ]
-  },
-  {
-   "id": "court-49",
-   "titre": "−7 ou −3 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus grand ?\nA. −7\nB. −3\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-49-negatifs.mp4",
-    "videos/court-49-negatifs-couverture.png"
-   ]
-  },
-  {
-   "id": "court-50",
-   "titre": "1 pizza de 30 cm ou 2 pizzas de 20 cm ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus à manger ?\nA. 1 pizza de 30 cm\nB. 2 pizzas de 20 cm\n\nChoisis avant la fin du chrono ⏱️\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-50-pizza.mp4",
-    "videos/court-50-pizza-couverture.png"
-   ]
-  },
-  {
-   "id": "court-51",
-   "titre": "−50 % ou −30 % puis −30 % ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le moins cher ?\nA. −50 %\nB. −30 % puis −30 %\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-51-soldes.mp4",
-    "videos/court-51-soldes-couverture.png"
-   ]
-  },
-  {
-   "id": "court-52",
-   "titre": "36 km/h ou 12 m/s ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus rapide ?\nA. 36 km/h\nB. 12 m/s\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #defi #revisions",
-   "medias": [
-    "videos/court-52-vitesses.mp4",
-    "videos/court-52-vitesses-couverture.png"
-   ]
-  },
-  {
-   "id": "court-53",
-   "titre": "1 h 20 ou 1,3 h ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus long ?\nA. 1 h 20\nB. 1,3 h\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-53-durees.mp4",
-    "videos/court-53-durees-couverture.png"
-   ]
-  },
-  {
-   "id": "court-54",
-   "titre": "1/3 ou 0,3 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus grand ?\nA. 1/3\nB. 0,3\n\nTa réponse, sans calculatrice 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-54-tiers.mp4",
-    "videos/court-54-tiers-couverture.png"
-   ]
-  },
-  {
-   "id": "court-55",
-   "titre": "√2 ou 1,4 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus grand ?\nA. √2\nB. 1,4\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-55-racine-deux.mp4",
-    "videos/court-55-racine-deux-couverture.png"
-   ]
-  },
-  {
-   "id": "court-56",
-   "titre": "1 L d’eau ou 1 L d’huile ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Plus grande masse ?\nA. 1 L d’eau\nB. 1 L d’huile\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #defi #revisions",
-   "medias": [
-    "videos/court-56-eau-huile.mp4",
-    "videos/court-56-eau-huile-couverture.png"
-   ]
-  },
-  {
-   "id": "court-57",
-   "titre": "0 °C ou 0 K ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus chaud ?\nA. 0 °C\nB. 0 K\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #defi #revisions",
-   "medias": [
-    "videos/court-57-kelvin.mp4",
-    "videos/court-57-kelvin-couverture.png"
-   ]
-  },
-  {
-   "id": "court-58",
-   "titre": "5 % de 200 ou 20 % de 60 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus grand ?\nA. 5 % de 200\nB. 20 % de 60\n\nChoisis avant la fin du chrono ⏱️\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-58-pourcents.mp4",
-    "videos/court-58-pourcents-couverture.png"
-   ]
-  },
-  {
-   "id": "court-117",
-   "titre": "2/3 ou 3/5 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus grand ?\nA. 2/3\nB. 3/5\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-117-deux-tiers.mp4",
-    "videos/court-117-deux-tiers-couverture.png"
-   ]
-  },
-  {
-   "id": "court-118",
-   "titre": "2³ ou 3² ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus grand ?\nA. 2³\nB. 3²\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-118-carre-cube.mp4",
-    "videos/court-118-carre-cube-couverture.png"
-   ]
-  },
-  {
-   "id": "court-119",
-   "titre": "−2² ou (−2)² ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus grand ?\nA. −2²\nB. (−2)²\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #defi #revisions",
-   "medias": [
-    "videos/court-119-parentheses.mp4",
-    "videos/court-119-parentheses-couverture.png"
-   ]
-  },
-  {
-   "id": "court-120",
-   "titre": "25 % de 80 ou 30 % de 70 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus grand ?\nA. 25 % de 80\nB. 30 % de 70\n\nTa réponse, sans calculatrice 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-120-vingt-cinq-trente.mp4",
-    "videos/court-120-vingt-cinq-trente-couverture.png"
-   ]
-  },
-  {
-   "id": "court-121",
-   "titre": "100 min ou 1 h 30 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus long ?\nA. 100 min\nB. 1 h 30\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-121-cent-minutes.mp4",
-    "videos/court-121-cent-minutes-couverture.png"
-   ]
-  },
-  {
-   "id": "court-122",
-   "titre": "0,1 ou 0,09 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus petit ?\nA. 0,1\nB. 0,09\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-122-neuf-centiemes.mp4",
-    "videos/court-122-neuf-centiemes-couverture.png"
-   ]
-  },
-  {
-   "id": "court-123",
-   "titre": "5 cm × 5 cm ou 4 cm × 6 cm ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "La plus grande aire ?\nA. 5 cm × 5 cm\nB. 4 cm × 6 cm\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-123-aires.mp4",
-    "videos/court-123-aires-couverture.png"
-   ]
-  },
-  {
-   "id": "court-124",
-   "titre": "63 ou 72 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "9 × 7 ?\nA. 63\nB. 72\n\nChoisis avant la fin du chrono ⏱️\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-124-neuf-fois-sept.mp4",
-    "videos/court-124-neuf-fois-sept-couverture.png"
-   ]
-  },
-  {
-   "id": "court-125",
-   "titre": "124 ou 144 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "12 × 12 ?\nA. 124\nB. 144\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-125-douze-carre.mp4",
-    "videos/court-125-douze-carre-couverture.png"
-   ]
-  },
-  {
-   "id": "court-126",
-   "titre": "0,6 ou 0,06 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "0,2 × 0,3 ?\nA. 0,6\nB. 0,06\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-126-deux-dixiemes.mp4",
-    "videos/court-126-deux-dixiemes-couverture.png"
-   ]
-  },
-  {
-   "id": "court-127",
-   "titre": "1/4 ou 1 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "La moitié de 1/2 ?\nA. 1/4\nB. 1\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-127-moitie-demi.mp4",
-    "videos/court-127-moitie-demi-couverture.png"
-   ]
-  },
-  {
-   "id": "court-128",
-   "titre": "3 ou −3 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "5 − 8 ?\nA. 3\nB. −3\n\nTa réponse, sans calculatrice 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-128-cinq-moins-huit.mp4",
-    "videos/court-128-cinq-moins-huit-couverture.png"
-   ]
-  },
-  {
-   "id": "court-129",
-   "titre": "2⁶ ou 4⁵ ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le double de 2⁵ ?\nA. 2⁶\nB. 4⁵\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #defi #revisions",
-   "medias": [
-    "videos/court-129-double-puissance.mp4",
-    "videos/court-129-double-puissance-couverture.png"
-   ]
-  },
-  {
-   "id": "court-130",
-   "titre": "9 ou 40,5 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "√81 ?\nA. 9\nB. 40,5\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #defi #revisions",
-   "medias": [
-    "videos/court-130-racine-81.mp4",
-    "videos/court-130-racine-81-couverture.png"
-   ]
-  },
-  {
-   "id": "court-131",
-   "titre": "1,4 ou 0,25 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "1/4 en décimal ?\nA. 1,4\nB. 0,25\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-131-un-quart.mp4",
-    "videos/court-131-un-quart-couverture.png"
-   ]
-  },
-  {
-   "id": "court-132",
-   "titre": "5x ou 5x² ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "3x + 2x ?\nA. 5x\nB. 5x²\n\nChoisis avant la fin du chrono ⏱️\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-132-reduire.mp4",
-    "videos/court-132-reduire-couverture.png"
-   ]
-  },
-  {
-   "id": "court-133",
-   "titre": "2x² ou x³ ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "x × x² ?\nA. 2x²\nB. x³\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #defi #revisions",
-   "medias": [
-    "videos/court-133-x-fois-x2.mp4",
-    "videos/court-133-x-fois-x2-couverture.png"
-   ]
-  },
-  {
-   "id": "court-134",
-   "titre": "−30 ou 30 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "−5 × (−6) ?\nA. −30\nB. 30\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-134-moins-par-moins.mp4",
-    "videos/court-134-moins-par-moins-couverture.png"
-   ]
-  },
-  {
-   "id": "court-135",
-   "titre": "3 pour le prix de 2 ou −30 % ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le mieux, pour 3 articles ?\nA. 3 pour le prix de 2\nB. −30 %\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #defi #revisions",
-   "medias": [
-    "videos/court-135-trois-pour-deux.mp4",
-    "videos/court-135-trois-pour-deux-couverture.png"
-   ]
-  },
-  {
-   "id": "court-136",
-   "titre": "Un 6 au dé ou 3 fois pile ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus probable ?\nA. Un 6 au dé\nB. 3 fois pile\n\nTa réponse, sans calculatrice 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-136-six-ou-pile.mp4",
-    "videos/court-136-six-ou-pile-couverture.png"
-   ]
-  },
-  {
-   "id": "court-137",
-   "titre": "Total 12 ou Total 7 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Avec 2 dés, le plus probable ?\nA. Total 12\nB. Total 7\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-137-somme-des.mp4",
-    "videos/court-137-somme-des-couverture.png"
-   ]
-  },
-  {
-   "id": "court-138",
-   "titre": "x² ou 3x² ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "La dérivée de x³ ?\nA. x²\nB. 3x²\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #defi #revisions",
-   "medias": [
-    "videos/court-138-derivee-cube.mp4",
-    "videos/court-138-derivee-cube-couverture.png"
-   ]
-  },
-  {
-   "id": "court-139",
-   "titre": "eˣ ou x eˣ ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "La dérivée de eˣ ?\nA. eˣ\nB. x eˣ\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #defi #revisions",
-   "medias": [
-    "videos/court-139-derivee-exp.mp4",
-    "videos/court-139-derivee-exp-couverture.png"
-   ]
-  },
-  {
-   "id": "court-140",
-   "titre": "2 ou 2e ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "ln(e²) ?\nA. 2\nB. 2e\n\nChoisis avant la fin du chrono ⏱️\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #defi #revisions",
-   "medias": [
-    "videos/court-140-ln-e2.mp4",
-    "videos/court-140-ln-e2-couverture.png"
-   ]
-  },
-  {
-   "id": "court-141",
-   "titre": "0 ou 1 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "cos(0) ?\nA. 0\nB. 1\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #defi #revisions",
-   "medias": [
-    "videos/court-141-cos-zero.mp4",
-    "videos/court-141-cos-zero-couverture.png"
-   ]
-  },
-  {
-   "id": "court-142",
-   "titre": "100 km/h ou 30 m/s ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus rapide ?\nA. 100 km/h\nB. 30 m/s\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #defi #revisions",
-   "medias": [
-    "videos/court-142-cent-kmh.mp4",
-    "videos/court-142-cent-kmh-couverture.png"
-   ]
-  },
-  {
-   "id": "court-143",
-   "titre": "−12 °C ou −8 °C ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus froid ?\nA. −12 °C\nB. −8 °C\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
-   "medias": [
-    "videos/court-143-froid.mp4",
-    "videos/court-143-froid-couverture.png"
-   ]
-  },
-  {
-   "id": "court-144",
-   "titre": "1 L de mercure ou 10 L d’eau ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Plus grande masse ?\nA. 1 L de mercure\nB. 10 L d’eau\n\nTa réponse, sans calculatrice 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #defi #revisions",
-   "medias": [
-    "videos/court-144-mercure.mp4",
-    "videos/court-144-mercure-couverture.png"
-   ]
-  },
-  {
-   "id": "court-145",
-   "titre": "pH 5 ou pH 2 ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus acide ?\nA. pH 5\nB. pH 2\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #defi #revisions",
-   "medias": [
-    "videos/court-145-plus-acide.mp4",
-    "videos/court-145-plus-acide-couverture.png"
-   ]
-  },
-  {
-   "id": "court-146",
-   "titre": "Kilogramme ou Newton ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "L’unité du poids ?\nA. Kilogramme\nB. Newton\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #defi #revisions",
-   "medias": [
-    "videos/court-146-unite-poids.mp4",
-    "videos/court-146-unite-poids-couverture.png"
-   ]
-  },
-  {
-   "id": "court-147",
-   "titre": "2 kW, 1 h ou 500 W, 5 h ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le plus d’énergie ?\nA. 2 kW, 1 h\nB. 500 W, 5 h\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #defi #revisions",
-   "medias": [
-    "videos/court-147-energies.mp4",
-    "videos/court-147-energies-couverture.png"
-   ]
-  },
-  {
-   "id": "court-148",
-   "titre": "Nulle ou Négative ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "La charge d’un neutron ?\nA. Nulle\nB. Négative\n\nChoisis avant la fin du chrono ⏱️\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #defi #revisions",
-   "medias": [
-    "videos/court-148-neutron.mp4",
-    "videos/court-148-neutron-couverture.png"
-   ]
-  },
-  {
-   "id": "court-149",
-   "titre": "I = U × R ou U = R × I ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "La loi d’Ohm ?\nA. I = U × R\nB. U = R × I\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #defi #revisions",
-   "medias": [
-    "videos/court-149-ohm.mp4",
-    "videos/court-149-ohm-couverture.png"
-   ]
-  },
-  {
-   "id": "court-150",
-   "titre": "So ou Na ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Le symbole du sodium ?\nA. So\nB. Na\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #defi #revisions",
-   "medias": [
-    "videos/court-150-sodium.mp4",
-    "videos/court-150-sodium-couverture.png"
-   ]
-  },
-  {
-   "id": "court-151",
-   "titre": "Ampère ou Volt ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "L’unité de l’intensité ?\nA. Ampère\nB. Volt\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #defi #revisions",
-   "medias": [
-    "videos/court-151-intensite.mp4",
-    "videos/court-151-intensite-couverture.png"
-   ]
-  },
-  {
-   "id": "court-152",
-   "titre": "Environ 1 s ou environ 8 min ?",
-   "genre": "video",
-   "public": "élèves",
-   "texte": "Lumière : de la Lune à la Terre ?\nA. Environ 1 s\nB. Environ 8 min\n\nTa réponse, sans calculatrice 👇\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #defi #revisions",
-   "medias": [
-    "videos/court-152-terre-lune.mp4",
-    "videos/court-152-terre-lune-couverture.png"
    ]
   },
   {
@@ -4287,6 +2857,611 @@
    "medias": [
     "videos/court-76-parents-brevet-blanc.mp4",
     "videos/court-76-parents-brevet-blanc-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-01",
+   "titre": "4 vrai ou faux · maths (n° 1)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 1 m² = 100 cm²\n2. 3,12 est plus grand que 3,9\n3. 0 est un nombre pair\n4. Un carré est un rectangle\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-01-vf.mp4",
+    "videos/serie-01-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-02",
+   "titre": "4 vrai ou faux · maths (n° 2)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Diviser par 0,5, c’est multiplier par 2\n2. 2,5 h = 2 h 50 min\n3. 0,10 est plus grand que 0,9\n4. Un losange a toujours 4 angles droits\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-02-vf.mp4",
+    "videos/serie-02-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-03",
+   "titre": "4 vrai ou faux · maths (n° 3)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Côté du carré × 2 : aire × 2\n2. π = 3,14\n3. Deux droites perpendiculaires à une même droite sont parallèles\n4. 1 km² = 1 000 000 m²\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-03-vf.mp4",
+    "videos/serie-03-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-04",
+   "titre": "4 vrai ou faux · maths (n° 4)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 1 L = 1 dm³\n2. 1 est un nombre premier\n3. 1/3 = 0,33\n4. 30 % de 50, c’est 50 % de 30\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-04-vf.mp4",
+    "videos/serie-04-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-05",
+   "titre": "4 vrai ou faux · maths (n° 5)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Un triangle peut avoir deux angles obtus\n2. 5 fois pile de suite : face a plus de chances\n3. 2 est le seul nombre premier pair\n4. 10 % de 10 %, c’est 1 %\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-05-vf.mp4",
+    "videos/serie-05-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-06",
+   "titre": "4 vrai ou faux · maths (n° 6)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Augmenter de 100 %, c’est doubler\n2. 1/2 + 1/3 = 2/5\n3. + 20 % puis − 20 % : même prix\n4. −3² = 9\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-06-vf.mp4",
+    "videos/serie-06-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-07",
+   "titre": "4 vrai ou faux · maths (n° 7)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. La moitié de 2¹⁰, c’est 2⁵\n2. Multiplier par 1,2, c’est augmenter de 20 %\n3. x² = 2x\n4. Négatif × négatif = positif\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-07-vf.mp4",
+    "videos/serie-07-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-08",
+   "titre": "4 vrai ou faux · maths (n° 8)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. (−1)¹⁰⁰ = 1\n2. La médiane, c’est la moyenne\n3. 0 a un inverse\n4. (a + b)² = a² + b²\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-08-vf.mp4",
+    "videos/serie-08-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-09",
+   "titre": "4 vrai ou faux · maths (n° 9)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. √16 = 4 ou −4\n2. √(9 + 16) = 3 + 4\n3. Un carré n’est jamais négatif\n4. Une fonction affine est toujours croissante\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-09-vf.mp4",
+    "videos/serie-09-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-10",
+   "titre": "4 vrai ou faux · maths (n° 10)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de maths, niveau lycée. Tu fais 4 sur 4 ?\n\n1. P(A ou B) = P(A) + P(B), toujours\n2. 0,999… = 1 avec une infinité de 9\n3. √(x²) = x\n4. (uv)′ = u′v′\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-10-vf.mp4",
+    "videos/serie-10-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-11",
+   "titre": "4 vrai ou faux · maths (n° 11)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de maths, niveau lycée. Tu fais 4 sur 4 ?\n\n1. e⁰ = 0\n2. Une suite croissante tend toujours vers +∞\n3. Si f′(a) = 0, alors f a un extremum en a\n4. L’exponentielle peut être négative\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-11-vf.mp4",
+    "videos/serie-11-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-12",
+   "titre": "4 vrai ou faux · physique-chimie (n° 1)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. En série, si une lampe grille, tout s’éteint\n2. Le sucre dissous n’a plus de masse\n3. La Lune produit sa propre lumière\n4. Le courant sort par la borne + du générateur\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-12-vf.mp4",
+    "videos/serie-12-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-13",
+   "titre": "4 vrai ou faux · physique-chimie (n° 2)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Le sucre fond dans l’eau\n2. L’eau bout toujours à 100 °C\n3. 1 kg de plumes a la même masse que 1 kg de plomb\n4. En gelant, l’eau prend plus de place\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-13-vf.mp4",
+    "videos/serie-13-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-14",
+   "titre": "4 vrai ou faux · physique-chimie (n° 3)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Dans une pièce, le métal est plus froid que le bois\n2. Une éclipse de Soleil a lieu à la nouvelle Lune\n3. L’été, la Terre est plus près du Soleil\n4. L’eau salée bout à plus de 100 °C\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-14-vf.mp4",
+    "videos/serie-14-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-15",
+   "titre": "4 vrai ou faux · physique-chimie (n° 4)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Aller à 60 km/h, retour à 40 : moyenne 50\n2. On entend une explosion dans l’espace\n3. Dans l’air, la lumière va plus vite que le son\n4. Une solution acide a un pH plus grand que 7\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-15-vf.mp4",
+    "videos/serie-15-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-16",
+   "titre": "4 vrai ou faux · physique-chimie (n° 5)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Le son va plus vite dans l’eau que dans l’air\n2. L’eau pure a un pH de 7\n3. Le fer rouille sans air ni eau\n4. La lumière du Soleil met environ 8 minutes à arriver\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-16-vf.mp4",
+    "videos/serie-16-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-17",
+   "titre": "4 vrai ou faux · physique-chimie (n° 6)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Sur la Lune, ta masse est 6 fois plus petite\n2. Dans le vide, une boule de bowling tombe plus vite qu’une plume\n3. Un atome est surtout fait de vide\n4. Vitesse × 2 : distance de freinage × 2\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-17-vf.mp4",
+    "videos/serie-17-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-18",
+   "titre": "4 vrai ou faux · physique-chimie (n° 7)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Un ion positif a perdu des électrons\n2. Le poids se mesure en kilogrammes\n3. Un électron est plus lourd qu’un proton\n4. Le kilowattheure mesure une puissance\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-18-vf.mp4",
+    "videos/serie-18-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-19",
+   "titre": "4 vrai ou faux · physique-chimie (n° 8)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 vrai ou faux de physique-chimie, niveau lycée. Tu fais 4 sur 4 ?\n\n1. Deux isotopes ont le même nombre de protons\n2. Sans aucune force, un objet en mouvement s’arrête\n3. Diluer, c’est enlever du soluté\n4. Deux résistances en dérivation : la résistance totale augmente\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #vraioufaux #revisions",
+   "medias": [
+    "videos/serie-19-vf.mp4",
+    "videos/serie-19-vf-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-20",
+   "titre": "4 duels A ou B · maths (n° 1)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 duels A ou B de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 7 × 8 : 54 ou 56\n2. Le plus long : 1 h 20 ou 1,3 h\n3. Le plus grand : 1/3 ou 0,3\n4. Le plus long : 100 min ou 1 h 30\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+   "medias": [
+    "videos/serie-20-duel.mp4",
+    "videos/serie-20-duel-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-21",
+   "titre": "4 duels A ou B · maths (n° 2)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 duels A ou B de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Le plus petit : 0,1 ou 0,09\n2. La plus grande aire : 5 cm × 5 cm ou 4 cm × 6 cm\n3. 9 × 7 : 63 ou 72\n4. 12 × 12 : 124 ou 144\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+   "medias": [
+    "videos/serie-21-duel.mp4",
+    "videos/serie-21-duel-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-22",
+   "titre": "4 duels A ou B · maths (n° 3)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 duels A ou B de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 0,2 × 0,3 : 0,6 ou 0,06\n2. La moitié de 1/2 : 1/4 ou 1\n3. 1/4 en décimal : 1,4 ou 0,25\n4. Le plus grand : 3/4 ou 5/7\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+   "medias": [
+    "videos/serie-22-duel.mp4",
+    "videos/serie-22-duel-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-23",
+   "titre": "4 duels A ou B · maths (n° 4)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 duels A ou B de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Le plus grand : −7 ou −3\n2. Le plus grand : 5 % de 200 ou 20 % de 60\n3. Le plus grand : 2/3 ou 3/5\n4. Le plus grand : 25 % de 80 ou 30 % de 70\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+   "medias": [
+    "videos/serie-23-duel.mp4",
+    "videos/serie-23-duel-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-24",
+   "titre": "4 duels A ou B · maths (n° 5)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 duels A ou B de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 5 − 8 : 3 ou −3\n2. 3x + 2x : 5x ou 5x²\n3. Le plus froid : −12 °C ou −8 °C\n4. Le plus grand : 2¹⁰ ou 10³\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+   "medias": [
+    "videos/serie-24-duel.mp4",
+    "videos/serie-24-duel-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-25",
+   "titre": "4 duels A ou B · maths (n° 6)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 duels A ou B de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Le plus grand : 0,5² ou 0,5\n2. Le plus grand : 2³ ou 3²\n3. Le plus grand : −2² ou (−2)²\n4. Le double de 2⁵ : 2⁶ ou 4⁵\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+   "medias": [
+    "videos/serie-25-duel.mp4",
+    "videos/serie-25-duel-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-26",
+   "titre": "4 duels A ou B · maths (n° 7)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 duels A ou B de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. √81 : 9 ou 40,5\n2. x × x² : 2x² ou x³\n3. −5 × (−6) : −30 ou 30\n4. Le mieux, pour 3 articles : 3 pour le prix de 2 ou −30 %\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+   "medias": [
+    "videos/serie-26-duel.mp4",
+    "videos/serie-26-duel-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-27",
+   "titre": "4 duels A ou B · maths (n° 8)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 duels A ou B de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Le plus à manger : 1 pizza de 30 cm ou 2 pizzas de 20 cm\n2. Le moins cher : −50 % ou −30 % puis −30 %\n3. Le plus grand : √2 ou 1,4\n4. Le plus probable : Un 6 au dé ou 3 fois pile\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #defi #revisions",
+   "medias": [
+    "videos/serie-27-duel.mp4",
+    "videos/serie-27-duel-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-28",
+   "titre": "4 duels A ou B · maths (n° 9)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 duels A ou B de maths, niveau lycée. Tu fais 4 sur 4 ?\n\n1. Avec 2 dés, le plus probable : Total 12 ou Total 7\n2. La dérivée de x³ : x² ou 3x²\n3. La dérivée de eˣ : eˣ ou x eˣ\n4. cos(0) : 0 ou 1\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #defi #revisions",
+   "medias": [
+    "videos/serie-28-duel.mp4",
+    "videos/serie-28-duel-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-29",
+   "titre": "4 duels A ou B · physique-chimie (n° 1)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 duels A ou B de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Plus grande masse : 1 L d’eau ou 1 L d’huile\n2. Plus grande masse : 1 L de mercure ou 10 L d’eau\n3. Le plus rapide : 36 km/h ou 12 m/s\n4. Le plus rapide : 100 km/h ou 30 m/s\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #defi #revisions",
+   "medias": [
+    "videos/serie-29-duel.mp4",
+    "videos/serie-29-duel-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-30",
+   "titre": "4 duels A ou B · physique-chimie (n° 2)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 duels A ou B de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Le plus acide : pH 5 ou pH 2\n2. La loi d’Ohm : I = U × R ou U = R × I\n3. Le symbole du sodium : So ou Na\n4. L’unité de l’intensité : Ampère ou Volt\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #defi #revisions",
+   "medias": [
+    "videos/serie-30-duel.mp4",
+    "videos/serie-30-duel-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-31",
+   "titre": "4 duels A ou B · physique-chimie (n° 3)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 duels A ou B de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Lumière : de la Lune à la Terre : Environ 1 s ou Environ 8 min\n2. L’unité du poids : Kilogramme ou Newton\n3. Le plus d’énergie : 2 kW, 1 h ou 500 W, 5 h\n4. La charge d’un neutron : Nulle ou Négative\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #defi #revisions",
+   "medias": [
+    "videos/serie-31-duel.mp4",
+    "videos/serie-31-duel-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-32",
+   "titre": "4 pièges · maths (n° 1)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 1 m² = 100 cm²\n2. 7 × 8 : 54 ou 56\n3. 3,12 est plus grand que 3,9\n4. Le plus long : 1 h 20 ou 1,3 h\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
+   "medias": [
+    "videos/serie-32-mix.mp4",
+    "videos/serie-32-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-33",
+   "titre": "4 pièges · maths (n° 2)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 0 est un nombre pair\n2. Le plus grand : 1/3 ou 0,3\n3. Un carré est un rectangle\n4. Le plus long : 100 min ou 1 h 30\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
+   "medias": [
+    "videos/serie-33-mix.mp4",
+    "videos/serie-33-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-34",
+   "titre": "4 pièges · maths (n° 3)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 2,5 h = 2 h 50 min\n2. Le plus petit : 0,1 ou 0,09\n3. 0,10 est plus grand que 0,9\n4. La plus grande aire : 5 cm × 5 cm ou 4 cm × 6 cm\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
+   "medias": [
+    "videos/serie-34-mix.mp4",
+    "videos/serie-34-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-35",
+   "titre": "4 pièges · maths (n° 4)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Un losange a toujours 4 angles droits\n2. 9 × 7 : 63 ou 72\n3. π = 3,14\n4. 12 × 12 : 124 ou 144\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
+   "medias": [
+    "videos/serie-35-mix.mp4",
+    "videos/serie-35-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-36",
+   "titre": "4 pièges · maths (n° 5)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Deux droites perpendiculaires à une même droite sont parallèles\n2. 0,2 × 0,3 : 0,6 ou 0,06\n3. 1 km² = 1 000 000 m²\n4. La moitié de 1/2 : 1/4 ou 1\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
+   "medias": [
+    "videos/serie-36-mix.mp4",
+    "videos/serie-36-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-37",
+   "titre": "4 pièges · maths (n° 6)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 1 est un nombre premier\n2. 1/4 en décimal : 1,4 ou 0,25\n3. 1/3 = 0,33\n4. Le plus grand : 3/4 ou 5/7\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
+   "medias": [
+    "videos/serie-37-mix.mp4",
+    "videos/serie-37-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-38",
+   "titre": "4 pièges · maths (n° 7)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 30 % de 50, c’est 50 % de 30\n2. Le plus grand : −7 ou −3\n3. Un triangle peut avoir deux angles obtus\n4. Le plus grand : 5 % de 200 ou 20 % de 60\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
+   "medias": [
+    "videos/serie-38-mix.mp4",
+    "videos/serie-38-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-39",
+   "titre": "4 pièges · maths (n° 8)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. 2 est le seul nombre premier pair\n2. Le plus grand : 2/3 ou 3/5\n3. 10 % de 10 %, c’est 1 %\n4. Le plus grand : 25 % de 80 ou 30 % de 70\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
+   "medias": [
+    "videos/serie-39-mix.mp4",
+    "videos/serie-39-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-40",
+   "titre": "4 pièges · maths (n° 9)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. Augmenter de 100 %, c’est doubler\n2. 5 − 8 : 3 ou −3\n3. + 20 % puis − 20 % : même prix\n4. 3x + 2x : 5x ou 5x²\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
+   "medias": [
+    "videos/serie-40-mix.mp4",
+    "videos/serie-40-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-41",
+   "titre": "4 pièges · maths (n° 10)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. −3² = 9\n2. Le plus froid : −12 °C ou −8 °C\n3. La moitié de 2¹⁰, c’est 2⁵\n4. Le plus grand : 2¹⁰ ou 10³\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
+   "medias": [
+    "videos/serie-41-mix.mp4",
+    "videos/serie-41-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-42",
+   "titre": "4 pièges · maths (n° 11)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. x² = 2x\n2. Le plus grand : 0,5² ou 0,5\n3. Négatif × négatif = positif\n4. Le plus grand : 2³ ou 3²\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
+   "medias": [
+    "videos/serie-42-mix.mp4",
+    "videos/serie-42-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-43",
+   "titre": "4 pièges · maths (n° 12)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. (−1)¹⁰⁰ = 1\n2. Le plus grand : −2² ou (−2)²\n3. 0 a un inverse\n4. Le double de 2⁵ : 2⁶ ou 4⁵\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
+   "medias": [
+    "videos/serie-43-mix.mp4",
+    "videos/serie-43-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-44",
+   "titre": "4 pièges · maths (n° 13)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. (a + b)² = a² + b²\n2. √81 : 9 ou 40,5\n3. √16 = 4 ou −4\n4. x × x² : 2x² ou x³\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
+   "medias": [
+    "videos/serie-44-mix.mp4",
+    "videos/serie-44-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-45",
+   "titre": "4 pièges · maths (n° 14)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de maths, niveau collège. Tu fais 4 sur 4 ?\n\n1. √(9 + 16) = 3 + 4\n2. −5 × (−6) : −30 ou 30\n3. Une fonction affine est toujours croissante\n4. Le mieux, pour 3 articles : 3 pour le prix de 2 ou −30 %\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #college #quiz #revisions",
+   "medias": [
+    "videos/serie-45-mix.mp4",
+    "videos/serie-45-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-46",
+   "titre": "4 pièges · maths (n° 15)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de maths, niveau lycée. Tu fais 4 sur 4 ?\n\n1. P(A ou B) = P(A) + P(B), toujours\n2. Le plus à manger : 1 pizza de 30 cm ou 2 pizzas de 20 cm\n3. 0,999… = 1 avec une infinité de 9\n4. Le moins cher : −50 % ou −30 % puis −30 %\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #quiz #revisions",
+   "medias": [
+    "videos/serie-46-mix.mp4",
+    "videos/serie-46-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-47",
+   "titre": "4 pièges · maths (n° 16)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de maths, niveau lycée. Tu fais 4 sur 4 ?\n\n1. (uv)′ = u′v′\n2. Le plus grand : √2 ou 1,4\n3. e⁰ = 0\n4. Le plus probable : Un 6 au dé ou 3 fois pile\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #quiz #revisions",
+   "medias": [
+    "videos/serie-47-mix.mp4",
+    "videos/serie-47-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-48",
+   "titre": "4 pièges · maths (n° 17)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de maths, niveau lycée. Tu fais 4 sur 4 ?\n\n1. Une suite croissante tend toujours vers +∞\n2. Avec 2 dés, le plus probable : Total 12 ou Total 7\n3. L’exponentielle peut être négative\n4. La dérivée de x³ : x² ou 3x²\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #quiz #revisions",
+   "medias": [
+    "videos/serie-48-mix.mp4",
+    "videos/serie-48-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-49",
+   "titre": "4 pièges · maths (n° 18)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de maths, niveau lycée. Tu fais 4 sur 4 ?\n\n1. ln(a + b) = ln(a) + ln(b)\n2. La dérivée de eˣ : eˣ ou x eˣ\n3. La dérivée de ln(x) est 1/x\n4. cos(0) : 0 ou 1\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#maths #lycee #quiz #revisions",
+   "medias": [
+    "videos/serie-49-mix.mp4",
+    "videos/serie-49-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-50",
+   "titre": "4 pièges · physique-chimie (n° 1)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. En série, si une lampe grille, tout s’éteint\n2. Plus grande masse : 1 L d’eau ou 1 L d’huile\n3. La Lune produit sa propre lumière\n4. Plus grande masse : 1 L de mercure ou 10 L d’eau\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #quiz #revisions",
+   "medias": [
+    "videos/serie-50-mix.mp4",
+    "videos/serie-50-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-51",
+   "titre": "4 pièges · physique-chimie (n° 2)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. L’eau bout toujours à 100 °C\n2. Le plus rapide : 36 km/h ou 12 m/s\n3. Dans une pièce, le métal est plus froid que le bois\n4. Le plus rapide : 100 km/h ou 30 m/s\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #quiz #revisions",
+   "medias": [
+    "videos/serie-51-mix.mp4",
+    "videos/serie-51-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-52",
+   "titre": "4 pièges · physique-chimie (n° 3)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. L’eau salée bout à plus de 100 °C\n2. Le plus acide : pH 5 ou pH 2\n3. On entend une explosion dans l’espace\n4. La loi d’Ohm : I = U × R ou U = R × I\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #quiz #revisions",
+   "medias": [
+    "videos/serie-52-mix.mp4",
+    "videos/serie-52-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-53",
+   "titre": "4 pièges · physique-chimie (n° 4)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Le son va plus vite dans l’eau que dans l’air\n2. Le symbole du sodium : So ou Na\n3. La lumière du Soleil met environ 8 minutes à arriver\n4. L’unité de l’intensité : Ampère ou Volt\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #quiz #revisions",
+   "medias": [
+    "videos/serie-53-mix.mp4",
+    "videos/serie-53-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-54",
+   "titre": "4 pièges · physique-chimie (n° 5)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de physique-chimie, niveau collège. Tu fais 4 sur 4 ?\n\n1. Un atome est surtout fait de vide\n2. Lumière : de la Lune à la Terre : Environ 1 s ou Environ 8 min\n3. Un ion positif a perdu des électrons\n4. L’unité du poids : Kilogramme ou Newton\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #college #quiz #revisions",
+   "medias": [
+    "videos/serie-54-mix.mp4",
+    "videos/serie-54-mix-couverture.png"
+   ]
+  },
+  {
+   "id": "serie-55",
+   "titre": "4 pièges · physique-chimie (n° 6)",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "4 pièges de physique-chimie, niveau lycée. Tu fais 4 sur 4 ?\n\n1. Le kilowattheure mesure une puissance\n2. Le plus d’énergie : 2 kW, 1 h ou 500 W, 5 h\n3. Diluer, c’est enlever du soluté\n4. La charge d’un neutron : Nulle ou Négative\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr\n\n#physiquechimie #lycee #quiz #revisions",
+   "medias": [
+    "videos/serie-55-mix.mp4",
+    "videos/serie-55-mix-couverture.png"
    ]
   },
   {

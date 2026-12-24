@@ -84,14 +84,18 @@ DUEL.forEach((l, i) => { const j = i % 3 !== 2; html(l[0], `A ou B · ${l[0]}`, 
 // Séries : 4 questions du même type à la suite, de niveaux proches, avec un compteur. 1,8 s d'accroche puis 9,2 s par question.
 const rang = (h) => { const m = h.replace(/<[^>]+>/g, '').match(/^(6|5|4|3)e|^2nde|^1re|^Term|^Coll|^Lyc/); return m ? (m[1] ? 6 - m[1] : { '2nde': 4, '1re': 5, Term: 6, Coll: 1.5, Lyc: 4.5 }[m[0]]) : 9; };
 const paquets = (T) => [['Maths', T.filter((l) => l[1] === 'Maths')], ['Physique-chimie', T.filter((l) => l[1] !== 'Maths')]].flatMap(([m, x]) => { const t = [...x].sort((a, b) => rang(a[2]) - rang(b[2])), r = []; for (let k = 0; k + 4 <= t.length; k += 4) r.push([m, t.slice(k, k + 4)]); return r; });
-const SERIES = [...paquets(VF).map((p) => ['vf', ...p]), ...paquets(DUEL).map((p) => ['duel', ...p])];
+// Séries mélangées : vrai ou faux, duel, vrai ou faux, duel. Chaque question revient au plus une fois, dans un autre ordre.
+const melange = ['Maths', 'Physique-chimie'].flatMap((m) => { const de = (T) => T.filter((l) => (l[1] === 'Maths') === (m === 'Maths')).sort((a, b) => rang(a[2]) - rang(b[2])), d = de(DUEL), v = de(VF), nb = Math.floor(d.length / 2), pas = v.length / (2 * nb);
+  return Array.from({ length: nb }, (_, k) => [m, [v[Math.floor(2 * k * pas)], d[2 * k], v[Math.floor((2 * k + 1) * pas)], d[2 * k + 1]]]); });
+const SERIES = [...paquets(VF).map((p) => ['vf', ...p]), ...paquets(DUEL).map((p) => ['duel', ...p]), ...melange.map((p) => ['mix', ...p])];
+const estVF = (l) => l.length === 8;
 SERIES.forEach(([type, mat, qs], i) => {
   const j = i % 3 !== 1, A = 1.8, Q = 9.2, D = n2(A + 4 * Q + .4), nom = `serie-${String(i + 1).padStart(2, '0')}-${type}`;
   const pts = (k) => `<div class="pts">${[0, 1, 2, 3].map((x) => `<i class="${x === k ? 'ici' : x < k ? 'fait' : ''}">${x + 1}</i>`).join('')}</div>`;
-  const sons = [[A - .1, 'whoosh', .8, 1.1], ...qs.flatMap((l, k) => [...(k ? [[n2(A + k * Q - .1), 'whoosh', .7, 1]] : []), ...(type === 'vf' ? sonVF(l[4], A + k * Q) : sonDuel(A + k * Q))])];
+  const sons = [[A - .1, 'whoosh', .8, 1.1], ...qs.flatMap((l, k) => [...(k ? [[n2(A + k * Q - .1), 'whoosh', .7, 1]] : []), ...(estVF(l) ? sonVF(l[4], A + k * Q) : sonDuel(A + k * Q))])];
   html(nom, `Série · ${nom}`, D, .5, sons, j, `${decor(i, mat !== 'Maths', j)}${logo(j)}
-<div style="animation:out .15s ${A - .15}s forwards"><span class="niv">${mat}</span><p class="a ph">${type === 'vf' ? '4 vrai<br>ou faux.' : '4 duels.<br>A ou B&nbsp;?'}<br><em>Sans faute&nbsp;?</em></p></div>
-${qs.map((l, k) => `<section style="animation:inn .2s ${n2(A + k * Q)}s both${k < 3 ? `,out .15s ${n2(A + (k + 1) * Q - .15)}s forwards` : ''}">${pts(k)}${(type === 'vf' ? corpsVF : corpsDuel)(l, A + k * Q)}</section>`).join('\n')}`, '');
+<div style="animation:out .15s ${A - .15}s forwards"><span class="niv">${mat}</span><p class="a ph">${{ vf: '4 vrai<br>ou faux.<br><em>Sans faute&nbsp;?</em>', duel: '4 duels.<br>A ou B&nbsp;?<br><em>Sans faute&nbsp;?</em>', mix: '4 pièges.<br><em>Tu les évites&nbsp;?</em>' }[type]}</p></div>
+${qs.map((l, k) => `<section style="animation:inn .2s ${n2(A + k * Q)}s both${k < 3 ? `,out .15s ${n2(A + (k + 1) * Q - .15)}s forwards` : ''}">${pts(k)}${(estVF(l) ? corpsVF : corpsDuel)(l, A + k * Q)}</section>`).join('\n')}`, '');
 });
 ASTUCES.forEach(([nom, mat, niv, acc, tit, li], i) => {
   const j = i % 3 !== 0, A = 2.6, F = +(A + 1.2 + li.length * 1.6).toFixed(1), D = F + 3.4;
@@ -106,4 +110,6 @@ fs.writeFileSync(path.join(__dirname, '../lancement/courtes.json'), JSON.stringi
   ...VF2.map((l) => ({ nom: l[0], type: 'vf', mat: l[1], niv: nu(l[2]), texte: nu(l[3]) })), ...DUEL.map((l) => ({ nom: l[0], type: 'duel', mat: l[1], niv: nu(l[2]), texte: nu(l[3]), a: nu(l[4]), b: nu(l[5]) })),
   ...ASTUCES.map((l) => ({ nom: l[0], type: 'astuce', mat: l[1], niv: nu(l[2]), texte: nu(l[6]) })), ...PARENTS2.map((l) => ({ nom: l[0], type: 'parents', texte: nu(l[4]), prix: l[5] || 25 })),
 ], null, 1));
+fs.writeFileSync(path.join(__dirname, '../lancement/series.json'), JSON.stringify(SERIES.map(([type, mat, qs], i) => { const r = qs.map((l) => rang(l[2])); return { nom: `serie-${String(i + 1).padStart(2, '0')}-${type}`, type, mat, niv: Math.max(...r) < 4 ? 'collège' : Math.min(...r) >= 3 ? 'lycée' : 'collège et lycée',
+  q: qs.map((l) => (estVF(l) ? nu(l[3]).replace(/\.$/, '') : `${nu(l[3]).replace(/ \?$/, '')} : ${nu(l[4])} ou ${nu(l[5])}`)) }; }), null, 1));
 console.log(SERIES.length, 'séries ;', DUEL.length + ASTUCES.length + VF.length + PARENTS.length, 'vidéos courtes');

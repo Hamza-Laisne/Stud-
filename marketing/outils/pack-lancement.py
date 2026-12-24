@@ -96,15 +96,35 @@ for k, x in enumerate(S2):
         px = PRIX if x['prix'] == 25 else 'Cours de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 35 € de l’heure pour deux enfants, après crédit d’impôt immédiat.'
         pub(n, 'Parents : ' + t, f"{x['texte']}\n\n{px}\n{TEL}", 'parents coursparticuliers soutienscolaire college iledefrance', 'parents', med, 'video')
 
+# --- Séries de 4 questions (contenu : outils/generer-videos-courtes.js). Elles remplacent les vidéos à une question, gardées en réserve.
+SER = json.load(open(f'{R}/lancement/series.json')); num = {}
+for x in SER:
+    n = '-'.join(x['nom'].split('-')[:2]); pc = x['mat'] != 'Maths'; m = 'physique-chimie' if pc else 'maths'
+    quoi = dict(vf='4 vrai ou faux', duel='4 duels A ou B', mix='4 pièges')[x['type']]; num[quoi, m] = num.get((quoi, m), 0) + 1
+    pub(n, f"{quoi} · {m} (n° {num[quoi, m]})", f"{quoi} de {m}, niveau {x['niv']}. Tu fais 4 sur 4 ?\n\n" + '\n'.join(f'{k + 1}. {q}' for k, q in enumerate(x['q'])) + f"\n\n{COURT}",
+        f"{'physiquechimie' if pc else 'maths'} {'lycee' if x['niv'] == 'lycée' else 'college'} {dict(vf='vraioufaux', duel='defi', mix='quiz')[x['type']]} revisions", 'élèves', v_medias(x['nom']), 'video')
+RESERVE = [f'court-{n:02d}' for n in range(1, 13)] + ['court-' + x['nom'].split('-')[0] for x in S2 if x['type'] in ('vf', 'duel')]
+assert len(RESERVE) == 130
+for x in RESERVE: del P[x]
+NV = sum(x['genre'] == 'video' for x in P.values())
+
 pub('story-3', 'Story du stage d’hiver', "À publier en story, avec le sticker « Lien » vers https://wa.me/33782923889 sous le numéro.\n\nTexte du lien : Réserver une semaine", '', 'parents')
 
 # --- Ordre de publication (jour 1 : la grille, puis 3 par jour)
-J1 = 'post-1 post-19 post-18 court-01 post-21 video-04 post-25 court-13 post-30'.split()
+J1 = 'post-1 post-19 post-18 serie-01 post-21 video-04 post-25 court-13 post-30'.split()
 posts = 'post-29 post-3 post-31 post-17 post-32 post-28 post-33 post-36 post-35 post-2 post-34 post-12 post-24 post-5 post-27 post-37 post-15 post-22 post-6 post-26 post-13 post-23 post-7 post-14 post-38 post-16 post-8'.split()
-# Instagram et Facebook : 84 des 200 vidéos (3 le jour 1, 81 ensuite). TikTok et YouTube ont les 200.
-IGV = 'court-14 video-09 court-05 court-59 court-46 video-06 court-73 court-22 court-51 court-08 video-05 court-61 court-15 court-36 court-50 video-07 court-66 court-16 court-38 court-10 court-65 video-10 court-72 court-53 court-24 court-70 video-01 court-75 court-12 court-52 court-60 court-29 video-12 court-71 court-48 court-19 court-64 video-08 court-74 court-37 court-69 court-55 court-43 court-76 court-45'.split()
-IGS = 'video-27 court-95 court-117 video-33 court-78 court-137 video-29 court-101 court-125 video-34 court-79 court-120 video-28 court-103 court-142 video-31 court-82 court-131 video-39 court-108 court-126 video-45 court-83 court-146 video-41 court-88 court-139 video-40 court-115 court-122 video-46 court-91 court-136 video-26 court-105 court-152'.split()
-IGV = [x for _, x in sorted([((k + .5) / 45, x) for k, x in enumerate(IGV)] + [((k + .5) / 36 + 1e-4, x) for k, x in enumerate(IGS)])]
+def mele(*ls):  # répartit chaque liste régulièrement
+    return [x for _, x in sorted(((k + .5) / len(l) + i * 1e-4, x) for i, l in enumerate(ls) if l for k, x in enumerate(l))]
+SV = {t: ['-'.join(x['nom'].split('-')[:2]) for x in SER if x['type'] == t] for t in ('vf', 'duel', 'mix')}
+def alterne(l): return mele([x for x in l if P[x]['titre'].find('maths') > 0], [x for x in l if P[x]['titre'].find('maths') < 0])
+SV = {t: alterne(l) for t, l in SV.items()}
+FIXES = [f"court-{x['nom'].split('-')[0]}" for x in S2 if x['type'] in ('astuce', 'parents')]
+SEULES = mele([x for x in FIXES if P[x]['public'] == 'élèves'], ['court-14', 'court-15', 'court-16'] + [x for x in FIXES if P[x]['public'] == 'parents'])
+# Instagram et Facebook : 84 vidéos (3 le jour 1, 81 ensuite), pas toutes. TikTok et YouTube les ont toutes.
+IGQ = [f'video-{n:02d}' for n in (9, 6, 27, 5, 33, 7, 29, 10, 34, 1, 28, 12, 31, 8, 39, 45, 41, 40, 46, 26)]
+IGS = [x for x in SV['vf'] + SV['duel'] if x != 'serie-01'] + SV['mix'][:81 - len(IGQ) - len(SEULES) - 30]
+IGV = mele(IGS, IGQ, SEULES)
+assert len(IGV) == 81
 HORS = {'post-9': 'Du 4 au 29 janvier', 'post-20': 'Du 4 janvier au 5 février', 'story-3': 'Même jour que le post du stage', 'post-10': 'Du 18 janvier au 11 mars', 'post-11': 'De janvier à juin'}
 JOURS = [('Jour 1', J1)]
 k, iv, ip = 0, list(IGV), list(posts)
@@ -126,24 +146,19 @@ for x in P.values():
     if '€' in x['texte']: assert 'après crédit d’impôt immédiat' in x['texte'], x['id']
     assert len(x['texte']) <= 2200
 json.dump(dict(plan=sortie, toutes=list(P.values())), open(f'{R}/lancement/publications.json', 'w'), ensure_ascii=False, indent=1)
-# --- TikTok, mode intensif : les 200 vidéos et les posts en mode photo, 10 par jour
+# --- TikTok, mode intensif : toutes les vidéos et les posts en mode photo, 10 par jour
 H8 = ['7 h 15', '8 h 30', '10 h', '12 h 15', '13 h 30', '16 h', '17 h 15', '18 h 30', '20 h', '21 h 30']
 QZ = [f'video-{n:02d}' for n in (4, 9, 5, 6, 3, 10, 7, 1, 8, 2, 11, 13, 14, 22, 12, 16, 18, 20, 15, 19, 21, 17, 23, 24,
                                    27, 33, 29, 28, 34, 30, 26, 32, 31, 35, 25, 36, 39, 45, 41, 40, 46, 42, 38, 44, 43, 47, 37, 48)]
-typ = {'court-' + x['nom'].split('-')[0]: x['type'] for x in S2}
-def phys(k): return next(x for x in S2 if 'court-' + x['nom'].split('-')[0] == k).get('mat') in ('Physique', 'Chimie')
-def mele(*ls):  # répartit chaque liste régulièrement
-    return [x for _, x in sorted(((k + .5) / len(l) + i * 1e-4, x) for i, l in enumerate(ls) if l for k, x in enumerate(l))]
-file = {t: mele([k for k, v in typ.items() if v == t and not phys(k)], [k for k, v in typ.items() if v == t and phys(k)]) for t in ('vf', 'duel', 'astuce', 'parents')}
-file['vf'] = [f'court-{n:02d}' for n in (8, 3, 11, 2, 9, 5, 7, 6, 4, 12, 1, 10)] + file['vf']
-file['parents'] = ['court-13', 'court-14', 'court-15', 'court-16'] + file['parents']
 photos = [x for _, j in JOURS for x in j if x.startswith('post-')]
-flux = mele(file['vf'], QZ, file['duel'], file['astuce'], photos, file['parents'])
+# Les séries mélangées reprennent des questions déjà vues : elles passent dans la seconde moitié.
+SIMPLES = mele(['serie-01'] + [x for x in SV['vf'] if x != 'serie-01'], SV['duel']); QZ = QZ[:]
+flux = mele(SIMPLES + SV['mix'], QZ, ['court-13'] + SEULES, photos)
 tk = [list(zip(flux[k:k + 10], H8)) for k in range(0, len(flux), 10)]
 vus = [x for j in tk for x, _ in j]
 assert sorted(vus) == sorted(x for x in P if x not in HORS), set(P) - set(HORS) ^ set(vus)
 json.dump([dict(jour=f'Jour {k + 1}', items=[dict(id=x, heure=h) for x, h in j]) for k, j in enumerate(tk)], open(f'{R}/lancement/tiktok.json', 'w'), ensure_ascii=False, indent=1)
-t = ['# TikTok, mode intensif', '', '> 10 publications par jour : les 200 vidéos, et les posts en mode photo. Les espacer dans la journée. Généré par `outils/pack-lancement.py`.', '']
+t = ['# TikTok, mode intensif', '', '> 10 publications par jour : toutes les vidéos, et les posts en mode photo. Les espacer dans la journée. Généré par `outils/pack-lancement.py`.', '']
 for k, j in enumerate(tk):
     t += [f'## Jour {k + 1}', ''] + [f"- **{h}** · {P[x]['titre']} (`{x}`)" for x, h in j] + ['']
 open(f'{R}/lancement/PLAN-TIKTOK.md', 'w').write('\n'.join(t))
@@ -153,6 +168,6 @@ l = ['# Plan de lancement : Instagram et Facebook', '', '> Fichier généré par
 for d in sortie:
     l += [f"## {d['jour']}", '', '| Heure | Publication | Pour | Fichiers |', '|---|---|---|---|'] + [f"| {i['heure']} | {i['titre']} | {i['public']} | `{i['id']}` · {'vidéo' if i['genre'] == 'video' else str(len(i['medias'])) + ' image' + 's' * (len(i['medias']) > 1)} |" for i in d['items']] + ['']
 open(f'{R}/lancement/PLAN.md', 'w').write('\n'.join(l))
-print(len(P), 'publications,', len(JOURS), 'jours ; fichiers manquants :', len(manque), '; plus longue légende :', max(len(x['texte']) for x in P.values()))
+print(len(P), 'publications dont', NV, 'vidéos,', len(JOURS), 'jours ; fichiers manquants :', len(manque), '; plus longue légende :', max(len(x['texte']) for x in P.values()))
 if '-v' in sys.argv:
     for x in P.values(): print('\n###', x['id'], '|', x['titre'], '\n' + x['texte'])
