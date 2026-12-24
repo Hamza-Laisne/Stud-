@@ -195,7 +195,7 @@ On mélange $50$ mL d’une solution de glucose à $0{,}20$ mol·L⁻¹ et $150$
 :::
 
 #### Exercice Retrouver l’erreur
-Pour préparer $100$ mL de solution de chlorure de sodium à $0{,}20$ mol·L⁻¹, Yanis écrit : « ${m = C \times V = 0{,}20 \times 100 = 20}$ g ».
+Pour préparer $100$ mL de solution de chlorure de sodium à $0{,}20$ mol·L⁻¹, Yanis écrit : <span style="white-space:nowrap">« ${m = C \times V = 0{,}20 \times 100 = 20}$ g »</span>.
 1. Trouver ses deux erreurs.
 2. Calculer la bonne masse. ($M = 58{,}5$ g·mol⁻¹)
 
