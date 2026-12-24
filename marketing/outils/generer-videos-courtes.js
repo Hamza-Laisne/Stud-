@@ -45,31 +45,34 @@ sup{font-size:.58em;vertical-align:.7em;line-height:0;letter-spacing:0}sub{font-
 @keyframes up{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}@keyframes pop{0%{opacity:0;transform:scale(.4)}70%{opacity:1;transform:scale(1.08)}100%{opacity:1;transform:none}}@keyframes tam{0%{opacity:0;transform:scale(2.2) rotate(-6deg)}100%{opacity:1;transform:rotate(-6deg)}}@keyframes out{to{opacity:0}}@keyframes bar{to{transform:scaleX(1)}}
 .qd{top:600px;white-space:nowrap;font:800 104px/1.04 var(--font-display);letter-spacing:-.035em}.duel{top:760px;display:grid;gap:36px}.dch{display:flex;align-items:center;gap:34px;background:#fff;border:6px solid var(--ink);border-radius:34px;box-shadow:11px 11px 0 var(--ink);padding:30px 38px;font:800 118px/1.05 var(--font-display);letter-spacing:-.035em;min-height:210px;transform-origin:left center}.dch span{white-space:nowrap}.dch i{flex:none;width:104px;height:104px;border-radius:26px;background:var(--ink);color:var(--yellow);display:grid;place-items:center;font:800 66px var(--font-display);letter-spacing:0}.cd{top:1275px;padding:28px 40px 32px}.cd b{font-size:62px}.cd p{margin-top:12px;font-size:39px}
 @keyframes inn{from{opacity:0}to{opacity:1}}.pts{position:absolute;right:120px;top:312px;display:flex;gap:14px}.pts i{width:74px;height:74px;border:5px solid var(--ink);border-radius:50%;background:#fff;display:grid;place-items:center;font:800 38px/1 var(--font-display)}.pts .ici,.pts .fait{background:var(--ink);color:var(--yellow)}.pts .fait{opacity:.35}
+p:has(em){isolation:isolate}.in{font:800 150px/1 var(--font-display);letter-spacing:-.045em}.in span{display:block}.lvw{margin-top:34px;transform-origin:left center}.lv{display:inline-block;font-size:190px;padding:10px 46px 26px;background:var(--ink);color:var(--yellow);border:7px solid var(--ink);border-radius:36px;box-shadow:16px 16px 0 var(--ink);transform:rotate(-4deg);white-space:nowrap}.lv.long{font-size:150px}.b .lv{background:var(--yellow);color:var(--ink)}
+.tag{position:absolute;left:80px;top:1400px;font:800 52px/1 var(--font-display);padding:22px 34px 26px;border:5px solid var(--ink);border-radius:22px;background:#fff;box-shadow:8px 8px 0 var(--ink)}
 @keyframes bon{to{background:var(--mint)}}@keyframes mal{to{opacity:.32}}`;
-const html = (nom, titre, duree, cover, sfx, j, corps, pre = 'court-') => fs.writeFileSync(path.join(SRC, `${pre}${nom}.html`), `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>${titre}</title>
+const html = (nom, titre, duree, cover, sfx, j, corps, pre = 'court-', voix = null) => fs.writeFileSync(path.join(SRC, `${pre}${nom}.html`), `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>${titre}</title>
 <!-- Généré par marketing/outils/generer-videos-courtes.js -->
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400..800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../../brand/tokens.css"><style>${CSS}</style></head>
-<body class="${j ? 'j' : 'b'}" data-duration="${duree}" data-cover="${cover}" data-sfx='${JSON.stringify(sfx)}'>
+<body class="${j ? 'j' : 'b'}" data-duration="${duree}" data-cover="${cover}" data-sfx='${JSON.stringify(sfx)}'${voix ? ` data-voix='${JSON.stringify(voix)}'` : ''}>
 <script>addEventListener('DOMContentLoaded',()=>document.fonts.ready.then(()=>{for(const [s,h] of [['.ph',520],['.car',480]])for(const e of document.querySelectorAll(s)){const c=s==='.car'?e.querySelector('b'):e;let p=parseFloat(getComputedStyle(c).fontSize);while((e.offsetHeight>h||c.scrollWidth>c.clientWidth)&&p>48){p-=4;c.style.fontSize=p+'px'}}for(const c of document.querySelectorAll('.qd')){let p=104;while(c.scrollWidth>880&&p>44){p-=3;c.style.fontSize=p+'px'}}for(const c of document.querySelectorAll('.dch span')){let p=118;while(c.offsetLeft-c.parentElement.offsetLeft+c.scrollWidth>820&&p>50){p-=4;c.style.fontSize=p+'px'}}}))</script>
 ${exposants(corps)}</body></html>`);
 const logo = (j) => `<img class="logo" src="../../../brand/${j ? 'logo-stud-plus-sur-jaune' : 'logo-stud-plus'}.svg" alt="Stud+">`;
 // Espaces insécables autour des signes et avant les unités
 const ins = (t) => t.replace(/ ([=+−×÷>]) /g, '&nbsp;$1&nbsp;').replace(/^([+−]) /g, '$1&nbsp;').replace(/ ([€%?!:]|°C|km\/h|kg|cm²|m²|−4)/g, '&nbsp;$1');
 const RY = 5.2, n2 = (x) => +x.toFixed(2); // la réponse tombe 5,2 s après le début de la question ; o = début de la question
+const tics = (R) => Array.from({ length: Math.round(R - 1.2) }, (_, k, d = Math.round(R - 1.2) - 1) => [1.2 + k, 'tick', k === d ? 1.3 : 1, k === d ? 1.35 : 1]);
 const corpsVF = (l, o = 0, R = RY) => { const [, mat, niv, ph, vrai, tit, ex, exe] = l.map((x) => (typeof x === 'string' ? ins(x) : x)), O = n2(o + R - .15); return `<span class="niv">${mat} · ${niv}</span>
 <p class="a ph" style="animation:out .15s ${O}s forwards">${ph}</p>
 <div class="a vf" style="animation:out .15s ${O}s forwards"><span style="animation:pop .4s ${n2(o + .6)}s both">Vrai</span><span style="animation:pop .4s ${n2(o + .8)}s both">ou faux&nbsp;?</span></div>
 <div class="t" style="animation:out .15s ${O}s forwards"><i style="animation:bar ${n2(R - 1.2)}s ${n2(o + 1.2)}s linear forwards"></i></div>
 <span class="ver ${vrai ? 'oui' : 'non'}" style="animation:tam .25s ${n2(o + R)}s both">${vrai ? 'VRAI' : 'FAUX'}</span>
 <div class="a car" style="animation:up .4s ${n2(o + R + .7)}s both"><b>${tit}</b><p>${ex}</p><p>${exe}</p></div>`; };
-const sonVF = (vrai, o = 0, R = RY) => [[.6, 'pop', .8, 1], [.8, 'pop', .8, 1.15], [1.2, 'tick', 1, 1], [2.2, 'tick', 1, 1], [3.2, 'tick', 1, 1], [4.2, 'tick', 1.3, 1.35], [R - .1, 'whoosh', .8, 1.2], [R + .1, vrai ? 'ding' : 'pop', 1, vrai ? 1 : .7], [R + .7, 'pop', .7, 1]].map(([t, ...x]) => [n2(o + t), ...x]);
+const sonVF = (vrai, o = 0, R = RY) => [[.6, 'pop', .8, 1], [.8, 'pop', .8, 1.15], ...tics(R), [R - .1, 'whoosh', .8, 1.2], [R + .1, vrai ? 'ding' : 'pop', 1, vrai ? 1 : .7], [R + .7, 'pop', .7, 1]].map(([t, ...x]) => [n2(o + t), ...x]);
 const corpsDuel = (l, o = 0, R = RY) => { const [, mat, niv, qu, a, b, ok, tit, ex, exe] = l.map((x) => (typeof x === 'string' ? ins(x) : x));
   const ch = (t, k) => `<div class="dch" style="animation:${k === ok ? 'bon' : 'mal'} .35s ${n2(o + R)}s both"><i>${'AB'[k]}</i><span>${t}</span></div>`;
   return `<span class="niv">${mat} · ${niv}</span>
 <p class="a qd">${qu}</p><div class="a duel">${ch(a, 0)}${ch(b, 1)}</div>
 <div class="t" style="top:1300px;animation:out .15s ${n2(o + R - .15)}s forwards"><i style="animation:bar ${n2(R - 1.2)}s ${n2(o + 1.2)}s linear forwards"></i></div>
 <div class="a car cd" style="animation:up .4s ${n2(o + R + .7)}s both"><b>${tit}</b><p>${ex}</p><p>${exe}</p></div>`; };
-const sonDuel = (o = 0, R = RY) => [[.5, 'pop', .8, 1], [.8, 'pop', .8, 1.15], [1.2, 'tick', 1, 1], [2.2, 'tick', 1, 1], [3.2, 'tick', 1, 1], [4.2, 'tick', 1.3, 1.35], [R, 'ding', 1, 1], [R + .7, 'pop', .7, 1]].map(([t, ...x]) => [n2(o + t), ...x]);
+const sonDuel = (o = 0, R = RY) => [[.5, 'pop', .8, 1], [.8, 'pop', .8, 1.15], ...tics(R), [R, 'ding', 1, 1], [R + .7, 'pop', .7, 1]].map(([t, ...x]) => [n2(o + t), ...x]);
 VF.forEach((l, i) => { const j = i % 3 !== 1; html(l[0], `Vrai ou faux · ${l[0]}`, 12.5, 1.1, sonVF(l[4]), j, `${decor(i, l[1] !== 'Maths', j)}${logo(j)}${corpsVF(l)}`); });
 PARENTS.forEach(([nom, acc, tit, li, , prix], i) => {
   const j = i % 2 === 0, D = 15, A = 2.9, F = 10.6;
@@ -81,7 +84,7 @@ PARENTS.forEach(([nom, acc, tit, li, , prix], i) => {
 });
 // Duel « A ou B » : même rythme que les vrai ou faux
 DUEL.forEach((l, i) => { const j = i % 3 !== 2; html(l[0], `A ou B · ${l[0]}`, 12.5, 1.1, sonDuel(), j, `${decor(i + 3, l[1] !== 'Maths', j)}${logo(j)}${corpsDuel(l)}`); });
-// Séries : 4 questions du même type à la suite, de niveaux proches, avec un compteur. 1,8 s d'accroche puis 9,2 s par question.
+// Séries : 4 questions du même type à la suite, de niveaux proches, avec un compteur. Intro validée des quiz (voix du niveau, « Réponds en 5 secondes »), puis 10,2 s par question dont 5 s pour répondre.
 const rang = (h) => { const m = h.replace(/<[^>]+>/g, '').match(/^(6|5|4|3)e|^2nde|^1re|^Term|^Coll|^Lyc/); return m ? (m[1] ? 6 - m[1] : { '2nde': 4, '1re': 5, Term: 6, Coll: 1.5, Lyc: 4.5 }[m[0]]) : 9; };
 const paquets = (T) => [['Maths', T.filter((l) => l[1] === 'Maths')], ['Physique-chimie', T.filter((l) => l[1] !== 'Maths')]].flatMap(([m, x]) => { const t = [...x].sort((a, b) => rang(a[2]) - rang(b[2])), r = []; for (let k = 0; k + 4 <= t.length; k += 4) r.push([m, t.slice(k, k + 4)]); return r; });
 // Séries mélangées : vrai ou faux, duel, vrai ou faux, duel. Chaque question revient au plus une fois, dans un autre ordre.
@@ -90,12 +93,18 @@ const melange = ['Maths', 'Physique-chimie'].flatMap((m) => { const de = (T) => 
 const SERIES = [...paquets(VF).map((p) => ['vf', ...p]), ...paquets(DUEL).map((p) => ['duel', ...p]), ...melange.map((p) => ['mix', ...p])];
 const estVF = (l) => l.length === 8;
 SERIES.forEach(([type, mat, qs], i) => {
-  const j = i % 3 !== 1, A = 1.8, Q = 9.2, D = n2(A + 4 * Q + .4), nom = `serie-${String(i + 1).padStart(2, '0')}-${type}`;
+  const j = i % 3 !== 1, A = 5.2, Q = 10.2, R = 6.2, D = n2(A + 4 * Q + .4), nom = `serie-${String(i + 1).padStart(2, '0')}-${type}`;
+  const c = Math.ceil(Math.max(...qs.map((l) => rang(l[2])))), code = ['6e', '5e', '4e', '3e', '2nde', '1re', 'tle'][c]; // le niveau où les 4 questions ont été vues
+  const niv = ['6<sup>e</sup>', '5<sup>e</sup>', '4<sup>e</sup>', '3<sup>e</sup>', '2<sup>nde</sup>', '1<sup>re</sup>', 'terminale'][c], q4 = qs.map((l) => [l[0], l[1], c === 6 ? 'Terminale' : niv, ...l.slice(3)]);
   const pts = (k) => `<div class="pts">${[0, 1, 2, 3].map((x) => `<i class="${x === k ? 'ici' : x < k ? 'fait' : ''}">${x + 1}</i>`).join('')}</div>`;
-  const sons = [[A - .1, 'whoosh', .8, 1.1], ...qs.flatMap((l, k) => [...(k ? [[n2(A + k * Q - .1), 'whoosh', .7, 1]] : []), ...(estVF(l) ? sonVF(l[4], A + k * Q) : sonDuel(A + k * Q))])];
+  const sons = [[.05, 'pop', .8, 1], [1.25, 'pop', 1, .85], [3.35, 'whoosh', .8, 1.2], [A - .1, 'whoosh', .8, 1.1], ...qs.flatMap((l, k) => [...(k ? [[n2(A + k * Q - .1), 'whoosh', .7, 1]] : []), ...(estVF(l) ? sonVF(l[4], A + k * Q, R) : sonDuel(A + k * Q, R))])];
   html(nom, `Série · ${nom}`, D, n2(A + 1.1 + (type === 'mix' && SERIES.slice(0, i).some((x) => x[2][0] === qs[0]) ? Q : 0)), sons, j, `${decor(i, mat !== 'Maths', j)}${logo(j)}
-<div style="animation:out .15s ${A - .15}s forwards"><span class="niv">${mat}</span><p class="a ph">${{ vf: '4 vrai<br>ou faux.<br><em>Sans faute&nbsp;?</em>', duel: '4 duels.<br>A ou B&nbsp;?<br><em>Sans faute&nbsp;?</em>', mix: '4 pièges.<br><em>Tu les évites&nbsp;?</em>' }[type]}</p></div>
-${qs.map((l, k) => `<section style="animation:inn .2s ${n2(A + k * Q)}s both${k < 3 ? `,out .15s ${n2(A + (k + 1) * Q - .15)}s forwards` : ''}">${pts(k)}${(estVF(l) ? corpsVF : corpsDuel)(l, A + k * Q)}</section>`).join('\n')}`, '');
+<div style="animation:out .15s ${n2(A - .15)}s forwards"><span class="niv">${mat} · ${c === 6 ? 'Terminale' : niv}</span>
+<p class="a in" style="top:610px;animation:out .15s 3.3s forwards"><span>As-tu vraiment</span><span style="animation:up .3s .95s both"><em>le niveau</em></span><span class="lvw" style="animation:pop .4s 1.25s both"><b class="lv${c === 6 ? ' long' : ''}">${niv}&nbsp;?</b></span></p>
+<div style="animation:out .15s 3.3s forwards"><span class="tag" style="animation:up .35s 1.75s both">${{ vf: '4 vrai ou faux', duel: '4 duels · A ou B&nbsp;?', mix: '4 pièges à éviter' }[type]}</span></div>
+<p class="a in" style="top:680px"><span style="animation:up .3s 3.45s both">Réponds en</span><span style="animation:up .3s 3.65s both"><em>5&nbsp;secondes.</em></span></p>
+<div class="t" style="top:1040px;animation:up .3s 3.55s both"><i style="animation:bar 1.5s 3.6s linear forwards"></i></div></div>
+${q4.map((l, k) => `<section style="animation:inn .2s ${n2(A + k * Q)}s both${k < 3 ? `,out .15s ${n2(A + (k + 1) * Q - .15)}s forwards` : ''}">${pts(k)}${(estVF(l) ? corpsVF : corpsDuel)(l, A + k * Q, R)}</section>`).join('\n')}`, '', [[`../audio/voix-intro-${code}.mp3`, .15]]);
 });
 ASTUCES.forEach(([nom, mat, niv, acc, tit, li], i) => {
   const j = i % 3 !== 0, A = 2.6, F = +(A + 1.2 + li.length * 1.6).toFixed(1), D = F + 3.4;
