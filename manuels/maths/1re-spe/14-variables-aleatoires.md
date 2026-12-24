@@ -349,7 +349,7 @@ On lance un dé équilibré à six faces. On gagne $6$ € si on obtient $6$, on
 1. Donner la loi de $X$.
 2. Calculer $P(X > 0)$.
 3. Calculer $E(X)$. Le jeu est-il équitable ?
-4. Calculer $V(X)$ et $\sigma(X)$.
+4. Calculer $V(X)$, puis $\sigma(X)$ arrondi au centième.
 5. L’organisateur double tous les gains et toutes les pertes, puis fait payer $1$ € de plus par partie. Le nouveau gain est $Y = 2X - 1$. Calculer $E(Y)$.
 
 ::: corrige

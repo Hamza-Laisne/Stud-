@@ -159,7 +159,7 @@ $RST$ est rectangle en $R$, avec $RS = 6$ cm et $ST = 9$ cm.
 #### Exercice Trouver l’erreur
 $ABC$ est rectangle en $A$, avec $AB = 7$ cm et $\widehat{ABC} = 32°$. Emma écrit : « $BC = 7 \times \cos(32°) \approx 5{,}9$ cm. »
 1. Comment voit-on que son résultat est faux ?
-2. Corriger son calcul.
+2. Corriger son calcul. Arrondir au dixième.
 
 ::: corrige
 1. $[BC]$ est l’hypoténuse : elle doit être plus longue que $[AB]$, qui mesure $7$ cm.

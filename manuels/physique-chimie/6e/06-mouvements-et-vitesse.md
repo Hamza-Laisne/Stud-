@@ -363,6 +363,6 @@ Pendant un orage, on voit l’éclair presque tout de suite, mais on entend le t
 2. Cinq minutes plus tard, elle ne compte que $3$ s. L’orage s’approche-t-il ou s’éloigne-t-il ? De combien ?
 
 ::: corrige
-1. $6 \times 340 = 2\,040$ m, soit environ $2$ km.
-2. $3 \times 340 = 1\,020$ m. L’orage s’est approché de $2\,040 - 1\,020 = 1\,020$ m, soit environ $1$ km.
+1. $6 \times 340 = 2\,040$ m, soit $2{,}04$ km (environ $2$ km).
+2. $3 \times 340 = 1\,020$ m. L’orage s’est approché de $2\,040 - 1\,020 = 1\,020$ m, soit $1{,}02$ km (environ $1$ km).
 :::

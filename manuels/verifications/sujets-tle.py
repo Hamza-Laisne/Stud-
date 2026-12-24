@@ -153,4 +153,49 @@ f = lambda x: (3 * x - 1) * exp(-x) + 2; fs = (3 * X - 1) * sexp(-X) + 2; simp('
 v('12.3.2', quad(lambda x: (2 * x + 1) * mpmath.cos(x), 0, pi), -4); v('12.3.3', [k / 100 for k in range(701, 1500) if log(2 * (k / 100)**2 - 6 * k / 100 - 56) >= log(4 * k / 100 - 8) - 1e-12][0], 8); g = lambda u, i: 3 * u / (5 * u + 3); v('v_n', 2 / suite(1, g, 5) - 2 / suite(1, g, 4), 10/3); arr('0,978', 1 - 500 / 22500, .978, 3)
 R, S_, T_, A, n_ = (1, 0, 6), (1, 3, 2), (3.5, 7, 5), (-2.5, 8, 4.5), (-10, 4, 3); v('12.4', all(P(n_, -8, K) for K in (R, S_, T_)), True); v('A', dot(n_, A) - 8, 62.5); v('H', proj(A, n_, -8), (2.5, 6, 3)); v('rect', dot(V(S_, R), V(S_, T_)), 0); v('vol', vol(A, R, S_, T_), 625/24); v('aire', aire(R, S_, T_), 25 * sqrt(5) / 4)
 M = lambda s: (-4.5 + s, 4 - 4 * s, 5.5 - 2 * s); v('AM²', [no(V(A, M(s)))**2 for s in (0, 1, -2)], [21 * s * s + 24 * s + 21 for s in (0, 1, -2)]); v('M', M(-4/7), (-71/14, 44/7, 93/14))
+# ---- 13. Centres étrangers, jour 2
+A, B, C, H = (1, 0, 3), (2, 1, -1), (1, 1, 1), (0, 2, 1); n_ = (4, 4, 2); v('13.1', all(P(n_, -10, K) for K in (A, B, C, H)), True); v('BAH', degrees(acos(dot(V(A, B), V(A, H)) / no(V(A, B)) / no(V(A, H)))), 45); v('S', (P(n_, -10 - dot(n_, (4, 6, 3)) + 10, (4, 6, 3)), no(V(H, (4, 6, 3)))) == (True, 6.0), True)
+pr = .21 * .7 + .46**2 + .33 * .15; v('13.2', (.46**2, pr), (.2116, .4081)); arr('M∩R', .2116, .212, 3); arr('S|R', .33 * .15 / pr, .121, 3); arr('X≥50', 1 - cdf(100, .41, 49), .043, 3); v('V', 100 * .41 * .59, 24.19); arr('Y', 1 - 24.19 / 2400, .9899, 4)
+f = lambda x: log(3 * x * x + 2 * x); g = lambda x: f(x) - x; al = brentq(g, 2, 10); arr('13.3 α', al, 4.05, 2); arr('g(2)', g(2), .77, 2); arr('g(4,045)', g(4.045), .001, 3); arr('g(4,05)', g(4.05), -.002, 3); a, b, k = 2, 10, 0
+while b - a > .01: a, b, k = f(a), f(b), k + 1
+v('algo', k, 9); arr('a9', a, 4.044, 3); arr('b9', b, 4.05, 3)
+f = lambda x: (x * x - 3 * x + 2) * exp(-x); fs = (X**2 - 3 * X + 2) * sexp(-X); simp('13.4 E', diff(fs, X) + fs - (2 * X - 3) * sexp(-X)); simp('f\'', diff(fs, X) - (-X**2 + 5 * X - 5) * sexp(-X)); simp('f"', diff(fs, X, 2) - (X**2 - 7 * X + 10) * sexp(-X)); simp('ordonnée', fs - X * diff(fs, X) - (X**3 - 4 * X**2 + 2 * X + 2) * sexp(-X)); v('I', quad(lambda x: (x * x - 3 * x + 2) * mpmath.exp(-x), 0, 1), 1 - 1 / e)
+p3 = lambda a: a**3 - 4 * a * a + 2 * a + 2; rr = [brentq(p3, a, b) for a, b in ((-2, 0), (.3, 2.3), (2.4, 9))]
+for a, b in zip(rr, (-.48, 1.31, 3.17)): arr('racine', a, b, 2)
+arr('T', f(rr[0]) / rr[0], -12.4, 1); arr('T', f(rr[1]) / rr[1], -.04, 2); arr('T', f(rr[2]) / rr[2], .03, 2); arr('P(a1)', p3((4 - sqrt(10)) / 3), 2.27, 2); arr('P(a2)', p3((4 + sqrt(10)) / 3), -2.42, 2)
+
+# ---- 14. Asie, jour 2
+f = lambda u, i=0: (u - 2) / (2 * u - 3); v('14.1', [suite(F(0), f, k) for k in range(8)], [F(2 * k, 2 * k + 1) for k in range(8)]); v('seuil', seuil(0, f, lambda u: not u < 1 - .0001), 5000); simp('f\'', diff((X - 2) / (2 * X - 3), X) - 1 / (2 * X - 3)**2)
+arr('14.2', bi(16, .492, 5), .073, 3); arr('X≥6', 1 - cdf(16, .492, 5), .883, 3); v('E', 16 * .492, 7.872); f = lambda x: 3 * x * x - 2 * x**3; v('f(,8)', f(.8), .896); arr('f(,81)', f(.81), .905, 3); v('Y≥2', bi(3, .7, 2) + bi(3, .7, 3), f(.7))
+A, B, C, E = (1, 2, 3), (-1, 3, 1), (2, 1, 6), (3, -2, -1); n_ = (1, 4, 1); v('14.3', all(P(n_, -12, K) for K in (A, B, C)), True); v('H', proj(E, n_, -12), (4, 2, 0)); v('cos', dot(V(A, B), V(A, C)) / no(V(A, B)) / no(V(A, C)), -3 * sqrt(11) / 11); v('aire', aire(A, B, C), 3 * s2 / 2); v('vol', vol(A, B, C, E), 3)
+simp('14.4', diff((3 - X / 2)**5, X, 2) - 5 * (3 - X / 2)**3); v('jetons', (comb(32, 5), comb(28, 5), comb(32, 5) - comb(28, 5)), (201376, 98280, 103096)); v('P_B', (3/5 * .3) / (.1 + 3/5 * .3), 9/14); h = sexp(-X) * ssin(X); simp('E', diff(h, X) + h - sexp(-X) * scos(X))
+
+# ---- 15. Polynésie, jour 2
+v('15.1', (.4 * .3375, .6 * .5425, .135 + .3255), (.135, .3255, .4605)); arr('P_I(F)', .135 / .4605, .293, 3); arr('28,3', log(.01) / log(.85), 28.3, 1); v('n', next(k for k in range(999) if 1 - .85**k >= .99), 29); arr('X≥8', 1 - cdf(29, .15, 7), .059, 3); v('S', 1912.5 / 250**2, .0306)
+f = lambda x, i=0: log(8 * x**3 - 1); g = lambda x: f(x) - x; simp('15.2', 24 * X**2 / (8 * X**3 - 1) - 24 * X**2 / ((2 * X - 1) * (4 * X**2 + 2 * X + 1))); arr('f(4)', f(4), 6.24, 2); arr('f(10)', f(10), 8.99, 2); arr('g(4)', g(4), 2.24, 2); arr('g(10)', g(10), -1.01, 2); arr('8,499', g(8.499), .0001, 4); arr('8,5', g(8.5), -.0006, 4); arr('u1', f(5), 6.9, 1); v('alpha', seuil(5, f, lambda u: not u < 8.499), 11); v('borne', suite(5, f, 300) < 8.5, True)
+A, B, C, H, E = (-1, 1, 1), (1, -6, -1), (-5, 2, 3), (-2, 1, 0), (-3, -5, 1); n_ = (6, -2, 13); v('15.3', all(P(n_, -5, K) for K in (A, B, C, E)), True); v('perp', (dot(n_, (8, -2, -4)), dot(V(A, H), (1, 6, -1))), (0, 0)); v('AH', (no(V(A, H)), no(V(H, E)), aire(A, H, E)), (s2, sqrt(38), sqrt(19)))
+simp('15.4', diff(X * sexp(X**2), X, 2) - 2 * X * (2 * X**2 + 3) * sexp(X**2)); v('groupes', comb(24, 8) * comb(16, 8), factorial(24) // factorial(8)**3); v('aire', quad(lambda x: -x * x + 3 * x, 0, 3), 4.5)
+
+# ---- 16. Antilles-Guyane, jour 2
+v('16.1', .96 * .94 + .04 * .35, .9164); arr('P_A2', .014 / .9164, .0153, 4); arr('X=4', bi(50, .04, 4), .09, 2); arr('X≥1', 1 - .96**50, .87, 2); v('V', (50 * .04 * .96, 1.92 / 25, .0768 / 25), (1.92, .0768, .003072)); v('lim', suite(.96, lambda p, i: .59 * p + .35, 200), 35/41); v('p2', .59 * .96 + .35, .9164)
+A, B, C, E, H, L_ = (0, 0, 0), (4.5, 0, 0), (2.25, 3, 0), (1.5, 1, 3), (1.5, 1, 0), (-2.5, -2, 0); n_ = (4, 3, 3); v('16.2', (no(V(C, A)), no(V(C, B)), aire(A, B, C), vol(A, B, C, E)), (3.75, 3.75, 6.75, 6.75)); v('BCD', all(P(n_, -18, K) for K in (B, C, E)), True); v('DL', V(E, L_), (-4, -3, -3)); arr('LDH', degrees(acos(dot(V(E, L_), V(E, H)) / no(V(E, L_)) / no(V(E, H)))), 59.04, 2)
+v('16.3', exp(-2 * log(2)), .25); fs = 2 * X - sexp(3 * X); simp('E2', diff(fs, X) - 3 * fs - 2 + 6 * X)
+f = lambda x: 1 - x + 2 * (1 + log(x)) / x; arr('16.4 zéro', brentq(f, .2, 1), .3, 1); arr('zéro', brentq(f, 1, 3), 2.5, 1); fs = 1 - X + (1 + sln(X)) / X; simp('f1\'', diff(fs, X) + 1 + sln(X) / X**2); simp('f1"', diff(fs, X, 2) - (2 * sln(X) - 1) / X**3); d = lambda x: -1 - log(x) / x**2; v('min', d(sqrt(e)), -1 - 1 / (2 * e)); arr('α', brentq(d, .4, 1.6), .653, 3); u = .5
+while d(u) > 0: u += .01
+arr('prog', u, .66, 2); kk = (e - 1)**2 / 3; arr('k', kk, .98, 2); v('moyenne', quad(lambda x: 1 - x + kk * (1 + mpmath.log(x)) / x, 1, e), 0)
+
+# ---- 17. Amérique du Sud, jour 2
+Z = [10 * a + b for a in range(10) for b in range(10) if a != b]; v('17.1', (len(Z), sum(z // 10 <= 5 and z % 10 <= 5 for z in Z), sum(max(z // 10, z % 10) >= 8 for z in Z)), (90, 30, 34)); v('E(Z)', V2(Z, [1/90] * 90)[0], 49.5); arr('V(Z)', V2(Z, [1/90] * 90)[1], 815, 0); v('X=2', bi(5, 1/3, 2), 80/243); arr('X=2', 80/243, .329, 3); arr('11,4', log(.01) / log(2/3), 11.4, 1); v('n', next(k for k in range(1, 99) if 1 - (2/3)**k >= .99), 12); v('BT', 815 / 1600, .509375)
+f = lambda u, i=0: log(3 + exp(u)); v('17.2', [suite(0, f, k) for k in range(6)], [log(1 + 3 * k) for k in range(6)]); f = lambda u, i=0: log(3 + exp(u)) - 1; v('u2', suite(0, f, 2), log(3 + 4 / e) - 1); arr('u1', f(0), .39, 2); arr('f(1)', f(1), .74, 2); v('ℓ', suite(0, f, 200), log(3 / (e - 1)))
+f = lambda t: 800 / (1 + 7 * exp(-.3 * t)); K = Q(3, 10); fs = 800 / (1 + 7 * sexp(-K * X)); simp('17.3', diff(fs, X) - 1680 * sexp(-K * X) / (1 + 7 * sexp(-K * X))**2); simp('f"', diff(fs, X, 2) - 504 * sexp(-K * X) * (7 * sexp(-K * X) - 1) / (1 + 7 * sexp(-K * X))**3); v('f=500', f((log(35) - log(3)) / .3), 500); arr('8,2', (log(35) - log(3)) / .3, 8.2, 1); aa = quad(lambda t: 800 / (1 + 7 * mpmath.exp(-.3 * t)), 0, 10); v('int', aa, 8000/3 * log((exp(3) + 7) / 8), 1e-6); arr('moy', aa / 10, 325, 0); arr('6,5', 10/3 * log(7), 6.5, 1)
+v('17.4', vol((6, 6, 0), (6, 3, 0), (3, 6, 0), (6, 6, 6)), 9); v('K', P((1, -2, 3), 4, (5, 3, -1)), True); v('RS', V((2, -1, 3), (4, 2, 2)), (2, 3, -1)); v('D//Q', (dot((2, -1, 3), (2, 7, 1)), dot((2, -1, 3), (-4, 6, 3)) - 5), (0, -10)); M_, N_, P_ = (0, 1, 2), (3, 0, 2), (3, 1, 0); arr('MNP', degrees(acos(dot(V(N_, M_), V(N_, P_)) / no(V(N_, M_)) / no(V(N_, P_)))), 81.9, 1)
+
+# ---- 18. Nouvelle-Calédonie, jour 2
+v('18.1', (.6 * .18, .12 - .108, .012 / .4, .18 / .03), (.108, .012, .03, 6)); arr('X≥2', 1 - cdf(20, .12, 1), .711, 3); arr('54,04', log(.001) / log(.88), 54.04, 2); v('n', next(k for k in range(1, 99) if 1 - .88**k >= .999), 55); v('C', (sqrt(10000), 10000 / 200**2), (100, .25))
+A, B, E_, D_ = (1, 0, 1), (2, 2, 3), (3, 2, 1), (1, 1, 3); l = lambda t: (4 * t - 3, 5 * t - 5, t + 1); v('18.2', l(1), (1, 0, 2)); v('F', l(1.5), (3, 2.5, 2.5)); v('ABDE', all(P((2, -2, 1), -3, K) for K in (A, B, D_, E_)), True); O_, H = (1.5, 1.5, 1.5), (1.5, 1, 2); v('H', (no(V(O_, H)), dot(V(O_, H), V(A, B))), (s2 / 2, 0)); v('mil', milieu(A, B), H)
+from itertools import permutations
+v('18.3', len(set(permutations('AABCDE'))), 360); f = 20 * (1 - sexp(-X / 5)); simp('E', diff(f, X) + f / 5 - 4); v('u', suite(0, lambda u, i: .75 * u + 2, 200), 8); v('I', [quad(lambda x: x * mpmath.cos(x), -a, a) for a in (1, 2.5)], (0, 0))
+f = lambda x: log(1 + exp(x)); fs = sln(1 + sexp(X)); simp('18.4', diff(fs, X, 2) - sexp(X) / (1 + sexp(X))**2); arr('f(-4,6)', f(-4.6), .010002, 6); arr('f(-4,7)', f(-4.7), .0091, 4); x_, y_ = 0, log(2)
+while y_ >= .01: x_ = x_ - .1; y_ = f(x_)
+v('seuil', x_, -4.7); v('affiché', str(x_), '-4.699999999999999')
 print(f'{ok + ko} vérifications : {ok} justes, {ko} écarts')

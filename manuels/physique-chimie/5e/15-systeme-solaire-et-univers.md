@@ -344,12 +344,12 @@ En $1995$, deux astronomes suisses découvrent la planète « $51$ Pegasi b ». 
 
 #### Exercice Défi : un voyage vers Proxima {Approfondissement}
 Une sonde spatiale s’éloigne du Soleil à $17$ km/s. L’étoile Proxima est à $4{,}2$ al. La lumière parcourt $300\,000$ km en une seconde.
-1. Combien de fois la lumière est-elle plus rapide que la sonde ? Arrondir au millier.
-2. En déduire la durée d’un voyage de la sonde jusqu’à Proxima, en années.
+1. Combien de fois la lumière est-elle plus rapide que la sonde ? Arrondir à la centaine.
+2. En déduire la durée d’un voyage de la sonde jusqu’à Proxima, en années. Arrondir au millier.
 3. Que peut-on en penser ?
 
 ::: corrige
-1. $300\,000 \div 17 \approx 17\,647$ : environ $18\,000$ fois.
-2. La lumière met $4{,}2$ ans. La sonde met environ $18\,000$ fois plus de temps : $4{,}2 \times 18\,000 = 75\,600$, soit environ $76\,000$ ans.
+1. $300\,000 \div 17 \approx 17\,647$ : environ $17\,600$ fois.
+2. La lumière met $4{,}2$ ans. La sonde met environ $17\,600$ fois plus de temps : $4{,}2 \times 17\,600 = 73\,920$, soit environ $74\,000$ ans.
 3. Un tel voyage est impossible avec nos moyens actuels : il faudrait des milliers de générations.
 :::
