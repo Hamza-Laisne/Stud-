@@ -28,9 +28,6 @@ const { VF2, DUEL, ASTUCES, PARENTS2 } = require('./courtes-serie2');
 const { VF3, DUEL3 } = require('./courtes-serie3');
 VF3.forEach((l, i) => { l[0] = `${77 + i}-${l[0]}`; }); DUEL3.forEach((l, i) => { l[0] = `${117 + i}-${l[0]}`; });
 VF2.push(...VF3); DUEL.push(...DUEL3); VF.push(...VF2); PARENTS.push(...PARENTS2.map((p) => [p[0], p[1], p[2], p[3], '', p[5]]));
-// Phrase de fin : une vidéo sur quatre seulement, jamais deux fois la même à la suite. Les autres finissent sur l’explication.
-const FINS = ['<em>Envoie-la</em> à ta classe.', 'Et toi, <em>tu avais bon&nbsp;?</em>', '<em>À garder</em> pour ton contrôle.', 'Tu connais quelqu’un qui <em>se trompe&nbsp;?</em>', '<em>Pose la question</em> à table ce soir.'];
-const finV = (i, R, st = '') => (i % 4 !== 1 ? '' : `<p class="a fin" style="${st}animation:up .4s ${R + 4.6}s both">${FINS[(i >> 2) % FINS.length]}</p>`);
 const PL = [[900, 150, 210, 12], [150, 1730, 290, -12], [560, 1820, 165, 9], [900, 1690, 260, -8], [1000, 400, 150, 14]];
 const decor = (i, pc, j) => { const l = pc ? ['fiole', 'atome', 'eclair', 'regle', 'fois', 'egal'] : ['pi', 'equerre', 'racine', 'rapporteur', 'divise', 'fois', 'regle']; return `<svg class="signes" viewBox="0 0 1080 1920" fill="none" stroke="${j ? '#F2B21C' : '#FFE9B0'}" stroke-linecap="round" stroke-linejoin="round">${PL.map(([x, y, T, r], k) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${T / 100}) translate(-50 -50)" stroke-width="${T > 200 ? 8 : 11}">${SIGNES[l[(k + i) % l.length]]}</g>`).join('')}</svg>`; };
 const CSS = `*{box-sizing:border-box;margin:0;padding:0}html,body{width:1080px;height:1920px;overflow:hidden}body{color:var(--ink);font-family:var(--font-body);position:relative;-webkit-font-smoothing:antialiased}
@@ -66,8 +63,7 @@ VF.forEach((ligne, i) => {
 <div class="a vf" style="animation:out .15s ${R - .15}s forwards"><span style="animation:pop .4s .6s both">Vrai</span><span style="animation:pop .4s .8s both">ou faux&nbsp;?</span></div>
 <div class="t" style="animation:out .15s ${R - .15}s forwards"><i style="animation:bar 4s 1.2s linear forwards"></i></div>
 <span class="ver ${vrai ? 'oui' : 'non'}" style="animation:tam .25s ${R}s both">${vrai ? 'VRAI' : 'FAUX'}</span>
-<div class="a car" style="animation:up .4s ${R + .7}s both"><b>${tit}</b><p>${ex}</p><p>${exe}</p></div>
-${finV(i, R)}`);
+<div class="a car" style="animation:up .4s ${R + .7}s both"><b>${tit}</b><p>${ex}</p><p>${exe}</p></div>`);
 });
 PARENTS.forEach(([nom, acc, tit, li, , prix], i) => {
   const j = i % 2 === 0, D = 15, A = 2.9, F = 10.6;
@@ -86,16 +82,14 @@ DUEL.forEach((l, i) => {
   html(nom, `A ou B · ${nom}`, D, 1.1, s, j, `${decor(i + 3, mat !== 'Maths', j)}${logo(j)}<span class="niv">${mat} · ${niv}</span>
 <p class="a qd">${qu}</p><div class="a duel">${ch(a, 0)}${ch(b, 1)}</div>
 <div class="t" style="top:1300px;animation:out .15s ${R - .15}s forwards"><i style="animation:bar 4s 1.2s linear forwards"></i></div>
-<div class="a car cd" style="animation:up .4s ${R + .7}s both"><b>${tit}</b><p>${ex}</p><p>${exe}</p></div>
-${finV(i + 2, R, 'top:1600px;')}`);
+<div class="a car cd" style="animation:up .4s ${R + .7}s both"><b>${tit}</b><p>${ex}</p><p>${exe}</p></div>`);
 });
 ASTUCES.forEach(([nom, mat, niv, acc, tit, li], i) => {
   const j = i % 3 !== 0, A = 2.6, F = +(A + 1.2 + li.length * 1.6).toFixed(1), D = F + 3.4;
   const s = [[A - .1, 'whoosh', .8, 1.2], ...li.map((_, k) => [A + .5 + k * 1.6, 'pop', .8, 1 + k * .08]), [F, 'ding', .8, 1]];
   html(nom, `Astuce · ${nom}`, D, .5, s, j, `${decor(i + 1, mat === 'Physique', j)}${logo(j)}<span class="niv">${mat === 'Méthode' ? 'Méthode' : 'Astuce ' + (mat === 'Maths' ? 'maths' : 'physique')} · ${niv}</span>
 <p class="a ph" style="animation:out .15s ${A - .15}s forwards">${acc}</p>
-<div class="a li as"><h2 style="animation:up .35s ${A}s both">${ins(tit)}</h2>${li.map((t, k) => `<div style="animation:up .35s ${(A + .5 + k * 1.6).toFixed(2)}s both"><i>${k + 1}</i><span>${ins(t)}</span></div>`).join('')}</div>
-${i % 3 ? '' : `<p class="a fin" style="animation:up .4s ${F}s both"><em>À garder</em> pour ton contrôle.</p>`}`);
+<div class="a li as"><h2 style="animation:up .35s ${A}s both">${ins(tit)}</h2>${li.map((t, k) => `<div style="animation:up .35s ${(A + .5 + k * 1.6).toFixed(2)}s both"><i>${k + 1}</i><span>${ins(t)}</span></div>`).join('')}</div>`);
 });
 // Textes repris par pack-lancement.py pour les légendes
 const nu = (t) => t.replace(/<br>/g, ' ').replace(/<[^>]+>/g, '').replace(/&nbsp;/g, ' ');

@@ -71,7 +71,7 @@ VF = {1: ("(a + b)² = a² + b²", 'maths identitesremarquables'), 2: ("+ 20 % p
       8: ("−3² = 9", 'maths calculmental'), 9: ("√16 = 4 ou −4", 'maths seconde'), 10: ("L’eau bout toujours à 100 °C", 'chimie sciences'), 11: ("3,12 est plus grand que 3,9", 'maths 6eme'), 12: ("60 km/h à l’aller, 40 km/h au retour : 50 de moyenne", 'physiquechimie maths')}
 courts = {int(re.search(r'court-(\d+)', f)[1]): os.path.splitext(os.path.basename(f))[0] for f in glob.glob(f'{R}/videos/src/court-*.html')}
 for n, (ph, tg) in VF.items():
-    fin = ["Ta réponse en commentaire AVANT la fin de la vidéo 👇", "Réponds avant le verdict 👇", "Envoie à quelqu’un qui va se tromper 👇"][n % 3]
+    fin = ["Ta réponse en commentaire AVANT la fin de la vidéo 👇", "Réponds avant le verdict 👇", "À revoir la veille du contrôle 📌"][n % 3]
     pub(f'court-{n:02d}', f'Vrai ou faux : {ph}', f"{ph}. Vrai ou faux ?\n{fin}\n\n{COURT}", tg + ' vraioufaux revisions', 'élèves', v_medias(courts[n]), 'video')
 pub('court-13', 'Parents : 25 € de l’heure', f"Un prof de maths chez vous, 25 € de l’heure ? Oui, après crédit d’impôt immédiat. 👇\n\nPas d’avance, pas d’acompte, pas d’engagement : une facture en fin de mois, pour les séances faites.\n\nMaths et physique-chimie, de la 6e à la terminale, à Paris et dans toute l’Île-de-France.\n{TEL}", 'coursparticuliers creditdimpot parents soutienscolaire iledefrance', 'parents', v_medias(courts[13]), 'video')
 pub('court-14', 'Parents : « Alors, ce cours ? »', f"« Alors, ce cours ? — Bien. » Vous aussi, vous n’en saurez pas plus ? 😅\n\nAvec Stud+, vous recevez un compte rendu dans les 24 h après chaque séance.\n\n{PRIX}\n{TEL}", 'parents suiviscolaire coursparticuliers college iledefrance', 'parents', v_medias(courts[14]), 'video')
@@ -84,14 +84,14 @@ def tags_s2(x):
     m = {'Maths': 'maths', 'Physique': 'physiquechimie', 'Chimie': 'physiquechimie', 'Méthode': 'methode'}[x['mat']]
     n = x['niv']; niv = 'college' if n.startswith(('6e', '5e', 'Collège', '4e à 3e', '3e')) else 'lycee'
     return f"{m} {niv} {dict(vf='vraioufaux', duel='defi', astuce='astuce')[x['type']]} revisions"
-# Une légende sur deux n'appelle pas au commentaire, et la même phrase ne revient pas avant dix vidéos.
-VFIN = ['Réponds avant le verdict 👇', '', 'Envoie-la à quelqu’un qui va se tromper 😅', '', 'Tu en es sûr à combien de % ? 👇', '', 'À revoir la veille du contrôle 📌', '', 'Pose la question à table ce soir, tu vas rire.', '']
-DFIN = ['', 'Choisis avant la fin du chrono ⏱️', '', 'Ta réponse, sans calculatrice 👇', '', 'Fais le test avec un ami 😅', '', 'Tu as mis combien de secondes ? 👇']
+# Peu de légendes appellent à répondre : le reste s'arrête à la question.
+VFIN = ['Réponds avant le verdict 👇', '', '', 'Tu en es sûr à combien de % ? 👇', '', '', 'À revoir la veille du contrôle 📌', '', '', '']
+DFIN = ['', 'Choisis avant la fin du chrono ⏱️', '', '', '', 'Ta réponse, sans calculatrice 👇', '', '']
 for k, x in enumerate(S2):
     n = 'court-' + x['nom'].split('-')[0]; med = v_medias('court-' + x['nom']); t = x['texte'].rstrip('.')
     if x['type'] == 'vf': pub(n, f'Vrai ou faux : {t}', f"{t}. Vrai ou faux ?" + (f"\n{VFIN[k % 10]}" if VFIN[k % 10] else '') + f"\n\n{COURT}", tags_s2(x), 'élèves', med, 'video')
     elif x['type'] == 'duel': pub(n, f"{x['a']} ou {x['b'][0].lower() + x['b'][1:] if x['b'].startswith('Environ') else x['b']} ?", f"{t}\nA. {x['a']}\nB. {x['b']}\n\n" + (f"{DFIN[k % 8]}\n\n" if DFIN[k % 8] else '') + COURT, tags_s2(x), 'élèves', med, 'video')
-    elif x['type'] == 'astuce': pub(n, f'Astuce : {t}', f"{t}. 📌\nEnregistre la vidéo, et envoie-la à quelqu’un de ta classe.\n\n{COURT}", tags_s2(x), 'élèves', med, 'video')
+    elif x['type'] == 'astuce': pub(n, f'Astuce : {t}', f"{t}. 📌\nÀ garder pour le prochain contrôle.\n\n{COURT}", tags_s2(x), 'élèves', med, 'video')
     else:
         px = PRIX if x['prix'] == 25 else 'Cours de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 35 € de l’heure pour deux enfants, après crédit d’impôt immédiat.'
         pub(n, 'Parents : ' + t, f"{x['texte']}\n\n{px}\n{TEL}", 'parents coursparticuliers soutienscolaire college iledefrance', 'parents', med, 'video')
