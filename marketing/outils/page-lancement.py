@@ -9,7 +9,8 @@ def med(f):
     if c: n = c[0] + ('-couverture' if n.endswith('couverture') else ''.join(re.findall(r'-\d+$', n[len(c[0]):])) if c[1] == 'post' else '')
     assert VUS.setdefault(n + f[-4:], f) == f, (n, f, VUS[n + f[-4:]])
     if not os.path.exists(f'{R}/{f}'): MANQUE.append(f); return f'm/{n}' + ('.mp4' if f.endswith('.mp4') else '.jpg')
-    if f.endswith('.mp4'): shutil.copy(next(p for p in (f"{os.environ.get('LEGER', '')}/{n}.mp4", f'{R}/{f}') if os.path.exists(p)), f'{O}/m/{n}.mp4')  # LEGER : dossier de vidéos allégées (la page est limitée à 256 Mo)
+    if f.endswith('.mp4'):  # LEGER : dossier de vidéos allégées (la page est limitée à 256 Mo)
+        shutil.copy(next(p for p in (f"{os.environ.get('LEGER', '')}/{n}.mp4", f'{R}/{f}') if os.path.exists(p)), f'{O}/m/{n}.mp4')
         return f'm/{n}.mp4'
     Image.open(f'{R}/{f}').convert('RGB').save(f'{O}/m/{n}.jpg', quality=90, subsampling=0, optimize=True); return f'm/{n}.jpg'
 D = json.load(open(f'{R}/lancement/publications.json'))
