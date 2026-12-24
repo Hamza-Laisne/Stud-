@@ -17,7 +17,8 @@ URL = f"https://{DOMAINE}/"
 
 PAGES = ["index.html", "mentions-legales.html", "404.html"]
 IMAGES = ["video-01-defis-5e.webp", "video-01-defis-5e.mp4", "video-02-defis-4e.webp",
-          "video-07-defis-tle.webp", "video-12-pc-tle.webp", "og-stud-plus.png"]
+          "video-07-defis-tle.webp", "video-12-pc-tle.webp", "og-stud-plus.png",
+          "couverture-jaune.png", "couverture-bleue.png"]
 LOGOS = ["logo-stud-plus.svg", "logo-stud-plus-sur-jaune.svg", "icone-stud-plus.svg"]
 ICONES = ["favicon.png", "apple-touch-icon.png", "icon-512.png"]
 POLICES = ["bricolage-latin.woff2", "bricolage-latin-ext.woff2", "inter-latin.woff2", "inter-latin-ext.woff2", "caveat-latin.woff2"]
