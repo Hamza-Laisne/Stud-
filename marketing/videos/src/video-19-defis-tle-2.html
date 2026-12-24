@@ -35,7 +35,7 @@ body{--blue:#0A0F1F;--blue-700:#0A0F1F;background:var(--yellow);color:var(--ink)
 .lab{position:absolute;left:80px;width:860px;top:495px;font:700 56px/1.15 var(--font-display);letter-spacing:-.02em}
 .slot{position:relative;display:inline-block}
 .q{color:var(--blue-700)}
-sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
+sup{font-size:.58em;vertical-align:.7em;line-height:0;letter-spacing:0}sub{font-size:.58em;vertical-align:-.3em;line-height:0;letter-spacing:0}
 .ans{position:absolute;left:0;top:0;color:var(--mint-700);opacity:0}
 .ch{position:absolute;left:80px;top:824px;display:flex;flex-direction:column;gap:24px}.ch .st{transform-origin:left center}
 .tlab{position:absolute;left:80px;top:1340px;font:800 48px var(--font-display)}
@@ -107,7 +107,7 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
   <span class="tlab" style="animation:up .3s 6.90s both, out .2s 11.70s forwards">Réponds en 5 secondes&nbsp;!</span>
   <div class="timer" style="animation:up .3s 6.90s both, out .2s 11.70s forwards"><i style="animation:bar 5s 6.90s linear forwards"></i></div>
   <div class="count"><span style="animation:tick 1s 6.90s both">5</span><span style="animation:tick 1s 7.90s both">4</span><span style="animation:tick 1s 8.90s both">3</span><span style="animation:tick 1s 9.90s both">2</span><span style="animation:tick 1s 10.90s both">1</span></div>
-  <div class="why" style="animation:up .5s 12.30s both"><b>ln(8) = ln(2³) = 3 ln(2).</b><br>On simplifie : 3.<small>Ce n’est pas ln(8/2).</small></div>
+  <div class="why" style="animation:up .5s 12.30s both"><b>ln(8) = ln(2<sup>3</sup>) = 3 ln(2).</b><br>On simplifie : 3.<small>Ce n’est pas ln(8/2).</small></div>
 </section>
 <section class="seg" style="animation:show .01s 16.70s both, hide .25s 28.05s forwards">
   <div class="prog"><span class="done">1</span><span class="on">2</span><span class="">3</span><span class="">4</span></div>

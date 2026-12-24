@@ -35,7 +35,7 @@ body{--blue:#0A0F1F;--blue-700:#0A0F1F;background:var(--yellow);color:var(--ink)
 .lab{position:absolute;left:80px;width:860px;top:495px;font:700 56px/1.15 var(--font-display);letter-spacing:-.02em}
 .slot{position:relative;display:inline-block}
 .q{color:var(--blue-700)}
-sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
+sup{font-size:.58em;vertical-align:.7em;line-height:0;letter-spacing:0}sub{font-size:.58em;vertical-align:-.3em;line-height:0;letter-spacing:0}
 .ans{position:absolute;left:0;top:0;color:var(--mint-700);opacity:0}
 .ch{position:absolute;left:80px;top:824px;display:flex;flex-direction:column;gap:24px}.ch .st{transform-origin:left center}
 .tlab{position:absolute;left:80px;top:1340px;font:800 48px var(--font-display)}
@@ -127,7 +127,7 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
   <span class="tlab" style="animation:up .3s 30.10s both, out .2s 34.90s forwards">Réponds en 5 secondes&nbsp;!</span>
   <div class="timer" style="animation:up .3s 30.10s both, out .2s 34.90s forwards"><i style="animation:bar 5s 30.10s linear forwards"></i></div>
   <div class="count"><span style="animation:tick 1s 30.10s both">5</span><span style="animation:tick 1s 31.10s both">4</span><span style="animation:tick 1s 32.10s both">3</span><span style="animation:tick 1s 33.10s both">2</span><span style="animation:tick 1s 34.10s both">1</span></div>
-  <div class="why" style="animation:up .5s 35.50s both"><b>E<sub>c</sub> = ½ × m × v².</b><br>0,5 × 1 000 × 20² = 200 000 J = 200 kJ.<small>Sans le ½, on trouve 400 kJ.</small></div>
+  <div class="why" style="animation:up .5s 35.50s both"><b>E<sub>c</sub> = ½ × m × v<sup>2</sup>.</b><br>0,5 × 1 000 × 20<sup>2</sup> = 200 000 J = 200 kJ.<small>Sans le ½, on trouve 400 kJ.</small></div>
 </section>
 <section class="seg" style="animation:show .01s 39.90s both, hide .25s 51.25s forwards">
   <div class="prog"><span class="done">1</span><span class="done">2</span><span class="done">3</span><span class="on">4</span><span class="dur" style="animation:popr .5s 40.10s both">Le plus dur</span></div>

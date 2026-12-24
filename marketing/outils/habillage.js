@@ -37,6 +37,7 @@ const CSS = `
 .canvas.bg-yellow .price b,.canvas.bg-yellow .price .per{color:#FFC531!important}
 .canvas .swipe,.canvas .save{background:#0A0F1F!important;color:#fff!important}
 .canvas .pill{background:#0A0F1F!important;color:#FFC531!important;border:0!important}
+.canvas .exp{font:inherit;font-size:.58em;line-height:0;letter-spacing:0;color:inherit}.canvas sup.exp{vertical-align:.68em}.canvas sub.exp{vertical-align:-.3em}
 .canvas .lvl{background:#fff}
 .canvas .verdict{color:#D93A2B!important;background:#fff}.canvas .verdict.yes{color:#0B7A5C!important}
 `;
@@ -45,6 +46,17 @@ const CSS = `
 function dansLaPage({ SIGNES, listes, CSS, graine, fond }) {
   const st = document.createElement('style'); st.textContent = CSS; document.body.appendChild(st);
   const c = document.querySelector('.canvas');
+  const EX = { '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9', '⁺': '+', '⁻': '−', 'ⁿ': 'n', 'ˣ': 'x' }, IN = { '₀': '0', '₁': '1', '₂': '2', '₃': '3', '₄': '4', 'ₙ': 'n' };
+  const w = document.createTreeWalker(c, NodeFilter.SHOW_TEXT), T = [];
+  while (w.nextNode()) if (/[⁰¹²³⁴-⁹⁺⁻ⁿˣ₀-₄ₙ]/.test(w.currentNode.data) && !w.currentNode.parentElement.closest('svg,sup,sub')) T.push(w.currentNode);
+  for (const n of T) {
+    const s = document.createElement('span'); s.className = 'k'; s.style.cssText = 'all:unset;display:inline';
+    for (const m of n.data.split(/([⁰¹²³⁴-⁹⁺⁻ⁿˣ]+|[₀-₄ₙ]+)/)) {
+      const t = EX[m[0]] ? 'sup' : IN[m[0]] ? 'sub' : 0;
+      if (t) { const e = document.createElement(t); e.className = 'exp'; e.textContent = [...m].map((x) => EX[x] || IN[x]).join(''); s.append(e); } else if (m) s.append(m);
+    }
+    n.replaceWith(...s.childNodes);
+  }
   c.classList.remove('bg-blue', 'bg-coral', 'bg-dark', 'bg-yellow', 'bg-paper');
   c.classList.add('bg-' + fond);
   const logo = c.querySelector('.head img');
@@ -126,4 +138,10 @@ async function habiller(page, nom, fondImpose) {
   await page.waitForTimeout(80);
   return r;
 }
-module.exports = { habiller, SIGNES, MATHS, PHYSIQUE, MIXTE };
+// Exposants et indices : les caractères ⁰¹²… viennent de polices différentes selon le chiffre (taille et hauteur inégales).
+// On les remplace par de vrais <sup>/<sub>, dessinés dans la police du texte. Ni scripts, ni styles, ni titre, ni SVG.
+const HAUT = '⁰¹²³⁴⁵⁶⁷⁸⁹⁺⁻ⁿˣᵘᵃ', HAUT_ = '0123456789+−nxua', BAS = '₀₁₂₃₄₅₆₇₈₉ₙ', BAS_ = '0123456789n';
+const expo = (t) => t.replace(new RegExp(`[${HAUT}]+`, 'g'), (m) => `<sup>${[...m].map((c) => HAUT_[HAUT.indexOf(c)]).join('')}</sup>`)
+  .replace(new RegExp(`[${BAS}]+`, 'g'), (m) => `<sub>${[...m].map((c) => BAS_[BAS.indexOf(c)]).join('')}</sub>`);
+const exposants = (h) => h.split(/(<(script|style|title|svg)\b[\s\S]*?<\/\2>)/).map((x, i) => (i % 3 === 2 ? '' : i % 3 ? x : x.split(/(<[a-z!\/][^>]*>)/i).map((y, k) => (k % 2 ? y : expo(y))).join(''))).join('');
+module.exports = { exposants, habiller, SIGNES, MATHS, PHYSIQUE, MIXTE };

@@ -324,7 +324,7 @@ SERIE3.forEach(([code, mat, q], i) => VIDEOS.push({
 }));
 // Style validé : jaune et blanc en alternance, signes ton sur ton.
 VIDEOS.forEach((v, i) => { v.fond = i % 3 === 2 ? 'paper' : 'yellow'; v.pc = /-pc-/.test(v.nom); v.rang = i; });
-const { SIGNES } = require('./habillage');
+const { SIGNES, exposants } = require('./habillage');
 const PLACES = [[900, 150, 210, 12], [150, 1700, 300, -12], [560, 1810, 170, 9], [900, 1660, 270, -8], [1010, 1215, 170, 14]];
 function decor(v) {
   const l = v.pc ? ['fiole', 'atome', 'eclair', 'regle', 'fois', 'egal'] : ['racine', 'rapporteur', 'pi', 'equerre', 'divise', 'regle', 'fois'];
@@ -431,7 +431,7 @@ body{--blue:#0A0F1F;--blue-700:#0A0F1F;background:var(--yellow);color:var(--ink)
 .lab{position:absolute;left:80px;width:860px;top:495px;font:700 56px/1.15 var(--font-display);letter-spacing:-.02em}
 .slot{position:relative;display:inline-block}
 .q{color:var(--blue-700)}
-sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
+sup{font-size:.58em;vertical-align:.7em;line-height:0;letter-spacing:0}sub{font-size:.58em;vertical-align:-.3em;line-height:0;letter-spacing:0}
 .ans{position:absolute;left:0;top:0;color:var(--mint-700);opacity:0}
 .ch{position:absolute;left:80px;top:824px;display:flex;flex-direction:column;gap:24px}.ch .st{transform-origin:left center}
 .tlab{position:absolute;left:80px;top:1340px;font:800 48px var(--font-display)}
@@ -504,6 +504,6 @@ ${segs}
 }
 
 if (require.main === module) for (const v of VIDEOS) {
-  fs.writeFileSync(path.join(SRC, v.nom + '.html'), page(v));
+  fs.writeFileSync(path.join(SRC, v.nom + '.html'), exposants(page(v)));
   console.log('HTML : marketing/videos/src/' + v.nom + '.html');
 }

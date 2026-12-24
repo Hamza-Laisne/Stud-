@@ -35,7 +35,7 @@ body{--blue:#0A0F1F;--blue-700:#0A0F1F;background:var(--yellow);color:var(--ink)
 .lab{position:absolute;left:80px;width:860px;top:495px;font:700 56px/1.15 var(--font-display);letter-spacing:-.02em}
 .slot{position:relative;display:inline-block}
 .q{color:var(--blue-700)}
-sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
+sup{font-size:.58em;vertical-align:.7em;line-height:0;letter-spacing:0}sub{font-size:.58em;vertical-align:-.3em;line-height:0;letter-spacing:0}
 .ans{position:absolute;left:0;top:0;color:var(--mint-700);opacity:0}
 .ch{position:absolute;left:80px;top:824px;display:flex;flex-direction:column;gap:24px}.ch .st{transform-origin:left center}
 .tlab{position:absolute;left:80px;top:1340px;font:800 48px var(--font-display)}
@@ -89,7 +89,7 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
 </script>
 <div class="halo"></div>
 <svg class="signes" viewBox="0 0 1080 1920" fill="none" stroke="#FFE9B0" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(900 150) rotate(12) scale(2.1) translate(-50 -50)" stroke-width="8"><path d="M20 20 80 80M80 20 20 80"/></g><g transform="translate(150 1700) rotate(-12) scale(3) translate(-50 -50)" stroke-width="8"><path d="M8 54 24 50 42 84 62 14H98"/></g><g transform="translate(560 1810) rotate(9) scale(1.7) translate(-50 -50)" stroke-width="11"><path d="M2 74a48 48 0 0 1 96 0zM50 26v12M20 42l8 7M80 42l-8 7"/></g><g transform="translate(900 1660) rotate(-8) scale(2.7) translate(-50 -50)" stroke-width="8"><path d="M12 24H88M34 24V80M66 24V70Q66 82 80 80"/></g><g transform="translate(1010 1215) rotate(14) scale(1.7) translate(-50 -50)" stroke-width="11"><path d="M12 88V12L88 88zM32 68V56L44 68z"/></g></svg>
-<section class="cov"><span class="covn">Maths · 1<sup>re</sup></span><p class="covh"><em>Tu hésites&nbsp;?</em></p><p class="covl">x² + 2x + 5 = 0. Combien de solutions réelles&nbsp;?</p><p class="covq">Solutions&nbsp;=&nbsp;?</p><div class="covc"><span class="st"><b>A</b><span>0</span></span><span class="st"><b>B</b><span>1</span></span><span class="st"><b>C</b><span>2</span></span></div></section>
+<section class="cov"><span class="covn">Maths · 1<sup>re</sup></span><p class="covh"><em>Tu hésites&nbsp;?</em></p><p class="covl">x<sup>2</sup> + 2x + 5 = 0. Combien de solutions réelles&nbsp;?</p><p class="covq">Solutions&nbsp;=&nbsp;?</p><div class="covc"><span class="st"><b>A</b><span>0</span></span><span class="st"><b>B</b><span>1</span></span><span class="st"><b>C</b><span>2</span></span></div></section>
 <img class="logo" src="../../../brand/logo-stud-plus.svg" alt="Stud+">
 <p class="band"><b>Spécial 1<sup>re</sup></b> · 4 défis de maths, n° 4</p>
 <section class="intro" style="opacity:1;animation:hide .25s 4.85s forwards">
@@ -101,13 +101,13 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
 
 <section class="seg" style="animation:show .01s 5.10s both, hide .25s 16.45s forwards">
   <div class="prog"><span class="on">1</span><span class="">2</span><span class="">3</span><span class="">4</span></div>
-  <p class="lab" style="animation:up .35s 5.30s both">x² + 2x + 5 = 0. Combien de solutions réelles&nbsp;?</p>
+  <p class="lab" style="animation:up .35s 5.30s both">x<sup>2</sup> + 2x + 5 = 0. Combien de solutions réelles&nbsp;?</p>
   <p class="calc wl" style="animation:pop .5s 5.40s both"><span>Solutions&nbsp;=</span><span class="slot"><span class="q" style="animation:out .2s 11.90s forwards">?</span><span class="ans" style="animation:pop .5s 12.00s both">0</span></span></p>
   <div class="ch"><span class="st" style="animation:up .35s 6.20s both, good .4s 11.90s forwards"><b>A</b><span>0</span></span><span class="st" style="animation:up .35s 6.42s both, bad .4s 11.90s forwards"><b>B</b><span>1</span></span><span class="st" style="animation:up .35s 6.64s both, bad .4s 11.90s forwards"><b>C</b><span>2</span></span></div>
   <span class="tlab" style="animation:up .3s 6.90s both, out .2s 11.70s forwards">Réponds en 5 secondes&nbsp;!</span>
   <div class="timer" style="animation:up .3s 6.90s both, out .2s 11.70s forwards"><i style="animation:bar 5s 6.90s linear forwards"></i></div>
   <div class="count"><span style="animation:tick 1s 6.90s both">5</span><span style="animation:tick 1s 7.90s both">4</span><span style="animation:tick 1s 8.90s both">3</span><span style="animation:tick 1s 9.90s both">2</span><span style="animation:tick 1s 10.90s both">1</span></div>
-  <div class="why" style="animation:up .5s 12.30s both"><b>Δ = b² − 4ac.</b><br>2² − 4 × 1 × 5 = −16.<small>Δ < 0 : aucune solution réelle.</small></div>
+  <div class="why" style="animation:up .5s 12.30s both"><b>Δ = b<sup>2</sup> − 4ac.</b><br>2<sup>2</sup> − 4 × 1 × 5 = −16.<small>Δ < 0 : aucune solution réelle.</small></div>
 </section>
 <section class="seg" style="animation:show .01s 16.70s both, hide .25s 28.05s forwards">
   <div class="prog"><span class="done">1</span><span class="on">2</span><span class="">3</span><span class="">4</span></div>
@@ -137,7 +137,7 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
   <span class="tlab" style="animation:up .3s 41.70s both, out .2s 46.50s forwards">Réponds en 5 secondes&nbsp;!</span>
   <div class="timer" style="animation:up .3s 41.70s both, out .2s 46.50s forwards"><i style="animation:bar 5s 41.70s linear forwards"></i></div>
   <div class="count"><span style="animation:tick 1s 41.70s both">5</span><span style="animation:tick 1s 42.70s both">4</span><span style="animation:tick 1s 43.70s both">3</span><span style="animation:tick 1s 44.70s both">2</span><span style="animation:tick 1s 45.70s both">1</span></div>
-  <div class="why" style="animation:up .5s 47.10s both"><b>Chaque terme est le double du précédent.</b><br>2⁷ − 1 = 127.<small>Toujours 1 de moins que la puissance suivante.</small></div>
+  <div class="why" style="animation:up .5s 47.10s both"><b>Chaque terme est le double du précédent.</b><br>2<sup>7</sup> − 1 = 127.<small>Toujours 1 de moins que la puissance suivante.</small></div>
 </section>
 <section class="outro" style="animation:show .01s 51.50s both">
   <p class="big" style="top:520px"><span style="animation:up .35s 51.75s both">Combien de</span><span style="animation:up .35s 52.45s both">bonnes</span><span style="animation:up .35s 52.70s both">réponses&nbsp;?</span><span style="animation:up .4s 53.70s both;font-size:76px;letter-spacing:-.02em;margin-top:44px"><em>Dites-le-nous en commentaire.</em></span></p>

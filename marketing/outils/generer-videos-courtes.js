@@ -2,7 +2,7 @@
 // Puis : node marketing/outils/exporter-videos.js court
 const fs = require('fs');
 const path = require('path');
-const { SIGNES } = require('./habillage');
+const { SIGNES, exposants } = require('./habillage');
 const SRC = path.resolve(__dirname, '../videos/src');
 const VF = [ // nom, matière, niveau, phrase, vrai ?, titre de la correction, explication, exemple
   ['01-carre-somme', 'Maths', '3<sup>e</sup> à terminale', '(a + b)²<br>= a² + b²', 0, '(a + b)² = a² + 2ab + b²', 'On oublie toujours le double produit.', 'Test : (1 + 1)² = 4, pas 2.'],
@@ -33,7 +33,7 @@ const decor = (i, pc, j) => { const l = pc ? ['fiole', 'atome', 'eclair', 'regle
 const CSS = `*{box-sizing:border-box;margin:0;padding:0}html,body{width:1080px;height:1920px;overflow:hidden}body{color:var(--ink);font-family:var(--font-body);position:relative;-webkit-font-smoothing:antialiased}
 body.j{background:var(--yellow);--mk:#fff}body.b{background:#fff;--mk:var(--yellow)}.signes{position:absolute;inset:0;width:1080px;height:1920px}
 .logo{position:absolute;left:72px;top:275px;height:148px}.niv{position:absolute;left:80px;top:470px;background:var(--ink);color:var(--yellow);border-radius:20px;padding:16px 28px 20px;font:800 46px/1 var(--font-display);letter-spacing:-.01em}
-sup{font-size:.55em;vertical-align:.7em;line-height:0}small{font-size:.42em;letter-spacing:-.01em}
+sup{font-size:.58em;vertical-align:.7em;line-height:0;letter-spacing:0}sub{font-size:.58em;vertical-align:-.3em;line-height:0;letter-spacing:0}small{font-size:.42em;letter-spacing:-.01em}
 .a{position:absolute;left:80px;width:880px}.ph{top:620px;text-wrap:balance;font:800 200px/1.02 var(--font-display);letter-spacing:-.04em}p:has(>em){isolation:isolate}em{position:relative;z-index:-1;font-style:normal;border-image:linear-gradient(transparent 4%,var(--mk) 4%,var(--mk) 92%,transparent 92%) fill 0/0/0 .14em 0 .1em;-webkit-box-decoration-break:clone}
 .vf{top:1190px;display:flex;gap:30px}.vf span{font:800 72px/1 var(--font-display);padding:24px 48px 32px;border:5px solid var(--ink);border-radius:24px;background:#fff;box-shadow:9px 9px 0 var(--ink)}
 .t{position:absolute;left:80px;width:860px;top:1400px;height:34px;border:5px solid var(--ink);border-radius:20px;background:#fff;overflow:hidden}.t i{position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(0)}
@@ -50,7 +50,7 @@ const html = (nom, titre, duree, cover, sfx, j, corps) => fs.writeFileSync(path.
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400..800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../../brand/tokens.css"><style>${CSS}</style></head>
 <body class="${j ? 'j' : 'b'}" data-duration="${duree}" data-cover="${cover}" data-sfx='${JSON.stringify(sfx)}'>
 <script>addEventListener('DOMContentLoaded',()=>document.fonts.ready.then(()=>{for(const [s,h] of [['.ph',520],['.car',480]])for(const e of document.querySelectorAll(s)){const c=s==='.car'?e.querySelector('b'):e;let p=parseFloat(getComputedStyle(c).fontSize);while((e.offsetHeight>h||c.scrollWidth>c.clientWidth)&&p>48){p-=4;c.style.fontSize=p+'px'}}for(const c of document.querySelectorAll('.qd')){let p=104;while(c.scrollWidth>880&&p>44){p-=3;c.style.fontSize=p+'px'}}for(const c of document.querySelectorAll('.dch span')){let p=118;while(c.offsetLeft-c.parentElement.offsetLeft+c.scrollWidth>820&&p>50){p-=4;c.style.fontSize=p+'px'}}}))</script>
-${corps}</body></html>`);
+${exposants(corps)}</body></html>`);
 const logo = (j) => `<img class="logo" src="../../../brand/${j ? 'logo-stud-plus-sur-jaune' : 'logo-stud-plus'}.svg" alt="Stud+">`;
 // Espaces insécables autour des signes et avant les unités
 const ins = (t) => t.replace(/ ([=+−×÷>]) /g, '&nbsp;$1&nbsp;').replace(/^([+−]) /g, '$1&nbsp;').replace(/ ([€%?!:]|°C|km\/h|kg|cm²|m²|−4)/g, '&nbsp;$1');
