@@ -342,8 +342,8 @@ module.exports = { decor, SIGNES };
 // Fonds en rotation, repris des posts pop : jaune, bleu, blanc, rouge (pas de fond sombre : choix de Hamza).
 const LOGOS = { dark: 'logo-stud-plus-fond-sombre.svg', blue: 'logo-stud-plus-blanc.svg', paper: 'logo-stud-plus.svg', yellow: 'logo-stud-plus-sur-jaune.svg', coral: 'logo-stud-plus-sur-corail.svg' };
 const THEME = {
-  yellow: `.big em,.covh em,.why b{background:linear-gradient(transparent 56%,#fff 56%,#fff 94%,transparent 94%)}.why b{background:none}`,
-  paper: `body{background:#fff}.big em,.covh em{background:linear-gradient(transparent 56%,var(--yellow) 56%,var(--yellow) 94%,transparent 94%)}.lv{--lv-bg:var(--yellow);--lv-c:var(--ink)}`,
+  yellow: `.big em,.covh em,.why b{border-image:linear-gradient(transparent 4%,#fff 4%,#fff 92%,transparent 92%) fill 0/0/0 .14em 0 .1em}.why b{background:none}`,
+  paper: `body{background:#fff}.big em,.covh em{border-image:linear-gradient(transparent 4%,var(--yellow) 4%,var(--yellow) 92%,transparent 92%) fill 0/0/0 .14em 0 .1em}.lv{--lv-bg:var(--yellow);--lv-c:var(--ink)}`,
 };
 
 const L = 'ABC';
@@ -411,7 +411,7 @@ body{--blue:#0A0F1F;--blue-700:#0A0F1F;background:var(--yellow);color:var(--ink)
 .logo{position:absolute;left:72px;top:112px;height:148px;z-index:5}
 .cov{display:none}body.couv .cov{display:block}body.couv .logo{top:275px}body.couv .band,body.couv .intro,body.couv .seg,body.couv .outro{display:none}
 .covn{position:absolute;left:80px;top:475px;background:var(--ink);color:var(--yellow);border-radius:22px;padding:20px 32px 24px;font:800 60px/1 var(--font-display);letter-spacing:-.02em}
-.covh{position:absolute;left:80px;top:612px;width:920px;font:800 112px/1.02 var(--font-display);letter-spacing:-.04em}.covh em{font-style:normal;padding:0 .06em;margin-left:-.06em;-webkit-box-decoration-break:clone}
+.covh{position:absolute;left:80px;top:612px;width:920px;font:800 112px/1.02 var(--font-display);letter-spacing:-.04em}.covh em{position:relative;z-index:-1;font-style:normal;-webkit-box-decoration-break:clone}
 .covl{position:absolute;left:80px;top:868px;width:920px;font:700 52px/1.12 var(--font-display);letter-spacing:-.02em}
 .covq{position:absolute;left:80px;top:990px;white-space:nowrap;font:800 180px/1.1 var(--font-display);letter-spacing:-.045em}
 .covc{position:absolute;left:80px;top:1225px;display:flex;flex-direction:column;gap:22px}.covc .st{font-size:66px;padding:14px 40px;align-self:flex-start}
@@ -443,7 +443,8 @@ sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
 .why b{color:var(--blue-700)}
 .why small{display:block;font:600 35px/1.28 var(--font-body);color:var(--muted);margin-top:12px}
 .big{position:absolute;left:80px;right:140px;top:590px;font:800 150px/1 var(--font-display);letter-spacing:-.045em}
-.big em{font-style:normal;padding:0 .06em;margin-left:-.06em;-webkit-box-decoration-break:clone}
+*:has(>em){isolation:isolate}
+.big em{position:relative;z-index:-1;font-style:normal;-webkit-box-decoration-break:clone}
 .big span{display:block;opacity:0}
 .stk{position:absolute;left:80px;top:400px;font:800 54px/1 var(--font-display);padding:22px 34px;border:5px solid var(--ink);border-radius:22px;background:var(--coral);color:#fff;box-shadow:8px 8px 0 var(--ink);transform:rotate(-3deg);opacity:0}
 .intro,.outro{position:absolute;inset:0;opacity:0}

@@ -15,7 +15,7 @@ body{--blue:#0A0F1F;--blue-700:#0A0F1F;background:var(--yellow);color:var(--ink)
 .logo{position:absolute;left:72px;top:112px;height:148px;z-index:5}
 .cov{display:none}body.couv .cov{display:block}body.couv .logo{top:275px}body.couv .band,body.couv .intro,body.couv .seg,body.couv .outro{display:none}
 .covn{position:absolute;left:80px;top:475px;background:var(--ink);color:var(--yellow);border-radius:22px;padding:20px 32px 24px;font:800 60px/1 var(--font-display);letter-spacing:-.02em}
-.covh{position:absolute;left:80px;top:612px;width:920px;font:800 112px/1.02 var(--font-display);letter-spacing:-.04em}.covh em{font-style:normal;padding:0 .06em;margin-left:-.06em;-webkit-box-decoration-break:clone}
+.covh{position:absolute;left:80px;top:612px;width:920px;font:800 112px/1.02 var(--font-display);letter-spacing:-.04em}.covh em{position:relative;z-index:-1;font-style:normal;-webkit-box-decoration-break:clone}
 .covl{position:absolute;left:80px;top:868px;width:920px;font:700 52px/1.12 var(--font-display);letter-spacing:-.02em}
 .covq{position:absolute;left:80px;top:990px;white-space:nowrap;font:800 180px/1.1 var(--font-display);letter-spacing:-.045em}
 .covc{position:absolute;left:80px;top:1225px;display:flex;flex-direction:column;gap:22px}.covc .st{font-size:66px;padding:14px 40px;align-self:flex-start}
@@ -47,7 +47,8 @@ sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
 .why b{color:var(--blue-700)}
 .why small{display:block;font:600 35px/1.28 var(--font-body);color:var(--muted);margin-top:12px}
 .big{position:absolute;left:80px;right:140px;top:590px;font:800 150px/1 var(--font-display);letter-spacing:-.045em}
-.big em{font-style:normal;padding:0 .06em;margin-left:-.06em;-webkit-box-decoration-break:clone}
+*:has(>em){isolation:isolate}
+.big em{position:relative;z-index:-1;font-style:normal;-webkit-box-decoration-break:clone}
 .big span{display:block;opacity:0}
 .stk{position:absolute;left:80px;top:400px;font:800 54px/1 var(--font-display);padding:22px 34px;border:5px solid var(--ink);border-radius:22px;background:var(--coral);color:#fff;box-shadow:8px 8px 0 var(--ink);transform:rotate(-3deg);opacity:0}
 .intro,.outro{position:absolute;inset:0;opacity:0}
@@ -64,7 +65,7 @@ sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
 @keyframes tick{0%{opacity:0;transform:scale(1.6)}15%{opacity:1;transform:scale(1)}85%{opacity:1}100%{opacity:0}}
 @keyframes good{to{background:var(--mint);transform:scale(1.06)}}
 @keyframes bad{to{opacity:.3;transform:scale(.94)}}
-.big em,.covh em,.why b{background:linear-gradient(transparent 56%,#fff 56%,#fff 94%,transparent 94%)}.why b{background:none}
+.big em,.covh em,.why b{border-image:linear-gradient(transparent 4%,#fff 4%,#fff 92%,transparent 92%) fill 0/0/0 .14em 0 .1em}.why b{background:none}
 </style>
 </head>
 <body data-duration="55.9" data-cover="1.8" data-voix='[["../audio/voix-intro-1re.mp3",0.15],["../audio/voix-reponse-b.mp3",12.25],["../audio/voix-reponse-c.mp3",23.85],["../audio/voix-reponse-a.mp3",35.45],["../audio/voix-reponse-b.mp3",47.05],["../audio/voix-fin-a.mp3",51.8]]' data-sfx='[[0.05,"pop",0.8,1],[1.25,"pop",1,0.85],[3.35,"whoosh",0.8,1.2],[5.4,"pop",1,1],[6.2,"pop",0.7,1],[6.42,"pop",0.7,1.12],[6.64,"pop",0.7,1.24],[6.9,"tick",1,1],[7.9,"tick",1,1],[8.9,"tick",1,1],[9.9,"tick",1,1],[10.9,"tick",1.3,1.35],[12,"ding",1,1],[12.3,"pop",0.5,0.85],[16.58,"whoosh",1,1],[17,"pop",1,1],[17.8,"pop",0.7,1],[18.02,"pop",0.7,1.12],[18.24,"pop",0.7,1.24],[18.5,"tick",1,1],[19.5,"tick",1,1],[20.5,"tick",1,1],[21.5,"tick",1,1],[22.5,"tick",1.3,1.35],[23.6,"ding",1,1],[23.9,"pop",0.5,0.85],[28.18,"whoosh",1,1],[28.6,"pop",1,1],[29.4,"pop",0.7,1],[29.62,"pop",0.7,1.12],[29.84,"pop",0.7,1.24],[30.1,"tick",1,1],[31.1,"tick",1,1],[32.1,"tick",1,1],[33.1,"tick",1,1],[34.1,"tick",1.3,1.35],[35.2,"ding",1,1],[35.5,"pop",0.5,0.85],[39.78,"whoosh",1,1],[40.2,"pop",1,1],[41,"pop",0.7,1],[41.22,"pop",0.7,1.12],[41.44,"pop",0.7,1.24],[41.7,"tick",1,1],[42.7,"tick",1,1],[43.7,"tick",1,1],[44.7,"tick",1,1],[45.7,"tick",1.3,1.35],[46.8,"ding",1,1],[47.1,"pop",0.5,0.85],[51.38,"whoosh",1,1],[51.75,"pop",0.8,1],[53.7,"pop",0.8,1.1]]' data-musique="">

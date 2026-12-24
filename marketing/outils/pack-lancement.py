@@ -84,11 +84,13 @@ def tags_s2(x):
     m = {'Maths': 'maths', 'Physique': 'physiquechimie', 'Chimie': 'physiquechimie', 'Méthode': 'methode'}[x['mat']]
     n = x['niv']; niv = 'college' if n.startswith(('6e', '5e', 'Collège', '4e à 3e', '3e')) else 'lycee'
     return f"{m} {niv} {dict(vf='vraioufaux', duel='defi', astuce='astuce')[x['type']]} revisions"
-VFIN = ['Réponds avant le verdict 👇', 'Ta réponse en commentaire, sans tricher 👇', 'Envoie à quelqu’un qui va se tromper 👇', 'Tu en es sûr à combien de % ? 👇']
+# Une légende sur deux n'appelle pas au commentaire, et la même phrase ne revient pas avant dix vidéos.
+VFIN = ['Réponds avant le verdict 👇', '', 'Envoie-la à quelqu’un qui va se tromper 😅', '', 'Tu en es sûr à combien de % ? 👇', '', 'À revoir la veille du contrôle 📌', '', 'Pose la question à table ce soir, tu vas rire.', '']
+DFIN = ['', 'Choisis avant la fin du chrono ⏱️', '', 'Ta réponse, sans calculatrice 👇', '', 'Fais le test avec un ami 😅', '', 'Tu as mis combien de secondes ? 👇']
 for k, x in enumerate(S2):
     n = 'court-' + x['nom'].split('-')[0]; med = v_medias('court-' + x['nom']); t = x['texte'].rstrip('.')
-    if x['type'] == 'vf': pub(n, f'Vrai ou faux : {t}', f"{t}. Vrai ou faux ?\n{VFIN[k % 4]}\n\n{COURT}", tags_s2(x), 'élèves', med, 'video')
-    elif x['type'] == 'duel': pub(n, f"{x['a']} ou {x['b'][0].lower() + x['b'][1:] if x['b'].startswith('Environ') else x['b']} ?", f"{t}\nA. {x['a']}\nB. {x['b']}\n\n{['Ta réponse en commentaire 👇', 'A ou B ? Réponds avant la fin 👇'][k % 2]}\n\n{COURT}", tags_s2(x), 'élèves', med, 'video')
+    if x['type'] == 'vf': pub(n, f'Vrai ou faux : {t}', f"{t}. Vrai ou faux ?" + (f"\n{VFIN[k % 10]}" if VFIN[k % 10] else '') + f"\n\n{COURT}", tags_s2(x), 'élèves', med, 'video')
+    elif x['type'] == 'duel': pub(n, f"{x['a']} ou {x['b'][0].lower() + x['b'][1:] if x['b'].startswith('Environ') else x['b']} ?", f"{t}\nA. {x['a']}\nB. {x['b']}\n\n" + (f"{DFIN[k % 8]}\n\n" if DFIN[k % 8] else '') + COURT, tags_s2(x), 'élèves', med, 'video')
     elif x['type'] == 'astuce': pub(n, f'Astuce : {t}', f"{t}. 📌\nEnregistre la vidéo, et envoie-la à quelqu’un de ta classe.\n\n{COURT}", tags_s2(x), 'élèves', med, 'video')
     else:
         px = PRIX if x['prix'] == 25 else 'Cours de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 35 € de l’heure pour deux enfants, après crédit d’impôt immédiat.'

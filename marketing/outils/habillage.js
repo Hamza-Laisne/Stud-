@@ -28,7 +28,8 @@ const CSS = `
 .plus{display:none!important}
 .head img{height:122px!important;margin:-18px 0 -18px -8px!important}
 .signes{position:absolute;inset:0;z-index:0;pointer-events:none}
-.canvas .hl,.canvas h1 span:not(.nowrap):not(.hl):not(.k),.canvas .marque{color:#0A0F1F!important;background:linear-gradient(transparent 56%,var(--mk) 56%,var(--mk) 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 .08em;margin:0 -.04em}
+*:has(>.hl),*:has(>.marque),.canvas h1{isolation:isolate}
+.canvas .hl,.canvas h1 span:not(.nowrap):not(.hl):not(.k),.canvas .marque{color:#0A0F1F!important;position:relative;z-index:-1;background:none!important;border-image:linear-gradient(transparent 4%,var(--mk) 4%,var(--mk) 92%,transparent 92%) fill 0/0/0 .14em 0 .1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 .canvas.bg-yellow{--mk:#fff}.canvas.bg-paper{--mk:#FFC531}
 .canvas .hl .nowrap,.canvas .nowrap .hl{background-size:auto}
 .canvas .kicker,.canvas .eyebrow{color:#0A0F1F!important;opacity:.72}
