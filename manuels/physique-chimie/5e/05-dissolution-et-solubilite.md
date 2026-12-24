@@ -106,12 +106,12 @@ Une espèce dissoute ne se voit plus, mais elle est toujours là. Les solutions 
 Dans chaque cas, nommer le soluté et le solvant.
 1. du sucre dans l’eau
 2. du sel dans l’eau
-3. du sirop solide en poudre dans l’eau
+3. une boisson en poudre dans l’eau
 
 ::: corrige
 1. Soluté : le sucre. Solvant : l’eau.
 2. Soluté : le sel. Solvant : l’eau.
-3. Soluté : la poudre de sirop. Solvant : l’eau.
+3. Soluté : la poudre. Solvant : l’eau.
 :::
 
 #### Exercice Compléter {Échauffement}

@@ -274,7 +274,7 @@ Distances au Soleil, en millions de km : Mercure $58$ ; Terre $150$ ; Jupiter $7
 :::
 
 #### Exercice Une année pour l’histoire de l’Univers
-On représente les $13{,}8$ milliards d’années de l’Univers par une année de $12$ mois. Le Big Bang a lieu le 1er janvier à 0 h.
+On représente les $13{,}8$ milliards d’années de l’Univers par une année de $12$ mois. Le Big Bang a lieu le 1<sup>er</sup> janvier à 0 h.
 1. Quelle durée réelle un mois représente-t-il ?
 2. La Terre s’est formée il y a $4{,}6$ milliards d’années. Combien de mois avant la fin de l’année ?
 3. Au début de quel mois place-t-on la formation de la Terre ?

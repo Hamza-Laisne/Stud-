@@ -95,6 +95,8 @@ Ne pas confondre : à l’**équilibre**, les deux forces s’exercent sur le **
 Une force peut **mettre en mouvement** un objet, **modifier** sa vitesse (valeur ou direction) ou le **déformer**.
 :::
 
+<div style="break-before:page"></div>
+
 ## Exercices
 
 *On prend : le poids d’un objet de $1$ kg est $10$ N.*
@@ -327,7 +329,7 @@ Un parachutiste et son équipement ont une masse de $90$ kg.
 2. Avec quel appareil mesure-t-on une force ? En quelle unité ?
 3. Une grue soulève une caisse avec un câble vertical. La force exercée par le câble vaut $3\,000$ N. Donner ses caractéristiques.
 4. Quelle longueur de flèche faut-il pour représenter cette force avec l’échelle $1$ cm pour $1\,000$ N ?
-5. La caisse est maintenant immobile, suspendue. Que vaut son poids ?
+5. La caisse est maintenant immobile, suspendue au câble, qui exerce toujours $3\,000$ N. Que vaut son poids ? Justifier.
 
 ::: corrige
 1. Le point d’application, la direction, le sens et la valeur.

@@ -198,7 +198,7 @@ Un spectateur voit une fusée exploser et entend le bruit $2{,}5$ s plus tard.
 :::
 
 #### Exercice Sous l’eau et dans l’air
-Un bateau émet un son bref. Un plongeur et une nageuse, dont la tête est hors de l’eau, sont tous deux à $600$ m.
+Un bateau émet un son bref, dans l’eau et dans l’air. Un plongeur est sous l’eau, à $600$ m du bateau. Une nageuse a la tête hors de l’eau, à $600$ m elle aussi.
 1. Au bout de combien de temps le plongeur l’entend-il ?
 2. Au bout de combien de temps la nageuse l’entend-elle par l’air ? Arrondir au dixième.
 3. Qui l’entend en premier ?

@@ -42,8 +42,8 @@ Exemple : $1{,}5 \times 10^{8}$ a pour ordre de grandeur $10^{8}$, et $6{,}4 \ti
 ### 3. Des unités pour les distances
 
 ::: def
-- L’**unité astronomique** (ua) est la distance moyenne entre la Terre et le Soleil : $1$ ua $\approx 1{,}5 \times 10^{8}$ km. On l’utilise dans le **système solaire**.
-- L’**année-lumière** (al) est la distance parcourue par la lumière dans le vide en un an : $1$ al $\approx 9{,}5 \times 10^{12}$ km. On l’utilise pour les **étoiles et les galaxies**.
+- L’**unité astronomique** (ua) est la distance moyenne entre la Terre et le Soleil : <span style="white-space:nowrap">$1$ ua $\approx 1{,}5 \times 10^{8}$ km</span>. On l’utilise dans le **système solaire**.
+- L’**année-lumière** (al) est la distance parcourue par la lumière dans le vide en un an : <span style="white-space:nowrap">$1$ al $\approx 9{,}5 \times 10^{12}$ km</span>. On l’utilise pour les **étoiles et les galaxies**.
 :::
 
 | Distance ou taille | Valeur |
@@ -214,13 +214,13 @@ Le tableau donne la part, en masse, de quelques atomes.
 | Fer | $0{,}1$ % | $32$ % | très peu |
 
 1. Quels sont les deux atomes les plus abondants dans le Soleil ? Quelle part de sa masse représentent-ils ensemble ?
-2. Quel est l’atome le plus abondant sur Terre ? Et dans le corps humain ?
+2. Quel est l’atome le plus abondant dans la Terre entière ? Et dans le corps humain ?
 3. Une personne a une masse de $60$ kg. Quelle masse d’oxygène contient-elle ?
 4. Pourquoi y a-t-il beaucoup d’oxygène et d’hydrogène dans le corps humain ?
 
 ::: corrige
 1. L’hydrogène et l’hélium : $73 + 25 = 98$, soit $98$ %.
-2. Sur Terre, le fer. Dans le corps humain, l’oxygène.
+2. Dans la Terre entière, le fer. Dans le corps humain, l’oxygène.
 3. $\dfrac{65}{100} \times 60 = 39$ : $39$ kg.
 4. Le corps est surtout formé d’eau, $\ce{H2O}$.
 :::

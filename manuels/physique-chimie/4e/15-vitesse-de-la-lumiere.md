@@ -38,7 +38,7 @@ Avec $v$ en km/s, la distance est en **kilomètres** et la durée en **secondes*
 :::
 
 ::: exemple La lumière du Soleil
-Le Soleil est à $150$ millions de kilomètres. $t = \dfrac{150\,000\,000}{300\,000} = 500$ : sa lumière met $500$ s, soit $8$ min $20$ s, pour nous parvenir.
+Le Soleil est à $150$ millions de kilomètres. $t = \dfrac{150\,000\,000}{300\,000} = 500$ : sa lumière met $500$ s, soit <span style="white-space:nowrap">$8$ min $20$ s</span>, pour nous parvenir.
 :::
 
 ::: histoire Mesurer la vitesse de la lumière
