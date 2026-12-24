@@ -100,9 +100,9 @@ for k, x in enumerate(S2):
 SER = json.load(open(f'{R}/lancement/series.json')); num = {}
 for x in SER:
     n = '-'.join(x['nom'].split('-')[:2]); pc = x['mat'] != 'Maths'; m = 'physique-chimie' if pc else 'maths'
-    quoi = dict(vf='4 vrai ou faux', duel='4 duels A ou B', mix='4 questions')[x['type']]; num[quoi, m] = num.get((quoi, m), 0) + 1
+    quoi = dict(vf='4 vrai ou faux', duel='4 duels A ou B')[x['type']]; num[quoi, m] = num.get((quoi, m), 0) + 1
     pub(n, f"{quoi} · {m} (n° {num[quoi, m]})", f"{quoi} de {m}, niveau {x['classe']}. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n" + '\n'.join(f'{k + 1}. {q}' for k, q in enumerate(x['q'])) + f"\n\n{COURT}",
-        f"{'physiquechimie' if pc else 'maths'} {'lycee' if x['niv'] == 'lycée' else 'college'} {dict(vf='vraioufaux', duel='defi', mix='quiz')[x['type']]} revisions", 'élèves', v_medias(x['nom']), 'video')
+        f"{'physiquechimie' if pc else 'maths'} {'lycee' if x['niv'] == 'lycée' else 'college'} {dict(vf='vraioufaux', duel='defi')[x['type']]} revisions", 'élèves', v_medias(x['nom']), 'video')
 RESERVE = [f'court-{n:02d}' for n in range(1, 13)] + ['court-' + x['nom'].split('-')[0] for x in S2 if x['type'] in ('vf', 'duel')]
 assert len(RESERVE) == 130
 for x in RESERVE: del P[x]
@@ -115,14 +115,14 @@ J1 = 'post-1 post-19 post-18 serie-01 post-21 video-04 post-25 court-13 post-30'
 posts = 'post-29 post-3 post-31 post-17 post-32 post-28 post-33 post-36 post-35 post-2 post-34 post-12 post-24 post-5 post-27 post-37 post-15 post-22 post-6 post-26 post-13 post-23 post-7 post-14 post-38 post-16 post-8'.split()
 def mele(*ls):  # répartit chaque liste régulièrement
     return [x for _, x in sorted(((k + .5) / len(l) + i * 1e-4, x) for i, l in enumerate(ls) if l for k, x in enumerate(l))]
-SV = {t: ['-'.join(x['nom'].split('-')[:2]) for x in SER if x['type'] == t] for t in ('vf', 'duel', 'mix')}
+SV = {t: ['-'.join(x['nom'].split('-')[:2]) for x in SER if x['type'] == t] for t in ('vf', 'duel')}
 def alterne(l): return mele([x for x in l if P[x]['titre'].find('maths') > 0], [x for x in l if P[x]['titre'].find('maths') < 0])
 SV = {t: alterne(l) for t, l in SV.items()}
 FIXES = [f"court-{x['nom'].split('-')[0]}" for x in S2 if x['type'] in ('astuce', 'parents')]
 SEULES = mele([x for x in FIXES if P[x]['public'] == 'élèves'], ['court-14', 'court-15', 'court-16'] + [x for x in FIXES if P[x]['public'] == 'parents'])
 # Instagram et Facebook : 84 vidéos (3 le jour 1, 81 ensuite), pas toutes. TikTok et YouTube les ont toutes.
 IGQ = [f'video-{n:02d}' for n in (9, 6, 27, 5, 33, 7, 29, 10, 34, 1, 28, 12, 31, 8, 39, 45, 41, 40, 46, 26)]
-IGS = [x for x in SV['vf'] + SV['duel'] if x != 'serie-01'] + SV['mix'][:81 - len(IGQ) - len(SEULES) - 30]
+IGS = [x for x in mele(SV['vf'], SV['duel']) if x != 'serie-01'][:81 - len(IGQ) - len(SEULES)]
 IGV = mele(IGS, IGQ, SEULES)
 assert len(IGV) == 81
 HORS = {'post-9': 'Du 4 au 29 janvier', 'post-20': 'Du 4 janvier au 5 février', 'story-3': 'Même jour que le post du stage', 'post-10': 'Du 18 janvier au 11 mars', 'post-11': 'De janvier à juin'}
@@ -151,9 +151,8 @@ H8 = ['7 h 15', '8 h 30', '10 h', '12 h 15', '13 h 30', '16 h', '17 h 15', '18 h
 QZ = [f'video-{n:02d}' for n in (4, 9, 5, 6, 3, 10, 7, 1, 8, 2, 11, 13, 14, 22, 12, 16, 18, 20, 15, 19, 21, 17, 23, 24,
                                    27, 33, 29, 28, 34, 30, 26, 32, 31, 35, 25, 36, 39, 45, 41, 40, 46, 42, 38, 44, 43, 47, 37, 48)]
 photos = [x for _, j in JOURS for x in j if x.startswith('post-')]
-# Les séries mélangées reprennent des questions déjà vues : elles passent dans la seconde moitié.
 SIMPLES = mele(['serie-01'] + [x for x in SV['vf'] if x != 'serie-01'], SV['duel']); QZ = QZ[:]
-flux = mele(SIMPLES + SV['mix'], QZ, ['court-13'] + SEULES, photos)
+flux = mele(SIMPLES, QZ, ['court-13'] + SEULES, photos)
 tk = [list(zip(flux[k:k + 10], H8)) for k in range(0, len(flux), 10)]
 vus = [x for j in tk for x, _ in j]
 assert sorted(vus) == sorted(x for x in P if x not in HORS), set(P) - set(HORS) ^ set(vus)

@@ -7,7 +7,7 @@ const SIGNES = {
   egal: p('M15 34H85M15 66H85'),
   pi: p('M12 24H88M34 24V80M66 24V70Q66 82 80 80'),
   racine: p('M8 54 24 50 42 84 62 14H98'),
-  divise: p('M12 50H88') + '<circle cx="50" cy="20" r="5"/><circle cx="50" cy="80" r="5"/>',
+  divise: p('M12 50H88') + '<circle cx="50" cy="20" r="5"/><circle cx="50" cy="20" r="2"/><circle cx="50" cy="80" r="5"/><circle cx="50" cy="80" r="2"/>',
   equerre: p('M12 88V12L88 88zM32 68V56L44 68z'),
   rapporteur: p('M2 74a48 48 0 0 1 96 0zM50 26v12M20 42l8 7M80 42l-8 7'),
   regle: p('M2 34H98V66H2zM18 34v14M34 34v9M50 34v14M66 34v9M82 34v14'),

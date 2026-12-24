@@ -403,315 +403,315 @@
   ]
  },
  {
-  "nom": "serie-32-mix",
-  "type": "mix",
+  "nom": "serie-32-vf",
+  "type": "vf",
   "mat": "Maths",
   "niv": "collège",
   "classe": "6e",
   "q": [
-   "1 km = 100 m",
-   "7 × 8 : 54 ou 56",
-   "3,12 est plus grand que 3,9",
-   "Le plus long : 1 h 20 ou 70 min"
+   "Un cube a 8 faces",
+   "3,5 × 10 = 35",
+   "100 ÷ 4 = 20",
+   "1 m = 100 cm"
   ]
  },
  {
-  "nom": "serie-33-mix",
-  "type": "mix",
-  "mat": "Maths",
-  "niv": "collège",
-  "classe": "6e",
-  "q": [
-   "0 est un nombre pair",
-   "Le plus grand : 1/2 ou 0,4",
-   "Un carré a 4 côtés égaux",
-   "Le plus long : 100 min ou 1 h 30"
-  ]
- },
- {
-  "nom": "serie-34-mix",
-  "type": "mix",
-  "mat": "Maths",
-  "niv": "collège",
-  "classe": "6e",
-  "q": [
-   "2,5 h = 2 h 50 min",
-   "Le plus petit : 0,1 ou 0,09",
-   "0,10 est plus grand que 0,9",
-   "La plus grande aire : 5 cm × 5 cm ou 4 cm × 6 cm"
-  ]
- },
- {
-  "nom": "serie-35-mix",
-  "type": "mix",
-  "mat": "Maths",
-  "niv": "collège",
-  "classe": "6e",
-  "q": [
-   "Un losange a 4 côtés égaux",
-   "9 × 7 : 63 ou 72",
-   "π est environ égal à 3,14",
-   "12 × 12 : 124 ou 144"
-  ]
- },
- {
-  "nom": "serie-36-mix",
-  "type": "mix",
-  "mat": "Maths",
-  "niv": "collège",
-  "classe": "6e",
-  "q": [
-   "Un angle droit mesure 100°",
-   "0,2 × 0,3 : 0,6 ou 0,06",
-   "1 kg = 1 000 g",
-   "La moitié de 1/2 : 1/4 ou 1"
-  ]
- },
- {
-  "nom": "serie-37-mix",
-  "type": "mix",
+  "nom": "serie-33-vf",
+  "type": "vf",
   "mat": "Maths",
   "niv": "collège",
   "classe": "5e",
   "q": [
-   "7 est un nombre premier",
-   "1/4 en décimal : 1,4 ou 0,25",
-   "3/4 = 3,4",
-   "Le plus grand : 3/4 ou 1/2"
+   "−4 est plus petit que −1",
+   "3 × (2 + 1) = 7",
+   "Un parallélogramme a ses côtés opposés parallèles",
+   "Le double de 3,5, c’est 6"
   ]
  },
  {
-  "nom": "serie-38-mix",
-  "type": "mix",
-  "mat": "Maths",
-  "niv": "collège",
-  "classe": "5e",
-  "q": [
-   "10 % de 50, c’est 10",
-   "Le plus grand : −7 ou −3",
-   "Les angles d’un triangle font 180° au total",
-   "Le plus grand : 50 % de 20 ou 10 % de 50"
-  ]
- },
- {
-  "nom": "serie-39-mix",
-  "type": "mix",
-  "mat": "Maths",
-  "niv": "collège",
-  "classe": "5e",
-  "q": [
-   "15 est un nombre premier",
-   "Le plus grand : 2/3 ou 1/3",
-   "50 % de 80, c’est 40",
-   "Le plus grand : 25 % de 100 ou 50 % de 60"
-  ]
- },
- {
-  "nom": "serie-40-mix",
-  "type": "mix",
+  "nom": "serie-34-vf",
+  "type": "vf",
   "mat": "Maths",
   "niv": "collège",
   "classe": "4e",
   "q": [
-   "Augmenter de 100 %, c’est doubler",
-   "5 − 8 : 3 ou −3",
-   "+ 20 % puis − 20 % : même prix",
-   "3x + 2x : 5x ou 5x²"
+   "10³ = 30",
+   "−2 − 3 = −5",
+   "2(x + 3) = 2x + 3",
+   "Le théorème de Pythagore marche dans un triangle rectangle"
   ]
  },
  {
-  "nom": "serie-41-mix",
-  "type": "mix",
+  "nom": "serie-35-vf",
+  "type": "vf",
   "mat": "Maths",
   "niv": "collège",
   "classe": "4e",
   "q": [
-   "(−3)² = 9",
-   "Le plus froid : −12 °C ou −8 °C",
-   "2³ = 6",
-   "Le plus grand : 10² ou 10³"
+   "x + x = x²",
+   "La moyenne de 10 et 14, c’est 12",
+   "5² = 10",
+   "−3 × 2 = −6"
   ]
  },
  {
-  "nom": "serie-42-mix",
-  "type": "mix",
-  "mat": "Maths",
-  "niv": "collège",
-  "classe": "4e",
-  "q": [
-   "x² = 2x pour tout nombre x",
-   "Le plus grand : 0,5² ou 0,5",
-   "Négatif × négatif = positif",
-   "Le plus grand : 2³ ou 3²"
-  ]
- },
- {
-  "nom": "serie-43-mix",
-  "type": "mix",
-  "mat": "Maths",
-  "niv": "collège",
-  "classe": "4e",
-  "q": [
-   "(−1)¹⁰⁰ = 1",
-   "Le plus grand : (−2)² ou −2",
-   "L’inverse de 2, c’est 0,5",
-   "3² : 6 ou 9"
-  ]
- },
- {
-  "nom": "serie-44-mix",
-  "type": "mix",
+  "nom": "serie-36-vf",
+  "type": "vf",
   "mat": "Maths",
   "niv": "collège",
   "classe": "3e",
   "q": [
-   "(a + b)² = a² + b² pour tous les nombres a et b",
-   "√81 : 9 ou 40,5",
-   "√16 = 8",
-   "x × x² : 2x² ou x³"
+   "√49 = 7",
+   "La solution de 2x = 10, c’est 8",
+   "x² − 9 = (x − 3)(x + 3)",
+   "Le cosinus, c’est opposé ÷ hypoténuse"
   ]
  },
  {
-  "nom": "serie-45-mix",
-  "type": "mix",
+  "nom": "serie-37-vf",
+  "type": "vf",
   "mat": "Maths",
-  "niv": "collège",
-  "classe": "3e",
+  "niv": "lycée",
+  "classe": "2nde",
   "q": [
-   "√(9 + 16) = 3 + 4",
-   "−5 × (−6) : −30 ou 30",
-   "Une fonction affine est toujours croissante",
-   "Sur 40 €, le mieux : −50 % ou −15 €"
+   "√2 est un nombre rationnel",
+   "Baisser de 20 %, c’est multiplier par 0,8",
+   "−5 est un entier naturel",
+   "|−4| = 4"
   ]
  },
  {
-  "nom": "serie-46-mix",
-  "type": "mix",
+  "nom": "serie-38-vf",
+  "type": "vf",
   "mat": "Maths",
   "niv": "lycée",
   "classe": "1re",
   "q": [
-   "Une probabilité peut être égale à 1,2",
-   "La plus grande aire : Carré : 4 × 4 ou Rectangle : 5 × 3",
-   "La dérivée de x² est 2x",
-   "Le moins cher : −50 % ou −30 %"
+   "La dérivée de 5x est 5",
+   "La suite 2, 4, 8, 16… est arithmétique",
+   "Δ < 0 : aucune solution réelle",
+   "sin(0) = 1"
   ]
  },
  {
-  "nom": "serie-47-mix",
-  "type": "mix",
-  "mat": "Maths",
-  "niv": "lycée",
-  "classe": "1re",
-  "q": [
-   "(uv)′ = u′v′",
-   "Le plus grand : √25 ou 4",
-   "e⁰ = 0",
-   "Le plus probable : Faire 6 avec un dé ou Faire pile"
-  ]
- },
- {
-  "nom": "serie-48-mix",
-  "type": "mix",
-  "mat": "Maths",
-  "niv": "lycée",
-  "classe": "1re",
-  "q": [
-   "Une suite croissante tend toujours vers +∞",
-   "Avec 2 dés, le plus probable : Total 12 ou Total 7",
-   "L’exponentielle peut être négative",
-   "La dérivée de x³ : x² ou 3x²"
-  ]
- },
- {
-  "nom": "serie-49-mix",
-  "type": "mix",
+  "nom": "serie-39-vf",
+  "type": "vf",
   "mat": "Maths",
   "niv": "lycée",
   "classe": "terminale",
   "q": [
-   "ln(a + b) = ln(a) + ln(b)",
-   "La dérivée de eˣ : eˣ ou x eˣ",
-   "La dérivée de ln(x) est 1/x",
-   "cos(0) : 0 ou 1"
+   "La limite de 1/x en +∞ est 0",
+   "ln(2) + ln(3) = ln(5)",
+   "Une primitive de 2x est x²",
+   "L’équation ex = 0 a une solution"
   ]
  },
  {
-  "nom": "serie-50-mix",
-  "type": "mix",
+  "nom": "serie-40-vf",
+  "type": "vf",
   "mat": "Physique-chimie",
   "niv": "collège",
   "classe": "5e",
   "q": [
-   "En série, si une lampe grille, tout s’éteint",
-   "Plus grande masse : 1 L d’eau ou 1 L d’huile",
-   "La Lune produit sa propre lumière",
-   "Le plus dense : Le fer ou Le bois"
+   "La Terre est une étoile",
+   "L’air est un mélange",
+   "Un interrupteur ouvert laisse passer le courant",
+   "La vapeur d’eau est un gaz"
   ]
  },
  {
-  "nom": "serie-51-mix",
-  "type": "mix",
+  "nom": "serie-41-vf",
+  "type": "vf",
   "mat": "Physique-chimie",
   "niv": "collège",
   "classe": "4e",
   "q": [
-   "Au niveau de la mer, l’eau bout à 90 °C",
-   "Le plus rapide : Le son ou La lumière",
-   "Un ampèremètre mesure la tension",
-   "Le plus rapide : 100 km en 1 h ou 100 km en 2 h"
+   "H2O, c’est la formule de l’eau",
+   "L’air contient surtout du dioxygène",
+   "Une molécule est faite d’atomes",
+   "CO2, c’est le dioxygène"
   ]
  },
  {
-  "nom": "serie-52-mix",
-  "type": "mix",
-  "mat": "Physique-chimie",
-  "niv": "collège",
-  "classe": "4e",
-  "q": [
-   "La glace fond à 0 °C",
-   "Le plus acide : pH 5 ou pH 2",
-   "Le son se propage dans le vide",
-   "La loi d’Ohm : I = U × R ou U = R × I"
-  ]
- },
- {
-  "nom": "serie-53-mix",
-  "type": "mix",
-  "mat": "Physique-chimie",
-  "niv": "collège",
-  "classe": "4e",
-  "q": [
-   "Le son va plus vite dans l’eau que dans l’air",
-   "Le symbole du sodium : So ou Na",
-   "La lumière du Soleil met environ 8 minutes à arriver",
-   "L’unité de l’intensité : Ampère ou Volt"
-  ]
- },
- {
-  "nom": "serie-54-mix",
-  "type": "mix",
+  "nom": "serie-42-vf",
+  "type": "vf",
   "mat": "Physique-chimie",
   "niv": "collège",
   "classe": "3e",
   "q": [
-   "Un atome est surtout fait de vide",
-   "Lumière : de la Lune à la Terre : Environ 1 s ou Environ 8 min",
-   "Un ion positif a perdu des électrons",
-   "L’unité du poids : Kilogramme ou Newton"
+   "Un proton a une charge négative",
+   "La lumière va à environ 300 000 km/s",
+   "L’énergie se mesure en watts",
+   "Un atome est électriquement neutre"
   ]
  },
  {
-  "nom": "serie-55-mix",
-  "type": "mix",
+  "nom": "serie-43-vf",
+  "type": "vf",
   "mat": "Physique-chimie",
+  "niv": "lycée",
+  "classe": "2nde",
+  "q": [
+   "Un litre d’eau a une masse de 1 kg",
+   "Une période se mesure en hertz",
+   "Une mole, c’est environ 6 × 10²³ entités",
+   "Les électrons sont dans le noyau"
+  ]
+ },
+ {
+  "nom": "serie-44-duel",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "collège",
+  "classe": "6e",
+  "q": [
+   "6 × 9 : 54 ou 56",
+   "La moitié de 70 : 30 ou 35",
+   "Le plus lourd : 1 kg ou 900 g",
+   "Le quart de 20 : 4 ou 5"
+  ]
+ },
+ {
+  "nom": "serie-45-duel",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "collège",
+  "classe": "6e",
+  "q": [
+   "8 × 4 : 32 ou 36",
+   "0,5 + 0,5 : 0,10 ou 1",
+   "Le plus long : 2 m ou 150 cm",
+   "Un hexagone a… : 5 côtés ou 6 côtés"
+  ]
+ },
+ {
+  "nom": "serie-46-duel",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "collège",
+  "classe": "5e",
+  "q": [
+   "−2 + 5 : 3 ou −7",
+   "2 + 3 × 4 : 20 ou 14",
+   "10 % de 90 : 9 ou 10",
+   "3/5 en décimal : 3,5 ou 0,6"
+  ]
+ },
+ {
+  "nom": "serie-47-duel",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "collège",
+  "classe": "4e",
+  "q": [
+   "−3 × 4 : −12 ou 12",
+   "4² : 8 ou 16",
+   "2x × 3 : 6x ou 5x",
+   "10−1 : −10 ou 0,1"
+  ]
+ },
+ {
+  "nom": "serie-48-duel",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "collège",
+  "classe": "3e",
+  "q": [
+   "x + 4 = 10 : x = 6 ou x = 14",
+   "√100 : 50 ou 10",
+   "Augmenter de 10 % : × 1,1 ou × 0,1",
+   "(x + 1)² : x² + 1 ou x² + 2x + 1"
+  ]
+ },
+ {
+  "nom": "serie-49-duel",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "lycée",
+  "classe": "2nde",
+  "q": [
+   "La pente de y = 3x + 2 : 3 ou 2",
+   "f(x) = x². f(−2) : −4 ou 4",
+   "Le plus grand : √10 ou 3",
+   "Baisser de 30 % : × 0,3 ou × 0,7"
+  ]
+ },
+ {
+  "nom": "serie-50-duel",
+  "type": "duel",
+  "mat": "Maths",
   "niv": "lycée",
   "classe": "1re",
   "q": [
-   "Le kilowattheure mesure une puissance",
-   "Le plus d’énergie : 100 W, 1 h ou 100 W, 5 h",
-   "Diluer, c’est enlever du soluté",
-   "La charge d’un neutron : Nulle ou Négative"
+   "cos(π) : −1 ou 1",
+   "La dérivée de 7 : 7 ou 0",
+   "La suite 3, 5, 7, 9… : Arithmétique ou Géométrique",
+   "La dérivée de 1/x : 1/x² ou −1/x²"
+  ]
+ },
+ {
+  "nom": "serie-51-duel",
+  "type": "duel",
+  "mat": "Maths",
+  "niv": "lycée",
+  "classe": "terminale",
+  "q": [
+   "ln(e) : 1 ou e",
+   "La limite de ex en +∞ : 0 ou +∞",
+   "Une primitive de 3x² : x³ ou 6x",
+   "Factorielle 3 : 9 ou 6"
+  ]
+ },
+ {
+  "nom": "serie-52-duel",
+  "type": "duel",
+  "mat": "Physique-chimie",
+  "niv": "collège",
+  "classe": "5e",
+  "q": [
+   "La plus proche du Soleil : Vénus ou Mercure",
+   "L’eau pure gèle à… : 0 °C ou 10 °C",
+   "Pour mesurer une masse : Un voltmètre ou Une balance",
+   "Le meilleur conducteur : Le cuivre ou Le plastique"
+  ]
+ },
+ {
+  "nom": "serie-53-duel",
+  "type": "duel",
+  "mat": "Physique-chimie",
+  "niv": "collège",
+  "classe": "4e",
+  "q": [
+   "Le dioxygène : O ou O2",
+   "L’unité de la résistance : Ohm ou Volt",
+   "Le plus basique : pH 9 ou pH 12",
+   "Pour mesurer une tension : Un voltmètre ou Un ampèremètre"
+  ]
+ },
+ {
+  "nom": "serie-54-duel",
+  "type": "duel",
+  "mat": "Physique-chimie",
+  "niv": "collège",
+  "classe": "3e",
+  "q": [
+   "La charge d’un électron : Négative ou Positive",
+   "L’unité de la puissance : Joule ou Watt",
+   "Le symbole du fer : Fe ou Fr",
+   "Sur Terre, 1 kg pèse… : Environ 1 N ou Environ 10 N"
+  ]
+ },
+ {
+  "nom": "serie-55-duel",
+  "type": "duel",
+  "mat": "Physique-chimie",
+  "niv": "lycée",
+  "classe": "2nde",
+  "q": [
+   "L’unité de la fréquence : Hertz ou Seconde",
+   "Le son le plus aigu : 200 Hz ou 2 000 Hz",
+   "Concentration en masse : g/L ou g",
+   "Le numéro atomique : Les neutrons ou Les protons"
   ]
  }
 ]

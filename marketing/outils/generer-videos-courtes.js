@@ -26,6 +26,7 @@ const PARENTS = [ // nom, accroche, liste, final
 ];
 const { VF2, DUEL, ASTUCES, PARENTS2 } = require('./courtes-serie2');
 const { VF3, DUEL3 } = require('./courtes-serie3');
+const { SERIES4 } = require('./courtes-serie4');
 VF3.forEach((l, i) => { l[0] = `${77 + i}-${l[0]}`; }); DUEL3.forEach((l, i) => { l[0] = `${117 + i}-${l[0]}`; });
 VF2.push(...VF3); DUEL.push(...DUEL3); VF.push(...VF2); PARENTS.push(...PARENTS2.map((p) => [p[0], p[1], p[2], p[3], '', p[5]]));
 const PL = [[900, 150, 210, 12], [150, 1730, 290, -12], [560, 1820, 165, 9], [900, 1690, 260, -8], [1000, 400, 150, 14]];
@@ -87,10 +88,7 @@ DUEL.forEach((l, i) => { const j = i % 3 !== 2; html(l[0], `A ou B · ${l[0]}`, 
 // Séries : 4 questions du même type à la suite, de niveaux proches, avec un compteur. Intro validée des quiz (voix du niveau, « Réponds en 5 secondes »), puis 10,2 s par question dont 5 s pour répondre, puis la question finale parlée.
 const rang = (h) => { const m = h.replace(/<[^>]+>/g, '').match(/^(6|5|4|3)e|^2nde|^1re|^Term|^Coll|^Lyc/); return m ? (m[1] ? 6 - m[1] : { '2nde': 4, '1re': 5, Term: 6, Coll: 1.5, Lyc: 4.5 }[m[0]]) : 9; };
 const paquets = (T) => [['Maths', T.filter((l) => l[1] === 'Maths')], ['Physique-chimie', T.filter((l) => l[1] !== 'Maths')]].flatMap(([m, x]) => { const t = [...x].sort((a, b) => rang(a[2]) - rang(b[2])), r = []; for (let k = 0; k + 4 <= t.length; k += 4) r.push([m, t.slice(k, k + 4)]); return r; });
-// Séries mélangées : vrai ou faux, duel, vrai ou faux, duel. Chaque question revient au plus une fois, dans un autre ordre.
-const melange = ['Maths', 'Physique-chimie'].flatMap((m) => { const de = (T) => T.filter((l) => (l[1] === 'Maths') === (m === 'Maths')).sort((a, b) => rang(a[2]) - rang(b[2])), d = de(DUEL), v = de(VF), nb = Math.floor(d.length / 2), pas = v.length / (2 * nb);
-  return Array.from({ length: nb }, (_, k) => [m, [v[Math.floor(2 * k * pas)], d[2 * k], v[Math.floor((2 * k + 1) * pas)], d[2 * k + 1]]]); });
-const SERIES = [...paquets(VF).map((p) => ['vf', ...p]), ...paquets(DUEL).map((p) => ['duel', ...p]), ...melange.map((p) => ['mix', ...p])];
+const SERIES = [...paquets(VF).map((p) => ['vf', ...p]), ...paquets(DUEL).map((p) => ['duel', ...p]), ...SERIES4];
 const estVF = (l) => l.length === 8;
 SERIES.forEach(([type, mat, qs], i) => {
   const j = i % 3 !== 1, A = 5.2, Q = 10.2, R = 6.2, F = n2(A + 4 * Q), D = n2(F + 4.4), nom = `serie-${String(i + 1).padStart(2, '0')}-${type}`;
@@ -99,10 +97,10 @@ SERIES.forEach(([type, mat, qs], i) => {
   const pts = (k) => `<div class="pts">${[0, 1, 2, 3].map((x) => `<i class="${x === k ? 'ici' : x < k ? 'fait' : ''}">${x + 1}</i>`).join('')}</div>`;
   const sons = [[.05, 'pop', .8, 1], [1.25, 'pop', 1, .85], [3.35, 'whoosh', .8, 1.2], [A - .1, 'whoosh', .8, 1.1], ...qs.flatMap((l, k) => [...(k ? [[n2(A + k * Q - .1), 'whoosh', .7, 1]] : []), ...(estVF(l) ? sonVF(l[4], A + k * Q, R) : sonDuel(A + k * Q, R))]), [n2(F - .1), 'whoosh', .8, 1], [n2(F + .25), 'pop', .8, 1], [n2(F + 2.2), 'pop', .8, 1.1]];
   const voix = [[`intro-${code}`, .15], ...qs.map((l, k) => [estVF(l) ? (l[4] ? 'reponse-vrai' : 'reponse-faux') : `reponse-${'ab'[l[6]]}`, n2(A + k * Q + R + .35)]), ['fin-a', n2(F + .3)]].map(([v, t]) => [`../audio/voix-${v}.mp3`, t]);
-  html(nom, `Série · ${nom}`, D, n2(A + 1.1 + (type === 'mix' && SERIES.slice(0, i).some((x) => x[2][0] === qs[0]) ? Q : 0)), sons, j, `${decor(i, mat !== 'Maths', j)}${logo(j)}
+  html(nom, `Série · ${nom}`, D, n2(A + 1.1), sons, j, `${decor(i, mat !== 'Maths', j)}${logo(j)}
 <div style="animation:out .15s ${n2(A - .15)}s forwards"><span class="niv">${mat} · ${c === 6 ? 'Terminale' : niv}</span>
 <p class="a in" style="top:610px;animation:out .15s 3.3s forwards"><span>As-tu vraiment</span><span style="animation:up .3s .95s both"><em>le niveau</em></span><span class="lvw" style="animation:pop .4s 1.25s both"><b class="lv${c === 6 ? ' long' : ''}">${niv}&nbsp;?</b></span></p>
-<div style="animation:out .15s 3.3s forwards"><span class="tag" style="animation:up .35s 1.75s both">${{ vf: '4 vrai ou faux', duel: '4 duels · A ou B&nbsp;?', mix: 'Vrai ou faux, A ou B&nbsp;?' }[type]}</span></div>
+<div style="animation:out .15s 3.3s forwards"><span class="tag" style="animation:up .35s 1.75s both">${{ vf: '4 vrai ou faux', duel: '4 duels · A ou B&nbsp;?' }[type]}</span></div>
 <p class="a in" style="top:680px"><span style="animation:up .3s 3.45s both">Réponds en</span><span style="animation:up .3s 3.65s both"><em>5&nbsp;secondes.</em></span></p>
 <div class="t" style="top:1040px;animation:up .3s 3.55s both"><i style="animation:bar 1.5s 3.6s linear forwards"></i></div></div>
 ${q4.map((l, k) => `<section style="animation:inn .2s ${n2(A + k * Q)}s both,out .15s ${n2(A + (k + 1) * Q - .15)}s forwards">${pts(k)}${(estVF(l) ? corpsVF : corpsDuel)(l, A + k * Q, R)}</section>`).join('\n')}
