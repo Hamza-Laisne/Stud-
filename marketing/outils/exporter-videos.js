@@ -6,6 +6,7 @@ const { chromium } = require('playwright');
 const fs = require('fs');
 const path = require('path');
 const { execFileSync } = require('child_process');
+// Rendu accéléré : on ne reprend une image que si une animation est en cours.
 
 const RACINE = path.resolve(__dirname, '../videos');
 const SRC = path.join(RACINE, 'src');
@@ -13,7 +14,7 @@ const FPS = 30;
 const filtre = process.argv[2] || '';
 
 (async () => {
-  const pages = fs.readdirSync(SRC).filter((f) => f.endsWith('.html') && f.startsWith(filtre)).sort();
+  const pages = fs.readdirSync(SRC).filter((f) => f.endsWith('.html') && new RegExp('^(' + filtre + ')').test(f)).sort();
   const browser = await chromium.launch();
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
   for (const f of pages) {
@@ -26,10 +27,15 @@ const filtre = process.argv[2] || '';
     const couv = Number(await page.evaluate(() => document.body.dataset.cover || 4));
     await page.evaluate(() => document.getAnimations().forEach((a) => a.pause()));
     const n = Math.round(duree * FPS);
+    const actives = await page.evaluate(() => document.getAnimations().map((a) => { const c = a.effect.getComputedTiming(); return [c.delay, c.delay + c.duration]; }));
+    let derniere = null, prises = 0;
     for (let i = 0; i < n; i++) {
-      const t = (i * 1000) / FPS;
-      await page.evaluate((ms) => document.getAnimations().forEach((a) => { a.currentTime = ms; }), t);
-      await page.screenshot({ path: path.join(tmp, String(i).padStart(5, '0') + '.png') });
+      const t = (i * 1000) / FPS, avant = t - 1000 / FPS;
+      if (!derniere || actives.some(([d, e]) => d <= t && e >= avant)) {
+        await page.evaluate((ms) => document.getAnimations().forEach((a) => { a.currentTime = ms; }), t);
+        derniere = await page.screenshot({ type: 'jpeg', quality: 95 }); prises++;
+      }
+      fs.writeFileSync(path.join(tmp, String(i).padStart(5, '0') + '.jpg'), derniere);
     }
     // Son : voix off, bruitages et musique, mixés par mixer-son.py.
     // Deux fichiers : <nom>.mp4 (avec musique, pour les Reels) et <nom>-tiktok.mp4 (sans musique : on ajoute un son tendance dans l'appli).
@@ -42,12 +48,14 @@ const filtre = process.argv[2] || '';
       const wav = path.join(tmp, 'son' + suffixe + '.wav');
       execFileSync('python3', ['-I', path.join(__dirname, 'mixer-son.py'), path.join(tmp, 'reperes.json'), wav, String(duree), ...(musique ? [musique] : [])]);
       const sortie = path.join(RACINE, nom + suffixe + '.mp4');
-      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(tmp, '%05d.png'), '-i', wav, '-t', String(duree), '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '44100',
+      execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(tmp, '%05d.jpg'), '-i', wav, '-t', String(duree), '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '44100',
         '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', '-preset', 'medium', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', sortie]);
       console.log('MP4 : ' + path.relative(process.cwd(), sortie) + ' (' + duree + ' s)');
     }
     // Couverture (image fixe pour la grille du profil) : l'instant donné par data-cover.
-    fs.copyFileSync(path.join(tmp, String(Math.min(n - 1, Math.round(couv * FPS))).padStart(5, '0') + '.png'), path.join(RACINE, nom + '-couverture.png'));
+if (await page.$('.cov')) await page.evaluate(() => document.body.classList.add('couv'));
+    else await page.evaluate((ms) => document.getAnimations().forEach((a) => { a.currentTime = ms; }), couv * 1000);
+    await page.screenshot({ path: path.join(RACINE, nom + '-couverture.png') });
     fs.rmSync(tmp, { recursive: true, force: true });
   }
   await browser.close();

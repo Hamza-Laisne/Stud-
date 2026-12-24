@@ -86,8 +86,8 @@ const VIDEOS = [
         '<b>On calcule sous la racine d’abord.</b><br>3² + 4² = 9 + 16 = 25, et √25 = 5.', '√(9 + 16) ne fait pas 3 + 4.'],
       ['15&nbsp;%&nbsp;de&nbsp;80', ['12', '15', '8'], 0,
         '<b>10 % de 80 = 8, et 5 % = 4.</b><br>Donc 15 % de 80 = 8 + 4 = 12.', '15 % de 80, ce n’est pas 15.'],
-      ['PGCD(12&#8239;;&#8239;18)', ['3', '36', '6'], 2,
-        '<b>Le plus grand diviseur commun.</b><br>12 et 18 sont tous les deux divisibles par 6, et par rien de plus grand.', '36 est un multiple commun, pas un diviseur.'],
+      ['f(3)', ['24', '9', '7'], 2,
+        '<b>On remplace x par 3.</b><br>f(3) = 2 × 3 + 1 = 7.', '2x veut dire 2 × x : ce n’est pas 23.', 'f(x) = 2x + 1'],
       ['101²&nbsp;−&nbsp;99²', ['4', '400', '200'], 1,
         '<b>a² − b² = (a − b)(a + b).</b><br>(101 − 99) × (101 + 99) = 2 × 200 = 400.', 'Pas besoin de calculer 101² : l’identité fait tout.'],
     ],
@@ -237,14 +237,108 @@ const VIDEOS = [
   },
 ];
 
+// Deuxième série (décembre 2026) : mêmes voix, nouvelles questions.
+const SERIE2 = [
+  ['6e', 'm', [
+    ['Total', ['1 h 75', '2 h 15', '2 h 05'], 1, '<b>60 minutes font 1 heure.</b><br>45 + 30 = 75 min, soit 1 h 15 min.<br>On ajoute 1 h : 2 h 15.', '1 h 75 n’existe pas : on s’arrête à 59 min.', '1 h 45 min + 30 min ?'],
+    ['25&nbsp;%&nbsp;de&nbsp;40', ['10', '25', '15'], 0, '<b>25 %, c’est le quart.</b><br>40 ÷ 4 = 10.', '25 % de 40, ce n’est pas 25.'],
+    ['6,3&nbsp;×&nbsp;10', ['6,30', '60,3', '63'], 2, '<b>Chaque chiffre devient 10 fois plus grand.</b><br>6,3 × 10 = 63.', 'Ajouter un zéro ne marche pas avec une virgule.'],
+    ['5&nbsp;−&nbsp;1,75', ['4,25', '3,25', '3,75'], 1, '<b>On écrit 5,00 pour aligner.</b><br>5,00 − 1,75 = 3,25.', 'Vérifie : 3,25 + 1,75 = 5.'],
+  ]],
+  ['5e', 'm', [
+    ['−5&nbsp;+&nbsp;3', ['−2', '−8', '2'], 0, '<b>On part de −5 et on avance de 3.</b><br>−5 + 3 = −2.', '−8, c’est −5 − 3.'],
+    ['2/3&nbsp;de&nbsp;12', ['4', '6', '8'], 2, '<b>On divise par 3, puis on multiplie par 2.</b><br>12 ÷ 3 = 4, puis 4 × 2 = 8.', '4, c’est seulement un tiers.'],
+    ['3&nbsp;×&nbsp;(4&nbsp;+&nbsp;2)', ['14', '18', '24'], 1, '<b>Les parenthèses d’abord.</b><br>4 + 2 = 6, puis 3 × 6 = 18.', 'Ceux qui oublient les parenthèses trouvent 14.'],
+    ['5/6&nbsp;−&nbsp;1/3', ['4/3', '2/3', '1/2'], 2, '<b>Même dénominateur : 1/3 = 2/6.</b><br>5/6 − 2/6 = 3/6 = 1/2.', 'On ne soustrait jamais les dénominateurs.'],
+  ]],
+  ['4e', 'm', [
+    ['−4&nbsp;×&nbsp;(−5)', ['−20', '20', '−9'], 1, '<b>Moins par moins donne plus.</b><br>−4 × (−5) = 20.', '−9, c’est l’addition des deux.'],
+    ['2/3&nbsp;×&nbsp;3/4', ['1/2', '5/7', '17/12'], 0, '<b>Haut avec haut, bas avec bas.</b><br>6/12 = 1/2.', 'Pas besoin du même dénominateur pour multiplier.'],
+    ['3(x&nbsp;+&nbsp;2)', ['3x + 2', '3x + 5', '3x + 6'], 2, '<b>Le 3 multiplie les deux termes.</b><br>3 × x + 3 × 2 = 3x + 6.', '3x + 2 : le 2 a été oublié.'],
+    ['5<sup>4</sup>&nbsp;÷&nbsp;5<sup>2</sup>', ['5<sup>2</sup>', '5<sup>6</sup>', '1<sup>2</sup>'], 0, '<b>On soustrait les exposants.</b><br>4 − 2 = 2, donc 5² = 25.', 'On additionne seulement pour multiplier.'],
+  ]],
+  ['3e', 'm', [
+    ['Prix', ['60 €', '64 €', '78 €'], 1, '<b>20 % de 80 € = 16 €.</b><br>80 − 16 = 64 €.', 'On n’enlève pas 20 €, on enlève 20 %.', 'Un jeu à 80 €, soldé à −20 %.'],
+    ['x', ['7', '3', '−3'], 2, '<b>On enlève 5 des deux côtés.</b><br>x = 2 − 5 = −3.', 'Vérifie : −3 + 5 = 2.', 'x + 5 = 2'],
+    ['2<sup>−3</sup>', ['1/8', '−6', '−8'], 0, '<b>Exposant négatif : on prend l’inverse.</b><br>2⁻³ = 1 / 2³ = 1/8.', 'Le résultat n’est jamais négatif ici.'],
+    ['P', ['1/2', '1/3', '2/3'], 1, '<b>Plus de 4 : seulement 5 et 6.</b><br>2 cas sur 6 = 1/3.', '« Plus de 4 » ne compte pas le 4.', 'On lance un dé. Chance de faire plus de 4 ?'],
+  ]],
+  ['2nde', 'm', [
+    ['3/4&nbsp;+&nbsp;5/6', ['8/10', '15/24', '19/12'], 2, '<b>Dénominateur commun : 12.</b><br>9/12 + 10/12 = 19/12.', '8/10 additionne tout : c’est faux.'],
+    ['m', ['2', '4', '1/2'], 0, '<b>Différence des y sur différence des x.</b><br>(5 − 1) / (2 − 0) = 2.', 'Dans l’autre sens, on trouve 1/2.', 'Droite par (0 ; 1) et (2 ; 5). Pente m ?'],
+    ['Hausse', ['20 %', '21 %', '22 %'], 1, '<b>On multiplie les coefficients.</b><br>1,1 × 1,1 = 1,21, soit + 21 %.', 'Les pourcentages successifs ne s’additionnent pas.', 'Un prix prend + 10 %, deux fois de suite.'],
+    ['(√3&nbsp;+&nbsp;1)(√3&nbsp;−&nbsp;1)', ['2', '4', '2√3'], 0, '<b>(a + b)(a − b) = a² − b².</b><br>3 − 1 = 2.', 'Les racines disparaissent.'],
+  ]],
+  ['1re', 'm', [
+    ['Δ', ['49', '1', '−1'], 1, '<b>Δ = b² − 4ac.</b><br>(−5)² − 4 × 1 × 6 = 25 − 24 = 1.', 'Δ > 0 : deux solutions, 2 et 3.', 'x² − 5x + 6 = 0'],
+    ["(1/x)'", ['1/x²', '−1', '−1/x²'], 2, '<b>À connaître par cœur.</b><br>(1/x)\' = −1/x².', 'Le signe moins est souvent oublié.'],
+    ['e²&nbsp;×&nbsp;e³', ['e<sup>5</sup>', 'e<sup>6</sup>', '2e<sup>5</sup>'], 0, '<b>On additionne les exposants.</b><br>e² × e³ = e²⁺³ = e⁵.', 'On ne multiplie pas 2 par 3.'],
+    ['u<sub>4</sub>', ['24', '48', '11'], 1, '<b>u<sub>n</sub> = u<sub>0</sub> × qⁿ.</b><br>3 × 2⁴ = 3 × 16 = 48.', '24, c’est u<sub>3</sub>.', 'Suite géométrique : u<sub>0</sub> = 3 et q = 2.'],
+  ]],
+  ['tle', 'm', [
+    ['ln(8)&nbsp;/&nbsp;ln(2)', ['4', 'ln(6)', '3'], 2, '<b>ln(8) = ln(2³) = 3 ln(2).</b><br>On simplifie : 3.', 'Ce n’est pas ln(8/2).'],
+    ["(ln&nbsp;x)'", ['1/x', 'e<sup>x</sup>', 'x'], 0, '<b>À connaître par cœur.</b><br>Pour x > 0, (ln x)\' = 1/x.', 'e<sup>x</sup> est sa fonction réciproque, pas sa dérivée.'],
+    ['Choix', ['20', '10', '7'], 1, '<b>« 2 parmi 5 ».</b><br>(5 × 4) / 2 = 10.', '20 compte chaque duo deux fois.', 'Choisir 2 élèves parmi 5. Combien de duos ?'],
+    ['lim<sub>+∞</sub>&nbsp;ln(x)/x', ['+∞', '1', '0'], 2, '<b>Croissances comparées.</b><br>x l’emporte sur ln(x) : la limite est 0.', '« ∞/∞ » est une forme indéterminée.'],
+  ]],
+  ['4e', 'p', [
+    ['Total', ['2', '1', '3'], 2, '<b>H₂O : 2 hydrogènes et 1 oxygène.</b><br>2 + 1 = 3 atomes.', 'Le petit 2 ne concerne que H.', 'Combien d’atomes dans H₂O ?'],
+    ['d', ['600 000 km', '150 000 km', '300 002 km'], 0, '<b>d = v × t.</b><br>300 000 × 2 = 600 000 km.', 'On multiplie, on ne divise pas.', 'Lumière : 300 000 km/s, pendant 2 s.'],
+    ['I', ['0,1 A', '0,2 A', '0 A'], 1, '<b>En série, l’intensité est la même partout.</b><br>I = 0,2 A après la lampe aussi.', 'La lampe n’« use » pas le courant.', 'Circuit en série : 0,2 A avant la lampe. Et après ?'],
+    ['ρ', ['0,5 g/mL', '300 g/mL', '2 g/mL'], 2, '<b>ρ = m ÷ V.</b><br>200 ÷ 100 = 2 g/mL.', '0,5, c’est V ÷ m.', '200 g pour 100 mL. Masse volumique ρ ?'],
+  ]],
+  ['3e', 'p', [
+    ['pH&nbsp;3', ['Acide', 'Basique', 'Neutre'], 0, '<b>En dessous de 7, c’est acide.</b><br>3 est plus petit que 7.', 'Neutre, c’est exactement 7 (à 25 °C).', 'Une solution a un pH de 3. Elle est…'],
+    ['v', ['324 m/s', '25 m/s', '90 m/s'], 1, '<b>De km/h à m/s : on divise par 3,6.</b><br>90 ÷ 3,6 = 25 m/s.', '324, c’est en multipliant.', '90 km/h, c’est combien en m/s ?'],
+    ['Perte', ['1 proton', '1 neutron', '1 électron'], 2, '<b>Un ion positif a perdu des électrons.</b><br>Na⁺ : un électron en moins.', 'Le noyau, lui, ne change pas.', 'Pour devenir Na⁺, l’atome Na perd…'],
+    ['E<sub>c</sub>', ['× 2', '× 4', '× 8'], 1, '<b>E<sub>c</sub> = ½ × m × v².</b><br>v est au carré : 2² = 4.', 'Doubler la vitesse ne double pas l’énergie.', 'La vitesse double. Et l’énergie cinétique ?'],
+  ]],
+  ['2nde', 'p', [
+    ['N', ['6', '8', '20'], 1, '<b>Neutrons : N = A − Z.</b><br>14 − 6 = 8.', '6, ce sont les protons.', 'Carbone 14 : Z = 6 et A = 14. Neutrons ?'],
+    ['f', ['100 Hz', '0,01 Hz', '10 Hz'], 0, '<b>f = 1 ÷ T.</b><br>1 ÷ 0,01 = 100 Hz.', 'La période est en secondes, la fréquence en hertz.', 'Période T = 0,01 s. Fréquence ?'],
+    ['P', ['20 N', '1,25 N', '3,2 N'], 2, '<b>P = m × g.</b><br>2 × 1,6 = 3,2 N.', '20 N environ, c’est sur la Terre.', '2 kg sur la Lune, g = 1,6 N/kg.'],
+    ['d', ['1,5×10<sup>11</sup> m', '6×10<sup>5</sup> m', '1,5×10<sup>8</sup> m'], 0, '<b>d = v × t.</b><br>3 × 10⁸ × 500 = 1,5 × 10¹¹ m.', 'C’est environ la distance Terre-Soleil.', 'Lumière : 3 × 10⁸ m/s, pendant 500 s.'],
+  ]],
+  ['1re', 'p', [
+    ['C', ['0,05 mol/L', '0,2 mol/L', '5 mol/L'], 1, '<b>C = n ÷ V.</b><br>0,1 ÷ 0,5 = 0,2 mol/L.', '5, c’est V ÷ n.', '0,1 mol dissoute dans 0,5 L.'],
+    ['I', ['720 A', '48 A', '5 A'], 2, '<b>P = U × I, donc I = P ÷ U.</b><br>60 ÷ 12 = 5 A.', '720, c’est en multipliant.', 'Une lampe : P = 60 W et U = 12 V.'],
+    ['E<sub>c</sub>', ['200 kJ', '20 kJ', '400 kJ'], 0, '<b>E<sub>c</sub> = ½ × m × v².</b><br>0,5 × 1 000 × 20² = 200 000 J = 200 kJ.', 'Sans le ½, on trouve 400 kJ.', 'Voiture : 1 000 kg à 20 m/s.'],
+    ['Il&nbsp;faut', ['1 e<sup>−</sup>', '2 e<sup>−</sup>', '2 H<sup>+</sup>'], 1, '<b>Les charges s’équilibrent.</b><br>0 = (+2) + 2 × (−1).', 'Le fer perd 2 électrons : il est oxydé.', 'Fe → Fe<sup>2+</sup> + … Que manque-t-il ?'],
+  ]],
+  ['tle', 'p', [
+    ['[H₃O⁺]', ['2', '100', '0,01'], 2, '<b>[H₃O⁺] = 10<sup>−pH</sup> mol/L.</b><br>10⁻² = 0,01 mol/L.', 'Plus le pH est petit, plus c’est acide.', 'Une solution de pH 2, en mol/L.'],
+    ['q', ['10 mC', '2,5 mC', '7 mC'], 0, '<b>q = C × U.</b><br>2 mF × 5 V = 10 mC.', 'On garde le « milli » du début à la fin.', 'Condensateur : C = 2 mF et U = 5 V.'],
+    ['τ', ['1 ms', '1 s', '1 000 s'], 1, '<b>τ = R × C.</b><br>1 000 × 0,001 = 1 s.', 'On convertit d’abord en ohms et en farads.', 'Circuit RC : R = 1 kΩ et C = 1 mF.'],
+    ['L', ['× 2', '+ 2 dB', '+ 3 dB'], 2, '<b>L = 10 × log(I / I<sub>0</sub>).</b><br>10 × log(2) ≈ 3 dB.', 'Doubler l’intensité ne double pas les décibels.', 'L’intensité sonore double. Le niveau L ?'],
+  ]],
+];
+const NIV = { '6e': '6<sup>e</sup>', '5e': '5<sup>e</sup>', '4e': '4<sup>e</sup>', '3e': '3<sup>e</sup>', '2nde': '2<sup>nde</sup>', '1re': '1<sup>re</sup>', tle: 'terminale' };
+SERIE2.forEach(([code, mat, q], i) => VIDEOS.push({
+  nom: `video-${13 + i}-${mat === 'p' ? 'pc' : 'defis'}-${code}-2`, titre: `4 défis de ${mat === 'p' ? 'physique-chimie' : 'maths'}, ${code}, n° 2`, niveau: NIV[code], code, q,
+  bande: `<b>${code === 'tle' ? 'Terminale' : 'Spécial ' + NIV[code]}</b> · ${mat === 'p' ? '4 défis de physique-chimie' : '4 nouveaux défis de maths'}`,
+}));
+// Style validé : jaune et blanc en alternance, signes ton sur ton.
+VIDEOS.forEach((v, i) => { v.fond = i % 3 === 2 ? 'paper' : 'yellow'; v.pc = /-pc-/.test(v.nom); v.rang = i; });
+const { SIGNES } = require('./habillage');
+const PLACES = [[900, 150, 210, 12], [150, 1700, 300, -12], [560, 1810, 170, 9], [900, 1660, 270, -8], [1010, 1215, 170, 14]];
+function decor(v) {
+  const l = v.pc ? ['fiole', 'atome', 'eclair', 'regle', 'fois', 'egal'] : ['racine', 'rapporteur', 'pi', 'equerre', 'divise', 'regle', 'fois'];
+  return `<svg class="signes" viewBox="0 0 1080 1920" fill="none" stroke="${v.fond === 'yellow' ? '#F2B21C' : '#FFE9B0'}" stroke-linecap="round" stroke-linejoin="round">${PLACES.map(([x, y, T, r], k) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(${T / 100}) translate(-50 -50)" stroke-width="${T > 200 ? 8 : 11}">${SIGNES[l[(k + v.rang) % l.length]]}</g>`).join('')}</svg>`;
+}
+// Couverture (grille du profil) : la question la plus parlante de la vidéo, avec ses 3 réponses.
+const ACCROCHES = ['Tu tombes dans le piège&nbsp;?', 'A, B ou C&nbsp;?', '5 secondes. Pas une de plus.', 'Sans calculatrice&nbsp;?', 'Tu sais encore faire&nbsp;?', 'Tu hésites&nbsp;?'];
+const COUV = { 'video-03-defis-6e': 1, 'video-04-defis-3e': 0 };
+function couverture(v) {
+  const q = v.q[COUV[v.nom] ?? (v.rang % 2 ? 0 : 1)];
+  return `<section class="cov"><span class="covn">${v.pc ? 'Physique-chimie' : 'Maths'} · ${v.code === 'tle' ? 'Terminale' : v.niveau}</span><p class="covh"><em>${ACCROCHES[v.rang % ACCROCHES.length]}</em></p>${q[5] ? `<p class="covl">${q[5].replace(/ ([?!])/g, '&nbsp;$1')}</p>` : ''}<p class="covq">${q[0]}&nbsp;=&nbsp;?</p><div class="covc">${q[1].map((c, k) => `<span class="st"><b>${'ABC'[k]}</b><span>${c}</span></span>`).join('')}</div></section>`;
+}
+module.exports = { decor, SIGNES };
+
 // Fonds en rotation, repris des posts pop : jaune, bleu, blanc, rouge (pas de fond sombre : choix de Hamza).
 const LOGOS = { dark: 'logo-stud-plus-fond-sombre.svg', blue: 'logo-stud-plus-blanc.svg', paper: 'logo-stud-plus.svg', yellow: 'logo-stud-plus-sur-jaune.svg', coral: 'logo-stud-plus-sur-corail.svg' };
 const THEME = {
-  yellow: `.lv{--lv-bg:#fff;--lv-c:var(--ink)}`,
-  paper: `.lv{--lv-bg:var(--yellow);--lv-c:var(--ink)}body{background:var(--paper)}.grid{background-image:linear-gradient(rgba(47,91,255,.08) 2px,transparent 2px),linear-gradient(90deg,rgba(47,91,255,.08) 2px,transparent 2px)}.plus{color:var(--blue)}`,
-  dark: `body{background:var(--ink);color:#fff}.halo{background:radial-gradient(45% 30% at 90% 8%,rgba(47,91,255,.6),transparent 70%),radial-gradient(45% 30% at 5% 95%,rgba(123,92,255,.45),transparent 70%),radial-gradient(40% 25% at 10% 45%,rgba(47,91,255,.25),transparent 70%)}.grid{background-image:linear-gradient(rgba(255,255,255,.05) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.05) 2px,transparent 2px)}.big em,.q{color:var(--yellow)}.ans{color:var(--mint)}.band{background:#fff;color:var(--ink)}.band b{color:var(--blue-700)}.prog span.done{background:var(--yellow);color:var(--ink)}.st,.why{box-shadow:8px 8px 0 var(--blue)}.why{box-shadow:12px 12px 0 var(--blue)}.count{color:var(--yellow)}.plus{color:var(--yellow)}`,
-  blue: `.lv{--lv-bg:var(--yellow);--lv-c:var(--ink)}body{background:var(--blue);color:#fff}.halo{background:radial-gradient(50% 30% at 95% 5%,rgba(123,92,255,.55),transparent 70%),radial-gradient(50% 30% at 0% 100%,rgba(10,15,31,.35),transparent 70%)}.grid{background-image:linear-gradient(rgba(255,255,255,.08) 2px,transparent 2px),linear-gradient(90deg,rgba(255,255,255,.08) 2px,transparent 2px)}.big em,.q,.ans{color:var(--yellow)}.prog span.on{background:var(--yellow);color:var(--ink)}.count{color:var(--yellow)}.plus{color:var(--yellow)}`,
-  coral: `.lv{--lv-bg:#fff;--lv-c:var(--ink)}body{background:var(--coral)}.grid{background-image:linear-gradient(rgba(10,15,31,.07) 2px,transparent 2px),linear-gradient(90deg,rgba(10,15,31,.07) 2px,transparent 2px)}.big em,.q,.ans{color:#fff}.count{color:var(--ink)}.prog span.dur{background:var(--ink)}.plus{color:var(--yellow)}`,
+  yellow: `.big em,.covh em,.why b{background:linear-gradient(transparent 56%,#fff 56%,#fff 94%,transparent 94%)}.why b{background:none}`,
+  paper: `body{background:#fff}.big em,.covh em{background:linear-gradient(transparent 56%,var(--yellow) 56%,var(--yellow) 94%,transparent 94%)}.lv{--lv-bg:var(--yellow);--lv-c:var(--ink)}`,
 };
 
 const L = 'ABC';
@@ -264,7 +358,7 @@ function sonsSegment(i, t0, nChoix) {
 }
 
 function segment(q, i, n, t0, niv) {
-  const [calc, ch, ok, why, piege, label] = q;
+  const [calc, ch, ok, why, piege] = q; const label = q[5] && q[5].replace(/ ([?!])/g, '&nbsp;$1');
   const tEnd = t0 + SEG;
   const tQ = t0 + 0.3, tC = t0 + 1.1, tT = t0 + 1.8, tR = tT + THINK;
   const choix = ch.map((c, k) => {
@@ -306,44 +400,50 @@ function page(v) {
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:1920px;overflow:hidden}
-body{background:var(--yellow);color:var(--ink);font-family:var(--font-body);-webkit-font-smoothing:antialiased;position:relative}
+body{--blue:#0A0F1F;--blue-700:#0A0F1F;background:var(--yellow);color:var(--ink);font-family:var(--font-body);-webkit-font-smoothing:antialiased;position:relative}
 .halo{position:absolute;inset:0}
-.plus{position:absolute;right:70px;top:80px;font:800 190px/1 var(--font-display);color:var(--blue);transform:rotate(12deg);z-index:1}
-.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(10,15,31,.06) 2px,transparent 2px),linear-gradient(90deg,rgba(10,15,31,.06) 2px,transparent 2px);background-size:72px 72px}
-.logo{position:absolute;left:80px;top:150px;height:92px;z-index:5}
+.signes{position:absolute;inset:0;width:1080px;height:1920px}
+.logo{position:absolute;left:72px;top:112px;height:148px;z-index:5}
+.cov{display:none}body.couv .cov{display:block}body.couv .logo{top:275px}body.couv .band,body.couv .intro,body.couv .seg,body.couv .outro{display:none}
+.covn{position:absolute;left:80px;top:475px;background:var(--ink);color:var(--yellow);border-radius:22px;padding:20px 32px 24px;font:800 60px/1 var(--font-display);letter-spacing:-.02em}
+.covh{position:absolute;left:80px;top:612px;width:920px;font:800 112px/1.02 var(--font-display);letter-spacing:-.04em}.covh em{font-style:normal;padding:0 .06em;margin-left:-.06em;-webkit-box-decoration-break:clone}
+.covl{position:absolute;left:80px;top:868px;width:920px;font:700 52px/1.12 var(--font-display);letter-spacing:-.02em}
+.covq{position:absolute;left:80px;top:990px;white-space:nowrap;font:800 180px/1.1 var(--font-display);letter-spacing:-.045em}
+.covc{position:absolute;left:80px;top:1225px;display:flex;flex-direction:column;gap:22px}.covc .st{font-size:66px;padding:14px 40px;align-self:flex-start}
+.tag{position:absolute;left:80px;top:1350px;font:800 52px/1 var(--font-display);padding:22px 34px 26px;border:5px solid var(--ink);border-radius:22px;background:#fff;color:var(--ink);box-shadow:8px 8px 0 var(--ink)}
 .seg{position:absolute;inset:0;opacity:0}
 .band{position:absolute;left:80px;top:276px;white-space:nowrap;background:var(--ink);color:#fff;border-radius:22px;padding:22px 30px;font:800 46px/1.05 var(--font-display);letter-spacing:-.02em;z-index:5}
 .band b{color:var(--yellow)}
 .prog{position:absolute;left:80px;top:410px;display:flex;gap:14px;align-items:center}
 .prog span{width:64px;height:64px;display:grid;place-items:center;border:4px solid var(--ink);border-radius:50%;background:#fff;font:800 32px var(--font-display)}
 .prog span.done{background:var(--ink);color:var(--yellow)}
-.prog span.on{background:var(--blue);color:#fff;transform:scale(1.15)}
+.prog span.on{background:var(--ink);color:var(--yellow);transform:scale(1.15)}
 .prog span.dur{width:auto;height:auto;border-radius:16px;padding:12px 22px;background:var(--coral);color:#fff;margin-left:16px;font-size:36px;opacity:0;transform:rotate(-3deg)}
 .st{color:var(--ink);display:inline-flex;align-items:center;font:800 78px/1 var(--font-display);letter-spacing:-.01em;padding:18px 44px;min-width:460px;border:5px solid var(--ink);border-radius:22px;background:#fff;box-shadow:8px 8px 0 var(--ink)}
 .st b{margin-right:28px;color:var(--blue-700)}
 .calc{position:absolute;left:80px;top:510px;font:800 190px/1.1 var(--font-display);letter-spacing:-.045em;white-space:nowrap;display:flex;gap:30px;align-items:baseline}
-.calc.wl{top:640px}
+.calc.wl{top:620px}
 .lab{position:absolute;left:80px;width:860px;top:495px;font:700 56px/1.15 var(--font-display);letter-spacing:-.02em}
 .slot{position:relative;display:inline-block}
 .q{color:var(--blue-700)}
 sup{font-size:.55em;vertical-align:.75em;line-height:0;letter-spacing:0}
 .ans{position:absolute;left:0;top:0;color:var(--mint-700);opacity:0}
-.ch{position:absolute;left:80px;top:850px;display:flex;flex-direction:column;gap:30px}
+.ch{position:absolute;left:80px;top:824px;display:flex;flex-direction:column;gap:24px}.ch .st{transform-origin:left center}
 .tlab{position:absolute;left:80px;top:1340px;font:800 48px var(--font-display)}
 .timer{position:absolute;left:80px;right:140px;top:1410px;height:34px;border:5px solid var(--ink);border-radius:20px;background:#fff;overflow:hidden}
 .timer i{position:absolute;inset:0;background:var(--ink);transform-origin:left;transform:scaleX(0)}
 .count{position:absolute;right:170px;top:880px;font:800 260px/1 var(--font-display);color:var(--coral-700)}
 .count span{position:absolute;right:0;opacity:0}
-.why{color:var(--ink);position:absolute;left:80px;top:1300px;width:860px;background:#fff;border:5px solid var(--ink);border-radius:28px;box-shadow:12px 12px 0 var(--ink);padding:30px 36px;font:700 52px/1.22 var(--font-display);opacity:0}
+.why{color:var(--ink);position:absolute;left:80px;top:1285px;width:860px;background:#fff;border:5px solid var(--ink);border-radius:28px;box-shadow:12px 12px 0 var(--ink);padding:26px 34px;font:700 47px/1.2 var(--font-display);opacity:0}
 .why b{color:var(--blue-700)}
-.why small{display:block;font:600 38px/1.3 var(--font-body);color:var(--muted);margin-top:12px}
+.why small{display:block;font:600 35px/1.28 var(--font-body);color:var(--muted);margin-top:12px}
 .big{position:absolute;left:80px;right:140px;top:590px;font:800 150px/1 var(--font-display);letter-spacing:-.045em}
-.big em{font-style:normal;color:var(--blue-700)}
+.big em{font-style:normal;padding:0 .06em;margin-left:-.06em;-webkit-box-decoration-break:clone}
 .big span{display:block;opacity:0}
 .stk{position:absolute;left:80px;top:400px;font:800 54px/1 var(--font-display);padding:22px 34px;border:5px solid var(--ink);border-radius:22px;background:var(--coral);color:#fff;box-shadow:8px 8px 0 var(--ink);transform:rotate(-3deg);opacity:0}
 .intro,.outro{position:absolute;inset:0;opacity:0}
 .lvw{margin-top:34px;transform-origin:left center}
-.lv{display:inline-block;font-style:normal;font-size:190px;padding:10px 46px 26px;background:var(--lv-bg,var(--blue));color:var(--lv-c,#fff);border:7px solid var(--ink);border-radius:36px;box-shadow:16px 16px 0 var(--ink);transform:rotate(-4deg);white-space:nowrap}
+.lv{display:inline-block;font-style:normal;font-size:190px;padding:10px 46px 26px;background:var(--lv-bg,#0A0F1F);color:var(--lv-c,var(--yellow));border:7px solid var(--ink);border-radius:36px;box-shadow:16px 16px 0 var(--lv-s,var(--ink));transform:rotate(-4deg);white-space:nowrap}
 .lv.long{font-size:150px}
 @keyframes pop{0%{opacity:0;transform:scale(.4)}70%{opacity:1;transform:scale(1.08)}100%{opacity:1;transform:scale(1)}}
 @keyframes popr{0%{opacity:0;transform:scale(.4) rotate(-3deg)}70%{opacity:1;transform:scale(1.08) rotate(-3deg)}100%{opacity:1;transform:rotate(-3deg)}}
@@ -362,6 +462,9 @@ ${THEME[v.fond]}
 <script>
 // Ajuste la taille de chaque calcul pour que la réponse tienne avant x = 940 (zone sûre).
 addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
+  const couv = document.body.classList; couv.add('couv');
+  for (const c of document.querySelectorAll('.covq')) { let px = 180; while (c.offsetWidth > 900 && px > 70) { px -= 6; c.style.fontSize = px + 'px'; } }
+  couv.remove('couv');
   for (const c of document.querySelectorAll('.calc')) {
     const ans = c.querySelector('.ans');
     let px = c.classList.contains('wl') ? 150 : 190;
@@ -375,12 +478,13 @@ addEventListener('DOMContentLoaded', () => document.fonts.ready.then(() => {
 }));
 </script>
 <div class="halo"></div>
-<div class="grid"></div>
-<span class="plus">+</span>
+${decor(v)}
+${couverture(v)}
 <img class="logo" src="../../../brand/${LOGOS[v.fond]}" alt="Stud+">
 <p class="band">${v.bande || `<b>Spécial ${v.niveau}</b> · ${n} défis sans calculatrice`}</p>
-<section class="intro" style="animation:show .01s 0s both, hide .25s ${f(INTRO - 0.25)}s forwards">
-  <p class="big" style="top:560px"><span style="animation:up .3s .1s both, out .15s 3.3s forwards">As-tu vraiment</span><span style="animation:up .3s .95s both, out .15s 3.3s forwards"><em>le niveau</em></span><span class="lvw" style="animation:pop .4s 1.25s both, out .15s 3.3s forwards"><b class="lv${v.niveau === 'terminale' ? ' long' : ''}">${v.niveau}&nbsp;?</b></span></p>
+<section class="intro" style="opacity:1;animation:hide .25s ${f(INTRO - 0.25)}s forwards">
+  <p class="big" style="top:560px"><span style="opacity:1;animation:out .15s 3.3s forwards">As-tu vraiment</span><span style="animation:up .3s .95s both, out .15s 3.3s forwards"><em>le niveau</em></span><span class="lvw" style="animation:pop .4s 1.25s both, out .15s 3.3s forwards"><b class="lv${v.niveau === 'terminale' ? ' long' : ''}">${v.niveau}&nbsp;?</b></span></p>
+  <span class="tag" style="animation:up .35s 1.75s both, out .15s 3.3s forwards">${v.pc ? 'Physique-chimie · 4 questions' : 'Maths · 4 calculs, 0 calculatrice'}</span>
   <p class="big" style="top:640px"><span style="animation:up .3s 3.45s both">Réponds en</span><span style="animation:up .3s 3.65s both"><em>5&nbsp;secondes.</em></span></p>
   <div class="timer" style="top:1000px;opacity:0;animation:up .3s 3.55s both"><i style="animation:bar ${f(INTRO - 3.7)}s 3.6s linear forwards"></i></div>
 </section>
@@ -393,7 +497,7 @@ ${segs}
 `;
 }
 
-for (const v of VIDEOS) {
+if (require.main === module) for (const v of VIDEOS) {
   fs.writeFileSync(path.join(SRC, v.nom + '.html'), page(v));
   console.log('HTML : marketing/videos/src/' + v.nom + '.html');
 }

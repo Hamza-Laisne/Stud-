@@ -301,7 +301,7 @@ out.push(page({
 
 /* ---------- Post 27 · L'escalier des unités (2 slides) ---------- */
 const units = ['km', 'hm', 'dam', 'm', 'dm', 'cm', 'mm'];
-const stairs = units.map((u, i) => `<rect x="${i * 128}" y="${i * 58}" width="124" height="${420 - i * 58}" rx="14" fill="${u === 'm' ? '#FFC531' : '#FFFFFF'}" fill-opacity="${u === 'm' ? 1 : .14}"/><text x="${i * 128 + 62}" y="${i * 58 + 56}" text-anchor="middle" font-family="Bricolage Grotesque" font-weight="800" font-size="44" fill="${u === 'm' ? '#0A0F1F' : '#FFFFFF'}">${u}</text>`).join('');
+const stairs = units.map((u, i) => `<rect x="${i * 128}" y="${i * 58}" width="124" height="${420 - i * 58}" rx="14" fill="${u === 'm' ? '#0A0F1F' : '#FFFFFF'}" stroke="#0A0F1F" stroke-width="4"/><text x="${i * 128 + 62}" y="${i * 58 + 56}" text-anchor="middle" font-family="Bricolage Grotesque" font-weight="800" font-size="44" fill="${u === 'm' ? '#FFC531' : '#0A0F1F'}">${u}</text>`).join('');
 out.push(page({
   nom: 'post-27-escalier-unites-1', titre: "Post 27 · L'escalier des unités (1/2)", bg: 'blue', pill: 'Méthode', count: '1 / 2', next: 'Le piège',
   css: `.st{margin-top:44px;display:block}.r{margin-top:34px;display:flex;gap:20px;flex-wrap:wrap}.r .sticker{font-size:34px}.ex3{margin-top:40px;font-size:38px;font-weight:600;color:#DCE4FF}.ex3 b{font-family:var(--font-display);font-weight:800;color:var(--white);font-size:46px}`,

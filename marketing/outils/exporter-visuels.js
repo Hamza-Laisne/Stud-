@@ -6,9 +6,10 @@
 const path = require('path');
 const fs = require('fs');
 const { chromium } = require('playwright');
+const { habiller } = require('./habillage');
 
 const src = path.join(__dirname, '..', 'visuels', 'src');
-const out = path.join(__dirname, '..', 'visuels');
+const out = process.env.SORTIE || path.join(__dirname, '..', 'visuels');
 const visuels = {
   'post-1-presentation': [1080, 1350],
   'post-2-suivi-en-ligne': [1080, 1350],
@@ -73,7 +74,7 @@ for (const f of fs.readdirSync(src)) {
   const filtre = process.argv[2];
   const browser = await chromium.launch();
   for (const [nom, [w, h]] of Object.entries(visuels)) {
-    if (filtre && !nom.startsWith(filtre)) continue;
+    if (filtre && !new RegExp('^(' + filtre + ')').test(nom)) continue;
     const fichier = path.join(src, nom + '.html');
     if (!fs.existsSync(fichier)) { console.warn('Absent :', nom); continue; }
     const page = await browser.newPage({ viewport: { width: w, height: h }, deviceScaleFactor: 1 });
@@ -82,6 +83,8 @@ for (const f of fs.readdirSync(src)) {
     page.on('requestfailed', (r) => erreurs.push('Échec : ' + r.url()));
     await page.goto('file://' + fichier, { waitUntil: 'networkidle' });
     await page.evaluate(() => document.fonts.ready);
+    const hab = nom.startsWith('google') ? null : await habiller(page, nom);
+    if (hab && hab.pb.length) erreurs.push(...hab.pb);
     await page.locator('.canvas').screenshot({ path: path.join(out, nom + '.png') });
     console.log('PNG :', 'marketing/visuels/' + nom + '.png', erreurs.length ? erreurs : '');
     await page.close();

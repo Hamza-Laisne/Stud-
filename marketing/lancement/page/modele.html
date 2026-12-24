@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lancement réseaux Stud+</title>
+<meta name="claude:search" content="Plan de publication des réseaux sociaux, jour par jour : chaque publication avec ses images ou sa vidéo, sa légende à copier et une case à cocher. Page jaune, noire et blanche, avec les textes de profil et les bannières. Calendrier éditorial, kit de lancement.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700;800&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light;--j:#FFC531;--n:#0A0F1F;--g:#5b6070;--f:#fff;--b:#FFF6DC}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--b);color:var(--n);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:800;line-height:1.08;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(32px,6vw,50px)}h2{font-size:28px}h3{font-size:19px}p{margin:0}
+.w{max-width:1100px;margin:0 auto;padding-inline:max(5vw,16px)}
+.tete{background:var(--j);border-bottom:3px solid var(--n);padding-block:28px 32px}
+.tete .logo{width:150px;display:block;margin-bottom:22px}.tete p{max-width:56ch;margin-top:12px}
+.barre{height:16px;border:3px solid var(--n);border-radius:99px;background:#fff;overflow:hidden;margin-top:20px;max-width:460px}.barre i{display:block;height:100%;background:var(--n);width:0}
+nav{position:sticky;top:0;z-index:5;background:#fff;border-bottom:3px solid var(--n)}nav .w{display:flex;gap:8px;overflow-x:auto;padding-block:8px}
+button,nav a{font:600 15px Inter,sans-serif;color:var(--n);background:#fff;border:2.5px solid var(--n);border-radius:12px;min-height:44px;padding:0 14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center;flex:none}
+button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #2B4A9E;outline-offset:2px}
+button.p{background:var(--j);box-shadow:3px 3px 0 var(--n)}button.p:active{transform:translate(2px,2px);box-shadow:1px 1px 0 var(--n)}button[aria-pressed=true]{background:var(--n);color:#fff}
+section{padding-block:32px}.c{background:var(--f);border:3px solid var(--n);border-radius:18px;padding:18px;box-shadow:5px 5px 0 var(--n);margin-top:18px}
+.c.ok{box-shadow:none;opacity:.6}.haut{display:flex;gap:12px;justify-content:space-between;align-items:flex-start}.haut small{color:var(--g);display:block;font-size:14px;margin-top:3px}
+.haut label{display:flex;gap:8px;align-items:center;min-height:44px;font-weight:600;font-size:15px;flex:none;cursor:pointer}input[type=checkbox]{width:24px;height:24px;accent-color:var(--n)}
+.m{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin:14px 0;padding-bottom:6px}.m figure{margin:0;flex:none;width:190px;scroll-snap-align:start}.m img,.m video{width:100%;display:block;border:2px solid var(--n);border-radius:12px;background:var(--j)}.m .v{width:170px}
+.m button{width:100%;justify-content:center;margin-top:8px;min-height:44px;font-size:14px}
+.t{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--b);border-radius:12px;padding:14px;font-size:15px;max-height:190px;overflow:auto}
+.a{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}.g .c{margin:0}
+#dit{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--n);color:#fff;padding:12px 18px;border-radius:12px;font-weight:600;max-width:90vw}
+@media(min-width:860px){#jours .c{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);column-gap:26px;grid-template-rows:auto auto 1fr}.haut{grid-column:1/-1}#jours .m{grid-row:2/4}#jours .t{margin-top:14px;max-height:270px}}
+section{scroll-margin-top:56px}
+[hidden]{display:none!important}ol{margin:14px 0 0;padding-left:22px}li{margin-top:6px}
+</style></head><body>
+<header class="tete"><div class="w"><span class="logo">__LOGO__</span><h1>Tout est prêt à publier.</h1><p>Pour chaque publication : enregistre les fichiers, copie la légende, publie, coche. Seul toi vois cette page.</p><div class="barre"><i id="pr"></i></div><p id="nb"></p></div></header>
+<nav><div class="w"><a href="#comptes">Comptes</a><button id="fr" aria-pressed="false">À faire</button><button id="fv" aria-pressed="false">Vidéos</button><button id="fp" aria-pressed="false">Posts</button><a href="#adate">À date fixe</a></div></nav>
+<main class="w">
+<section id="comptes"><h2>D’abord, les comptes</h2>
+<ol><li>Même nom partout : <b>studplus.fr</b>. S’il est pris : <b>studplus.cours</b>.</li><li>Instagram et Facebook en compte professionnel, catégorie « Professeur particulier » ou « Éducation ».</li><li>Jour 1 : les 9 publications, en trois fois dans la journée. Ensuite, 2 ou 3 par jour, dans l’ordre.</li><li>Les vidéos vont sur Instagram, TikTok, YouTube Shorts et Facebook. Les posts en images : Instagram et Facebook, et TikTok en mode photo.</li><li>Épingle ces 3 posts sur Instagram : Présentation, 25 € de l’heure, Ce que vous voyez après chaque cours.</li></ol>
+<div class="g" id="bio" style="margin-top:20px"></div></section>
+<div id="jours"></div></main><div id="dit" role="status" hidden></div>
+<script src="fflate.js"></script>
+<script>{
+const J=__DATA__,B=__BIOS__,CLE='studplus-lancement-1';
+const $=i=>document.getElementById(i),E=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+let fait={};try{fait=JSON.parse(localStorage.getItem(CLE))||{}}catch{}
+let min;const dit=t=>{$('dit').textContent=t;$('dit').hidden=false;clearTimeout(min);min=setTimeout(()=>$('dit').hidden=true,3500)};
+const copier=async t=>{try{await navigator.clipboard.writeText(t);dit('Copié.')}catch{dit('Copie refusée : sélectionne le texte à la main.')}};
+let dl=null;if(self.claude?.use)claude.use('downloads').then(d=>{dl=d;document.body.classList.toggle('sd',!d)});
+const sauver=async(nom,data)=>{if(!dl)return dit('Enregistrement indisponible ici : appui long sur l’image, ou ouvre la page sur claude.ai.');try{await dl.save({filename:nom,data});dit('Enregistré.')}catch(e){if(e.code!=='declined')dit('Échec de l’enregistrement ('+(e.code||'erreur')+'). Réessaie.')}};
+const lire=async f=>{const r=await fetch(f);if(!r.ok)throw Error(f);return r.blob()};
+const un=f=>async()=>{dit('Préparation…');try{await sauver(f.split('/').pop(),await lire(f))}catch{dit('Fichier non chargé. Réessaie.')}};
+const lot=i=>async()=>{dit('Préparation…');try{const z={};for(const f of i.f)z[f.split('/').pop()]=new Uint8Array(await(await lire(f)).arrayBuffer());await sauver(i.id+'.zip',new Blob([fflate.zipSync(z,{level:0})]))}catch{dit('Fichiers non chargés. Réessaie.')}};
+const media=(f,p)=>{const v=f.endsWith('.mp4');return E('figure',{className:v||p==='v'?'v':''},v?E('video',{src:f,poster:p,controls:true,preload:'none',playsInline:true}):E('img',{src:f,loading:'lazy',alt:''}),E('button',{type:'button',textContent:v?'Enregistrer la vidéo':'Enregistrer',onclick:un(f)}))};
+const compte=()=>{const n=J.flatMap(j=>j.i),k=n.filter(i=>fait[i.id]).length;$('pr').style.width=100*k/n.length+'%';$('nb').textContent=k+' sur '+n.length+' publiées'};
+for(const b of B){const c=E('article',{className:'c'},E('h3',{textContent:b.n}));if(b.t)c.append(E('p',{className:'t',textContent:b.t,style:'margin-top:12px'}),E('div',{className:'a'},E('button',{type:'button',className:'p',textContent:'Copier',onclick:()=>copier(b.t)})));if(b.f)c.append(E('div',{className:'m'},...b.f.map(f=>media(f))));$('bio').append(c)}
+J.forEach((j,x)=>{const s=E('section',{id:j.j==='À date'?'adate':'jour-'+(x+1)},E('h2',{textContent:j.j==='À date'?'À date fixe':j.j}));if(j.j==='À date')s.append(E('p',{textContent:'À glisser dans le planning pendant la période indiquée, pas après.'}));
+for(const i of j.i){const v=i.g==='video',k=E('input',{type:'checkbox',id:'k-'+i.id,checked:!!fait[i.id]}),c=E('article',{className:'c'+(fait[i.id]?' ok':'')});c.dataset.g=i.g;c.dataset.k=i.id;
+k.onchange=()=>{fait[i.id]=k.checked;c.classList.toggle('ok',k.checked);try{localStorage.setItem(CLE,JSON.stringify(fait))}catch{}compte()};
+c.append(E('div',{className:'haut'},E('div',{},E('h3',{textContent:i.t}),E('small',{textContent:i.h+' · '+(v?'vidéo':i.f.length>1?'carrousel de '+i.f.length+' images':'image')+' · pour les '+i.p})),E('label',{},k,'Publié')),
+E('div',{className:'m',tabIndex:0},...(v?[media(i.f[0],i.f[1]),media(i.f[1],'v')]:i.f.map(f=>media(f)))),E('p',{className:'t',textContent:i.x,tabIndex:0}),
+E('div',{className:'a'},E('button',{type:'button',className:'p',textContent:'Copier la légende',onclick:()=>copier(i.x)}),...(i.f.length>1&&!v?[E('button',{type:'button',textContent:'Tout en .zip',onclick:lot(i)})]:[])));s.append(c)}$('jours').append(s)});
+const F={r:false,g:null},filtre=()=>{for(const c of document.querySelectorAll('#jours .c'))c.hidden=(F.r&&fait[c.dataset.k])||(F.g&&c.dataset.g!==F.g)||false;for(const s of document.querySelectorAll('#jours section'))s.hidden=!s.querySelector('.c:not([hidden])');$('fr').ariaPressed=F.r;$('fv').ariaPressed=F.g==='video';$('fp').ariaPressed=F.g==='post'};
+$('fr').onclick=()=>{F.r=!F.r;filtre()};$('fv').onclick=()=>{F.g=F.g==='video'?null:'video';filtre()};$('fp').onclick=()=>{F.g=F.g==='post'?null:'post';filtre()};compte();
+}</script></body></html>
