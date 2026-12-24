@@ -27,6 +27,8 @@ const PARENTS = [ // nom, accroche, liste, final
 const { VF2, DUEL, ASTUCES, PARENTS2 } = require('./courtes-serie2');
 const { VF3, DUEL3 } = require('./courtes-serie3');
 const { SERIES4 } = require('./courtes-serie4');
+const { QCM } = require('./courtes-qcm');
+const ecrire = (f, t) => { if (!fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== t) { fs.writeFileSync(f + '.tmp', t); fs.renameSync(f + '.tmp', f); } }; // ne touche pas aux pages inchangées
 VF3.forEach((l, i) => { l[0] = `${77 + i}-${l[0]}`; }); DUEL3.forEach((l, i) => { l[0] = `${117 + i}-${l[0]}`; });
 VF2.push(...VF3); DUEL.push(...DUEL3); VF.push(...VF2); PARENTS.push(...PARENTS2.map((p) => [p[0], p[1], p[2], p[3], '', p[5]]));
 const PL = [[900, 150, 210, 12], [150, 1730, 290, -12], [560, 1820, 165, 9], [900, 1690, 260, -8], [1000, 400, 150, 14]];
@@ -48,8 +50,9 @@ sup{font-size:.58em;vertical-align:.7em;line-height:0;letter-spacing:0}sub{font-
 @keyframes inn{from{opacity:0}to{opacity:1}}.pts{position:absolute;right:120px;top:312px;display:flex;gap:14px}.pts i{width:74px;height:74px;border:5px solid var(--ink);border-radius:50%;background:#fff;display:grid;place-items:center;font:800 38px/1 var(--font-display)}.pts .ici,.pts .fait{background:var(--ink);color:var(--yellow)}.pts .fait{opacity:.35}
 p:has(em){isolation:isolate}.in{font:800 150px/1 var(--font-display);letter-spacing:-.045em}.in span{display:block}.lvw{margin-top:34px;transform-origin:left center}.lv{display:inline-block;font-size:190px;padding:10px 46px 26px;background:var(--ink);color:var(--yellow);border:7px solid var(--ink);border-radius:36px;box-shadow:16px 16px 0 var(--ink);transform:rotate(-4deg);white-space:nowrap}.lv.long{font-size:150px}.b .lv{background:var(--yellow);color:var(--ink)}
 .tag{position:absolute;left:80px;top:1400px;font:800 52px/1 var(--font-display);padding:22px 34px 26px;border:5px solid var(--ink);border-radius:22px;background:#fff;box-shadow:8px 8px 0 var(--ink)}
+.trois{top:730px;gap:24px}.trois .dch{min-height:144px;padding:14px 34px;font-size:94px}.trois .dch i{width:88px;height:88px;border-radius:22px;font-size:56px}
 @keyframes bon{to{background:var(--mint)}}@keyframes mal{to{opacity:.32}}`;
-const html = (nom, titre, duree, cover, sfx, j, corps, pre = 'court-', voix = null) => fs.writeFileSync(path.join(SRC, `${pre}${nom}.html`), `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>${titre}</title>
+const html = (nom, titre, duree, cover, sfx, j, corps, pre = 'court-', voix = null) => ecrire(path.join(SRC, `${pre}${nom}.html`), `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>${titre}</title>
 <!-- Généré par marketing/outils/generer-videos-courtes.js -->
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400..800&display=swap" rel="stylesheet"><link rel="stylesheet" href="../../../brand/tokens.css"><style>${CSS}</style></head>
 <body class="${j ? 'j' : 'b'}" data-duration="${duree}" data-cover="${cover}" data-sfx='${JSON.stringify(sfx)}'${voix ? ` data-voix='${JSON.stringify(voix)}'` : ''}>
@@ -73,6 +76,11 @@ const corpsDuel = (l, o = 0, R = RY) => { const [, mat, niv, qu, a, b, ok, tit, 
 <p class="a qd">${qu}</p><div class="a duel">${ch(a, 0)}${ch(b, 1)}</div>
 <div class="t" style="top:1300px;animation:out .15s ${n2(o + R - .15)}s forwards"><i style="animation:bar ${n2(R - 1.2)}s ${n2(o + 1.2)}s linear forwards"></i></div>
 <div class="a car cd" style="animation:up .4s ${n2(o + R + .7)}s both"><b>${tit}</b><p>${ex}</p><p>${exe}</p></div>`; };
+const corpsQcm = (l, o = 0, R = RY) => { const [, mat, niv, qu, ch, ok, tit, ex, exe] = l.map((x) => (typeof x === 'string' ? ins(x) : x));
+  return `<span class="niv">${mat} · ${niv}</span>
+<p class="a qd" style="top:590px">${qu}</p><div class="a duel trois">${ch.map((t, k) => `<div class="dch" style="animation:${k === ok ? 'bon' : 'mal'} .35s ${n2(o + R)}s both"><i>${'ABC'[k]}</i><span>${ins(t)}</span></div>`).join('')}</div>
+<div class="t" style="top:1300px;animation:out .15s ${n2(o + R - .15)}s forwards"><i style="animation:bar ${n2(R - 1.2)}s ${n2(o + 1.2)}s linear forwards"></i></div>
+<div class="a car cd" style="animation:up .4s ${n2(o + R + .7)}s both"><b>${tit}</b><p>${ex}</p><p>${exe}</p></div>`; };
 const sonDuel = (o = 0, R = RY) => [[.5, 'pop', .8, 1], [.8, 'pop', .8, 1.15], ...tics(R), [R, 'ding', 1, 1], [R + .7, 'pop', .7, 1]].map(([t, ...x]) => [n2(o + t), ...x]);
 VF.forEach((l, i) => { const j = i % 3 !== 1; html(l[0], `Vrai ou faux · ${l[0]}`, 12.5, 1.1, sonVF(l[4]), j, `${decor(i, l[1] !== 'Maths', j)}${logo(j)}${corpsVF(l)}`); });
 PARENTS.forEach(([nom, acc, tit, li, , prix], i) => {
@@ -89,23 +97,25 @@ DUEL.forEach((l, i) => { const j = i % 3 !== 2; html(l[0], `A ou B · ${l[0]}`, 
 const rang = (h) => { const m = h.replace(/<[^>]+>/g, '').match(/^(6|5|4|3)e|^2nde|^1re|^Term|^Coll|^Lyc/); return m ? (m[1] ? 6 - m[1] : { '2nde': 4, '1re': 5, Term: 6, Coll: 1.5, Lyc: 4.5 }[m[0]]) : 9; };
 const paquets = (T) => [['Maths', T.filter((l) => l[1] === 'Maths')], ['Physique-chimie', T.filter((l) => l[1] !== 'Maths')]].flatMap(([m, x]) => { const t = [...x].sort((a, b) => rang(a[2]) - rang(b[2])), r = []; for (let k = 0; k + 4 <= t.length; k += 4) r.push([m, t.slice(k, k + 4)]); return r; });
 const SERIES = [...paquets(VF).map((p) => ['vf', ...p]), ...paquets(DUEL).map((p) => ['duel', ...p]), ...SERIES4];
-const estVF = (l) => l.length === 8;
-SERIES.forEach(([type, mat, qs], i) => {
-  const j = i % 3 !== 1, A = 5.2, Q = 10.2, R = 6.2, F = n2(A + 4 * Q), D = n2(F + 4.4), nom = `serie-${String(i + 1).padStart(2, '0')}-${type}`;
+const estVF = (l) => l.length === 8, estQCM = (l) => Array.isArray(l[4]);
+const ecrireSerie = ([type, mat, qs, nomQ], i) => {
+  const j = i % 3 !== 1, A = 5.2, Q = 10.2, R = 6.2, F = n2(A + 4 * Q), D = n2(F + 4.4), nom = `serie-${String(i + 1).padStart(2, '0')}-${type}`, nomF = nomQ || nom;
   const c = Math.ceil(Math.max(...qs.map((l) => rang(l[2])))), code = ['6e', '5e', '4e', '3e', '2nde', '1re', 'tle'][c]; // le niveau où les 4 questions ont été vues
   const niv = ['6<sup>e</sup>', '5<sup>e</sup>', '4<sup>e</sup>', '3<sup>e</sup>', '2<sup>nde</sup>', '1<sup>re</sup>', 'terminale'][c], q4 = qs.map((l) => [l[0], l[1], c === 6 ? 'Terminale' : niv, ...l.slice(3)]);
   const pts = (k) => `<div class="pts">${[0, 1, 2, 3].map((x) => `<i class="${x === k ? 'ici' : x < k ? 'fait' : ''}">${x + 1}</i>`).join('')}</div>`;
   const sons = [[.05, 'pop', .8, 1], [1.25, 'pop', 1, .85], [3.35, 'whoosh', .8, 1.2], [A - .1, 'whoosh', .8, 1.1], ...qs.flatMap((l, k) => [...(k ? [[n2(A + k * Q - .1), 'whoosh', .7, 1]] : []), ...(estVF(l) ? sonVF(l[4], A + k * Q, R) : sonDuel(A + k * Q, R))]), [n2(F - .1), 'whoosh', .8, 1], [n2(F + .25), 'pop', .8, 1], [n2(F + 2.2), 'pop', .8, 1.1]];
-  const voix = [[`intro-${code}`, .15], ...qs.map((l, k) => [estVF(l) ? (l[4] ? 'reponse-vrai' : 'reponse-faux') : `reponse-${'ab'[l[6]]}`, n2(A + k * Q + R + .35)]), ['fin-a', n2(F + .3)]].map(([v, t]) => [`../audio/voix-${v}.mp3`, t]);
-  html(nom, `Série · ${nom}`, D, n2(A + 1.1), sons, j, `${decor(i, mat !== 'Maths', j)}${logo(j)}
+  const voix = [[`intro-${code}`, .15], ...qs.map((l, k) => [estVF(l) ? (l[4] ? 'reponse-vrai' : 'reponse-faux') : `reponse-${'abc'[estQCM(l) ? l[5] : l[6]]}`, n2(A + k * Q + R + .35)]), ['fin-a', n2(F + .3)]].map(([v, t]) => [`../audio/voix-${v}.mp3`, t]);
+  html(nomF, `Série · ${nomF}`, D, n2(A + 1.1), sons, j, `${decor(i, mat !== 'Maths', j)}${logo(j)}
 <div style="animation:out .15s ${n2(A - .15)}s forwards"><span class="niv">${mat} · ${c === 6 ? 'Terminale' : niv}</span>
 <p class="a in" style="top:610px;animation:out .15s 3.3s forwards"><span>As-tu vraiment</span><span style="animation:up .3s .95s both"><em>le niveau</em></span><span class="lvw" style="animation:pop .4s 1.25s both"><b class="lv${c === 6 ? ' long' : ''}">${niv}&nbsp;?</b></span></p>
-<div style="animation:out .15s 3.3s forwards"><span class="tag" style="animation:up .35s 1.75s both">${{ vf: '4 vrai ou faux', duel: '4 duels · A ou B&nbsp;?' }[type]}</span></div>
+<div style="animation:out .15s 3.3s forwards"><span class="tag" style="animation:up .35s 1.75s both">${{ vf: '4 vrai ou faux', duel: '4 duels · A ou B&nbsp;?', qcm: '4 questions · A, B ou C&nbsp;?' }[type]}</span></div>
 <p class="a in" style="top:680px"><span style="animation:up .3s 3.45s both">Réponds en</span><span style="animation:up .3s 3.65s both"><em>5&nbsp;secondes.</em></span></p>
 <div class="t" style="top:1040px;animation:up .3s 3.55s both"><i style="animation:bar 1.5s 3.6s linear forwards"></i></div></div>
-${q4.map((l, k) => `<section style="animation:inn .2s ${n2(A + k * Q)}s both,out .15s ${n2(A + (k + 1) * Q - .15)}s forwards">${pts(k)}${(estVF(l) ? corpsVF : corpsDuel)(l, A + k * Q, R)}</section>`).join('\n')}
+${q4.map((l, k) => `<section style="animation:inn .2s ${n2(A + k * Q)}s both,out .15s ${n2(A + (k + 1) * Q - .15)}s forwards">${pts(k)}${(estVF(l) ? corpsVF : estQCM(l) ? corpsQcm : corpsDuel)(l, A + k * Q, R)}</section>`).join('\n')}
 <p class="a in" style="top:620px"><span style="animation:up .35s ${n2(F + .25)}s both">Combien de</span><span style="animation:up .35s ${n2(F + .95)}s both">bonnes</span><span style="animation:up .35s ${n2(F + 1.2)}s both">réponses&nbsp;?</span><span style="animation:up .4s ${n2(F + 2.2)}s both;font-size:64px;letter-spacing:-.02em;margin-top:44px;white-space:nowrap"><em>Dites-le-nous en commentaire.</em></span></p>`, '', voix);
-});
+};
+SERIES.forEach(ecrireSerie);
+QCM.forEach(([nom, mat, niv, qs], i) => ecrireSerie(['qcm', mat === 'Maths' ? 'Maths' : 'Physique-chimie', qs.map((q) => ['', mat, niv, ...q]), nom], i + 1));
 ASTUCES.forEach(([nom, mat, niv, acc, tit, li], i) => {
   const j = i % 3 !== 0, A = 2.6, F = +(A + 1.2 + li.length * 1.6).toFixed(1), D = F + 3.4;
   const s = [[A - .1, 'whoosh', .8, 1.2], ...li.map((_, k) => [A + .5 + k * 1.6, 'pop', .8, 1 + k * .08]), [F, 'ding', .8, 1]];
