@@ -1,4 +1,4 @@
-// Vidéos courtes (10 à 16 s) sans voix : « vrai ou faux » pour les élèves, messages pour les parents.
+// Vidéos courtes (10 à 16 s) : « vrai ou faux » pour les élèves, messages pour les parents.
 // Puis : node marketing/outils/exporter-videos.js court
 const fs = require('fs');
 const path = require('path');
@@ -28,6 +28,8 @@ const { VF2, DUEL, ASTUCES, PARENTS2 } = require('./courtes-serie2');
 const { VF3, DUEL3 } = require('./courtes-serie3');
 const { SERIES4 } = require('./courtes-serie4');
 const { QCM } = require('./courtes-qcm');
+const { VOIX } = require('./courtes-voix');
+const parle = (nom) => (VOIX[nom] ? [[`../audio/voix-${nom}.mp3`, .2]] : null);
 const ecrire = (f, t) => { if (!fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== t) { fs.writeFileSync(f + '.tmp', t); fs.renameSync(f + '.tmp', f); } }; // ne touche pas aux pages inchangées
 VF3.forEach((l, i) => { l[0] = `${77 + i}-${l[0]}`; }); DUEL3.forEach((l, i) => { l[0] = `${117 + i}-${l[0]}`; });
 VF2.push(...VF3); DUEL.push(...DUEL3); VF.push(...VF2); PARENTS.push(...PARENTS2.map((p) => [p[0], p[1], p[2], p[3], '', p[5]]));
@@ -84,12 +86,12 @@ const corpsQcm = (l, o = 0, R = RY) => { const [, mat, niv, qu, ch, ok, tit, ex,
 const sonDuel = (o = 0, R = RY) => [[.5, 'pop', .8, 1], [.8, 'pop', .8, 1.15], ...tics(R), [R, 'ding', 1, 1], [R + .7, 'pop', .7, 1]].map(([t, ...x]) => [n2(o + t), ...x]);
 VF.forEach((l, i) => { const j = i % 3 !== 1; html(l[0], `Vrai ou faux · ${l[0]}`, 12.5, 1.1, sonVF(l[4]), j, `${decor(i, l[1] !== 'Maths', j)}${logo(j)}${corpsVF(l)}`); });
 PARENTS.forEach(([nom, acc, tit, li, , prix], i) => {
-  const j = i % 2 === 0, D = 15, A = 2.9, F = 10.6;
-  const s = [[A - .1, 'whoosh', .8, 1.2], ...li.map((_, k) => [A + .5 + k * 1.3, 'pop', .8, 1 + k * .08]), [F - .1, 'whoosh', .8, 1], [F + .2, 'ding', .8, 1]];
+  const j = i % 2 === 0, { D, A, F, pas } = VOIX[nom] || { D: 15, A: 2.9, F: 10.6, pas: li.map((_, k) => 3.4 + k * 1.3) };
+  const s = [[A - .1, 'whoosh', .8, 1.2], ...li.map((_, k) => [pas[k], 'pop', .8, 1 + k * .08]), [F - .1, 'whoosh', .8, 1], [F + .2, 'ding', .8, 1]];
   html(nom, `Parents · ${nom}`, D, .5, s, j, `${decor(i + 2, i % 2, j)}${logo(j)}<span class="niv">Parents</span>
 <p class="a ph" style="animation:out .15s ${A - .15}s forwards">${acc}</p>
-<div class="a li" style="animation:out .15s ${F - .15}s forwards"><h2 style="animation:up .35s ${A}s both">${tit}</h2>${li.map((t, k) => `<div style="animation:up .35s ${(A + .5 + k * 1.3).toFixed(2)}s both"><i>${k + 1}</i><span>${t}</span></div>`).join('')}</div>
-<div class="a px" style="animation:up .4s ${F}s both"><b>${prix || 25}&nbsp;€<small> de l’heure</small></b><p>${prix ? 'pour deux enfants, ' : ''}après crédit d’impôt immédiat, cours à domicile</p><p>Maths et physique-chimie, de la 6<sup>e</sup> à la terminale, à Paris et en Île-de-France.</p><span class="tel">07&nbsp;82&nbsp;92&nbsp;38&nbsp;89</span></div>`);
+<div class="a li" style="animation:out .15s ${F - .15}s forwards"><h2 style="animation:up .35s ${A}s both">${tit}</h2>${li.map((t, k) => `<div style="animation:up .35s ${pas[k].toFixed(2)}s both"><i>${k + 1}</i><span>${t}</span></div>`).join('')}</div>
+<div class="a px" style="animation:up .4s ${F}s both"><b>${prix || 25}&nbsp;€<small> de l’heure</small></b><p>${prix ? 'pour deux enfants, ' : ''}après crédit d’impôt immédiat, cours à domicile</p><p>Maths et physique-chimie, de la 6<sup>e</sup> à la terminale, à Paris et en Île-de-France.</p><span class="tel">07&nbsp;82&nbsp;92&nbsp;38&nbsp;89</span></div>`, 'court-', parle(nom));
 });
 // Duel « A ou B » : même rythme que les vrai ou faux
 DUEL.forEach((l, i) => { const j = i % 3 !== 2; html(l[0], `A ou B · ${l[0]}`, 12.5, 1.1, sonDuel(), j, `${decor(i + 3, l[1] !== 'Maths', j)}${logo(j)}${corpsDuel(l)}`); });
@@ -117,11 +119,11 @@ ${q4.map((l, k) => `<section style="animation:inn .2s ${n2(A + k * Q)}s both,out
 SERIES.forEach(ecrireSerie);
 QCM.forEach(([nom, mat, niv, qs], i) => ecrireSerie(['qcm', mat === 'Maths' ? 'Maths' : 'Physique-chimie', qs.map((q) => ['', ...(q[0] === 'Chimie' ? ['Chimie', niv, ...q.slice(1)] : [mat, niv, ...q])]), nom], i + 1));
 ASTUCES.forEach(([nom, mat, niv, acc, tit, li], i) => {
-  const j = i % 3 !== 0, A = 2.6, F = +(A + 1.2 + li.length * 1.6).toFixed(1), D = F + 3.4;
-  const s = [[A - .1, 'whoosh', .8, 1.2], ...li.map((_, k) => [A + .5 + k * 1.6, 'pop', .8, 1 + k * .08]), [F, 'ding', .8, 1]];
+  const j = i % 3 !== 0, f0 = +(3.8 + li.length * 1.6).toFixed(1), { A, F, D, pas } = VOIX[nom] || { A: 2.6, F: f0, D: f0 + 3.4, pas: li.map((_, k) => 3.1 + k * 1.6) };
+  const s = [[A - .1, 'whoosh', .8, 1.2], ...li.map((_, k) => [pas[k], 'pop', .8, 1 + k * .08]), [F, 'ding', .8, 1]];
   html(nom, `Astuce · ${nom}`, D, .5, s, j, `${decor(i + 1, mat === 'Physique', j)}${logo(j)}<span class="niv">${mat === 'Méthode' ? 'Méthode' : 'Astuce ' + (mat === 'Maths' ? 'maths' : 'physique')} · ${niv}</span>
 <p class="a ph" style="animation:out .15s ${A - .15}s forwards">${acc}</p>
-<div class="a li as"><h2 style="animation:up .35s ${A}s both">${ins(tit)}</h2>${li.map((t, k) => `<div style="animation:up .35s ${(A + .5 + k * 1.6).toFixed(2)}s both"><i>${k + 1}</i><span>${ins(t)}</span></div>`).join('')}</div>`);
+<div class="a li as"><h2 style="animation:up .35s ${A}s both">${ins(tit)}</h2>${li.map((t, k) => `<div style="animation:up .35s ${pas[k].toFixed(2)}s both"><i>${k + 1}</i><span>${ins(t)}</span></div>`).join('')}</div>`, 'court-', parle(nom));
 });
 // Textes repris par pack-lancement.py pour les légendes
 const HAUT = { 0: '⁰', 1: '¹', 2: '²', 3: '³', '−': '⁻', '+': '⁺', x: 'ˣ', n: 'ⁿ' };
