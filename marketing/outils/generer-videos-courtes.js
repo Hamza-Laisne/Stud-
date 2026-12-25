@@ -29,6 +29,7 @@ const { VF3, DUEL3 } = require('./courtes-serie3');
 const { SERIES4 } = require('./courtes-serie4');
 const { QCM } = require('./courtes-qcm');
 const { VOIX } = require('./courtes-voix');
+const { DEMO } = require('./courtes-demo');
 const parle = (nom) => (VOIX[nom] ? [[`../audio/voix-${nom}.mp3`, .2]] : null);
 const ecrire = (f, t) => { if (!fs.existsSync(f) || fs.readFileSync(f, 'utf8') !== t) { fs.writeFileSync(f + '.tmp', t); fs.renameSync(f + '.tmp', f); } }; // ne touche pas aux pages inchangées
 VF3.forEach((l, i) => { l[0] = `${77 + i}-${l[0]}`; }); DUEL3.forEach((l, i) => { l[0] = `${117 + i}-${l[0]}`; });
@@ -119,6 +120,8 @@ ${q4.map((l, k) => `<section style="animation:inn .2s ${n2(A + k * Q)}s both,out
 SERIES.forEach(ecrireSerie);
 QCM.forEach(([nom, mat, niv, qs], i) => ecrireSerie(['qcm', mat === 'Maths' ? 'Maths' : 'Physique-chimie', qs.map((q) => ['', ...(q[0] === 'Chimie' ? ['Chimie', niv, ...q.slice(1)] : [mat, niv, ...q])]), nom], i + 1));
 ASTUCES.forEach(([nom, mat, niv, acc, tit, li], i) => {
+  if (DEMO[nom]) { const j = i % 3 !== 0, d = DEMO[nom](`${decor(i + 1, mat === 'Physique', j)}${logo(j)}`, `<span class="niv">${mat === 'Méthode' ? 'Méthode' : 'Astuce ' + (mat === 'Maths' ? 'maths' : 'physique')} · ${niv}</span>`);
+    return html(nom, `Astuce · ${nom}`, d.D, d.cover, d.sfx, j, `<style>${d.css}</style>${d.corps}`, 'court-', d.voix); }
   const j = i % 3 !== 0, f0 = +(3.8 + li.length * 1.6).toFixed(1), { A, F, D, pas } = VOIX[nom] || { A: 2.6, F: f0, D: f0 + 3.4, pas: li.map((_, k) => 3.1 + k * 1.6) };
   const s = [[A - .1, 'whoosh', .8, 1.2], ...li.map((_, k) => [pas[k], 'pop', .8, 1 + k * .08]), [F, 'ding', .8, 1]];
   html(nom, `Astuce · ${nom}`, D, .5, s, j, `${decor(i + 1, mat === 'Physique', j)}${logo(j)}<span class="niv">${mat === 'Méthode' ? 'Méthode' : 'Astuce ' + (mat === 'Maths' ? 'maths' : 'physique')} · ${niv}</span>
