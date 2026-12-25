@@ -53,21 +53,25 @@ exports.DEMO2 = {
   '60-quinze-pour-cent': video('60', 'Astuce pour calculer 15&nbsp;% <em>de&nbsp;tête.</em>', 'Tu sais calculer <em>15&nbsp;%&nbsp;!</em>',
     ({ E, vu, son }) => { const t = E(4, 'quinze', 2) - .1; vu('15&nbsp;% de 120&nbsp;?', 'tx', 80, 850, t); son(t, 'pop', .8, 1.2); },
     ({ E, el, vu, cap, caps, son, X, Z, R, F }) => {
-      const barre = (a, b, t10, t5) => { el('<div class="barre">' + '<i></i>'.repeat(10) + '</div>', '', [[a, .3, { x: 80, y: 760 }], [b, .15, { o: 0 }]]);
-        el('', 'jn', [[t10, .3, { x: 87, y: 767 }], [b, .15, { o: 0 }]], 'width:79px;height:170px;border-radius:18px 0 0 18px'); el('', 'jn', [[t5, .3, { x: 170, y: 767 }], [b, .15, { o: 0 }]], 'width:40px;height:170px'); };
-      const calc = (n, dix, cinq, tot, a, b, t10, v10, t5, v5, tp, tr) => { barre(a, b, t10, t5);
-        vu('10&nbsp;%', 'tx p', 80, 1055, t10, b); vu('=', 'tx p', 350, 1055, v10, b); vu(dix, 'nb p jn', 460, 1025, v10, b); el(dix, 'nb p jn', [[v10 + .3, .02, { x: 460, y: 1025 }], [tp, .5, { x: 80, y: 1370 }], [b, .15, { o: 0 }]]);
-        vu('5&nbsp;%', 'tx p', 80, 1225, t5, b); vu('=', 'tx p', 350, 1225, v5, b); vu(cinq, 'nb p jn', 460, 1195, v5, b); el(cinq, 'nb p jn', [[v5 + .3, .02, { x: 460, y: 1195 }], [tp + .15, .5, { x: 340, y: 1370 }], [b, .15, { o: 0 }]]);
-        vu('+', 'tx p', 268, 1395, tp + .5, b); vu('=', 'tx p', 535, 1395, tp + .5, b); vu(tot, 'nb p', 620, 1370, tr, b, 1);
-        son(t10); son(v10, 'pop', .8, 1.2); son(t5, 'pop', .8, 1.1); son(v5, 'pop', .8, 1.3); son(tp, 'whoosh', .7, 1.2); son(tr, 'ding', .7, 1); };
-      const a = E(0, 'par') - .05, m = E(0, 'moitié'), ad = E(0, 'additionne');
-      caps([[a, 'Exemple&nbsp;: 15&nbsp;% de 60'], [E(0, "d'abord"), 'D’abord 10&nbsp;%'], [E(0, 'divise'), '60 ÷ 10 = 6'], [E(0, 'ensuite'), 'Ensuite 5&nbsp;%'], [m - .2, 'C’est la moitié'], [ad - .1, 'On additionne'], [E(0, 'neuf'), '15&nbsp;% de 60 = <em>9</em>']], X);
-      calc(60, '6', '3', '9', a, X - .15, E(0, 'dix'), E(0, 'six'), E(0, 'cinq'), E(0, 'trois'), ad, E(0, 'neuf'));
-      caps([[X, 'Et si ça tombe moins rond&nbsp;?', 74], [E(1, 'par') - .05, 'Exemple&nbsp;: 15&nbsp;% de 42'], [E(1, 'dix'), '42 ÷ 10 = 4,2'], [E(1, 'moitié') - .1, 'La moitié'], [E(1, 'additionne') - .1, 'On additionne'], [E(1, 'six'), '15&nbsp;% de 42 = <em>6,3</em>']], Z);
-      calc(42, '4,2', '2,1', '6,3', E(1, 'par') + .1, Z - .15, E(1, 'dix'), E(1, 'quatre'), E(1, 'moitié'), E(1, 'deux', 2), E(1, 'additionne'), E(1, 'six'));
+      // La question reste écrite en haut ; une seule chose arrive à la fois, puis l'addition se pose en colonne.
+      const calc = (n, dix, cinq, tot, a, b, t) => {
+        vu(`<b>${n}</b>`, 'tt', 80, 722, a + .25, b);
+        vu('<div class="barre">' + '<i></i>'.repeat(10) + '</div>', '', 80, 800, a, b);
+        el('', 'jn', [[t.dix, .3, { x: 87, y: 807 }], [b, .15, { o: 0 }]], 'width:79px;height:140px;border-radius:18px 0 0 18px'); el('', 'jn', [[t.moitie, .3, { x: 170, y: 807 }], [b, .15, { o: 0 }]], 'width:41px;height:140px');
+        for (let q = 0; q < 10; q++) vu(dix, 'cs', 87 + q * 83.2, 850, t.divise + q * .06, b);
+        const ligne = (y, p, v, note, tp, tn, tv, c = 'jn') => { vu(p, 'tx', 80, y + 14, tp, b); vu('=', 'tx', 400, y + 14, tv - .15, b); vu(v, `nb l ${c}`, 510, y, tv, b); if (note) vu(note, 'tx n', 770, y + 48, tn, b); son(tp, 'pop', .7, 1); son(tv, 'pop', .8, 1.25); };
+        ligne(1015, '10&nbsp;%', dix, `${n} ÷ 10`, t.p10, t.divise, t.dix); ligne(1190, '5&nbsp;%', cinq, `${dix} ÷ 2`, t.p5, t.moitie, t.cinq);
+        el('', '', [[t.add, .25, { x: 80, y: 1362 }], [b, .15, { o: 0 }]], 'width:640px;height:9px;background:var(--ink);border-radius:5px'); vu('+', 'tx', 740, 1290, t.add, b); son(t.add, 'whoosh', .7, 1.2);
+        vu('15&nbsp;%', 'tx', 80, 1404, t.add + .25, b); vu('=', 'tx', 400, 1404, t.tot - .15, b); vu(tot, 'nb l nr', 510, 1390, t.tot, b); son(t.tot, 'ding', .8, 1); };
+      const a = E(0, 'par') - .05;
+      caps([[a, '15&nbsp;% de 60 = ?'], [E(0, 'neuf') + .1, '15&nbsp;% de 60 = <em>9</em>']], X);
+      calc('60', '6', '3', '9', a + .1, X - .15, { p10: E(0, 'dix'), divise: E(0, 'divise'), dix: E(0, 'six'), p5: E(0, 'cinq'), moitie: E(0, 'moitié'), cinq: E(0, 'trois'), add: E(0, 'additionne'), tot: E(0, 'neuf') });
+      caps([[X, 'Et si ça tombe moins rond&nbsp;?', 74], [E(1, 'par') - .05, '15&nbsp;% de 42 = ?'], [E(1, 'six') + .1, '15&nbsp;% de 42 = <em>6,3</em>']], Z);
+      calc('42', '4,2', '2,1', '6,3', E(1, 'par') + .1, Z - .15, { p10: E(1, 'dix'), divise: E(1, 'dix') + .35, dix: E(1, 'quatre'), p5: E(1, 'la'), moitie: E(1, 'moitié'), cinq: E(1, 'deux', 2), add: E(1, 'additionne'), tot: E(1, 'six') });
       cap('<em>À toi&nbsp;!</em>', Z, R - .1); vu('15&nbsp;% de 80&nbsp;?', 'tx', 80, 850, E(2, 'quinze') - .1, R - .1); son(E(2, 'quinze') - .1);
-      cap('10&nbsp;% + 5&nbsp;%', R, F - .1); vu('8', 'nb', 80, 800, R + .1, F - .1); vu('+', 'tx g', 330, 840, R + .25, F - .1); vu('4', 'nb', 470, 800, R + .3, F - .1); vu('= <em>12</em>', 'tx g', 80, 1130, E(3, 'douze'), F - .1); son(E(3, 'douze'), 'ding', .9, 1);
-    }, { rep: 1090 }),
+      cap('15&nbsp;% de 80 = <em>12</em>', E(3, 'douze'), F - .1); const y = (p, v, h, t, c) => { vu(p, 'tx', 80, h + 14, t, F - .1); vu('=', 'tx', 400, h + 14, t, F - .1); vu(v, `nb l ${c}`, 510, h, t + .05, F - .1); };
+      y('10&nbsp;%', '8', 790, R + .1, 'jn'); y('5&nbsp;%', '4', 965, R + .45, 'jn'); el('', '', [[E(3, 'douze') - .1, .2, { x: 80, y: 1137 }], [F - .1, .15, { o: 0 }]], 'width:640px;height:9px;background:var(--ink);border-radius:5px'); y('15&nbsp;%', '12', 1165, E(3, 'douze'), 'nr'); son(R + .1); son(R + .45, 'pop', .8, 1.1); son(E(3, 'douze'), 'ding', .9, 1);
+    }, { rep: 1090, pause: 1.3, css: '.barre i{height:140px}.nb.l{height:150px;min-width:170px;padding:0 26px 14px;font-size:116px;border-width:6px;border-radius:28px;box-shadow:9px 9px 0 var(--ink)}.nr{background:var(--ink)!important;color:var(--yellow)}.cs{width:83px;text-align:center;font:800 40px/1 var(--font-display);letter-spacing:-.03em}.tt{width:844px;text-align:center;font:800 60px/1 var(--font-display)}.tt::before{content:"";position:absolute;left:0;right:0;top:34px;border-top:6px solid var(--ink)}.tt b{position:relative;background:#fff;padding:0 26px}' }),
 
   // Divisible par 3 : les chiffres s'additionnent, puis la table de 3 défile
   '61-divisible-trois': video('61', 'Astuce&nbsp;: divisible <em>par&nbsp;3&nbsp;?</em>', 'Divisible par&nbsp;3&nbsp;? <em>Facile&nbsp;!</em>',
