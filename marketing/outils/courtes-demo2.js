@@ -256,4 +256,4 @@ exports.DEMO2 = {
       vu('=', 'eq', 490, 1045, r - .12, f); vu('m', 'nb m jn', 600, 1030, r, f); son(r, 'pop', .8, 1.3); bas('une distance,<br>c’est en', 'm', 1, z, E(3, 'mètres', 3), f);
     }, { pause: 1.25, rep: 1190, fn: 150, css: FRCSS + '.nb.p{white-space:nowrap}' }),
 };
-Object.assign(exports, { CSS, FRCSS, fr });
+Object.assign(exports, { CSS, FRCSS, fr, video, p2 });

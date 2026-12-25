@@ -5,6 +5,8 @@ import json, os, re, subprocess, sys
 ici = os.path.dirname(os.path.abspath(__file__)); aud = os.path.join(ici, '../videos/audio'); fj = os.path.join(ici, 'voix-mots.json')
 rep = json.load(open(sys.argv[1])); dos = sys.argv[2]
 tout = json.load(open(fj)) if os.path.exists(fj) else {}
+# Début du cas difficile quand ce n'est pas « Et si… »
+CAS = {73: ('et', "s'ils"), 74: ('attention', 'avec'), 76: ('et', 'avec'), 77: ('attention', 'avec'), 79: ("l'erreur", 'à'), 80: ('et', 'sur'), 82: ("l'erreur", 'à')}
 norm = lambda t: re.sub(r"[^\w'-]", '', t.lower().replace('’', "'"))
 for a in sys.argv[3:]:
     nom, gid = a.split('='); entier = gid.endswith(':entier'); gid = gid.split(':')[0]; m = next(x for x in rep['media'] if x['generation_id'] == gid)
@@ -20,7 +22,7 @@ for a in sys.argv[3:]:
     sil = [(float(x), float(y)) for x, y in zip(re.findall(r'silence_start: ([\d.]+)', log), re.findall(r'silence_end: ([\d.]+)', log))]
     def debut(*s, apres=0): return next(i for i in range(apres, len(W)) if [w[0] for w in W[i:i + len(s)]] == list(s))
     def premier(l, ap): return min(debut(*s, apres=ap) for s in l if any([w[0] for w in W[i:i + len(s)]] == list(s) for i in range(ap, len(W))))
-    i1 = premier([('et', 'si'), ('et', 'avec'), ('et', "s'il"), ('et', 'comment'), ('et', 'dans')], 0); i2 = debut('à', 'toi', apres=i1)
+    i1 = premier([('et', 'si'), ('et', 'avec'), ('et', "s'il"), ('et', 'comment'), ('et', 'dans')] if int(nom[:2]) < 71 else [('et', 'si')] if int(nom[:2]) not in CAS else [CAS[int(nom[:2])]], 0); i2 = debut('à', 'toi', apres=i1)
     i3 = premier([('le', 'résultat'), ('la', 'réponse')], i2); i4 = debut('et', 'voilà', apres=i3); idx = [0, i1, i2, i3, i4, len(W)]
     cuts = [(0, 0)]
     for i in idx[1:5]:

@@ -63,6 +63,19 @@ exports.ASTUCES = [
   ['68-unites', P, c(3, 'terminale'), 'Un doute sur une formule&nbsp;? <em>Regarde les unités.</em>', 'Exemple : v = d ÷ t', ['d en mètres, t en secondes', 'm ÷ s donne des m/s', 'C’est bien une vitesse'], 'Vérifier une formule avec les unités'],
   ['69-vingt-minutes', 'Méthode', 'Collège et lycée', 'Contrôle demain&nbsp;? <em>20&nbsp;minutes utiles.</em>', 'Le plan', ['5 min : relire la fiche', '10 min : refaire un exercice corrigé', '3 min : comparer avec le corrigé', '2 min : noter son erreur'], 'Contrôle demain : 20 minutes bien utilisées'],
   ['70-bloque', 'Méthode', 'Collège et lycée', 'Tu bloques <em>en plein contrôle&nbsp;?</em>', 'Fais ça', ['Écris ce que tu sais déjà', 'Fais un schéma', 'Passe à la question suivante', 'Reviens-y à la fin'], 'Que faire quand tu bloques en plein contrôle'],
+  // Astuces 71 à 82 : animations dans courtes-demo3.js
+  ['71-additionner-fractions', M, '5<sup>e</sup> et 4<sup>e</sup>', 'Additionner <em>deux fractions.</em>', '', [], 'Additionner deux fractions sans se tromper'],
+  ['72-diviser-fraction', M, '4<sup>e</sup> et 3<sup>e</sup>', 'Diviser <em>par une fraction.</em>', '', [], 'Diviser par une fraction, et comprendre pourquoi on la retourne'],
+  ['73-signes-moins', M, '5<sup>e</sup> et 4<sup>e</sup>', 'Moins, moins&nbsp;: <em>ça fait quoi&nbsp;?</em>', '', [], 'Deux signes moins qui se suivent : que faire'],
+  ['74-nouveau-prix', M, c(4, '2<sup>nde</sup>'), 'Calculer un prix <em>en une seule opération.</em>', '', [], 'Augmenter ou baisser un prix en une seule opération'],
+  ['75-pythagore-thales', M, '4<sup>e</sup> et 3<sup>e</sup>', 'Pythagore <em>ou&nbsp;Thalès&nbsp;?</em>', '', [], 'Pythagore ou Thalès : comment choisir'],
+  ['76-developper-carre', M, c(3, '1<sup>re</sup>'), 'Développer un carré <em>sans rien oublier.</em>', '', [], 'Développer (x + 3)² sans rien oublier'],
+  ['77-puissances-dix', P, c(4, '2<sup>nde</sup>'), 'Calculer avec <em>les puissances de&nbsp;10.</em>', '', [], 'Calculer avec les puissances de 10'],
+  ['78-volumes', P, c(6, 4), 'Des cm³ aux litres, <em>sans se tromper.</em>', '', [], 'Passer des cm³ aux litres'],
+  ['79-equilibrer-equation', P, c(4, '2<sup>nde</sup>'), 'Équilibrer <em>une équation chimique.</em>', '', [], 'Équilibrer une équation chimique'],
+  ['80-masse-poids', P, '4<sup>e</sup> et 3<sup>e</sup>', 'Masse <em>ou&nbsp;poids&nbsp;?</em>', '', [], 'Masse ou poids : la différence'],
+  ['81-quantite-matiere', P, '2<sup>nde</sup> et 1<sup>re</sup>', 'La mole&nbsp;: <em>c’est un paquet.</em>', '', [], 'Calculer une quantité de matière'],
+  ['82-lire-periode', P, c(3, '1<sup>re</sup>'), 'Lire une période <em>sur un graphique.</em>', '', [], 'Lire une période sur un graphique'],
 ];
 exports.PARENTS2 = [
   ['71-parents-devoirs', 'Les devoirs durent <em>toute la soirée&nbsp;?</em>', 'Ce qui aide', ['Un seul devoir à la fois', 'Le téléphone dans une autre pièce', 'Une pause toutes les 30 minutes', 'Si ça bloque : on note la question'], 'Les devoirs durent toute la soirée ? 4 choses simples à essayer.'],

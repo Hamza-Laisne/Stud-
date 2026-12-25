@@ -96,16 +96,30 @@ ASTUCES = {
     68: ("Repérer une formule fausse", "Un doute sur une formule ? Regarde les unités : si elles ne collent pas, la formule est fausse.\n\nÀ toi : vitesse = temps ÷ distance, les unités sont bonnes ? Réponds en commentaire 👇"),
     69: ("Contrôle demain : 20 minutes utiles", "Contrôle demain et peu de temps ? 5 min pour ta fiche, 10 min pour refaire un exercice, 3 min pour comparer, 2 min pour noter ton erreur.\n\nTon prochain contrôle, c’est sur quoi ? 👇"),
     70: ("Tu bloques en plein contrôle ?", "1. Écris ce que tu sais\n2. Fais un schéma\n3. Passe à la question suivante\n4. Reviens-y à la fin\n\nTu bloques plutôt sur quoi ? Dis-le en commentaire 👇"),
+    71: ("Additionner deux fractions", "On ne peut additionner que des parts de la même taille. Alors on met les deux fractions sur le même nombre en bas, et le reste devient facile.\n\nÀ toi : 1/2 + 1/5 ? Réponds en commentaire 👇"),
+    72: ("Diviser par une fraction", "Trois pizzas, combien de demi-pizzas ? Quand tu as compris ça, tu sais pourquoi on retourne la deuxième fraction.\n\nÀ toi : 2/3 divisé par 1/4 ? Réponds en commentaire 👇"),
+    73: ("Les signes moins", "Deux signes moins qui se suivent deviennent un plus. Et s’il y a un nombre entre les deux ? Là, rien ne change.\n\nÀ toi : −8 − (−3) ? Réponds en commentaire 👇"),
+    74: ("Le nouveau prix en une seule opération", "Un article à −20 % ? Il reste 80 % du prix, donc on multiplie par 0,8. Une seule opération suffit.\n\nÀ toi : 80 €, moins 30 % ? Réponds en commentaire 👇"),
+    75: ("Pythagore ou Thalès ?", "Un angle droit et deux longueurs, ou deux droites parallèles ? La figure te dit quel théorème utiliser.\n\nÀ toi : tu connais le côté d’un carré, tu cherches sa diagonale. Pythagore ou Thalès ? Réponds en commentaire 👇"),
+    76: ("Développer un carré sans rien oublier", "(x + 3)², c’est un carré qu’on découpe en 4 morceaux. Et les deux rectangles, on ne les oublie plus.\n\nÀ toi : (x − 2)² ? Réponds en commentaire 👇"),
+    77: ("Calculer avec les puissances de 10", "On multiplie : on additionne les exposants. On divise : on les soustrait. Et avec un plus ? Là, il faut calculer chaque nombre.\n\nÀ toi : 10³ divisé par 10⁵ ? Réponds en commentaire 👇"),
+    78: ("Passer des cm³ aux litres", "1 cm³, c’est 1 mL. Avec cette seule phrase, tu retrouves tout le reste.\n\nÀ toi : une boîte de 10 cm sur 10 cm sur 20 cm. Combien de litres ? Réponds en commentaire 👇"),
+    79: ("Équilibrer une équation chimique", "On compte les atomes un par un, et on garde l’oxygène pour la fin. On change le nombre devant, jamais le petit chiffre.\n\nÀ toi : N₂ + H₂ → NH₃. Équilibre-la en commentaire 👇"),
+    80: ("Masse ou poids ?", "Le même sac, sur la Terre puis sur la Lune : la masse ne change pas, le poids oui.\n\nÀ toi : sur Terre, un objet pèse environ 200 N. Quelle est sa masse ? Réponds en commentaire 👇"),
+    81: ("Calculer une quantité de matière", "Une mole, c’est un paquet. 54 g d’eau, avec 18 g par paquet : il suffit de compter les paquets.\n\nÀ toi : 9 g d’eau, ça fait combien de moles ? Réponds en commentaire 👇"),
+    82: ("Lire une période sur un graphique", "Mesure plusieurs motifs d’un coup, puis divise : c’est plus précis que d’en mesurer un seul.\n\nÀ toi : la période est de 10 ms. Quelle est la fréquence ? Réponds en commentaire 👇"),
 }
 def tags_s2(x):
     m = {'Maths': 'maths', 'Physique': 'physiquechimie', 'Chimie': 'physiquechimie', 'Méthode': 'methode'}[x['mat']]
-    n = x['niv']; niv = 'college' if n.startswith(('6e', '5e', 'Collège', '4e à 3e', '3e')) else 'lycee'
+    n = x['niv']; niv = 'college' if n.startswith(('6e', '5e', 'Collège', '4e à 3e', '4e et 3e', '3e')) else 'lycee'
     return f"{m} {niv} {dict(vf='vraioufaux', duel='defi', astuce='astuce')[x['type']]} revisions"
 # Peu de légendes appellent à répondre : le reste s'arrête à la question.
 VFIN = ['Réponds avant le verdict 👇', '', '', 'Tu en es sûr à combien de % ? 👇', '', '', 'À revoir la veille du contrôle 📌', '', '', '']
 DFIN = ['', 'Choisis avant la fin du chrono ⏱️', '', '', '', 'Ta réponse, sans calculatrice 👇', '', '']
+# Les numéros 71 à 82 servent déjà à d'autres vidéos : ces astuces s'appellent astuce-71, etc.
+def idc(x): return ('astuce-' if x['type'] == 'astuce' and int(x['nom'].split('-')[0]) > 70 else 'court-') + x['nom'].split('-')[0]
 for k, x in enumerate(S2):
-    n = 'court-' + x['nom'].split('-')[0]; med = v_medias('court-' + x['nom']); t = x['texte'].rstrip('.')
+    n = idc(x); med = v_medias('court-' + x['nom']); t = x['texte'].rstrip('.')
     if x['type'] == 'vf': pub(n, f'Vrai ou faux : {t}', f"{t}. Vrai ou faux ?" + (f"\n{VFIN[k % 10]}" if VFIN[k % 10] else '') + f"\n\n{COURT}", tags_s2(x), 'élèves', med, 'video')
     elif x['type'] == 'duel': pub(n, f"{x['a']} ou {x['b'][0].lower() + x['b'][1:] if x['b'].startswith('Environ') else x['b']} ?", f"{t}\nA. {x['a']}\nB. {x['b']}\n\n" + (f"{DFIN[k % 8]}\n\n" if DFIN[k % 8] else '') + COURT, tags_s2(x), 'élèves', med, 'video')
     elif x['type'] == 'astuce':
@@ -134,7 +148,7 @@ def mele(*ls):  # répartit chaque liste régulièrement
 SV = {t: ['-'.join(x['nom'].split('-')[:2]) for x in SER if x['type'] == t] for t in ('vf', 'duel')}
 def alterne(l): return mele([x for x in l if P[x]['titre'].find('maths') > 0], [x for x in l if P[x]['titre'].find('maths') < 0])
 SV = {t: alterne(l) for t, l in SV.items()}
-FIXES = [f"court-{x['nom'].split('-')[0]}" for x in S2 if x['type'] == 'astuce']
+FIXES = [idc(x) for x in S2 if x['type'] == 'astuce']
 SEULES = mele([x for x in FIXES if P[x]['public'] == 'élèves'],[])
 # Instagram et Facebook : 84 vidéos (3 le jour 1, 81 ensuite), pas toutes. TikTok et YouTube les ont toutes.
 IGQ = [f'video-{n:02d}' for n in (9, 6, 27, 5, 33, 7, 29, 10, 34, 1, 28, 12, 31, 8, 39, 45, 41, 40, 46, 26)]
@@ -159,7 +173,7 @@ for nom, j in JOURS:
 sortie.append(dict(jour='À date', items=[dict(P[x], heure=h) for x, h in HORS.items()]))
 for x in P.values():
     assert not re.search(INTERDITS, x['texte']), (x['id'], re.search(INTERDITS, x['texte']))
-    if '€' in x['texte'] and not x['id'].startswith('serie'): assert 'après crédit d’impôt immédiat' in x['texte'], x['id']
+    if '€' in x['texte'] and not x['id'].startswith(('serie', 'astuce')): assert 'après crédit d’impôt immédiat' in x['texte'], x['id']
     assert len(x['texte']) <= 2200
 json.dump(dict(plan=sortie, toutes=list(P.values())), open(f'{R}/lancement/publications.json', 'w'), ensure_ascii=False, indent=1)
 # --- TikTok, mode intensif : toutes les vidéos et les posts en mode photo, 10 par jour

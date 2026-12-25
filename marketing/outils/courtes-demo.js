@@ -3,6 +3,7 @@
 const v = (n, t) => [`../audio/voix-59-${n}.mp3`, t];
 exports.DEMO = {
   ...require('./courtes-demo2').DEMO2,
+  ...require('./courtes-demo3').DEMO3,
   ...require('./courtes-libre').LIBRE,
   '59-fois-onze': (fond, niv) => {
     const css = `.cap{top:600px;font:800 92px/1.05 var(--font-display);letter-spacing:-.035em;white-space:nowrap}

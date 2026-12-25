@@ -143,6 +143,18 @@
      "heure": "8 h"
     },
     {
+     "id": "court-59",
+     "titre": "Astuce : Multiplier par 11 de tête",
+     "genre": "video",
+     "public": "élèves",
+     "texte": "Multiplier par 11 de tête ? On écarte les deux chiffres, et on met leur somme au milieu.\n\nÀ toi : 68 × 11 ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
+     "medias": [
+      "videos/court-59-fois-onze.mp4",
+      "videos/court-59-fois-onze-couverture.png"
+     ],
+     "heure": "12 h 30"
+    },
+    {
      "id": "video-09",
      "titre": "Quiz physique-chimie · 3e",
      "genre": "video",
@@ -151,18 +163,6 @@
      "medias": [
       "videos/video-09-pc-3e.mp4",
       "videos/video-09-pc-3e-couverture.png"
-     ],
-     "heure": "12 h 30"
-    },
-    {
-     "id": "serie-12",
-     "titre": "4 vrai ou faux · physique-chimie (n° 1)",
-     "genre": "video",
-     "public": "élèves",
-     "texte": "4 vrai ou faux de physique-chimie, niveau 5e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. En série, si une lampe grille, tout s’éteint\n2. Le sucre dissous n’a plus de masse\n3. La Lune produit sa propre lumière\n4. Par convention, le courant sort par la borne + du générateur\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-     "medias": [
-      "videos/serie-12-vf.mp4",
-      "videos/serie-12-vf-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -186,16 +186,28 @@
    "jour": "Jour 3",
    "items": [
     {
-     "id": "court-59",
-     "titre": "Astuce : Multiplier par 11 de tête",
+     "id": "serie-12",
+     "titre": "4 vrai ou faux · physique-chimie (n° 1)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Multiplier par 11 de tête ? On écarte les deux chiffres, et on met leur somme au milieu.\n\nÀ toi : 68 × 11 ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
+     "texte": "4 vrai ou faux de physique-chimie, niveau 5e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. En série, si une lampe grille, tout s’éteint\n2. Le sucre dissous n’a plus de masse\n3. La Lune produit sa propre lumière\n4. Par convention, le courant sort par la borne + du générateur\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
      "medias": [
-      "videos/court-59-fois-onze.mp4",
-      "videos/court-59-fois-onze-couverture.png"
+      "videos/serie-12-vf.mp4",
+      "videos/serie-12-vf-couverture.png"
      ],
      "heure": "8 h"
+    },
+    {
+     "id": "court-60",
+     "titre": "Astuce : Calculer 15 % de tête",
+     "genre": "video",
+     "public": "élèves",
+     "texte": "15 %, c’est 10 % plus la moitié de 10 %. Plus besoin de calculatrice.\n\nÀ toi : 15 % de 120 ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
+     "medias": [
+      "videos/court-60-quinze-pour-cent.mp4",
+      "videos/court-60-quinze-pour-cent-couverture.png"
+     ],
+     "heure": "12 h 30"
     },
     {
      "id": "serie-29",
@@ -206,18 +218,6 @@
      "medias": [
       "videos/serie-29-duel.mp4",
       "videos/serie-29-duel-couverture.png"
-     ],
-     "heure": "12 h 30"
-    },
-    {
-     "id": "serie-02",
-     "titre": "4 vrai ou faux · maths (n° 2)",
-     "genre": "video",
-     "public": "élèves",
-     "texte": "4 vrai ou faux de maths, niveau 6e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. 0,5 × 50 = 25\n2. 2,5 h = 2 h 50 min\n3. 0,10 est plus grand que 0,9\n4. Un losange a 4 côtés égaux\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
-     "medias": [
-      "videos/serie-02-vf.mp4",
-      "videos/serie-02-vf-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -250,26 +250,26 @@
      "heure": "8 h"
     },
     {
-     "id": "serie-21",
-     "titre": "4 duels A ou B · maths (n° 2)",
+     "id": "serie-02",
+     "titre": "4 vrai ou faux · maths (n° 2)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de maths, niveau 6e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Le plus petit : 0,1 ou 0,09\n2. La plus grande aire : 5 cm × 5 cm ou 4 cm × 6 cm\n3. 9 × 7 : 63 ou 72\n4. 12 × 12 : 124 ou 144\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 vrai ou faux de maths, niveau 6e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. 0,5 × 50 = 25\n2. 2,5 h = 2 h 50 min\n3. 0,10 est plus grand que 0,9\n4. Un losange a 4 côtés égaux\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
      "medias": [
-      "videos/serie-21-duel.mp4",
-      "videos/serie-21-duel-couverture.png"
+      "videos/serie-02-vf.mp4",
+      "videos/serie-02-vf-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "serie-13",
-     "titre": "4 vrai ou faux · physique-chimie (n° 2)",
+     "id": "court-61",
+     "titre": "Astuce : Un nombre est-il divisible par 3 ?",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de physique-chimie, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. La glace qui devient de l’eau, c’est une fusion\n2. Au niveau de la mer, l’eau bout à 90 °C\n3. La masse se mesure en newtons\n4. En gelant, l’eau prend plus de place\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+     "texte": "Additionne ses chiffres : si la somme est divisible par 3, le nombre l’est aussi.\n\nÀ toi : 736 est-il divisible par 3 ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
      "medias": [
-      "videos/serie-13-vf.mp4",
-      "videos/serie-13-vf-couverture.png"
+      "videos/court-61-divisible-trois.mp4",
+      "videos/court-61-divisible-trois-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -291,6 +291,18 @@
    "jour": "Jour 5",
    "items": [
     {
+     "id": "serie-21",
+     "titre": "4 duels A ou B · maths (n° 2)",
+     "genre": "video",
+     "public": "élèves",
+     "texte": "4 duels A ou B de maths, niveau 6e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Le plus petit : 0,1 ou 0,09\n2. La plus grande aire : 5 cm × 5 cm ou 4 cm × 6 cm\n3. 9 × 7 : 63 ou 72\n4. 12 × 12 : 124 ou 144\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
+     "medias": [
+      "videos/serie-21-duel.mp4",
+      "videos/serie-21-duel-couverture.png"
+     ],
+     "heure": "8 h"
+    },
+    {
      "id": "video-27",
      "titre": "Quiz maths · 4e (n° 3)",
      "genre": "video",
@@ -300,29 +312,17 @@
       "videos/video-27-defis-4e-3.mp4",
       "videos/video-27-defis-4e-3-couverture.png"
      ],
-     "heure": "8 h"
-    },
-    {
-     "id": "court-60",
-     "titre": "Astuce : Calculer 15 % de tête",
-     "genre": "video",
-     "public": "élèves",
-     "texte": "15 %, c’est 10 % plus la moitié de 10 %. Plus besoin de calculatrice.\n\nÀ toi : 15 % de 120 ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
-     "medias": [
-      "videos/court-60-quinze-pour-cent.mp4",
-      "videos/court-60-quinze-pour-cent-couverture.png"
-     ],
      "heure": "12 h 30"
     },
     {
-     "id": "serie-03",
-     "titre": "4 vrai ou faux · maths (n° 3)",
+     "id": "court-62",
+     "titre": "Astuce : Multiplier par 25 de tête",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de maths, niveau 6e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Un carré de côté 5 cm a un périmètre de 25 cm\n2. π est environ égal à 3,14\n3. Un angle droit mesure 100°\n4. 1 kg = 1 000 g\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "texte": "25, c’est 100 divisé par 4. Alors on divise par 4, puis on multiplie par 100.\n\nÀ toi : 44 × 25 ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
      "medias": [
-      "videos/serie-03-vf.mp4",
-      "videos/serie-03-vf-couverture.png"
+      "videos/court-62-fois-vingt-cinq.mp4",
+      "videos/court-62-fois-vingt-cinq-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -349,28 +349,16 @@
    "jour": "Jour 6",
    "items": [
     {
-     "id": "serie-22",
-     "titre": "4 duels A ou B · maths (n° 3)",
+     "id": "serie-13",
+     "titre": "4 vrai ou faux · physique-chimie (n° 2)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de maths, niveau 5e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. 0,2 × 0,3 : 0,6 ou 0,06\n2. La moitié de 1/2 : 1/4 ou 1\n3. 1/4 en décimal : 1,4 ou 0,25\n4. Le plus grand : 3/4 ou 1/2\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 vrai ou faux de physique-chimie, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. La glace qui devient de l’eau, c’est une fusion\n2. Au niveau de la mer, l’eau bout à 90 °C\n3. La masse se mesure en newtons\n4. En gelant, l’eau prend plus de place\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
      "medias": [
-      "videos/serie-22-duel.mp4",
-      "videos/serie-22-duel-couverture.png"
+      "videos/serie-13-vf.mp4",
+      "videos/serie-13-vf-couverture.png"
      ],
      "heure": "8 h"
-    },
-    {
-     "id": "serie-04",
-     "titre": "4 vrai ou faux · maths (n° 4)",
-     "genre": "video",
-     "public": "élèves",
-     "texte": "4 vrai ou faux de maths, niveau 5e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. 1 L = 100 cL\n2. 7 est un nombre premier\n3. 3/4 = 3,4\n4. 10 % de 50, c’est 10\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
-     "medias": [
-      "videos/serie-04-vf.mp4",
-      "videos/serie-04-vf-couverture.png"
-     ],
-     "heure": "12 h 30"
     },
     {
      "id": "video-05",
@@ -381,6 +369,18 @@
      "medias": [
       "videos/video-05-defis-2nde.mp4",
       "videos/video-05-defis-2nde-couverture.png"
+     ],
+     "heure": "12 h 30"
+    },
+    {
+     "id": "serie-03",
+     "titre": "4 vrai ou faux · maths (n° 3)",
+     "genre": "video",
+     "public": "élèves",
+     "texte": "4 vrai ou faux de maths, niveau 6e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Un carré de côté 5 cm a un périmètre de 25 cm\n2. π est environ égal à 3,14\n3. Un angle droit mesure 100°\n4. 1 kg = 1 000 g\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "medias": [
+      "videos/serie-03-vf.mp4",
+      "videos/serie-03-vf-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -402,38 +402,38 @@
    "jour": "Jour 7",
    "items": [
     {
-     "id": "serie-23",
-     "titre": "4 duels A ou B · maths (n° 4)",
+     "id": "court-63",
+     "titre": "Astuce : Le carré d’un nombre qui finit par 5",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de maths, niveau 5e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Le plus grand : −7 ou −3\n2. Le plus grand : 50 % de 20 ou 10 % de 50\n3. Le plus grand : 2/3 ou 1/3\n4. Le plus grand : 25 % de 100 ou 50 % de 60\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "35² de tête, en quelques secondes. Ça marche avec tous les nombres qui finissent par 5.\n\nÀ toi : 75² ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #lycee #astuce #revisions",
      "medias": [
-      "videos/serie-23-duel.mp4",
-      "videos/serie-23-duel-couverture.png"
+      "videos/court-63-carre-cinq.mp4",
+      "videos/court-63-carre-cinq-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-61",
-     "titre": "Astuce : Un nombre est-il divisible par 3 ?",
+     "id": "serie-22",
+     "titre": "4 duels A ou B · maths (n° 3)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Additionne ses chiffres : si la somme est divisible par 3, le nombre l’est aussi.\n\nÀ toi : 736 est-il divisible par 3 ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
+     "texte": "4 duels A ou B de maths, niveau 5e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. 0,2 × 0,3 : 0,6 ou 0,06\n2. La moitié de 1/2 : 1/4 ou 1\n3. 1/4 en décimal : 1,4 ou 0,25\n4. Le plus grand : 3/4 ou 1/2\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
      "medias": [
-      "videos/court-61-divisible-trois.mp4",
-      "videos/court-61-divisible-trois-couverture.png"
+      "videos/serie-22-duel.mp4",
+      "videos/serie-22-duel-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "serie-14",
-     "titre": "4 vrai ou faux · physique-chimie (n° 3)",
+     "id": "video-33",
+     "titre": "Quiz physique-chimie · 3e (n° 3)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de physique-chimie, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Un ampèremètre mesure la tension\n2. La Lune tourne autour de la Terre\n3. Il fait chaud l’été, car la Terre est plus près du Soleil\n4. La glace fond à 0 °C\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+     "texte": "4 questions de physique-chimie, niveau 3e. Sans calculatrice, sans tricher. Tu as combien de bonnes réponses ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #3eme #quiz #college #revisions",
      "medias": [
-      "videos/serie-14-vf.mp4",
-      "videos/serie-14-vf-couverture.png"
+      "videos/video-33-pc-3e-3.mp4",
+      "videos/video-33-pc-3e-3-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -457,38 +457,38 @@
    "jour": "Jour 8",
    "items": [
     {
-     "id": "video-33",
-     "titre": "Quiz physique-chimie · 3e (n° 3)",
+     "id": "court-64",
+     "titre": "Astuce : Passer des km/h aux m/s",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 questions de physique-chimie, niveau 3e. Sans calculatrice, sans tricher. Tu as combien de bonnes réponses ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #3eme #quiz #college #revisions",
+     "texte": "Diviser ou multiplier par 3,6 ? Quand tu sais d’où vient le 3,6, tu ne te trompes plus.\n\nÀ toi : 108 km/h en m/s ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #lycee #astuce #revisions",
      "medias": [
-      "videos/video-33-pc-3e-3.mp4",
-      "videos/video-33-pc-3e-3-couverture.png"
+      "videos/court-64-kmh-ms.mp4",
+      "videos/court-64-kmh-ms-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "serie-30",
-     "titre": "4 duels A ou B · physique-chimie (n° 2)",
+     "id": "serie-04",
+     "titre": "4 vrai ou faux · maths (n° 4)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de physique-chimie, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Le plus acide : pH 5 ou pH 2\n2. La loi d’Ohm : I = U × R ou U = R × I\n3. Le symbole du sodium : So ou Na\n4. L’unité de l’intensité : Ampère ou Volt\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #defi #revisions",
+     "texte": "4 vrai ou faux de maths, niveau 5e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. 1 L = 100 cL\n2. 7 est un nombre premier\n3. 3/4 = 3,4\n4. 10 % de 50, c’est 10\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
      "medias": [
-      "videos/serie-30-duel.mp4",
-      "videos/serie-30-duel-couverture.png"
+      "videos/serie-04-vf.mp4",
+      "videos/serie-04-vf-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "serie-05",
-     "titre": "4 vrai ou faux · maths (n° 5)",
+     "id": "serie-23",
+     "titre": "4 duels A ou B · maths (n° 4)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de maths, niveau 5e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Les angles d’un triangle font 180° au total\n2. Après 5 piles de suite, face a plus de chances de sortir\n3. 15 est un nombre premier\n4. 50 % de 80, c’est 40\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "texte": "4 duels A ou B de maths, niveau 5e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Le plus grand : −7 ou −3\n2. Le plus grand : 50 % de 20 ou 10 % de 50\n3. Le plus grand : 2/3 ou 1/3\n4. Le plus grand : 25 % de 100 ou 50 % de 60\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
      "medias": [
-      "videos/serie-05-vf.mp4",
-      "videos/serie-05-vf-couverture.png"
+      "videos/serie-23-duel.mp4",
+      "videos/serie-23-duel-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -510,6 +510,18 @@
    "jour": "Jour 9",
    "items": [
     {
+     "id": "court-65",
+     "titre": "Astuce : Cosinus, sinus ou tangente ?",
+     "genre": "video",
+     "public": "élèves",
+     "texte": "CAH SOH TOA : trois mots à écrire en haut de ta copie pour choisir la bonne formule.\n\nÀ toi : le côté opposé mesure 3, l’hypoténuse 5. Combien vaut le sinus ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
+     "medias": [
+      "videos/court-65-soh-cah-toa.mp4",
+      "videos/court-65-soh-cah-toa-couverture.png"
+     ],
+     "heure": "8 h"
+    },
+    {
      "id": "video-07",
      "titre": "Quiz maths · terminale",
      "genre": "video",
@@ -519,29 +531,17 @@
       "videos/video-07-defis-tle.mp4",
       "videos/video-07-defis-tle-couverture.png"
      ],
-     "heure": "8 h"
-    },
-    {
-     "id": "serie-24",
-     "titre": "4 duels A ou B · maths (n° 5)",
-     "genre": "video",
-     "public": "élèves",
-     "texte": "4 duels A ou B de maths, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. 5 − 8 : 3 ou −3\n2. 3x + 2x : 5x ou 5x²\n3. Le plus froid : −12 °C ou −8 °C\n4. Le plus grand : 10² ou 10³\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
-     "medias": [
-      "videos/serie-24-duel.mp4",
-      "videos/serie-24-duel-couverture.png"
-     ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-62",
-     "titre": "Astuce : Multiplier par 25 de tête",
+     "id": "serie-14",
+     "titre": "4 vrai ou faux · physique-chimie (n° 3)",
      "genre": "video",
      "public": "élèves",
-     "texte": "25, c’est 100 divisé par 4. Alors on divise par 4, puis on multiplie par 100.\n\nÀ toi : 44 × 25 ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
+     "texte": "4 vrai ou faux de physique-chimie, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Un ampèremètre mesure la tension\n2. La Lune tourne autour de la Terre\n3. Il fait chaud l’été, car la Terre est plus près du Soleil\n4. La glace fond à 0 °C\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
      "medias": [
-      "videos/court-62-fois-vingt-cinq.mp4",
-      "videos/court-62-fois-vingt-cinq-couverture.png"
+      "videos/serie-14-vf.mp4",
+      "videos/serie-14-vf-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -564,26 +564,26 @@
    "jour": "Jour 10",
    "items": [
     {
-     "id": "serie-06",
-     "titre": "4 vrai ou faux · maths (n° 6)",
+     "id": "serie-30",
+     "titre": "4 duels A ou B · physique-chimie (n° 2)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de maths, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Augmenter de 100 %, c’est doubler\n2. 1/2 + 1/3 = 2/5\n3. + 20 % puis − 20 % : même prix\n4. (−3)² = 9\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "texte": "4 duels A ou B de physique-chimie, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Le plus acide : pH 5 ou pH 2\n2. La loi d’Ohm : I = U × R ou U = R × I\n3. Le symbole du sodium : So ou Na\n4. L’unité de l’intensité : Ampère ou Volt\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #defi #revisions",
      "medias": [
-      "videos/serie-06-vf.mp4",
-      "videos/serie-06-vf-couverture.png"
+      "videos/serie-30-duel.mp4",
+      "videos/serie-30-duel-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "serie-15",
-     "titre": "4 vrai ou faux · physique-chimie (n° 4)",
+     "id": "court-66",
+     "titre": "Astuce : Vérifier son équation en 10 secondes",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de physique-chimie, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. 100 km en 2 h : vitesse moyenne de 50 km/h\n2. Le son se propage dans le vide\n3. Dans l’air, la lumière va plus vite que le son\n4. Une solution acide a un pH plus grand que 7\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+     "texte": "Tu as trouvé x ? Remplace-le dans l’équation. Si les deux côtés sont égaux, c’est juste.\n\nÀ toi : 4x + 1 = 19, est-ce que x = 5 ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #lycee #astuce #revisions",
      "medias": [
-      "videos/serie-15-vf.mp4",
-      "videos/serie-15-vf-couverture.png"
+      "videos/court-66-verifier-equation.mp4",
+      "videos/court-66-verifier-equation-couverture.png"
      ],
      "heure": "12 h 30"
     },
@@ -617,38 +617,38 @@
    "jour": "Jour 11",
    "items": [
     {
-     "id": "serie-25",
-     "titre": "4 duels A ou B · maths (n° 6)",
+     "id": "serie-05",
+     "titre": "4 vrai ou faux · maths (n° 5)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de maths, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Le plus grand : 0,5² ou 0,5\n2. Le plus grand : 2³ ou 3²\n3. Le plus grand : (−2)² ou −2\n4. 3² : 6 ou 9\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 vrai ou faux de maths, niveau 5e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Les angles d’un triangle font 180° au total\n2. Après 5 piles de suite, face a plus de chances de sortir\n3. 15 est un nombre premier\n4. 50 % de 80, c’est 40\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
      "medias": [
-      "videos/serie-25-duel.mp4",
-      "videos/serie-25-duel-couverture.png"
+      "videos/serie-05-vf.mp4",
+      "videos/serie-05-vf-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "serie-07",
-     "titre": "4 vrai ou faux · maths (n° 7)",
+     "id": "court-67",
+     "titre": "Astuce : Isoler une lettre dans une formule",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de maths, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. 2³ = 6\n2. Multiplier par 1,2, c’est augmenter de 20 %\n3. x² = 2x pour tout nombre x\n4. Négatif × négatif = positif\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "texte": "On fait la même opération des deux côtés, et on barre ce qui se simplifie. Même quand la lettre est en bas.\n\nÀ toi : masse = masse volumique × volume. Comment trouver le volume ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #lycee #astuce #revisions",
      "medias": [
-      "videos/serie-07-vf.mp4",
-      "videos/serie-07-vf-couverture.png"
+      "videos/court-67-isoler.mp4",
+      "videos/court-67-isoler-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "video-10",
-     "titre": "Quiz physique-chimie · seconde",
+     "id": "serie-24",
+     "titre": "4 duels A ou B · maths (n° 5)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 questions de physique-chimie, niveau seconde. A, B ou C ? Tu vas jusqu’au 4 sur 4 ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #seconde #quiz #lycee #revisions",
+     "texte": "4 duels A ou B de maths, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. 5 − 8 : 3 ou −3\n2. 3x + 2x : 5x ou 5x²\n3. Le plus froid : −12 °C ou −8 °C\n4. Le plus grand : 10² ou 10³\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
      "medias": [
-      "videos/video-10-pc-2nde.mp4",
-      "videos/video-10-pc-2nde-couverture.png"
+      "videos/serie-24-duel.mp4",
+      "videos/serie-24-duel-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -669,38 +669,38 @@
    "jour": "Jour 12",
    "items": [
     {
-     "id": "court-63",
-     "titre": "Astuce : Le carré d’un nombre qui finit par 5",
+     "id": "video-10",
+     "titre": "Quiz physique-chimie · seconde",
      "genre": "video",
      "public": "élèves",
-     "texte": "35² de tête, en quelques secondes. Ça marche avec tous les nombres qui finissent par 5.\n\nÀ toi : 75² ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #lycee #astuce #revisions",
+     "texte": "4 questions de physique-chimie, niveau seconde. A, B ou C ? Tu vas jusqu’au 4 sur 4 ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #seconde #quiz #lycee #revisions",
      "medias": [
-      "videos/court-63-carre-cinq.mp4",
-      "videos/court-63-carre-cinq-couverture.png"
+      "videos/video-10-pc-2nde.mp4",
+      "videos/video-10-pc-2nde-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "serie-31",
-     "titre": "4 duels A ou B · physique-chimie (n° 3)",
+     "id": "serie-06",
+     "titre": "4 vrai ou faux · maths (n° 6)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de physique-chimie, niveau 3e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Lumière : de la Lune à la Terre : Environ 1 s ou Environ 8 min\n2. L’unité du poids : Kilogramme ou Newton\n3. Le plus d’énergie : 100 W, 1 h ou 100 W, 5 h\n4. La charge d’un neutron : Nulle ou Négative\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #defi #revisions",
+     "texte": "4 vrai ou faux de maths, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Augmenter de 100 %, c’est doubler\n2. 1/2 + 1/3 = 2/5\n3. + 20 % puis − 20 % : même prix\n4. (−3)² = 9\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
      "medias": [
-      "videos/serie-31-duel.mp4",
-      "videos/serie-31-duel-couverture.png"
+      "videos/serie-06-vf.mp4",
+      "videos/serie-06-vf-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "serie-16",
-     "titre": "4 vrai ou faux · physique-chimie (n° 5)",
+     "id": "court-68",
+     "titre": "Astuce : Repérer une formule fausse",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de physique-chimie, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Le son va plus vite dans l’eau que dans l’air\n2. À 25 °C, l’eau pure a un pH de 7\n3. Le fer rouille sans air ni eau\n4. La lumière du Soleil met environ 8 minutes à arriver\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+     "texte": "Un doute sur une formule ? Regarde les unités : si elles ne collent pas, la formule est fausse.\n\nÀ toi : vitesse = temps ÷ distance, les unités sont bonnes ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #astuce #revisions",
      "medias": [
-      "videos/serie-16-vf.mp4",
-      "videos/serie-16-vf-couverture.png"
+      "videos/court-68-unites.mp4",
+      "videos/court-68-unites-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -722,14 +722,14 @@
    "jour": "Jour 13",
    "items": [
     {
-     "id": "serie-26",
-     "titre": "4 duels A ou B · maths (n° 7)",
+     "id": "serie-15",
+     "titre": "4 vrai ou faux · physique-chimie (n° 4)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de maths, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. √81 : 9 ou 40,5\n2. x × x² : 2x² ou x³\n3. −5 × (−6) : −30 ou 30\n4. Sur 40 €, le mieux : −50 % ou −15 €\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 vrai ou faux de physique-chimie, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. 100 km en 2 h : vitesse moyenne de 50 km/h\n2. Le son se propage dans le vide\n3. Dans l’air, la lumière va plus vite que le son\n4. Une solution acide a un pH plus grand que 7\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
      "medias": [
-      "videos/serie-26-duel.mp4",
-      "videos/serie-26-duel-couverture.png"
+      "videos/serie-15-vf.mp4",
+      "videos/serie-15-vf-couverture.png"
      ],
      "heure": "8 h"
     },
@@ -746,14 +746,14 @@
      "heure": "12 h 30"
     },
     {
-     "id": "serie-08",
-     "titre": "4 vrai ou faux · maths (n° 8)",
+     "id": "court-69",
+     "titre": "Astuce : Contrôle demain : 20 minutes utiles",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de maths, niveau 3e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. (−1)¹⁰⁰ = 1\n2. La médiane, c’est la moyenne\n3. L’inverse de 2, c’est 0,5\n4. (a + b)² = a² + b² pour tous les nombres a et b\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "texte": "Contrôle demain et peu de temps ? 5 min pour ta fiche, 10 min pour refaire un exercice, 3 min pour comparer, 2 min pour noter ton erreur.\n\nTon prochain contrôle, c’est sur quoi ? 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#methode #college #astuce #revisions",
      "medias": [
-      "videos/serie-08-vf.mp4",
-      "videos/serie-08-vf-couverture.png"
+      "videos/court-69-vingt-minutes.mp4",
+      "videos/court-69-vingt-minutes-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -776,26 +776,26 @@
    "jour": "Jour 14",
    "items": [
     {
-     "id": "court-64",
-     "titre": "Astuce : Passer des km/h aux m/s",
+     "id": "serie-25",
+     "titre": "4 duels A ou B · maths (n° 6)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Diviser ou multiplier par 3,6 ? Quand tu sais d’où vient le 3,6, tu ne te trompes plus.\n\nÀ toi : 108 km/h en m/s ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #lycee #astuce #revisions",
+     "texte": "4 duels A ou B de maths, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Le plus grand : 0,5² ou 0,5\n2. Le plus grand : 2³ ou 3²\n3. Le plus grand : (−2)² ou −2\n4. 3² : 6 ou 9\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
      "medias": [
-      "videos/court-64-kmh-ms.mp4",
-      "videos/court-64-kmh-ms-couverture.png"
+      "videos/serie-25-duel.mp4",
+      "videos/serie-25-duel-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "serie-09",
-     "titre": "4 vrai ou faux · maths (n° 9)",
+     "id": "serie-07",
+     "titre": "4 vrai ou faux · maths (n° 7)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de maths, niveau 3e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. √16 = 8\n2. √(9 + 16) = 3 + 4\n3. Le carré d’un nombre réel n’est jamais négatif\n4. Une fonction affine est toujours croissante\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "texte": "4 vrai ou faux de maths, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. 2³ = 6\n2. Multiplier par 1,2, c’est augmenter de 20 %\n3. x² = 2x pour tout nombre x\n4. Négatif × négatif = positif\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
      "medias": [
-      "videos/serie-09-vf.mp4",
-      "videos/serie-09-vf-couverture.png"
+      "videos/serie-07-vf.mp4",
+      "videos/serie-07-vf-couverture.png"
      ],
      "heure": "12 h 30"
     },
@@ -836,38 +836,38 @@
    "jour": "Jour 15",
    "items": [
     {
-     "id": "serie-27",
-     "titre": "4 duels A ou B · maths (n° 8)",
+     "id": "court-70",
+     "titre": "Astuce : Tu bloques en plein contrôle ?",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de maths, niveau 3e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. La plus grande aire : Carré : 4 × 4 ou Rectangle : 5 × 3\n2. Le moins cher : −50 % ou −30 %\n3. Le plus grand : √25 ou 4\n4. Le plus probable : Faire 6 avec un dé ou Faire pile\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "1. Écris ce que tu sais\n2. Fais un schéma\n3. Passe à la question suivante\n4. Reviens-y à la fin\n\nTu bloques plutôt sur quoi ? Dis-le en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#methode #college #astuce #revisions",
      "medias": [
-      "videos/serie-27-duel.mp4",
-      "videos/serie-27-duel-couverture.png"
+      "videos/court-70-bloque.mp4",
+      "videos/court-70-bloque-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "serie-17",
-     "titre": "4 vrai ou faux · physique-chimie (n° 6)",
+     "id": "serie-31",
+     "titre": "4 duels A ou B · physique-chimie (n° 3)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de physique-chimie, niveau 3e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Sur la Lune, ta masse est 6 fois plus petite\n2. Dans le vide, une boule de bowling tombe plus vite qu’une plume\n3. Un atome est surtout fait de vide\n4. Plus on roule vite, plus il faut de distance pour freiner\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+     "texte": "4 duels A ou B de physique-chimie, niveau 3e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Lumière : de la Lune à la Terre : Environ 1 s ou Environ 8 min\n2. L’unité du poids : Kilogramme ou Newton\n3. Le plus d’énergie : 100 W, 1 h ou 100 W, 5 h\n4. La charge d’un neutron : Nulle ou Négative\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #defi #revisions",
      "medias": [
-      "videos/serie-17-vf.mp4",
-      "videos/serie-17-vf-couverture.png"
+      "videos/serie-31-duel.mp4",
+      "videos/serie-31-duel-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "serie-28",
-     "titre": "4 duels A ou B · maths (n° 9)",
+     "id": "astuce-71",
+     "titre": "Astuce : Additionner deux fractions",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de maths, niveau 1re. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Avec 2 dés, le plus probable : Total 12 ou Total 7\n2. La dérivée de x³ : x² ou 3x²\n3. La dérivée de eˣ : eˣ ou x eˣ\n4. cos(0) : 0 ou 1\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #lycee #defi #revisions",
+     "texte": "On ne peut additionner que des parts de la même taille. Alors on met les deux fractions sur le même nombre en bas, et le reste devient facile.\n\nÀ toi : 1/2 + 1/5 ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
      "medias": [
-      "videos/serie-28-duel.mp4",
-      "videos/serie-28-duel-couverture.png"
+      "videos/court-71-additionner-fractions.mp4",
+      "videos/court-71-additionner-fractions-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -900,26 +900,26 @@
      "heure": "8 h"
     },
     {
-     "id": "serie-10",
-     "titre": "4 vrai ou faux · maths (n° 10)",
+     "id": "serie-16",
+     "titre": "4 vrai ou faux · physique-chimie (n° 5)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de maths, niveau 1re. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Une probabilité peut être égale à 1,2\n2. La dérivée de x² est 2x\n3. x² = 9 a deux solutions\n4. (uv)′ = u′v′\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
+     "texte": "4 vrai ou faux de physique-chimie, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Le son va plus vite dans l’eau que dans l’air\n2. À 25 °C, l’eau pure a un pH de 7\n3. Le fer rouille sans air ni eau\n4. La lumière du Soleil met environ 8 minutes à arriver\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
      "medias": [
-      "videos/serie-10-vf.mp4",
-      "videos/serie-10-vf-couverture.png"
+      "videos/serie-16-vf.mp4",
+      "videos/serie-16-vf-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-65",
-     "titre": "Astuce : Cosinus, sinus ou tangente ?",
+     "id": "serie-26",
+     "titre": "4 duels A ou B · maths (n° 7)",
      "genre": "video",
      "public": "élèves",
-     "texte": "CAH SOH TOA : trois mots à écrire en haut de ta copie pour choisir la bonne formule.\n\nÀ toi : le côté opposé mesure 3, l’hypoténuse 5. Combien vaut le sinus ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
+     "texte": "4 duels A ou B de maths, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. √81 : 9 ou 40,5\n2. x × x² : 2x² ou x³\n3. −5 × (−6) : −30 ou 30\n4. Sur 40 €, le mieux : −50 % ou −15 €\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
      "medias": [
-      "videos/court-65-soh-cah-toa.mp4",
-      "videos/court-65-soh-cah-toa-couverture.png"
+      "videos/serie-26-duel.mp4",
+      "videos/serie-26-duel-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -941,14 +941,14 @@
    "jour": "Jour 17",
    "items": [
     {
-     "id": "serie-52",
-     "titre": "4 duels A ou B · physique-chimie (n° 4)",
+     "id": "astuce-72",
+     "titre": "Astuce : Diviser par une fraction",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de physique-chimie, niveau 5e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. La plus proche du Soleil : Vénus ou Mercure\n2. L’eau pure gèle à… : 0 °C ou 10 °C\n3. Pour mesurer une masse : Un voltmètre ou Une balance\n4. Le meilleur conducteur : Le cuivre ou Le plastique\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #defi #revisions",
+     "texte": "Trois pizzas, combien de demi-pizzas ? Quand tu as compris ça, tu sais pourquoi on retourne la deuxième fraction.\n\nÀ toi : 2/3 divisé par 1/4 ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
      "medias": [
-      "videos/serie-52-duel.mp4",
-      "videos/serie-52-duel-couverture.png"
+      "videos/court-72-diviser-fraction.mp4",
+      "videos/court-72-diviser-fraction-couverture.png"
      ],
      "heure": "8 h"
     },
@@ -965,14 +965,14 @@
      "heure": "12 h 30"
     },
     {
-     "id": "serie-18",
-     "titre": "4 vrai ou faux · physique-chimie (n° 7)",
+     "id": "serie-08",
+     "titre": "4 vrai ou faux · maths (n° 8)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de physique-chimie, niveau 3e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Un ion positif a perdu des électrons\n2. Le poids se mesure en kilogrammes\n3. Un électron est plus lourd qu’un proton\n4. Le kilowattheure mesure une puissance\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+     "texte": "4 vrai ou faux de maths, niveau 3e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. (−1)¹⁰⁰ = 1\n2. La médiane, c’est la moyenne\n3. L’inverse de 2, c’est 0,5\n4. (a + b)² = a² + b² pour tous les nombres a et b\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
      "medias": [
-      "videos/serie-18-vf.mp4",
-      "videos/serie-18-vf-couverture.png"
+      "videos/serie-08-vf.mp4",
+      "videos/serie-08-vf-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -994,26 +994,26 @@
    "jour": "Jour 18",
    "items": [
     {
-     "id": "serie-44",
-     "titre": "4 duels A ou B · maths (n° 10)",
+     "id": "astuce-73",
+     "titre": "Astuce : Les signes moins",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de maths, niveau 6e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. 6 × 9 : 54 ou 56\n2. La moitié de 70 : 30 ou 35\n3. Le plus lourd : 1 kg ou 900 g\n4. Le quart de 20 : 4 ou 5\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "Deux signes moins qui se suivent deviennent un plus. Et s’il y a un nombre entre les deux ? Là, rien ne change.\n\nÀ toi : −8 − (−3) ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
      "medias": [
-      "videos/serie-44-duel.mp4",
-      "videos/serie-44-duel-couverture.png"
+      "videos/court-73-signes-moins.mp4",
+      "videos/court-73-signes-moins-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "serie-11",
-     "titre": "4 vrai ou faux · maths (n° 11)",
+     "id": "serie-09",
+     "titre": "4 vrai ou faux · maths (n° 9)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de maths, niveau 1re. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. e⁰ = 0\n2. Une suite croissante tend toujours vers +∞\n3. Si f′ est positive, alors f est croissante\n4. L’exponentielle peut être négative\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
+     "texte": "4 vrai ou faux de maths, niveau 3e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. √16 = 8\n2. √(9 + 16) = 3 + 4\n3. Le carré d’un nombre réel n’est jamais négatif\n4. Une fonction affine est toujours croissante\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
      "medias": [
-      "videos/serie-11-vf.mp4",
-      "videos/serie-11-vf-couverture.png"
+      "videos/serie-09-vf.mp4",
+      "videos/serie-09-vf-couverture.png"
      ],
      "heure": "12 h 30"
     },
@@ -1049,38 +1049,38 @@
    "jour": "Jour 19",
    "items": [
     {
-     "id": "court-66",
-     "titre": "Astuce : Vérifier son équation en 10 secondes",
+     "id": "serie-27",
+     "titre": "4 duels A ou B · maths (n° 8)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Tu as trouvé x ? Remplace-le dans l’équation. Si les deux côtés sont égaux, c’est juste.\n\nÀ toi : 4x + 1 = 19, est-ce que x = 5 ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #lycee #astuce #revisions",
+     "texte": "4 duels A ou B de maths, niveau 3e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. La plus grande aire : Carré : 4 × 4 ou Rectangle : 5 × 3\n2. Le moins cher : −50 % ou −30 %\n3. Le plus grand : √25 ou 4\n4. Le plus probable : Faire 6 avec un dé ou Faire pile\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
      "medias": [
-      "videos/court-66-verifier-equation.mp4",
-      "videos/court-66-verifier-equation-couverture.png"
+      "videos/serie-27-duel.mp4",
+      "videos/serie-27-duel-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "serie-32",
-     "titre": "4 vrai ou faux · maths (n° 12)",
+     "id": "astuce-74",
+     "titre": "Astuce : Le nouveau prix en une seule opération",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de maths, niveau 6e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Un cube a 8 faces\n2. 3,5 × 10 = 35\n3. 100 ÷ 4 = 20\n4. 1 m = 100 cm\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "texte": "Un article à −20 % ? Il reste 80 % du prix, donc on multiplie par 0,8. Une seule opération suffit.\n\nÀ toi : 80 €, moins 30 % ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #lycee #astuce #revisions",
      "medias": [
-      "videos/serie-32-vf.mp4",
-      "videos/serie-32-vf-couverture.png"
+      "videos/court-74-nouveau-prix.mp4",
+      "videos/court-74-nouveau-prix-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "serie-45",
-     "titre": "4 duels A ou B · maths (n° 11)",
+     "id": "serie-17",
+     "titre": "4 vrai ou faux · physique-chimie (n° 6)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de maths, niveau 6e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. 8 × 4 : 32 ou 36\n2. 0,5 + 0,5 : 0,10 ou 1\n3. Le plus long : 2 m ou 150 cm\n4. Un hexagone a… : 5 côtés ou 6 côtés\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 vrai ou faux de physique-chimie, niveau 3e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Sur la Lune, ta masse est 6 fois plus petite\n2. Dans le vide, une boule de bowling tombe plus vite qu’une plume\n3. Un atome est surtout fait de vide\n4. Plus on roule vite, plus il faut de distance pour freiner\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
      "medias": [
-      "videos/serie-45-duel.mp4",
-      "videos/serie-45-duel-couverture.png"
+      "videos/serie-17-vf.mp4",
+      "videos/serie-17-vf-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -1115,26 +1115,26 @@
      "heure": "8 h"
     },
     {
-     "id": "serie-19",
-     "titre": "4 vrai ou faux · physique-chimie (n° 8)",
+     "id": "astuce-75",
+     "titre": "Astuce : Pythagore ou Thalès ?",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de physique-chimie, niveau 1re. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Deux isotopes ont le même nombre de protons\n2. Sans aucune force, un objet en mouvement s’arrête\n3. Diluer, c’est enlever du soluté\n4. En série, les résistances s’additionnent\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #lycee #vraioufaux #revisions",
+     "texte": "Un angle droit et deux longueurs, ou deux droites parallèles ? La figure te dit quel théorème utiliser.\n\nÀ toi : tu connais le côté d’un carré, tu cherches sa diagonale. Pythagore ou Thalès ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
      "medias": [
-      "videos/serie-19-vf.mp4",
-      "videos/serie-19-vf-couverture.png"
+      "videos/court-75-pythagore-thales.mp4",
+      "videos/court-75-pythagore-thales-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "serie-53",
-     "titre": "4 duels A ou B · physique-chimie (n° 5)",
+     "id": "serie-28",
+     "titre": "4 duels A ou B · maths (n° 9)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de physique-chimie, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Le dioxygène : O ou O₂\n2. L’unité de la résistance : Ohm ou Volt\n3. Le plus basique : pH 9 ou pH 12\n4. Pour mesurer une tension : Un voltmètre ou Un ampèremètre\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #defi #revisions",
+     "texte": "4 duels A ou B de maths, niveau 1re. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Avec 2 dés, le plus probable : Total 12 ou Total 7\n2. La dérivée de x³ : x² ou 3x²\n3. La dérivée de eˣ : eˣ ou x eˣ\n4. cos(0) : 0 ou 1\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #lycee #defi #revisions",
      "medias": [
-      "videos/serie-53-duel.mp4",
-      "videos/serie-53-duel-couverture.png"
+      "videos/serie-28-duel.mp4",
+      "videos/serie-28-duel-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -1155,28 +1155,16 @@
    "jour": "Jour 21",
    "items": [
     {
-     "id": "court-67",
-     "titre": "Astuce : Isoler une lettre dans une formule",
+     "id": "serie-10",
+     "titre": "4 vrai ou faux · maths (n° 10)",
      "genre": "video",
      "public": "élèves",
-     "texte": "On fait la même opération des deux côtés, et on barre ce qui se simplifie. Même quand la lettre est en bas.\n\nÀ toi : masse = masse volumique × volume. Comment trouver le volume ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #lycee #astuce #revisions",
+     "texte": "4 vrai ou faux de maths, niveau 1re. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Une probabilité peut être égale à 1,2\n2. La dérivée de x² est 2x\n3. x² = 9 a deux solutions\n4. (uv)′ = u′v′\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
      "medias": [
-      "videos/court-67-isoler.mp4",
-      "videos/court-67-isoler-couverture.png"
+      "videos/serie-10-vf.mp4",
+      "videos/serie-10-vf-couverture.png"
      ],
      "heure": "8 h"
-    },
-    {
-     "id": "serie-33",
-     "titre": "4 vrai ou faux · maths (n° 13)",
-     "genre": "video",
-     "public": "élèves",
-     "texte": "4 vrai ou faux de maths, niveau 5e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. −4 est plus petit que −1\n2. 3 × (2 + 1) = 7\n3. Un parallélogramme a ses côtés opposés parallèles\n4. Le double de 3,5, c’est 6\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
-     "medias": [
-      "videos/serie-33-vf.mp4",
-      "videos/serie-33-vf-couverture.png"
-     ],
-     "heure": "12 h 30"
     },
     {
      "id": "video-39",
@@ -1187,6 +1175,18 @@
      "medias": [
       "videos/video-39-defis-4e-4.mp4",
       "videos/video-39-defis-4e-4-couverture.png"
+     ],
+     "heure": "12 h 30"
+    },
+    {
+     "id": "astuce-76",
+     "titre": "Astuce : Développer un carré sans rien oublier",
+     "genre": "video",
+     "public": "élèves",
+     "texte": "(x + 3)², c’est un carré qu’on découpe en 4 morceaux. Et les deux rectangles, on ne les oublie plus.\n\nÀ toi : (x − 2)² ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
+     "medias": [
+      "videos/court-76-developper-carre.mp4",
+      "videos/court-76-developper-carre-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -1214,38 +1214,38 @@
    "jour": "Jour 22",
    "items": [
     {
-     "id": "serie-46",
-     "titre": "4 duels A ou B · maths (n° 12)",
+     "id": "serie-52",
+     "titre": "4 duels A ou B · physique-chimie (n° 4)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de maths, niveau 5e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. −2 + 5 : 3 ou −7\n2. 2 + 3 × 4 : 20 ou 14\n3. 10 % de 90 : 9 ou 10\n4. 3/5 en décimal : 3,5 ou 0,6\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "4 duels A ou B de physique-chimie, niveau 5e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. La plus proche du Soleil : Vénus ou Mercure\n2. L’eau pure gèle à… : 0 °C ou 10 °C\n3. Pour mesurer une masse : Un voltmètre ou Une balance\n4. Le meilleur conducteur : Le cuivre ou Le plastique\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #defi #revisions",
      "medias": [
-      "videos/serie-46-duel.mp4",
-      "videos/serie-46-duel-couverture.png"
+      "videos/serie-52-duel.mp4",
+      "videos/serie-52-duel-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "serie-40",
-     "titre": "4 vrai ou faux · physique-chimie (n° 9)",
+     "id": "serie-18",
+     "titre": "4 vrai ou faux · physique-chimie (n° 7)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de physique-chimie, niveau 5e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. La Terre est une étoile\n2. L’air est un mélange\n3. Un interrupteur ouvert laisse passer le courant\n4. La vapeur d’eau est un gaz\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+     "texte": "4 vrai ou faux de physique-chimie, niveau 3e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Un ion positif a perdu des électrons\n2. Le poids se mesure en kilogrammes\n3. Un électron est plus lourd qu’un proton\n4. Le kilowattheure mesure une puissance\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
      "medias": [
-      "videos/serie-40-vf.mp4",
-      "videos/serie-40-vf-couverture.png"
+      "videos/serie-18-vf.mp4",
+      "videos/serie-18-vf-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "video-45",
-     "titre": "Quiz physique-chimie · 3e (n° 4)",
+     "id": "astuce-77",
+     "titre": "Astuce : Calculer avec les puissances de 10",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 questions de physique-chimie, niveau 3e. Sans calculatrice, sans tricher. Tu as combien de bonnes réponses ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #3eme #quiz #college #revisions",
+     "texte": "On multiplie : on additionne les exposants. On divise : on les soustrait. Et avec un plus ? Là, il faut calculer chaque nombre.\n\nÀ toi : 10³ divisé par 10⁵ ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #lycee #astuce #revisions",
      "medias": [
-      "videos/video-45-pc-3e-4.mp4",
-      "videos/video-45-pc-3e-4-couverture.png"
+      "videos/court-77-puissances-dix.mp4",
+      "videos/court-77-puissances-dix-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -1268,38 +1268,38 @@
    "jour": "Jour 23",
    "items": [
     {
-     "id": "serie-34",
-     "titre": "4 vrai ou faux · maths (n° 14)",
+     "id": "video-45",
+     "titre": "Quiz physique-chimie · 3e (n° 4)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de maths, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. 10³ = 30\n2. −2 − 3 = −5\n3. 2(x + 3) = 2x + 3\n4. Le théorème de Pythagore marche dans un triangle rectangle\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "texte": "4 questions de physique-chimie, niveau 3e. Sans calculatrice, sans tricher. Tu as combien de bonnes réponses ? 👇\n\nEnregistre la vidéo et refais-la dans une semaine : l’objectif, c’est 4 sur 4.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #3eme #quiz #college #revisions",
      "medias": [
-      "videos/serie-34-vf.mp4",
-      "videos/serie-34-vf-couverture.png"
+      "videos/video-45-pc-3e-4.mp4",
+      "videos/video-45-pc-3e-4-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "court-68",
-     "titre": "Astuce : Repérer une formule fausse",
+     "id": "serie-44",
+     "titre": "4 duels A ou B · maths (n° 10)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Un doute sur une formule ? Regarde les unités : si elles ne collent pas, la formule est fausse.\n\nÀ toi : vitesse = temps ÷ distance, les unités sont bonnes ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #astuce #revisions",
+     "texte": "4 duels A ou B de maths, niveau 6e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. 6 × 9 : 54 ou 56\n2. La moitié de 70 : 30 ou 35\n3. Le plus lourd : 1 kg ou 900 g\n4. Le quart de 20 : 4 ou 5\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
      "medias": [
-      "videos/court-68-unites.mp4",
-      "videos/court-68-unites-couverture.png"
+      "videos/serie-44-duel.mp4",
+      "videos/serie-44-duel-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "serie-47",
-     "titre": "4 duels A ou B · maths (n° 13)",
+     "id": "astuce-78",
+     "titre": "Astuce : Passer des cm³ aux litres",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de maths, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. −3 × 4 : −12 ou 12\n2. 4² : 8 ou 16\n3. 2x × 3 : 6x ou 5x\n4. 10⁻¹ : −10 ou 0,1\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "1 cm³, c’est 1 mL. Avec cette seule phrase, tu retrouves tout le reste.\n\nÀ toi : une boîte de 10 cm sur 10 cm sur 20 cm. Combien de litres ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #astuce #revisions",
      "medias": [
-      "videos/serie-47-duel.mp4",
-      "videos/serie-47-duel-couverture.png"
+      "videos/court-78-volumes.mp4",
+      "videos/court-78-volumes-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -1322,6 +1322,18 @@
    "jour": "Jour 24",
    "items": [
     {
+     "id": "serie-11",
+     "titre": "4 vrai ou faux · maths (n° 11)",
+     "genre": "video",
+     "public": "élèves",
+     "texte": "4 vrai ou faux de maths, niveau 1re. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. e⁰ = 0\n2. Une suite croissante tend toujours vers +∞\n3. Si f′ est positive, alors f est croissante\n4. L’exponentielle peut être négative\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
+     "medias": [
+      "videos/serie-11-vf.mp4",
+      "videos/serie-11-vf-couverture.png"
+     ],
+     "heure": "8 h"
+    },
+    {
      "id": "video-41",
      "titre": "Quiz maths · seconde (n° 4)",
      "genre": "video",
@@ -1331,29 +1343,17 @@
       "videos/video-41-defis-2nde-4.mp4",
       "videos/video-41-defis-2nde-4-couverture.png"
      ],
-     "heure": "8 h"
-    },
-    {
-     "id": "serie-35",
-     "titre": "4 vrai ou faux · maths (n° 15)",
-     "genre": "video",
-     "public": "élèves",
-     "texte": "4 vrai ou faux de maths, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. x + x = x²\n2. La moyenne de 10 et 14, c’est 12\n3. 5² = 10\n4. −3 × 2 = −6\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
-     "medias": [
-      "videos/serie-35-vf.mp4",
-      "videos/serie-35-vf-couverture.png"
-     ],
      "heure": "12 h 30"
     },
     {
-     "id": "serie-54",
-     "titre": "4 duels A ou B · physique-chimie (n° 6)",
+     "id": "serie-32",
+     "titre": "4 vrai ou faux · maths (n° 12)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de physique-chimie, niveau 3e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. La charge d’un électron : Négative ou Positive\n2. L’unité de la puissance : Joule ou Watt\n3. Le symbole du fer : Fe ou Fr\n4. Sur Terre, 1 kg pèse… : Environ 1 N ou Environ 10 N\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #defi #revisions",
+     "texte": "4 vrai ou faux de maths, niveau 6e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Un cube a 8 faces\n2. 3,5 × 10 = 35\n3. 100 ÷ 4 = 20\n4. 1 m = 100 cm\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
      "medias": [
-      "videos/serie-54-duel.mp4",
-      "videos/serie-54-duel-couverture.png"
+      "videos/serie-32-vf.mp4",
+      "videos/serie-32-vf-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -1374,14 +1374,14 @@
    "jour": "Jour 25",
    "items": [
     {
-     "id": "serie-41",
-     "titre": "4 vrai ou faux · physique-chimie (n° 10)",
+     "id": "astuce-79",
+     "titre": "Astuce : Équilibrer une équation chimique",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de physique-chimie, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. H₂O, c’est la formule de l’eau\n2. L’air contient surtout du dioxygène\n3. Une molécule est faite d’atomes\n4. CO₂, c’est le dioxygène\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
+     "texte": "On compte les atomes un par un, et on garde l’oxygène pour la fin. On change le nombre devant, jamais le petit chiffre.\n\nÀ toi : N₂ + H₂ → NH₃. Équilibre-la en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #lycee #astuce #revisions",
      "medias": [
-      "videos/serie-41-vf.mp4",
-      "videos/serie-41-vf-couverture.png"
+      "videos/court-79-equilibrer-equation.mp4",
+      "videos/court-79-equilibrer-equation-couverture.png"
      ],
      "heure": "8 h"
     },
@@ -1398,14 +1398,14 @@
      "heure": "12 h 30"
     },
     {
-     "id": "court-69",
-     "titre": "Astuce : Contrôle demain : 20 minutes utiles",
+     "id": "serie-45",
+     "titre": "4 duels A ou B · maths (n° 11)",
      "genre": "video",
      "public": "élèves",
-     "texte": "Contrôle demain et peu de temps ? 5 min pour ta fiche, 10 min pour refaire un exercice, 3 min pour comparer, 2 min pour noter ton erreur.\n\nTon prochain contrôle, c’est sur quoi ? 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#methode #college #astuce #revisions",
+     "texte": "4 duels A ou B de maths, niveau 6e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. 8 × 4 : 32 ou 36\n2. 0,5 + 0,5 : 0,10 ou 1\n3. Le plus long : 2 m ou 150 cm\n4. Un hexagone a… : 5 côtés ou 6 côtés\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
      "medias": [
-      "videos/court-69-vingt-minutes.mp4",
-      "videos/court-69-vingt-minutes-couverture.png"
+      "videos/serie-45-duel.mp4",
+      "videos/serie-45-duel-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -1428,26 +1428,26 @@
    "jour": "Jour 26",
    "items": [
     {
-     "id": "serie-48",
-     "titre": "4 duels A ou B · maths (n° 14)",
+     "id": "astuce-80",
+     "titre": "Astuce : Masse ou poids ?",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de maths, niveau 3e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. x + 4 = 10 : x = 6 ou x = 14\n2. √100 : 50 ou 10\n3. Augmenter de 10 % : × 1,1 ou × 0,1\n4. (x + 1)² : x² + 1 ou x² + 2x + 1\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
+     "texte": "Le même sac, sur la Terre puis sur la Lune : la masse ne change pas, le poids oui.\n\nÀ toi : sur Terre, un objet pèse environ 200 N. Quelle est sa masse ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #astuce #revisions",
      "medias": [
-      "videos/serie-48-duel.mp4",
-      "videos/serie-48-duel-couverture.png"
+      "videos/court-80-masse-poids.mp4",
+      "videos/court-80-masse-poids-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "serie-36",
-     "titre": "4 vrai ou faux · maths (n° 16)",
+     "id": "serie-19",
+     "titre": "4 vrai ou faux · physique-chimie (n° 8)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de maths, niveau 3e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. √49 = 7\n2. La solution de 2x = 10, c’est 8\n3. x² − 9 = (x − 3)(x + 3)\n4. Le cosinus, c’est opposé ÷ hypoténuse\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
+     "texte": "4 vrai ou faux de physique-chimie, niveau 1re. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Deux isotopes ont le même nombre de protons\n2. Sans aucune force, un objet en mouvement s’arrête\n3. Diluer, c’est enlever du soluté\n4. En série, les résistances s’additionnent\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #lycee #vraioufaux #revisions",
      "medias": [
-      "videos/serie-36-vf.mp4",
-      "videos/serie-36-vf-couverture.png"
+      "videos/serie-19-vf.mp4",
+      "videos/serie-19-vf-couverture.png"
      ],
      "heure": "12 h 30"
     },
@@ -1481,38 +1481,38 @@
    "jour": "Jour 27",
    "items": [
     {
-     "id": "serie-49",
-     "titre": "4 duels A ou B · maths (n° 15)",
+     "id": "serie-53",
+     "titre": "4 duels A ou B · physique-chimie (n° 5)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de maths, niveau 2nde. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. La pente de y = 3x + 2 : 3 ou 2\n2. f(x) = x². f(−2) : −4 ou 4\n3. Le plus grand : √10 ou 3\n4. Baisser de 30 % : × 0,3 ou × 0,7\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #lycee #defi #revisions",
+     "texte": "4 duels A ou B de physique-chimie, niveau 4e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Le dioxygène : O ou O₂\n2. L’unité de la résistance : Ohm ou Volt\n3. Le plus basique : pH 9 ou pH 12\n4. Pour mesurer une tension : Un voltmètre ou Un ampèremètre\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #defi #revisions",
      "medias": [
-      "videos/serie-49-duel.mp4",
-      "videos/serie-49-duel-couverture.png"
+      "videos/serie-53-duel.mp4",
+      "videos/serie-53-duel-couverture.png"
      ],
      "heure": "8 h"
     },
     {
-     "id": "serie-37",
-     "titre": "4 vrai ou faux · maths (n° 17)",
+     "id": "astuce-81",
+     "titre": "Astuce : Calculer une quantité de matière",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 vrai ou faux de maths, niveau 2nde. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. √2 est un nombre rationnel\n2. Baisser de 20 %, c’est multiplier par 0,8\n3. −5 est un entier naturel\n4. |−4| = 4\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #lycee #vraioufaux #revisions",
+     "texte": "Une mole, c’est un paquet. 54 g d’eau, avec 18 g par paquet : il suffit de compter les paquets.\n\nÀ toi : 9 g d’eau, ça fait combien de moles ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #lycee #astuce #revisions",
      "medias": [
-      "videos/serie-37-vf.mp4",
-      "videos/serie-37-vf-couverture.png"
+      "videos/court-81-quantite-matiere.mp4",
+      "videos/court-81-quantite-matiere-couverture.png"
      ],
      "heure": "12 h 30"
     },
     {
-     "id": "court-70",
-     "titre": "Astuce : Tu bloques en plein contrôle ?",
+     "id": "serie-33",
+     "titre": "4 vrai ou faux · maths (n° 13)",
      "genre": "video",
      "public": "élèves",
-     "texte": "1. Écris ce que tu sais\n2. Fais un schéma\n3. Passe à la question suivante\n4. Reviens-y à la fin\n\nTu bloques plutôt sur quoi ? Dis-le en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#methode #college #astuce #revisions",
+     "texte": "4 vrai ou faux de maths, niveau 5e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. −4 est plus petit que −1\n2. 3 × (2 + 1) = 7\n3. Un parallélogramme a ses côtés opposés parallèles\n4. Le double de 3,5, c’est 6\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #vraioufaux #revisions",
      "medias": [
-      "videos/court-70-bloque.mp4",
-      "videos/court-70-bloque-couverture.png"
+      "videos/serie-33-vf.mp4",
+      "videos/serie-33-vf-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -1536,18 +1536,6 @@
    "jour": "Jour 28",
    "items": [
     {
-     "id": "serie-42",
-     "titre": "4 vrai ou faux · physique-chimie (n° 11)",
-     "genre": "video",
-     "public": "élèves",
-     "texte": "4 vrai ou faux de physique-chimie, niveau 3e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. Un proton a une charge négative\n2. La lumière va à environ 300 000 km/s\n3. L’énergie se mesure en watts\n4. Un atome est électriquement neutre\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #vraioufaux #revisions",
-     "medias": [
-      "videos/serie-42-vf.mp4",
-      "videos/serie-42-vf-couverture.png"
-     ],
-     "heure": "8 h"
-    },
-    {
      "id": "video-26",
      "titre": "Quiz maths · 5e (n° 3)",
      "genre": "video",
@@ -1557,17 +1545,29 @@
       "videos/video-26-defis-5e-3.mp4",
       "videos/video-26-defis-5e-3-couverture.png"
      ],
+     "heure": "8 h"
+    },
+    {
+     "id": "astuce-82",
+     "titre": "Astuce : Lire une période sur un graphique",
+     "genre": "video",
+     "public": "élèves",
+     "texte": "Mesure plusieurs motifs d’un coup, puis divise : c’est plus précis que d’en mesurer un seul.\n\nÀ toi : la période est de 10 ms. Quelle est la fréquence ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #astuce #revisions",
+     "medias": [
+      "videos/court-82-lire-periode.mp4",
+      "videos/court-82-lire-periode-couverture.png"
+     ],
      "heure": "12 h 30"
     },
     {
-     "id": "serie-50",
-     "titre": "4 duels A ou B · maths (n° 16)",
+     "id": "serie-46",
+     "titre": "4 duels A ou B · maths (n° 12)",
      "genre": "video",
      "public": "élèves",
-     "texte": "4 duels A ou B de maths, niveau 1re. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. cos(π) : −1 ou 1\n2. La dérivée de 7 : 7 ou 0\n3. La suite 3, 5, 7, 9… : Arithmétique ou Géométrique\n4. La dérivée de 1/x : 1/x² ou −1/x²\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #lycee #defi #revisions",
+     "texte": "4 duels A ou B de maths, niveau 5e. Tu fais 4 sur 4 ? Dis-nous ton score en commentaire.\n\n1. −2 + 5 : 3 ou −7\n2. 2 + 3 × 4 : 20 ou 14\n3. 10 % de 90 : 9 ou 10\n4. 3/5 en décimal : 3,5 ou 0,6\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #defi #revisions",
      "medias": [
-      "videos/serie-50-duel.mp4",
-      "videos/serie-50-duel-couverture.png"
+      "videos/serie-46-duel.mp4",
+      "videos/serie-46-duel-couverture.png"
      ],
      "heure": "17 h 30"
     },
@@ -2890,6 +2890,138 @@
    "medias": [
     "videos/court-70-bloque.mp4",
     "videos/court-70-bloque-couverture.png"
+   ]
+  },
+  {
+   "id": "astuce-71",
+   "titre": "Astuce : Additionner deux fractions",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "On ne peut additionner que des parts de la même taille. Alors on met les deux fractions sur le même nombre en bas, et le reste devient facile.\n\nÀ toi : 1/2 + 1/5 ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
+   "medias": [
+    "videos/court-71-additionner-fractions.mp4",
+    "videos/court-71-additionner-fractions-couverture.png"
+   ]
+  },
+  {
+   "id": "astuce-72",
+   "titre": "Astuce : Diviser par une fraction",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "Trois pizzas, combien de demi-pizzas ? Quand tu as compris ça, tu sais pourquoi on retourne la deuxième fraction.\n\nÀ toi : 2/3 divisé par 1/4 ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
+   "medias": [
+    "videos/court-72-diviser-fraction.mp4",
+    "videos/court-72-diviser-fraction-couverture.png"
+   ]
+  },
+  {
+   "id": "astuce-73",
+   "titre": "Astuce : Les signes moins",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "Deux signes moins qui se suivent deviennent un plus. Et s’il y a un nombre entre les deux ? Là, rien ne change.\n\nÀ toi : −8 − (−3) ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
+   "medias": [
+    "videos/court-73-signes-moins.mp4",
+    "videos/court-73-signes-moins-couverture.png"
+   ]
+  },
+  {
+   "id": "astuce-74",
+   "titre": "Astuce : Le nouveau prix en une seule opération",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "Un article à −20 % ? Il reste 80 % du prix, donc on multiplie par 0,8. Une seule opération suffit.\n\nÀ toi : 80 €, moins 30 % ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #lycee #astuce #revisions",
+   "medias": [
+    "videos/court-74-nouveau-prix.mp4",
+    "videos/court-74-nouveau-prix-couverture.png"
+   ]
+  },
+  {
+   "id": "astuce-75",
+   "titre": "Astuce : Pythagore ou Thalès ?",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "Un angle droit et deux longueurs, ou deux droites parallèles ? La figure te dit quel théorème utiliser.\n\nÀ toi : tu connais le côté d’un carré, tu cherches sa diagonale. Pythagore ou Thalès ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
+   "medias": [
+    "videos/court-75-pythagore-thales.mp4",
+    "videos/court-75-pythagore-thales-couverture.png"
+   ]
+  },
+  {
+   "id": "astuce-76",
+   "titre": "Astuce : Développer un carré sans rien oublier",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "(x + 3)², c’est un carré qu’on découpe en 4 morceaux. Et les deux rectangles, on ne les oublie plus.\n\nÀ toi : (x − 2)² ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#maths #college #astuce #revisions",
+   "medias": [
+    "videos/court-76-developper-carre.mp4",
+    "videos/court-76-developper-carre-couverture.png"
+   ]
+  },
+  {
+   "id": "astuce-77",
+   "titre": "Astuce : Calculer avec les puissances de 10",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "On multiplie : on additionne les exposants. On divise : on les soustrait. Et avec un plus ? Là, il faut calculer chaque nombre.\n\nÀ toi : 10³ divisé par 10⁵ ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #lycee #astuce #revisions",
+   "medias": [
+    "videos/court-77-puissances-dix.mp4",
+    "videos/court-77-puissances-dix-couverture.png"
+   ]
+  },
+  {
+   "id": "astuce-78",
+   "titre": "Astuce : Passer des cm³ aux litres",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "1 cm³, c’est 1 mL. Avec cette seule phrase, tu retrouves tout le reste.\n\nÀ toi : une boîte de 10 cm sur 10 cm sur 20 cm. Combien de litres ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #astuce #revisions",
+   "medias": [
+    "videos/court-78-volumes.mp4",
+    "videos/court-78-volumes-couverture.png"
+   ]
+  },
+  {
+   "id": "astuce-79",
+   "titre": "Astuce : Équilibrer une équation chimique",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "On compte les atomes un par un, et on garde l’oxygène pour la fin. On change le nombre devant, jamais le petit chiffre.\n\nÀ toi : N₂ + H₂ → NH₃. Équilibre-la en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #lycee #astuce #revisions",
+   "medias": [
+    "videos/court-79-equilibrer-equation.mp4",
+    "videos/court-79-equilibrer-equation-couverture.png"
+   ]
+  },
+  {
+   "id": "astuce-80",
+   "titre": "Astuce : Masse ou poids ?",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "Le même sac, sur la Terre puis sur la Lune : la masse ne change pas, le poids oui.\n\nÀ toi : sur Terre, un objet pèse environ 200 N. Quelle est sa masse ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #astuce #revisions",
+   "medias": [
+    "videos/court-80-masse-poids.mp4",
+    "videos/court-80-masse-poids-couverture.png"
+   ]
+  },
+  {
+   "id": "astuce-81",
+   "titre": "Astuce : Calculer une quantité de matière",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "Une mole, c’est un paquet. 54 g d’eau, avec 18 g par paquet : il suffit de compter les paquets.\n\nÀ toi : 9 g d’eau, ça fait combien de moles ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #lycee #astuce #revisions",
+   "medias": [
+    "videos/court-81-quantite-matiere.mp4",
+    "videos/court-81-quantite-matiere-couverture.png"
+   ]
+  },
+  {
+   "id": "astuce-82",
+   "titre": "Astuce : Lire une période sur un graphique",
+   "genre": "video",
+   "public": "élèves",
+   "texte": "Mesure plusieurs motifs d’un coup, puis divise : c’est plus précis que d’en mesurer un seul.\n\nÀ toi : la période est de 10 ms. Quelle est la fréquence ? Réponds en commentaire 👇\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\nCours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr\n\n#physiquechimie #college #astuce #revisions",
+   "medias": [
+    "videos/court-82-lire-periode.mp4",
+    "videos/court-82-lire-periode-couverture.png"
    ]
   },
   {

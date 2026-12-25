@@ -1010,6 +1010,90 @@
   "texte": "Que faire quand tu bloques en plein contrôle"
  },
  {
+  "nom": "71-additionner-fractions",
+  "type": "astuce",
+  "mat": "Maths",
+  "niv": "5e et 4e",
+  "texte": "Additionner deux fractions sans se tromper"
+ },
+ {
+  "nom": "72-diviser-fraction",
+  "type": "astuce",
+  "mat": "Maths",
+  "niv": "4e et 3e",
+  "texte": "Diviser par une fraction, et comprendre pourquoi on la retourne"
+ },
+ {
+  "nom": "73-signes-moins",
+  "type": "astuce",
+  "mat": "Maths",
+  "niv": "5e et 4e",
+  "texte": "Deux signes moins qui se suivent : que faire"
+ },
+ {
+  "nom": "74-nouveau-prix",
+  "type": "astuce",
+  "mat": "Maths",
+  "niv": "4e à 2nde",
+  "texte": "Augmenter ou baisser un prix en une seule opération"
+ },
+ {
+  "nom": "75-pythagore-thales",
+  "type": "astuce",
+  "mat": "Maths",
+  "niv": "4e et 3e",
+  "texte": "Pythagore ou Thalès : comment choisir"
+ },
+ {
+  "nom": "76-developper-carre",
+  "type": "astuce",
+  "mat": "Maths",
+  "niv": "3e à 1re",
+  "texte": "Développer (x + 3)² sans rien oublier"
+ },
+ {
+  "nom": "77-puissances-dix",
+  "type": "astuce",
+  "mat": "Physique",
+  "niv": "4e à 2nde",
+  "texte": "Calculer avec les puissances de 10"
+ },
+ {
+  "nom": "78-volumes",
+  "type": "astuce",
+  "mat": "Physique",
+  "niv": "6e à 4e",
+  "texte": "Passer des cm³ aux litres"
+ },
+ {
+  "nom": "79-equilibrer-equation",
+  "type": "astuce",
+  "mat": "Physique",
+  "niv": "4e à 2nde",
+  "texte": "Équilibrer une équation chimique"
+ },
+ {
+  "nom": "80-masse-poids",
+  "type": "astuce",
+  "mat": "Physique",
+  "niv": "4e et 3e",
+  "texte": "Masse ou poids : la différence"
+ },
+ {
+  "nom": "81-quantite-matiere",
+  "type": "astuce",
+  "mat": "Physique",
+  "niv": "2nde et 1re",
+  "texte": "Calculer une quantité de matière"
+ },
+ {
+  "nom": "82-lire-periode",
+  "type": "astuce",
+  "mat": "Physique",
+  "niv": "3e à 1re",
+  "texte": "Lire une période sur un graphique"
+ },
+ {
   "nom": "71-parents-devoirs",
   "type": "parents",
   "texte": "Les devoirs durent toute la soirée ? 4 choses simples à essayer.",
