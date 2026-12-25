@@ -138,8 +138,8 @@ exports.DEMO2 = {
     return video('65', 'Cosinus, sinus, tangente&nbsp;: <em>trois&nbsp;mots.</em>', 'Tu sais choisir <em>la&nbsp;formule&nbsp;!</em>',
       ({ E, vu, son }) => { const t = E(4, "l'opposé") - .1; vu(tri(0, 0, 0, { o: '3', h: '5' }), '', 80, 720, t, E(4, 'trois') - .05); vu(tri(1, 0, 0, { o: '3', h: '5' }), '', 80, 720, E(4, 'trois'), E(4, 'cinq') - .05); vu(tri(1, 0, 1, { o: '3', h: '5' }), '', 80, 720, E(4, 'cinq')); vu('sinus = ?', 'tx', 80, 1280, E(4, 'combien')); son(t); son(E(4, 'trois'), 'pop', .8, 1.1); son(E(4, 'cinq'), 'pop', .8, 1.2); son(E(4, 'combien'), 'pop', .8, 1.3); },
       ({ E, el, vu, cap, caps, son, X, Z, R, F }) => {
-        const mots = [['CAH', E(0, 'ca', 2), ['cosinus', 'adjacent', 'hypoténuse'], CO, E(0, 'cosinus', 3)], ['SOH', E(0, 'so', 2), ['sinus', 'opposé', 'hypoténuse'], SI, E(0, 'sinus', 3)], ['TOA', E(0, 'toa', 2), ['tangente', 'opposé', 'adjacent'], TA, E(0, 'tangente', 3)]];
-        cap('Trois mots&nbsp;:', E(0, 'trois'), mots[0][1] - .15); ['ca', 'so', 'toa'].forEach((m, i) => { vu(mots[i][0], 'nb', 80, 760 + i * 290, E(0, m) - .05, mots[0][1] - .15); son(E(0, m) - .05, 'pop', .8, 1 + i * .12); });
+        const mots = [['CAH', E(0, 'ka', 2), ['cosinus', 'adjacent', 'hypoténuse'], CO, E(0, 'cosinus', 3)], ['SOH', E(0, 'so', 2), ['sinus', 'opposé', 'hypoténuse'], SI, E(0, 'sinus', 3)], ['TOA', E(0, 'toa', 2), ['tangente', 'opposé', 'adjacent'], TA, E(0, 'tangente', 3)]];
+        cap('Trois mots&nbsp;:', E(0, 'trois'), mots[0][1] - .15); ['ka', 'so', 'toa'].forEach((m, i) => { vu(mots[i][0], 'nb', 80, 760 + i * 290, E(0, m) - .05, mots[0][1] - .15); son(E(0, m) - .05, 'pop', .8, 1 + i * .12); });
         // Une lettre à la fois : la carte s'allume, le mot s'écrit dessous, le côté s'allume. Tout s'efface avant le mot suivant.
         mots.forEach(([m, t0, noms, form, tf], i) => {
           const fin = (mots[i + 1] ? mots[i + 1][1] : X) - .15, tl = [1, 2, 3].map((n) => E(0, 'comme', i * 3 + n) - .28), cote = (n) => tri(...['opposé', 'adjacent', 'hypoténuse'].map((c) => +noms.slice(0, n + 1).includes(c)));
