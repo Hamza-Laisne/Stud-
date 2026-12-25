@@ -449,6 +449,22 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
 #contact .lead,#contact .mail,#contact .mail a,#contact .reply{color:var(--ink)}
 #contact .phone{background:#fff}#stages .stack .slab.y{background:var(--blue);color:#fff}#stages .stack .slab.y p,#stages .stack .slab.y .kicker{color:#fff!important;opacity:1}
 footer{background-color:#fff!important;background-image:none!important;border-top:3px solid var(--ink)}
+
+/* Version courte */
+.band{padding-block:clamp(44px,6vw,80px)}.head{margin-bottom:clamp(24px,4vw,40px)}.head p{margin-top:12px}
+.steps{grid-template-columns:repeat(3,minmax(0,1fr))}.steps li:nth-child(3){background:var(--yellow)}.steps li:nth-child(3) p{color:var(--ink)}
+.mat summary{list-style:none;cursor:default}.mat summary::-webkit-details-marker{display:none}
+.hero{padding-bottom:clamp(84px,8vw,104px)}
+@media(min-width:701px){.mat summary{pointer-events:none}}
+@media(max-width:700px){
+  .bento{gap:16px}.bento .slab,.steps .slab{padding:16px 18px;display:grid;grid-template-columns:46px minmax(0,1fr);column-gap:14px;align-items:center}
+  .bento .it,.steps li::before{width:46px!important;height:46px!important;grid-row:1/3}.it svg{width:22px;height:22px}
+  .bento .slab h3,.steps h3{font-size:19px;margin:0;align-self:end}.bento .slab p,.steps p{margin-top:3px;font-size:15px;align-self:start}
+  .steps{grid-template-columns:minmax(0,1fr);gap:16px}.prog{gap:16px}
+  .mat summary{cursor:pointer;position:relative}.mat summary::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);width:30px;height:30px;border-radius:50%;background:var(--yellow);border:2px solid var(--ink);display:grid;place-items:center;font:800 20px/1 var(--d)}
+  .mat[open] summary::after{content:"−"}.mat{padding:18px 20px}
+  .ai ol{gap:10px}.ai li{position:relative;padding-left:56px}.ai li b::before{position:absolute;left:14px;top:13px;margin:0}.cta-c .btn{width:100%;font-size:15px;padding-inline:12px}.price{bottom:-50px}
+}
 </style>
 </head>
 <body>
@@ -467,8 +483,8 @@ footer{background-color:#fff!important;background-image:none!important;border-to
     <ul id="nav-links">
       <li><a href="#suivi">Le suivi</a></li>
       <li><a href="#prof">Le prof</a></li>
-      <li><a href="#programme">Programme</a></li>
       <li><a href="#tarifs">Tarifs</a></li>
+      <li><a href="#programme">Programme</a></li>
       <li><a href="#stages">Stages</a></li>
       <li><a href="#faq">FAQ</a></li>
       <li><a href="#contact">Contact</a></li>
@@ -485,7 +501,7 @@ footer{background-color:#fff!important;background-image:none!important;border-to
     <div>
       <span class="tag in">Maths · Physique-chimie · 6<sup>e</sup> à terminale</span>
       <h1 class="in d1">Les maths et la physique, enfin <span class="hl ul">sous contrôle.<svg viewBox="0 0 300 20" preserveAspectRatio="none" aria-hidden="true"><path d="M3 14 C 80 4, 200 2, 297 10"/></svg></span></h1>
-      <p class="sub in d2">Cours particuliers à domicile, à Paris et dans toute l’Île-de-France, en séances de 2&nbsp;h. <b>Et un espace de suivi en ligne où les parents voient chaque progrès.</b></p>
+      <p class="sub in d2">Cours particuliers à domicile, à Paris et en Île-de-France. <b>Et vous voyez en ligne ce qui est fait à chaque cours.</b></p>
       <div class="cta in d3">
         <a class="btn btn-ink" href="https://wa.me/33782923889?text=Bonjour%20Hamza%2C%20je%20souhaite%20r%C3%A9server%20un%20premier%20%C3%A9change%20pour%20mon%20enfant." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Réserver un premier échange</a>
         <a class="btn btn-w" href="#suivi">Comment ça marche</a>
@@ -565,28 +581,28 @@ footer{background-color:#fff!important;background-image:none!important;border-to
     <div class="head rv">
       <span class="kicker">Pourquoi Stud+</span>
       <h2>Un prof de sciences. <span class="hl">Un suivi que vous voyez.</span></h2>
-      <p>Le cours particulier classique s’arrête quand le prof referme la porte. Chez Stud+, tout ce qui se passe en séance reste visible, pour l’élève comme pour ses parents.</p>
+      <p>Vous savez toujours où en est votre enfant.</p>
     </div>
     <div class="bento">
       <article class="slab rv">
         <span class="it b"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 10h8M8 14h5"/></svg></span>
         <h3>Un compte rendu après chaque cours</h3>
-        <p>Ce qui a été vu, ce qui est acquis, ce qu’il reste à travailler. Écrit noir sur blanc, consultable à tout moment.</p>
+        <p>Ce qui est vu, acquis, à revoir.</p>
       </article>
       <article class="slab rv">
         <span class="it m"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
         <h3>2&nbsp;h, le bon format</h3>
-        <p>Corriger les devoirs, comprendre une notion, s’entraîner seul sous les yeux du prof. En 1&nbsp;h, on choisit. En 2&nbsp;h, on fait tout.</p>
+        <p>Les devoirs, la notion, puis l’entraînement.</p>
       </article>
       <article class="slab rv">
         <span class="it"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg></span>
         <h3>À domicile</h3>
-        <p>À Paris et en banlieue. Votre enfant travaille dans son cadre, sans trajet, avec ses propres cahiers.</p>
+        <p>Pas de trajet, et ses propres cahiers.</p>
       </article>
       <article class="slab rv">
         <span class="it c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h10M4 17h7"/><path d="m15 17 2 2 4-4"/></svg></span>
         <h3>Des objectifs clairs</h3>
-        <p>Chaque trimestre, des objectifs précis et l’évolution des notes en classe. On sait où on va.</p>
+        <p>Fixés ensemble, chaque trimestre.</p>
       </article>
     </div>
   </div>
@@ -597,7 +613,7 @@ footer{background-color:#fff!important;background-image:none!important;border-to
     <div class="rv">
       <span class="kicker">Votre prof</span>
       <h2>Ingénieur, passé par la prépa. <span class="hl">Et patient.</span></h2>
-      <p class="lead">Les maths et la physique, je les ai travaillées au niveau le plus exigeant. Mon métier aujourd’hui, c’est de les rendre claires pour votre enfant, de la 6<sup>e</sup> à la terminale, en partant toujours d’un exemple concret avant la formule.</p>
+      <p class="lead">Je pars toujours d’un exemple concret avant la formule. C’est ce qui permet à votre enfant de refaire l’exercice seul.</p>
       <div class="cta"><a class="btn btn-ink" href="https://wa.me/33782923889?text=Bonjour%20Hamza%2C%20je%20souhaite%20r%C3%A9server%20un%20premier%20%C3%A9change%20pour%20mon%20enfant." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Échanger avec Hamza</a></div>
     </div>
     <ul class="creds rv">
@@ -608,53 +624,12 @@ footer{background-color:#fff!important;background-image:none!important;border-to
   </div>
 </section>
 
-<section class="band grid-p" id="demarrer">
-  <div class="wrap">
-    <div class="head rv">
-      <span class="kicker">Pour commencer</span>
-      <h2>Quatre étapes, <span class="hl">et votre enfant est lancé.</span></h2>
-    </div>
-    <ol class="steps">
-      <li class="slab rv"><h3>Premier échange</h3><p>Par téléphone ou WhatsApp : la classe, les difficultés, les prochaines échéances, vos disponibilités.</p></li>
-      <li class="slab rv"><h3>Première séance</h3><p>On fait le point sur les bases et sur le programme en cours, puis on fixe les objectifs du trimestre.</p></li>
-      <li class="slab rv"><h3>Espace de suivi ouvert</h3><p>Vous recevez le lien de l’espace en ligne de votre enfant. Il se remplit après chaque cours.</p></li>
-      <li class="slab rv"><h3>Facture en fin de mois</h3><p>Uniquement les séances effectuées. Vous validez la demande de l’URSSAF et ne payez que la moitié.</p></li>
-    </ol>
-    <div class="cta-c rv">
-      <a class="btn btn-ink" href="https://wa.me/33782923889?text=Bonjour%20Hamza%2C%20je%20souhaite%20r%C3%A9server%20un%20premier%20%C3%A9change%20pour%20mon%20enfant." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Commencer par un premier échange</a>
-      <p>Quelques minutes, sans engagement.</p>
-    </div>
-  </div>
-</section>
-
-<section class="band white" id="programme">
-  <svg class="plus-d" style="--s:120px;right:5%;top:40px" aria-hidden="true"><use href="#i-plus"/></svg>
-  <div class="wrap">
-    <div class="head rv">
-      <span class="kicker">Programme</span>
-      <h2>Ce qu’on travaille, <span class="hl">niveau par niveau.</span></h2>
-      <p>Les cours suivent le programme officiel de l’Éducation nationale et le rythme de la classe. Choisissez un niveau.</p>
-    </div>
-    <div class="levels" role="tablist" aria-label="Niveau scolaire">
-      <button type="button" class="lv" role="tab" aria-selected="true" data-lv="college" id="lv-college">Collège</button>
-      <button type="button" class="lv" role="tab" aria-selected="false" data-lv="seconde" id="lv-seconde" tabindex="-1">Seconde</button>
-      <button type="button" class="lv" role="tab" aria-selected="false" data-lv="premiere" id="lv-premiere" tabindex="-1">Première spé</button>
-      <button type="button" class="lv" role="tab" aria-selected="false" data-lv="terminale" id="lv-terminale" tabindex="-1">Terminale spé</button>
-    </div>
-    <div class="prog" id="prog" role="tabpanel" aria-labelledby="lv-college">
-      <div class="slab"><h3><i style="background:var(--blue)"></i>Mathématiques</h3><ul id="pm"></ul></div>
-      <div class="slab"><h3><i style="background:var(--coral)"></i>Physique-chimie</h3><ul id="pp"></ul></div>
-      <div class="slab goal"><span class="kicker" style="margin:0">Objectif</span><div class="exam" id="pe"></div><p id="pd"></p><a class="btn btn-ink" id="pgo" href="https://wa.me/33782923889" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>En parler avec Hamza</a></div>
-    </div>
-  </div>
-</section>
-
 <section class="band" id="tarifs">
   <div class="wrap">
     <div class="head rv">
       <span class="kicker">Tarifs</span>
       <h2>La moitié est payée par l’État. <span class="hl">Tout de suite.</span></h2>
-      <p>Les cours à domicile ouvrent droit au crédit d’impôt de 50&nbsp;% pour les services à la personne. Avec l’avance immédiate de l’URSSAF, il est déduit dès la facture : vous n’avancez rien.</p>
+      <p>Le crédit d’impôt est déduit dès la facture. Vous n’avancez rien.</p>
     </div>
     <div class="pricing">
       <div>
@@ -725,6 +700,46 @@ footer{background-color:#fff!important;background-image:none!important;border-to
   </div>
 </section>
 
+<section class="band white" id="demarrer">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kicker">Pour commencer</span>
+      <h2>Trois étapes, <span class="hl">et votre enfant est lancé.</span></h2>
+    </div>
+    <ol class="steps">
+      <li class="slab rv"><h3>Premier échange</h3><p>La classe, ce qui bloque, vos disponibilités.</p></li>
+      <li class="slab rv"><h3>Première séance</h3><p>On fait le point et on fixe les objectifs.</p></li>
+      <li class="slab rv"><h3>Espace de suivi ouvert</h3><p>Vous recevez le lien. Il se remplit après chaque cours.</p></li>
+    </ol>
+    <div class="cta-c rv">
+      <a class="btn btn-ink" href="https://wa.me/33782923889?text=Bonjour%20Hamza%2C%20je%20souhaite%20r%C3%A9server%20un%20premier%20%C3%A9change%20pour%20mon%20enfant." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Commencer par un premier échange</a>
+      <p>Quelques minutes, sans engagement.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band grid-p" id="programme">
+  <svg class="plus-d" style="--s:120px;right:5%;top:40px" aria-hidden="true"><use href="#i-plus"/></svg>
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kicker">Programme</span>
+      <h2>Ce qu’on travaille, <span class="hl">niveau par niveau.</span></h2>
+      <p>On suit le programme officiel, au rythme de la classe.</p>
+    </div>
+    <div class="levels" role="tablist" aria-label="Niveau scolaire">
+      <button type="button" class="lv" role="tab" aria-selected="true" data-lv="college" id="lv-college">Collège</button>
+      <button type="button" class="lv" role="tab" aria-selected="false" data-lv="seconde" id="lv-seconde" tabindex="-1">Seconde</button>
+      <button type="button" class="lv" role="tab" aria-selected="false" data-lv="premiere" id="lv-premiere" tabindex="-1">Première spé</button>
+      <button type="button" class="lv" role="tab" aria-selected="false" data-lv="terminale" id="lv-terminale" tabindex="-1">Terminale spé</button>
+    </div>
+    <div class="prog" id="prog" role="tabpanel" aria-labelledby="lv-college">
+      <details class="slab mat" open><summary><h3><i style="background:var(--blue)"></i>Mathématiques</h3></summary><ul id="pm"></ul></details>
+      <details class="slab mat" open><summary><h3><i style="background:var(--coral)"></i>Physique-chimie</h3></summary><ul id="pp"></ul></details>
+      <div class="slab goal"><span class="kicker" style="margin:0">Objectif</span><div class="exam" id="pe"></div><p id="pd"></p><a class="btn btn-ink" id="pgo" href="https://wa.me/33782923889" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>En parler avec Hamza</a></div>
+    </div>
+  </div>
+</section>
+
 <section class="band grid-y" id="stages">
   <svg class="plus-d" style="--s:110px;right:4%;top:36px" aria-hidden="true"><use href="#i-plus"/></svg>
   <div class="wrap">
@@ -736,44 +751,18 @@ footer{background-color:#fff!important;background-image:none!important;border-to
       <article class="slab offer rv">
         <span class="tag y">Vacances scolaires</span>
         <h3>Les stages de révision, pendant les vacances.</h3>
-        <p>Plusieurs séances dans la même semaine, pour rattraper le retard de l’année ou préparer le brevet, le bac et les épreuves blanches.</p>
-        <ul>
-          <li><svg><use href="#i-check"/></svg>Séances de 2&nbsp;h à domicile, rapprochées sur la semaine</li>
-          <li><svg><use href="#i-check"/></svg>Un programme ciblé sur les chapitres à reprendre</li>
-          <li><svg><use href="#i-check"/></svg>Un sujet en conditions réelles, corrigé dans l’espace de suivi</li>
-        </ul>
+        <p>Plusieurs séances de 2&nbsp;h dans la même semaine, chez vous, pour rattraper le retard ou préparer le brevet et le bac.</p>
+        
         <div class="pr"><b>25&nbsp;€ <small>de l’heure</small></b><span>après crédit d’impôt immédiat, comme toute l’année</span></div>
-        <p style="font-size:15px">Places limitées : un seul prof, un seul agenda. Sans acompte, facturé en fin de mois.</p>
         <a class="btn btn-ink" href="https://wa.me/33782923889?text=Bonjour%20Hamza%2C%20je%20souhaite%20des%20informations%20sur%20les%20stages%20de%20vacances." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-wa"/></svg>Demander les dates</a>
       </article>
       <div class="stack">
         <article class="slab y rv">
           <span class="kicker" style="margin:0">Parrainage</span>
           <h3>Vous recommandez, vous êtes remercié.</h3>
-          <p style="color:var(--ink)">Quand une famille que vous recommandez commence, sa première heure est offerte. Et après sa 4<sup>e</sup> séance, une séance de 2&nbsp;h vous est offerte. Conditions sur demande.</p>
-        </article>
-        <article class="slab rv">
-          <span class="kicker" style="margin:0">Avant les examens</span>
-          <h3>Brevet, bac, Grand oral : on accélère.</h3>
-          <p>À l’approche des épreuves, on peut ajouter des séances pour réviser le programme et s’entraîner sur des sujets d’annales.</p>
+          <p style="color:var(--ink)">La famille que vous recommandez a sa première heure offerte. Après sa 4<sup>e</sup> séance, vous avez une séance de 2&nbsp;h offerte. Conditions sur demande.</p>
         </article>
       </div>
-    </div>
-  </div>
-</section>
-
-<section class="band grid-p" id="defis">
-  <div class="wrap">
-    <div class="head rv">
-      <span class="kicker">Les défis Stud+</span>
-      <h2>4 défis, 5 secondes chacun. <span class="hl">As‑tu le niveau&nbsp;?</span></h2>
-      <p>Chaque semaine, des défis sans calculatrice en vidéo, de la 6<sup>e</sup> à la terminale, à retrouver sur TikTok et Instagram.</p>
-    </div>
-    <div class="vids">
-      <figure class="rv" style="--r:-2deg"><button class="vplay" type="button" aria-label="Mettre la vidéo en pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" d="M8 5.5v13l10.5-6.5z"/></svg></button><video src="img/video-01-defis-5e.mp4" poster="img/video-01-defis-5e.webp" muted loop playsinline autoplay preload="metadata"></video><figcaption class="sr">Défi vidéo : as-tu vraiment le niveau 5e ?</figcaption></figure>
-      <figure class="rv" style="--r:2deg"><img src="img/video-02-defis-4e.webp" alt="Défi vidéo : as-tu vraiment le niveau 4e ?" loading="lazy" decoding="async" width="540" height="960"></figure>
-      <figure class="rv" style="--r:-1deg"><img src="img/video-07-defis-tle.webp" alt="Défi vidéo : as-tu vraiment le niveau terminale ?" loading="lazy" decoding="async" width="540" height="960"></figure>
-      <figure class="rv" style="--r:3deg"><img src="img/video-12-pc-tle.webp" alt="Défi vidéo de physique-chimie : as-tu vraiment le niveau terminale ?" loading="lazy" decoding="async" width="540" height="960"></figure>
     </div>
   </div>
 </section>
@@ -786,11 +775,8 @@ footer{background-color:#fff!important;background-image:none!important;border-to
       <p>Une autre question&nbsp;? Écrivez sur WhatsApp, la réponse arrive vite.</p>
     </div>
     <div class="faq">
-      <details name="faq"><summary>Comment fonctionne le crédit d’impôt immédiat&nbsp;?</summary><div class="ans"><p>C’est l’avance immédiate de l’URSSAF : elle déduit tout de suite le crédit d’impôt de 50&nbsp;% lié aux services à la personne. À chaque facture, vous recevez une demande de validation par e-mail, vous avez 48&nbsp;h pour l’accepter (sans réponse, elle est validée automatiquement), et vous ne payez que la moitié.</p></div></details>
-      <details name="faq"><summary>Qui peut en bénéficier&nbsp;?</summary><div class="ans"><p>Le crédit d’impôt pour les services à la personne concerne aussi bien les foyers imposables que non imposables, dans la limite des plafonds légaux. Pour l’avance immédiate, il suffit d’avoir déjà fait une déclaration de revenus. On vous guide pour l’activer lors du premier échange.</p></div></details>
-      <details name="faq"><summary>Pourquoi des séances de 2&nbsp;h&nbsp;?</summary><div class="ans"><p>En 1&nbsp;h, on doit choisir entre corriger les devoirs, expliquer une nouvelle notion et s’entraîner. En 2&nbsp;h, on fait les trois, et l’élève repart en sachant refaire seul ce qu’il a appris.</p></div></details>
-      <details name="faq"><summary>Quels niveaux et quelles matières&nbsp;?</summary><div class="ans"><p>Les mathématiques et la physique-chimie, de la 6<sup>e</sup> à la terminale, y compris les spécialités au lycée, la préparation du brevet, du bac et du Grand oral.</p></div></details>
-      <details name="faq"><summary>Que voient les parents dans l’espace de suivi&nbsp;?</summary><div class="ans"><p>Les devoirs à faire avec leur date, un compte rendu après chaque séance (ce qui a été vu, les points forts, ce qu’il reste à travailler), les compétences acquises, les objectifs du trimestre et l’évolution des notes. L’espace est privé : seuls l’élève et sa famille y ont accès.</p></div></details>
+      <details name="faq"><summary>Qui a droit au crédit d’impôt&nbsp;?</summary><div class="ans"><p>Le crédit d’impôt pour les services à la personne concerne aussi bien les foyers imposables que non imposables, dans la limite des plafonds légaux. Pour l’avance immédiate, il suffit d’avoir déjà fait une déclaration de revenus. On vous guide pour l’activer lors du premier échange.</p></div></details>
+      <details name="faq"><summary>Qui voit l’espace de suivi&nbsp;?</summary><div class="ans"><p>Seulement votre enfant et vous. Il contient les comptes rendus, les devoirs, les compétences acquises et les notes.</p></div></details>
       <details name="faq"><summary>Où se déroulent les cours&nbsp;?</summary><div class="ans"><p>À votre domicile, à Paris et dans toute l’Île-de-France. Indiquez votre arrondissement ou votre ville lors du premier contact.</p></div></details>
       <details name="faq"><summary>Y a-t-il un engagement ou un forfait&nbsp;?</summary><div class="ans"><p>Non. Vous recevez une facture en fin de mois pour les séances effectuées, rien de plus. Pas d’acompte.</p></div></details>
       <details name="faq"><summary>Et si mon enfant ne peut pas venir à une séance&nbsp;?</summary><div class="ans"><p>Prévenez au moins 24&nbsp;h à l’avance et la séance est simplement reportée.</p></div></details>
@@ -804,7 +790,7 @@ footer{background-color:#fff!important;background-image:none!important;border-to
     <div class="rv">
       <span class="kicker">Contact</span>
       <h2>Parlons de votre enfant. <span class="hl">Sans engagement.</span></h2>
-      <p class="lead">Un premier échange de quelques minutes suffit pour comprendre la situation et voir comment l’aider.</p>
+      <p class="lead">Quelques minutes suffisent pour faire le point.</p>
       <div class="slab y phone">
         <a class="num" href="tel:+33782923889">07&nbsp;82&nbsp;92&nbsp;38&nbsp;89</a>
         <div class="row">
@@ -877,6 +863,8 @@ footer{background-color:#fff!important;background-image:none!important;border-to
 <script>
 {
 document.documentElement.classList.add('js');
+/* Sur téléphone, les listes du programme s’ouvrent au toucher */
+if (matchMedia('(max-width:700px)').matches) document.querySelectorAll('.mat').forEach(m => { m.open = false; });
 
 function tabs(buttons, onSelect) {
   buttons.forEach((b, i) => {
@@ -1009,17 +997,6 @@ document.getElementById('n-minus').onclick = () => { if (n > 1) { n--; sim(); } 
 document.getElementById('n-plus').onclick = () => { if (n < 4) { n++; sim(); } };
 document.querySelectorAll('input[name="f"]').forEach(r => r.addEventListener('change', sim));
 sim();
-
-/* Vidéo du défi : bouton pause, arrêt hors écran, pas de lecture automatique si l'utilisateur limite les animations */
-{
-  const v = document.querySelector('.vids video'), vb = document.querySelector('.vplay');
-  let userPaused = reduce;
-  const ui = () => { const p = v.paused; vb.classList.toggle('paused', p); vb.setAttribute('aria-label', p ? 'Lire la vidéo' : 'Mettre la vidéo en pause'); };
-  if (reduce) { v.removeAttribute('autoplay'); v.pause(); }
-  vb.addEventListener('click', () => { if (v.paused) { userPaused = false; v.play().catch(() => {}); } else { userPaused = true; v.pause(); } });
-  v.addEventListener('play', ui); v.addEventListener('pause', ui); ui();
-  if ('IntersectionObserver' in window) new IntersectionObserver(es => es.forEach(en => { if (!en.isIntersecting) v.pause(); else if (!userPaused) v.play().catch(() => {}); }), { threshold: .25 }).observe(v);
-}
 
 document.getElementById('copy-num').addEventListener('click', e => {
   const b = e.currentTarget;
