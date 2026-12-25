@@ -110,7 +110,7 @@ exports.DEMO2 = {
       idee(E(1, 'par') + .1, Z - .15); calc('18', '4,5', '450', E(1, 'dix-huit', 2), E(1, 'quatre', 2), E(1, 'multiplie'), E(1, 'quatre', 3), Z - .15);
       cap('<em>À toi&nbsp;!</em>', Z, R - .1); vu('24 × 25&nbsp;?', 'tx g', 80, 850, E(2, 'vingt-quatre') - .1, R - .1); son(E(2, 'vingt-quatre') - .1);
       const s = E(3, 'six'); caps([[R, '24 × 25 = ?'], [s, '24 × 25 = <em>600</em>']], F); idee(R + .05, F - .1); calc('24', '6', '600', R + .2, R + .5, R + .8, s, F - .1);
-    }, { css: '.nb .v{letter-spacing:-.08em}', pause: 1.7, ex: ['par', 2] }),
+    }, { css: '.nb .v{letter-spacing:-.08em}', pause: 1.25, ex: ['par', 2] }),
 
   // Carré d'un nombre qui finit par 5 : le début × le suivant, puis 25 vient se coller derrière
   '63-carre-cinq': video('63', 'Le carré d’un nombre qui <em>finit par&nbsp;5.</em>', 'Tu connais l’astuce <em>des&nbsp;carrés&nbsp;!</em>', ({ E, vu, son }) => { const t = E(4, 'soixante-quinze') - .1; vu('75² = ?', 'tx g', 80, 840, t); son(t, 'pop', .8, 1.2); },
@@ -126,7 +126,7 @@ exports.DEMO2 = {
       calc('10', '11', '110', '', E(1, 'par'), E(1, 'dix'), E(1, 'dix', 2), E(1, 'cent', 2), E(1, 'vingt-cinq'), E(1, 'onze', 2), Z - .15);
       cap('<em>À toi&nbsp;!</em>', Z, R - .1); vu('45² = ?', 'tx g', 80, 850, E(2, 'quarante-cinq') - .1, R - .1); son(E(2, 'quarante-cinq') - .1);
       const q = E(3, 'deux'); caps([[R, '45² = ?'], [q, '45² = <em>2&nbsp;025</em>']], F); calc('4', '5', '20', '', R + .05, R + .15, R + .3, R + .5, q + .1, q, F - .1);
-    }, { pause: 1.8, ex: ['par', 2] }),
+    }, { pause: 1.15, ex: ['par', 2] }),
 
   // SOH CAH TOA : un triangle dont les côtés s'allument
   '65-soh-cah-toa': (() => {
@@ -148,7 +148,7 @@ exports.DEMO2 = {
         son(c1, 'pop', .7, 1.1); son(c2, 'pop', .7, 1.2); vu(CO, 'tx r', 80, 1300, E(1, 'cosinus'), Z - .15); son(E(1, 'cosinus'), 'ding', .7, 1);
         cap('<em>À toi&nbsp;!</em> Tu prends quoi&nbsp;?', Z, R - .1, 78); const d1 = E(2, "l'opposé"), d2 = E(2, "l'adjacent"); [[Z, 0, 0, 0], [d1, 1, 0, 0], [d2, 1, 1, 0], [F - .1]].forEach(([t, o, a, h], i, T) => { if (T[i + 1]) el(tri(o, a, h), '', [[t, .02, { x: 80, y: 710 }], [T[i + 1][0], .02, { o: 0 }]]); });
         son(d1, 'pop', .7, 1.1); son(d2, 'pop', .7, 1.2); const g = E(3, 'tangente'); cap('SOH&ensp;CAH&ensp;<em>TOA</em>', R, F - .1); vu(TA, 'tx r', 80, 1300, g, F - .1); son(g, 'ding', .9, 1);
-      }, { rep: 1450, barre: 1330, pause: 1.7, ex: ['un'] });
+      }, { rep: 1450, barre: 1330, pause: 1.15, ex: ['un'] });
   })(),
 
   // Vérifier une équation : la valeur trouvée prend la place de x
@@ -169,5 +169,5 @@ exports.DEMO2 = {
       son(E(1, 'douze')); son(E(1, 'onze'), 'pop', .8, 1.3); son(E(1, 'quatre', 2)); son(E(1, 'onze', 2), 'pop', .8, 1.3); son(E(1, 'pareil'), 'ding', .8, 1);
       cap('<em>À toi&nbsp;!</em>', Z, R - .1); const q = E(2, 'cinq') - .1; vu('5x − 2 = 13', 'tx', 80, 800, q, F - .1); vu('x = 3, c’est juste&nbsp;?', 'tx p', 80, 1010, E(2, 'x', 2) - .05, R - .1); son(q); son(E(2, 'x', 2), 'pop', .8, 1.2);
       caps([[R, 'x = 3, c’est juste&nbsp;?'], [E(3, 'oui') - .05, 'x = 3, <em>c’est juste&nbsp;!</em>']], F); son(E(3, 'oui'), 'ding', .9, 1); vu('5 ×', 'tx', 80, 1010, R + .2, F - .1); vu('3', 'nb m jn', 240, 985, R + .2, F - .1); vu('− 2', 'tx', 440, 1010, R + .2, F - .1); vu('x devient 3', 'tx n', 660, 1045, R + .35, F - .1); vu('15 − 2 = <em>13</em>', 'tx', 80, 1240, E(3, 'quinze'), F - .1);
-    }, { rep: 1180, pause: 1.4, fn: 145 }),
+    }, { rep: 1180, pause: 1.15, fn: 145 }),
 };
