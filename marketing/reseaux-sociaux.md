@@ -1,6 +1,6 @@
 # Réseaux sociaux : lancement et routine
 
-> Tout est prêt : 163 publications (37 posts, 125 vidéos, 1 story), avec leur légende. L’ordre est dans [`lancement/PLAN.md`](lancement/PLAN.md), les légendes dans `lancement/publications.json`. Rien n’est publié sans Hamza.
+> Tout est prêt : 154 publications (37 posts, 116 vidéos, 1 story), avec leur légende. L’ordre est dans [`lancement/PLAN.md`](lancement/PLAN.md), les légendes dans `lancement/publications.json`. Rien n’est publié sans Hamza.
 > Pour modifier une légende ou l’ordre : `outils/pack-lancement.py`, puis `python3 marketing/outils/pack-lancement.py`.
 
 ## 1. Créer les comptes
@@ -8,13 +8,13 @@
 - Nom : `studplus.fr` partout. S’il est pris : `studplus.cours`.
 - Instagram en compte professionnel et page Facebook, reliés dans Meta Business Suite. TikTok et YouTube avec la même adresse e-mail.
 - Photo de profil, bannières et couvertures des stories à la une : `profils/`.
-- Lien : https://studplus.fr. Bouton de contact : WhatsApp, https://wa.me/33782923889.
+- Lien : https://studplus.fr. Bouton de contact : le message privé.
 
 **Bio Instagram** (150 caractères au maximum)
 > Maths et physique-chimie à domicile
 > 6e → terminale · Paris et Île-de-France
 > 25 € de l’heure après crédit d’impôt immédiat
-> 📲 07 82 92 38 89
+> 👇 studplus.fr
 
 **Bio TikTok** (80 caractères au maximum)
 > Maths et physique-chimie, 6e → terminale 📍 Paris et Île-de-France
@@ -23,12 +23,12 @@
 
 - **TikTok, mode intensif** : 10 publications par jour, toutes les vidéos et les posts en mode photo. Voir [`lancement/PLAN-TIKTOK.md`](lancement/PLAN-TIKTOK.md).
 - **Instagram et Facebook, jour 1** : 9 publications, en trois fois (matin, midi, soir). Le profil est rempli dès le premier visiteur.
-- **Instagram et Facebook, ensuite** : un post et trois vidéos par jour. 84 des 125 vidéos, pas toutes.
+- **Instagram et Facebook, ensuite** : un post et trois vidéos par jour. 84 des 116 vidéos, pas toutes.
 - **Publications à date fixe** (sprint de janvier, stage d’hiver, Parcoursup, épreuve anticipée) : à glisser pendant leur période.
 - YouTube Shorts : les mêmes vidéos, dans l’ordre de TikTok.
 - Un compte neuf qui publie des dizaines de contenus d’un coup risque d’être bridé : on espace dans la journée, sans outil d’abonnement ou de « j’aime » automatique.
 - Épingler : Présentation, 25 € de l’heure, Ce que vous voyez après chaque cours.
-- Chaque soir, 10 minutes : répondre aux commentaires (sans donner la réponse des défis) et aux messages.
+- Chaque soir, 10 minutes : répondre aux commentaires (les réponses des défis : [`reponses-defis.md`](reponses-defis.md)) et aux messages.
 
 **Jamais** : visage, prénom, copie ou note d’un vrai élève ; avis ou chiffre inventé ; « 50 € la séance » ou « 100 € ». Le prix s’écrit « 25 € de l’heure, après crédit d’impôt immédiat » (fratrie : 35 €).
 
@@ -42,7 +42,7 @@ C’est là que les parents demandent « Vous connaissez un bon prof de maths ? 
 4. Une publication par groupe et par mois au maximum. Entre deux, on aide.
 5. Un conseil d’abord (message B), pas une offre.
 6. Quand un parent cherche un prof, répondre en 3 lignes (message C).
-7. Pas de lien si le groupe les filtre : donner le numéro.
+7. Pas de lien si le groupe les filtre : proposer un message privé. Le numéro ne s’écrit pas en public.
 8. Ne jamais coller le même texte dans plusieurs groupes le même jour.
 
 **Message A, à l’administrateur**
@@ -57,4 +57,4 @@ C’est là que les parents demandent « Vous connaissez un bon prof de maths ? 
 > Pour la transparence : je suis Hamza, je donne des cours de maths et de physique-chimie à domicile dans le [secteur], et je fonctionne comme ça : 25 € de l’heure, après crédit d’impôt immédiat. Si vous avez des questions sur le dispositif, posez-les en commentaire, même si vous avez déjà un prof.
 
 **Message C, à un parent qui cherche**
-> Bonjour [Prénom] ! Je donne des cours de maths et de physique-chimie à domicile dans le [secteur], de la 6e à la terminale : séances de 2 h, compte rendu en ligne après chaque séance, 25 € de l’heure après crédit d’impôt immédiat. Vous pouvez m’écrire au 07 82 92 38 89, ou voir studplus.fr.
+> Bonjour [Prénom] ! Je donne des cours de maths et de physique-chimie à domicile dans le [secteur], de la 6e à la terminale : séances de 2 h, compte rendu en ligne après chaque séance, 25 € de l’heure après crédit d’impôt immédiat. Vous pouvez m’écrire en message privé, ou voir studplus.fr.

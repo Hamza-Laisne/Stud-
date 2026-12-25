@@ -4,9 +4,15 @@ Légendes : celles de studio/*.md (posts 12 à 38), nettoyées, plus celles écr
 import re, json, glob, os, sys
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..')
 PRIX = "Cours particuliers de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 25 € de l’heure, après crédit d’impôt immédiat."
-TEL = "📲 07 82 92 38 89 (appel ou WhatsApp)\n🌐 studplus.fr"
-COURT = "Cours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n📲 07 82 92 38 89 · studplus.fr"
+TEL = "💬 Envoyez-moi un message privé\n🌐 studplus.fr"
+COURT = "Cours de maths et de physique-chimie à domicile, à Paris et dans toute l’Île-de-France.\n🌐 studplus.fr"
 P = {}  # id -> dict
+
+def sans_numero(x):  # le numéro reste sur le site, pas dans les publications (choix de Hamza)
+    x = re.sub(r'(?:📲 )?Appel ou WhatsApp : 07 82 92 38 89', '💬 Envoyez-moi un message privé', x)
+    x = re.sub(r'📲 07 82 92 38 89(?: \(appel ou WhatsApp\))?', '💬 Envoyez-moi un message privé', x)
+    x = re.sub(r'sur WhatsApp(?: :)? \(?07 82 92 38 89\)?', 'en message privé', x)
+    return re.sub(r'(?:, |\. )?WhatsApp 07 82 92 38 89', '. Écrivez-moi en message privé', x)
 
 def pub(i, titre, texte, tags, public, medias=None, genre='post'):
     m = medias or sorted(glob.glob(f'{R}/visuels/{i}-*.png'), key=lambda f: int((re.search(r'-(\d+)\.png$', f) or [0, 0])[1]))
@@ -37,7 +43,7 @@ for f in ['janvier-fevrier', 'printemps', 'brevet-blanc']:
         tags = re.findall(r'#(\w+)', b.split('## Sources')[0].split('\n', 1)[1])
         x = re.sub(r'\n*(#\w+\s*)+$', '', x)
         for a, c in REMPL: x = x.replace(a, c)
-        x = x.replace("'", '’')
+        x = sans_numero(x.replace("'", '’'))
         lieu = 'iledefrance'
         g = [h for h in tags if h not in ('rentree', 'paris', lieu, 'soutienscolaireparis') and not re.search('hautsdeseine|valdemarne|essonne|yvelines|valdoise|seine', h)]
         pub(f'post-{n}', titre, x + ('' if 'studplus.fr' in x else '\n🌐 studplus.fr'), ' '.join(g[:4] + [lieu]), 'parents' if n in PARENTS else 'élèves')
@@ -73,13 +79,24 @@ courts = {int(re.search(r'court-(\d+)', f)[1]): os.path.splitext(os.path.basenam
 for n, (ph, tg) in VF.items():
     fin = ["Ta réponse en commentaire AVANT la fin de la vidéo 👇", "Réponds avant le verdict 👇", "À revoir la veille du contrôle 📌"][n % 3]
     pub(f'court-{n:02d}', f'Vrai ou faux : {ph}', f"{ph}. Vrai ou faux ?\n{fin}\n\n{COURT}", tg + ' vraioufaux revisions', 'élèves', v_medias(courts[n]), 'video')
-pub('court-13', 'Parents : 25 € de l’heure', f"Un prof de maths chez vous, 25 € de l’heure ? Oui, après crédit d’impôt immédiat. 👇\n\nPas d’avance, pas d’acompte, pas d’engagement : une facture en fin de mois, pour les séances faites.\n\nMaths et physique-chimie, de la 6e à la terminale, à Paris et dans toute l’Île-de-France.\n{TEL}", 'coursparticuliers creditdimpot parents soutienscolaire iledefrance', 'parents', v_medias(courts[13]), 'video')
-pub('court-14', 'Parents : « Alors, ce cours ? »', f"« Alors, ce cours ? — Bien. » Vous aussi, vous n’en saurez pas plus ? 😅\n\nAvec Stud+, vous recevez un compte rendu dans les 24 h après chaque séance.\n\n{PRIX}\n{TEL}", 'parents suiviscolaire coursparticuliers college iledefrance', 'parents', v_medias(courts[14]), 'video')
-pub('court-15', 'Parents : la mauvaise note', f"Votre enfant rentre avec un 7/20. La première phrase compte. 👇\n\nEnvoyez cette vidéo à un parent qui en a besoin cette semaine.\n\n{PRIX}\n{TEL}", 'parents parentalite college lycee iledefrance', 'parents', v_medias(courts[15]), 'video')
-pub('court-16', 'Parents : le premier cours', f"Le premier cours, comment ça se passe ? 👇\n\nOn parle de votre enfant, je viens chez vous 2 h, et vous recevez le compte rendu ensuite. Sans engagement.\n\n{PRIX}\n{TEL}", 'parents coursparticuliers coursadomicile soutienscolaire iledefrance', 'parents', v_medias(courts[16]), 'video')
+pub('film-01', 'Parents : comment on travaille', f"Votre enfant a des difficultés, ou il peut viser plus haut ? Voilà comment on travaille. 👇\n\n1️⃣ La première séance : on fait le point et on fixe les objectifs\n2️⃣ À chaque séance de 2 h : les devoirs, ce qui bloque, puis un exercice refait sans aide\n3️⃣ Après le cours : un compte rendu dans son espace élève\n\nSans engagement, facturé en fin de mois.\n\n{PRIX}\n{TEL}", 'coursparticuliers soutienscolaire parents maths iledefrance', 'parents', sorted(glob.glob(f'{R}/videos/film-01-*.mp4')) + sorted(glob.glob(f'{R}/videos/film-01-*-couverture.png')), 'video')
 
 # --- Deuxième série de vidéos courtes (contenu : outils/courtes-serie2.js)
 S2 = json.load(open(f'{R}/lancement/courtes.json'))
+ASTUCES = {
+    59: ("Multiplier par 11 de tête", "Multiplier par 11 de tête ? On écarte les deux chiffres, et on met leur somme au milieu.\n\nÀ toi : 68 × 11 ? Réponds en commentaire 👇"),
+    60: ("Calculer 15 % de tête", "15 %, c’est 10 % plus la moitié de 10 %. Plus besoin de calculatrice.\n\nÀ toi : 15 % de 120 ? Réponds en commentaire 👇"),
+    61: ("Un nombre est-il divisible par 3 ?", "Additionne ses chiffres : si la somme est divisible par 3, le nombre l’est aussi.\n\nÀ toi : 736 est-il divisible par 3 ? Réponds en commentaire 👇"),
+    62: ("Multiplier par 25 de tête", "25, c’est 100 divisé par 4. Alors on divise par 4, puis on multiplie par 100.\n\nÀ toi : 44 × 25 ? Réponds en commentaire 👇"),
+    63: ("Le carré d’un nombre qui finit par 5", "35² de tête, en quelques secondes. Ça marche avec tous les nombres qui finissent par 5.\n\nÀ toi : 75² ? Réponds en commentaire 👇"),
+    64: ("Passer des km/h aux m/s", "Diviser ou multiplier par 3,6 ? Quand tu sais d’où vient le 3,6, tu ne te trompes plus.\n\nÀ toi : 108 km/h en m/s ? Réponds en commentaire 👇"),
+    65: ("Cosinus, sinus ou tangente ?", "CAH SOH TOA : trois mots à écrire en haut de ta copie pour choisir la bonne formule.\n\nÀ toi : le côté opposé mesure 3, l’hypoténuse 5. Combien vaut le sinus ? Réponds en commentaire 👇"),
+    66: ("Vérifier son équation en 10 secondes", "Tu as trouvé x ? Remplace-le dans l’équation. Si les deux côtés sont égaux, c’est juste.\n\nÀ toi : 4x + 1 = 19, est-ce que x = 5 ? Réponds en commentaire 👇"),
+    67: ("Isoler une lettre dans une formule", "On fait la même opération des deux côtés, et on barre ce qui se simplifie. Même quand la lettre est en bas.\n\nÀ toi : masse = masse volumique × volume. Comment trouver le volume ? Réponds en commentaire 👇"),
+    68: ("Repérer une formule fausse", "Un doute sur une formule ? Regarde les unités : si elles ne collent pas, la formule est fausse.\n\nÀ toi : vitesse = temps ÷ distance, les unités sont bonnes ? Réponds en commentaire 👇"),
+    69: ("Contrôle demain : 20 minutes utiles", "Contrôle demain et peu de temps ? 5 min pour ta fiche, 10 min pour refaire un exercice, 3 min pour comparer, 2 min pour noter ton erreur.\n\nTon prochain contrôle, c’est sur quoi ? 👇"),
+    70: ("Tu bloques en plein contrôle ?", "1. Écris ce que tu sais\n2. Fais un schéma\n3. Passe à la question suivante\n4. Reviens-y à la fin\n\nTu bloques plutôt sur quoi ? Dis-le en commentaire 👇"),
+}
 def tags_s2(x):
     m = {'Maths': 'maths', 'Physique': 'physiquechimie', 'Chimie': 'physiquechimie', 'Méthode': 'methode'}[x['mat']]
     n = x['niv']; niv = 'college' if n.startswith(('6e', '5e', 'Collège', '4e à 3e', '3e')) else 'lycee'
@@ -91,10 +108,9 @@ for k, x in enumerate(S2):
     n = 'court-' + x['nom'].split('-')[0]; med = v_medias('court-' + x['nom']); t = x['texte'].rstrip('.')
     if x['type'] == 'vf': pub(n, f'Vrai ou faux : {t}', f"{t}. Vrai ou faux ?" + (f"\n{VFIN[k % 10]}" if VFIN[k % 10] else '') + f"\n\n{COURT}", tags_s2(x), 'élèves', med, 'video')
     elif x['type'] == 'duel': pub(n, f"{x['a']} ou {x['b'][0].lower() + x['b'][1:] if x['b'].startswith('Environ') else x['b']} ?", f"{t}\nA. {x['a']}\nB. {x['b']}\n\n" + (f"{DFIN[k % 8]}\n\n" if DFIN[k % 8] else '') + COURT, tags_s2(x), 'élèves', med, 'video')
-    elif x['type'] == 'astuce': pub(n, f'Astuce : {t}', f"{t}. 📌\nÀ garder pour le prochain contrôle.\n\n{COURT}", tags_s2(x), 'élèves', med, 'video')
-    else:
-        px = PRIX if x['prix'] == 25 else 'Cours de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France. 35 € de l’heure pour deux enfants, après crédit d’impôt immédiat.'
-        pub(n, 'Parents : ' + t, f"{x['texte']}\n\n{px}\n{TEL}", 'parents coursparticuliers soutienscolaire college iledefrance', 'parents', med, 'video')
+    elif x['type'] == 'astuce':
+        ti, tx = ASTUCES[int(x['nom'].split('-')[0])]
+        pub(n, f'Astuce : {ti}', f"{tx}\n\n📌 Enregistre la vidéo pour le prochain contrôle.\n\n{COURT}", tags_s2(x), 'élèves', med, 'video')
 
 # --- Séries de 4 questions (contenu : outils/generer-videos-courtes.js). Elles remplacent les vidéos à une question, gardées en réserve.
 SER = json.load(open(f'{R}/lancement/series.json')); num = {}
@@ -108,18 +124,18 @@ assert len(RESERVE) == 130
 for x in RESERVE: del P[x]
 NV = sum(x['genre'] == 'video' for x in P.values())
 
-pub('story-3', 'Story du stage d’hiver', "À publier en story, avec le sticker « Lien » vers https://wa.me/33782923889 sous le numéro.\n\nTexte du lien : Réserver une semaine", '', 'parents')
+pub('story-3', 'Story du stage d’hiver', "À publier en story, avec le sticker « Lien » vers https://studplus.fr bien visible.\n\nTexte du lien : Réserver une semaine", '', 'parents')
 
 # --- Ordre de publication (jour 1 : la grille, puis 3 par jour)
-J1 = 'post-1 post-19 post-18 serie-01 post-21 video-04 post-25 court-13 post-30'.split()
+J1 = 'post-1 post-19 post-18 serie-01 post-21 video-04 post-25 film-01 post-30'.split()
 posts = 'post-29 post-3 post-31 post-17 post-32 post-28 post-33 post-36 post-35 post-2 post-34 post-12 post-24 post-5 post-27 post-37 post-15 post-22 post-6 post-26 post-13 post-23 post-7 post-14 post-38 post-16 post-8'.split()
 def mele(*ls):  # répartit chaque liste régulièrement
     return [x for _, x in sorted(((k + .5) / len(l) + i * 1e-4, x) for i, l in enumerate(ls) if l for k, x in enumerate(l))]
 SV = {t: ['-'.join(x['nom'].split('-')[:2]) for x in SER if x['type'] == t] for t in ('vf', 'duel')}
 def alterne(l): return mele([x for x in l if P[x]['titre'].find('maths') > 0], [x for x in l if P[x]['titre'].find('maths') < 0])
 SV = {t: alterne(l) for t, l in SV.items()}
-FIXES = [f"court-{x['nom'].split('-')[0]}" for x in S2 if x['type'] in ('astuce', 'parents')]
-SEULES = mele([x for x in FIXES if P[x]['public'] == 'élèves'], ['court-14', 'court-15', 'court-16'] + [x for x in FIXES if P[x]['public'] == 'parents'])
+FIXES = [f"court-{x['nom'].split('-')[0]}" for x in S2 if x['type'] == 'astuce']
+SEULES = mele([x for x in FIXES if P[x]['public'] == 'élèves'],[])
 # Instagram et Facebook : 84 vidéos (3 le jour 1, 81 ensuite), pas toutes. TikTok et YouTube les ont toutes.
 IGQ = [f'video-{n:02d}' for n in (9, 6, 27, 5, 33, 7, 29, 10, 34, 1, 28, 12, 31, 8, 39, 45, 41, 40, 46, 26)]
 IGS = [x for x in mele(SV['vf'], SV['duel']) if x != 'serie-01'][:81 - len(IGQ) - len(SEULES)]
@@ -136,7 +152,7 @@ while iv or ip:  # un post par jour, et une ou deux vidéos
 tous = [x for _, j in JOURS for x in j] + list(HORS)
 assert len(tous) == len(set(tous)) and not [x for x in P if x not in tous and P[x]['genre'] != 'video'] and len([x for x in tous if P[x]['genre'] == 'video']) == 84
 HEURES = {9: ['10 h', '10 h 10', '10 h 20', '13 h', '13 h 10', '13 h 20', '18 h', '18 h 10', '18 h 20'], 4: ['8 h', '12 h 30', '17 h 30', '19 h 30'], 3: ['12 h 30', '17 h 30', '19 h 30'], 2: ['17 h 30', '19 h 30'], 1: ['19 h 30']}
-INTERDITS = r'100 €|50 €|que la moitié|acompte de|avis client|mention bien|La Courneuve|-50|2 matières'
+INTERDITS = r'07 ?82|33782|100 €|50 €|que la moitié|acompte de|avis client|mention bien|La Courneuve|-50|2 matières'
 sortie = []
 for nom, j in JOURS:
     sortie.append(dict(jour=nom, items=[dict(P[x], heure=HEURES[len(j)][k]) for k, x in enumerate(j)]))
@@ -152,7 +168,7 @@ QZ = [f'video-{n:02d}' for n in (4, 9, 5, 6, 3, 10, 7, 1, 8, 2, 11, 13, 14, 22, 
                                    27, 33, 29, 28, 34, 30, 26, 32, 31, 35, 25, 36, 39, 45, 41, 40, 46, 42, 38, 44, 43, 47, 37, 48)]
 photos = [x for _, j in JOURS for x in j if x.startswith('post-')]
 SIMPLES = mele(['serie-01'] + [x for x in SV['vf'] if x != 'serie-01'], SV['duel']); QZ = QZ[:]
-flux = mele(SIMPLES, QZ, ['court-13'] + SEULES, photos)
+flux = mele(SIMPLES, QZ, ['film-01'] + SEULES, photos)
 tk = [list(zip(flux[k:k + 10], H8)) for k in range(0, len(flux), 10)]
 vus = [x for j in tk for x, _ in j]
 assert sorted(vus) == sorted(x for x in P if x not in HORS), set(P) - set(HORS) ^ set(vus)

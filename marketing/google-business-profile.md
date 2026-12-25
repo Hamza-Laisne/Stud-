@@ -1,45 +1,45 @@
 # Fiche Google Business Profile – Stud+
 
-> **Pourquoi c’est la priorité n° 1.** Un parent qui tape « prof de maths à domicile Paris 15 » ou « cours physique-chimie Boulogne » voit d’abord la carte Google et ses 3 fiches, avant tout site web. Être dans ces 3 fiches ne coûte rien : il faut une fiche complète, des avis récents et une publication par semaine. Et la fiche travaille pour Stud+ même pendant que Hamza donne cours.
+> **Pourquoi c’est la priorité n° 1.** Un parent qui tape « prof de maths à domicile Paris 15 » ou « cours physique-chimie Boulogne » voit d’abord la carte Google et ses 3 fiches, avant tout site web. Être dans ces 3 fiches ne coûte rien : il faut une fiche complète, des avis récents et une publication par semaine. Et la fiche travaille pour Stud+ même pendant que Hamza donne cours.
 >
-> **Objectifs** : fiche validée avant le 15 novembre 2026 · 10 avis avant le 6 décembre · 1 post par semaine · au moins 1 demande par semaine venue de Google à partir de décembre.
+> **À viser** : 1 post par semaine, et un avis demandé après chaque belle séance.
 
 ---
 
-## 1. Création pas à pas (45 min, puis la validation)
+## 1. Création pas à pas (45 min, puis la validation)
 
 1. **Compte Google.** Utilisez un compte Google dédié à Stud+ (créez-le si besoin). Vous pourrez ajouter un second gestionnaire plus tard sans rien perdre.
-2. **Ouvrir** https://business.google.com/create et cliquer sur « Ajouter votre établissement ».
-3. **Nom** : tapez exactement `Stud+`. N’ajoutez **aucun** mot-clé (« Stud+ cours de maths Paris ») : c’est contraire aux règles de Google et c’est la première cause de suspension des fiches.
-4. **Catégorie** : tapez « soutien scolaire » et choisissez **Service de soutien scolaire** (voir le § 2).
-5. **« Voulez-vous ajouter un lieu que les clients peuvent visiter ? »** → **Non**. Les cours ont lieu chez les familles : Stud+ est une *entreprise de services de proximité*. Si Google demande une adresse pour la validation, saisissez la vôtre : elle restera **masquée**.
-6. **Zones desservies** : collez la liste du § 5.
-7. **Téléphone** : `07 82 92 38 89`. **Site web** : `https://hamza-laisne.github.io/Stud-/site/` (à saisir dès que le site est en ligne ; en attendant, laissez vide plutôt que de mettre un lien mort).
-8. **Validation** : Google propose le plus souvent une **vidéo** (1 à 2 minutes, en un seul plan). Préparez-la avant de lancer l’enregistrement :
-   - la plaque de votre rue ou un repère du quartier, pour situer l’activité ;
-   - votre ordinateur ouvert sur l’espace de suivi d’un élève (prénom masqué) ;
-   - vos supports de cours, annales de brevet et de bac ;
+2. **Ouvrir** https://business.google.com/create et cliquer sur « Ajouter votre établissement ».
+3. **Nom** : tapez exactement `Stud+`. N’ajoutez **aucun** mot-clé (« Stud+ cours de maths Paris ») : c’est contraire aux règles de Google et c’est la première cause de suspension des fiches.
+4. **Catégorie** : tapez « soutien scolaire » et choisissez **Service de soutien scolaire** (voir le § 2).
+5. **« Voulez-vous ajouter un lieu que les clients peuvent visiter ? »** → **Non**. Les cours ont lieu chez les familles : Stud+ est une *entreprise de services de proximité*. Si Google demande une adresse pour la validation, saisissez la vôtre : elle restera **masquée**.
+6. **Zones desservies** : collez la liste du § 5.
+7. **Téléphone** : `07 82 92 38 89`. **Site web** : `https://studplus.fr`.
+8. **Validation** : Google propose le plus souvent une **vidéo** (1 à 2 minutes, en un seul plan). Préparez-la avant de lancer l’enregistrement :
+   - la plaque de votre rue ou un repère du quartier, pour situer l’activité ;
+   - votre ordinateur ouvert sur l’espace de suivi d’un élève (prénom masqué) ;
+   - vos supports de cours, annales de brevet et de bac ;
    - l’arrêté de déclaration SAP (n° SAP102809845) ou l’avis de situation INSEE à l’écran ;
    - le site studplus.fr ouvert sur votre téléphone.
-   Comptez de quelques jours à deux semaines pour la réponse. **Ne modifiez pas le nom ni la catégorie pendant la validation** : cela la relance.
-9. **Une fois validée** : remplissez dans l’ordre la description (§ 3), les services (§ 4), les horaires, les photos (§ 6), puis publiez le premier post (§ 8).
-10. **Lien d’avis** : dans le tableau de bord, cliquez sur **Demander des avis** et copiez le lien court. C’est ce lien que vous collerez derrière le 🔗 dans tous les messages de `messages-familles.md`.
+   Comptez de quelques jours à deux semaines pour la réponse. **Ne modifiez pas le nom ni la catégorie pendant la validation** : cela la relance.
+9. **Une fois validée** : remplissez dans l’ordre la description (§ 3), les services (§ 4), les horaires, les photos (§ 6), puis publiez le premier post (§ 8).
+10. **Lien d’avis** : dans le tableau de bord, cliquez sur **Demander des avis** et copiez le lien court. C’est ce lien que vous collerez derrière le 🔗 dans tous les messages de `messages-familles.md`.
 
 ---
 
 ## 2. Catégories
 
-Google impose une liste fermée de catégories, traduite selon la langue de l’interface. Les catégories ci-dessous existent dans la liste de Google (vérifié dans les répertoires de catégories GBP, sous leurs libellés anglais *Tutoring service*, *Private tutor*, *Educational consultant*). Le libellé français peut varier d’un mot : tapez le début et choisissez celui qui s’affiche.
+Google impose une liste fermée de catégories, traduite selon la langue de l’interface. Les catégories ci-dessous existent dans la liste de Google (vérifié dans les répertoires de catégories GBP, sous leurs libellés anglais *Tutoring service*, *Private tutor*, *Educational consultant*). Le libellé français peut varier d’un mot : tapez le début et choisissez celui qui s’affiche.
 
 | Rôle | Catégorie à saisir | Libellé anglais | Pourquoi |
 |---|---|---|---|
 | **Principale** | **Service de soutien scolaire** | Tutoring service | C’est la catégorie qui pèse le plus dans le classement. Elle correspond mot pour mot à ce que les parents cherchent. |
-| Secondaire 1 | **Professeur particulier** | Private tutor | Elle capte les recherches « prof particulier », « professeur à domicile ». |
-| Secondaire 2 (facultative) | **Conseiller pédagogique** (ou « Consultant en éducation », selon l’affichage) | Educational consultant | Seulement si vous faites aussi des bilans de méthode ou d’orientation. Sinon, ne la mettez pas. |
+| Secondaire 1 | **Professeur particulier** | Private tutor | Elle capte les recherches « prof particulier », « professeur à domicile ». |
+| Secondaire 2 (facultative) | **Conseiller pédagogique** (ou « Consultant en éducation », selon l’affichage) | Educational consultant | Seulement si vous faites aussi des bilans de méthode ou d’orientation. Sinon, ne la mettez pas. |
 
-**À ne pas choisir** : « École de mathématiques », « Centre de préparation aux examens », « École » ou « Centre de formation ». Ces catégories annoncent un lieu qui accueille du public ; elles induisent les parents en erreur et exposent la fiche à une suspension.
+**À ne pas choisir** : « École de mathématiques », « Centre de préparation aux examens », « École » ou « Centre de formation ». Ces catégories annoncent un lieu qui accueille du public ; elles induisent les parents en erreur et exposent la fiche à une suspension.
 
-Les matières (maths, physique-chimie) et les niveaux ne se déclarent **pas** en catégorie : ils passent dans les services (§ 4), la description (§ 3) et les posts (§ 8).
+Les matières (maths, physique-chimie) et les niveaux ne se déclarent **pas** en catégorie : ils passent dans les services (§ 4), la description (§ 3) et les posts (§ 8).
 
 ---
 
@@ -114,13 +114,13 @@ Google accepte **jusqu’à 20 zones**. Point de départ : La Courneuve, en voit
 |---|---|
 | Horaires | Vos **vrais** créneaux : mercredi, samedi et dimanche, 10 h – 19 h 30. Les autres jours : « Fermé ». Une fiche « ouverte » quand vous ne répondez pas fait perdre des appels. |
 | Horaires exceptionnels | Pendant les vacances scolaires, si vous faites des stages : ajoutez les jours de stage. Fermé le 25 décembre et le 1er janvier, si c’est votre choix. |
-| Lien de discussion | Si Google le propose : `https://wa.me/33782923889` (ouvre WhatsApp directement). |
+| Lien de discussion | Si Google le propose : `https://wa.me/33782923889` (ouvre WhatsApp directement). |
 | Date d’ouverture | 23 mars 2026 (création de la micro-entreprise). |
 | Logo | `marketing/visuels/google-business-logo.png` (ou `marketing/assets/logo-stud-plus.png`) |
 | Photo de couverture | `marketing/visuels/google-business-couverture.png`, puis, dès que possible, une vraie photo de table de travail (cahier, calculatrice, ordinateur ouvert sur l’espace de suivi). Pas de photo d’élève. |
 | Photos (5 au départ, puis 1 par semaine) | Pas de photo de vous (votre choix). 1. Une table de travail (cahier, calculatrice, annales). 2. Une capture du compte rendu de séance (élève fictif « Élève démo »). 3. Une capture des compétences cochées. 4. Une capture des notes du trimestre. 5. Une couverture de vidéo « As-tu le niveau ? ». |
 
-**Jamais** de nom, de photo ou de note d’un vrai élève sans l’accord écrit des parents ; même avec l’accord, masquez le nom.
+**Jamais** de nom, de photo ou de note d’un vrai élève sans l’accord écrit des parents ; même avec l’accord, masquez le nom.
 
 ---
 
@@ -128,29 +128,29 @@ Google accepte **jusqu’à 20 zones**. Point de départ : La Courneuve, en voit
 
 Publiez-les vous-même depuis la fiche (si la section Questions-réponses n’est plus proposée dans votre pays, réutilisez ces textes dans la FAQ du site et dans les descriptions de services).
 
-**Combien coûte une séance ?**  
-Une séance de 2 h coûte 100 €. Avec l’Avance Immédiate de l’URSSAF, le crédit d’impôt de 50 % est déduit tout de suite : vous payez 50 €. Pour deux enfants du même foyer pendant la même séance : 140 €, soit 70 € payés.
+**Combien coûte une séance ?**  
+25 € de l’heure, après crédit d’impôt immédiat, en séances de 2 h. Pour deux enfants du même foyer pendant la même séance : 35 € de l’heure pour les deux, après crédit d’impôt immédiat. Sans engagement, sans acompte.
 
-**Comment marche l’Avance Immédiate ?**  
-En fin de mois, je facture les séances du mois. Vous recevez un e-mail de l’URSSAF et vous avez 48 h pour valider (sans réponse, la validation est automatique). Vous ne payez alors que 50 % : l’État verse le reste. Plus besoin d’avancer l’argent jusqu’à la déclaration d’impôts.
+**Comment marche le crédit d’impôt immédiat ?**  
+En fin de mois, je facture les séances faites. L’URSSAF vous envoie un e-mail : vous avez 48 h pour valider ou contester (sans réponse, c’est validé). Vous réglez seulement votre part, le crédit d’impôt est déjà déduit. Rien à avancer.
 
-**Vous intervenez dans quelles villes ?**  
-À Paris et en Seine-Saint-Denis, et plus loin en Île-de-France selon les créneaux. Envoyez votre ville sur WhatsApp : je vous réponds dans la journée si votre secteur est couvert et quels créneaux sont libres.
+**Vous intervenez dans quelles villes ?**  
+À Paris et en Seine-Saint-Denis, et plus loin en Île-de-France selon les créneaux. Envoyez votre ville sur WhatsApp : je vous réponds dans la journée si votre secteur est couvert et quels créneaux sont libres.
 
-**Pour quels niveaux ?**  
-Du collège à la terminale, en maths et en physique-chimie : de la 6e jusqu’aux spécialités maths et physique-chimie, brevet et bac compris.
+**Pour quels niveaux ?**  
+Du collège à la terminale, en maths et en physique-chimie : de la 6e jusqu’aux spécialités maths et physique-chimie, brevet et bac compris.
 
-**Qu’est-ce que l’espace de suivi ?**  
+**Qu’est-ce que l’espace de suivi ?**  
 Un espace en ligne propre à chaque élève, partagé avec ses parents. Après chaque séance, vous y trouvez le compte rendu, les devoirs, les compétences cochées, les objectifs et les notes du trimestre. Vous savez exactement où en est votre enfant sans avoir à le lui demander.
 
-**Et si mon enfant est malade le jour du cours ?**  
-Prévenez au moins 24 h avant et on décale la séance. Le paiement est mensuel, sur facture, après les séances.
+**Et si mon enfant est malade le jour du cours ?**  
+Prévenez au moins 24 h avant et on décale la séance. Le paiement est mensuel, sur facture, après les séances.
 
-**Faites-vous des cours en visio ?**  
-Les cours Stud+ se font à domicile : c’est ce qui ouvre droit au crédit d’impôt et à l’Avance Immédiate. En visio, la loi ne permet pas le crédit d’impôt.
+**Faites-vous des cours en visio ?**  
+Les cours Stud+ se font à domicile : c’est ce qui ouvre droit au crédit d’impôt immédiat. La visio n’y donne pas droit.
 
-**Comment réserver ?**  
-Par téléphone ou WhatsApp au 07 82 92 38 89. Dites-moi la classe, la matière et la prochaine échéance (contrôle, brevet blanc, bac) : je vous propose un créneau.
+**Comment réserver ?**  
+Par téléphone ou WhatsApp au 07 82 92 38 89. Dites-moi la classe, la matière et la prochaine échéance (contrôle, brevet blanc, bac) : je vous propose un créneau.
 
 ---
 
@@ -167,8 +167,8 @@ Format : type « Nouveauté », 1 image (fichiers dans `marketing/visuels/`), bo
 **Post 3 – Le crédit d’impôt immédiat** · Visuel : `post-19-vingt-cinq-euros-4.png` · Bouton : Appeler
 > 25 € de l’heure après crédit d’impôt immédiat. Stud+ est déclaré service à la personne : avec l’avance immédiate de l’URSSAF, la moitié est déduite tout de suite. En fin de mois, vous recevez un e-mail de l’URSSAF, vous validez en 48 h (sinon c’est automatique) et vous payez la moitié. Rien à avancer jusqu’à la déclaration d’impôts.
 
-**Post 4 – Épreuves blanches de janvier** · Visuel : `post-9-sprint-janvier.png` · Bouton : Appeler
-> Brevet blanc ou bac blanc en janvier ? On reprend les chapitres au programme de l’épreuve et on s’entraîne sur de vrais sujets, à domicile, en séances de 2 h. Un seul prof, un seul agenda : les créneaux du mercredi, du samedi et du dimanche partent vite.
+**Post 4 – Épreuves blanches** · Visuel : `post-9-sprint-janvier.png` · Bouton : Appeler
+> Brevet blanc ou bac blanc bientôt ? On reprend les chapitres de l’épreuve et on s’entraîne sur un sujet complet, à domicile, en séances de 2 h. Les créneaux sont le mercredi, le samedi et le dimanche.
 
 **Post 5 – Conseil physique-chimie** · Visuel : `post-14-enigme-physique-1.png` · Bouton : En savoir plus
 > 3 erreurs qui coûtent des points en physique-chimie au lycée : 1. oublier de convertir les unités ; 2. confondre masse et poids (le poids est une force, en newtons) ; 3. recopier tous les chiffres de la calculatrice au lieu de respecter les chiffres significatifs. Corrigez ces trois réflexes et les copies changent.
@@ -177,60 +177,60 @@ Format : type « Nouveauté », 1 image (fichiers dans `marketing/visuels/`), bo
 > Chaque semaine, 4 défis sans calculatrice, 5 secondes chacun, de la 6e à la terminale. Votre enfant a-t-il le niveau ? Les vidéos sont sur TikTok et Instagram, et les réponses en commentaire.
 
 **Post 7 – Maths et physique, même combat** · Visuel : `post-1-presentation.png` · Bouton : En savoir plus
-> En physique, beaucoup d’élèves bloquent sur l’outil mathématique, pas sur la physique. Avoir le même prof pour les deux matières, c’est un seul fil conducteur : la dérivée vue en maths devient la vitesse en physique, et tout s’éclaire.
+> En physique, beaucoup d’élèves bloquent sur l’outil mathématique, pas sur la physique. Avoir le même prof pour les deux matières, c’est un seul fil conducteur : la dérivée vue en maths devient la vitesse en physique.
 
 **Post 8 – Stages des vacances d’hiver** · Visuel : `post-9-sprint-janvier.png` · Bouton : Appeler
-> Pendant les vacances d’hiver, Stud+ propose des stages de révision à domicile : plusieurs séances de 2 h dans la même semaine pour rattraper le retard ou préparer le brevet et le bac. 25 € de l’heure après crédit d’impôt immédiat, sans acompte. Places limitées.
+> Pendant les vacances d’hiver, Stud+ propose des stages de révision à domicile : plusieurs séances de 2 h dans la même semaine pour rattraper le retard ou préparer le brevet et le bac. 25 € de l’heure après crédit d’impôt immédiat, sans acompte.
 
 ## 9. Obtenir les 10 premiers avis en 3 semaines
 
-**Le principe** : un avis se demande au bon moment, en un clic, à une personne qui a vraiment pris des cours. Google interdit les avis de proches qui n’ont pas été clients, les avis rédigés à la place du client et toute contrepartie (une séance offerte contre un avis est interdite). Le parrainage et les avis restent donc **strictement séparés**.
+**Le principe** : un avis se demande au bon moment, en un clic, à une personne qui a vraiment pris des cours. Google interdit les avis de proches qui n’ont pas été clients, les avis rédigés à la place du client et toute contrepartie (une séance offerte contre un avis est interdite). Le parrainage et les avis restent donc **strictement séparés**.
 
-**Qui peut laisser un avis (vivier réaliste)**
-- les parents des 4 à 5 élèves actuels : 4 à 5 avis ;
-- les élèves eux-mêmes s’ils ont 15 ans ou plus et un compte Google (lycéens surtout) : 2 à 3 avis, rédigés avec leurs mots, sur ce qu’ils ont compris ;
-- les familles d’anciens élèves, si vous en avez : 1 à 3 avis ;
-- les nouvelles familles de novembre et décembre, après leur 2e séance : 1 à 2 avis.
+**Qui peut laisser un avis**
+- les parents des élèves actuels ;
+- les élèves eux-mêmes s’ils ont 15 ans ou plus et un compte Google (lycéens surtout), avec leurs mots ;
+- les familles d’anciens élèves, si vous en avez ;
+- les nouvelles familles, après leur 2e séance.
 
 **Le calendrier (J1 = jour où la fiche est validée)**
 
 | Jour | Action | Temps | Avis visés (cumul) |
 |---|---|---|---|
-| J1 | Copier le lien « Demander des avis ». Le tester depuis un autre téléphone. | 5 min | 0 |
-| J1 à J3 | Envoyer le message d’avis (`messages-familles.md`, message 1) à chaque famille, **juste après une séance réussie**, une famille par jour pour pouvoir personnaliser. | 5 min par famille | 3 |
-| J4 à J7 | En fin de séance avec un lycéen : « Tu peux m’aider ? Ça prend 2 minutes. » Il le fait sur son téléphone, devant vous, sans que vous lisiez par-dessus son épaule. | 2 min par élève | 5 |
-| J7 | Relance unique et personnelle des familles qui n’ont pas répondu (message 1, relance). | 10 min | 7 |
-| J8 à J14 | Contacter les familles d’anciens élèves (même message, version « ancien élève »). | 15 min | 8 |
-| J15 à J21 | Demander l’avis aux nouvelles familles après leur 2e séance, et aux familles qui viennent de recevoir un bon compte rendu ou une bonne note. | 5 min par famille | 10 |
+| J1 | Copier le lien « Demander des avis ». Le tester depuis un autre téléphone. | 5 min | 0 |
+| J1 à J3 | Envoyer le message d’avis (`messages-familles.md`, message 8) à chaque famille, **juste après une séance réussie**, une famille par jour pour pouvoir personnaliser. | 5 min par famille | 3 |
+| J4 à J7 | En fin de séance avec un lycéen : « Tu peux m’aider ? Ça prend 2 minutes. » Il le fait sur son téléphone, devant vous, sans que vous lisiez par-dessus son épaule. | 2 min par élève | 5 |
+| J7 | Relance unique et personnelle des familles qui n’ont pas répondu (message 8, relance). | 10 min | 7 |
+| J8 à J14 | Contacter les familles d’anciens élèves (même message, version « ancien élève »). | 15 min | 8 |
+| J15 à J21 | Demander l’avis aux nouvelles familles après leur 2e séance, et aux familles qui viennent de recevoir un bon compte rendu ou une bonne note. | 5 min par famille | 10 |
 
 **Ce qui fait la différence**
-- **Le moment** : dans l’heure qui suit une bonne séance, un bon contrôle ou un compte rendu qui montre un progrès net.
-- **Le guidage, sans dicter** : proposez deux pistes (« ce qui a changé pour [Prénom], ce que vous pensez du compte rendu après chaque séance »). Les avis qui parlent du suivi en ligne sont ceux qui convaincront les prochains parents.
-- **La réponse à chaque avis sous 48 h** (§ 10) : Google en tient compte et les parents qui lisent la fiche aussi.
-- **Le rythme** : 10 avis étalés sur 3 semaines valent mieux que 10 avis en 2 jours, que Google peut filtrer.
+- **Le moment** : dans l’heure qui suit une bonne séance, un bon contrôle ou un compte rendu qui montre un progrès net.
+- **Le guidage, sans dicter** : proposez deux pistes (« ce qui a changé pour [Prénom], ce que vous pensez du compte rendu après chaque séance »). Les avis qui parlent du suivi en ligne sont ceux qui convaincront les prochains parents.
+- **La réponse à chaque avis sous 48 h** (§ 10) : Google en tient compte et les parents qui lisent la fiche aussi.
+- **Le rythme** : 10 avis étalés sur 3 semaines valent mieux que 10 avis en 2 jours, que Google peut filtrer.
 
 ---
 
 ## 10. Trois modèles de réponse aux avis
 
-Personnalisez toujours la 1re phrase. Citez la matière et, quand c’est naturel, l’arrondissement ou la ville : ce sont des mots-clés locaux. Ne citez **jamais** le prénom de l’élève ni ses notes si l’auteur ne l’a pas fait lui-même.
+Personnalisez toujours la 1re phrase. Citez la matière et, quand c’est naturel, l’arrondissement ou la ville : ce sont des mots-clés locaux. Ne citez **jamais** le prénom de l’élève ni ses notes si l’auteur ne l’a pas fait lui-même.
 
 **Avis positif**
-> Merci beaucoup, [Prénom ou Madame X] ! Voir les progrès en [maths / physique-chimie] noir sur blanc dans l’espace de suivi, c’est exactement ce que je cherche à offrir aux familles. Bravo surtout pour le travail fourni entre les séances : c’est là que tout se joue. À très vite pour la suite du trimestre, ici dans le [15e / à Boulogne].
+> Merci beaucoup, [Prénom ou Madame X] ! Voir les progrès en [maths / physique-chimie] noir sur blanc dans l’espace de suivi, c’est exactement ce que je cherche à offrir aux familles. Bravo surtout pour le travail fourni entre les séances : c’est là que tout se joue. À très vite pour la suite du trimestre, ici dans le [15e / à Boulogne].
 
 **Avis neutre (3 étoiles, ou positif avec une réserve)**
-> Merci pour ce retour précis, [Prénom]. Vous soulignez [le point positif] et vous avez raison sur [la réserve, reformulée sans la minimiser]. Depuis, [ce que vous avez changé concrètement : par exemple, le compte rendu est publié le soir même de la séance]. Je vous appelle cette semaine pour en parler et ajuster les séances aux objectifs de [la fin du trimestre].
+> Merci pour ce retour précis, [Prénom]. Vous soulignez [le point positif] et vous avez raison sur [la réserve, reformulée sans la minimiser]. Depuis, [ce que vous avez changé concrètement : par exemple, le compte rendu est publié le soir même de la séance]. Je vous appelle cette semaine pour en parler et ajuster les séances aux objectifs de [la fin du trimestre].
 
 **Avis négatif**
-> Bonjour [Prénom], merci d’avoir pris le temps d’écrire. Je regrette que [le problème, reformulé factuellement] ne vous ait pas donné satisfaction. [Un fait vérifiable, sans polémique : par exemple, « chaque séance a fait l’objet d’un compte rendu daté dans l’espace de suivi »]. Je préfère en parler de vive voix : vous pouvez me joindre au 07 82 92 38 89, je suis disponible cette semaine pour trouver une solution.
+> Bonjour [Prénom], merci d’avoir pris le temps d’écrire. Je regrette que [le problème, reformulé factuellement] ne vous ait pas donné satisfaction. [Un fait vérifiable, sans polémique : par exemple, « chaque séance a fait l’objet d’un compte rendu daté dans l’espace de suivi »]. Je préfère en parler de vive voix : vous pouvez me joindre au 07 82 92 38 89, je suis disponible cette semaine pour trouver une solution.
 
-Règles : répondre sous 48 h ; ne jamais se justifier en plus de 4 phrases ; ne jamais révéler une information sur l’élève ; si l’avis est faux (personne inconnue), le **signaler** depuis la fiche au lieu de polémiquer.
+Règles : répondre sous 48 h ; ne jamais se justifier en plus de 4 phrases ; ne jamais révéler une information sur l’élève ; si l’avis est faux (personne inconnue), le **signaler** depuis la fiche au lieu de polémiquer.
 
 ---
 
 ## 11. Mots-clés locaux à viser
 
-Utilisez-les dans les posts, les réponses aux avis, les services et le site, **jamais dans le nom** de la fiche. Une expression par post suffit ; écrivez pour les parents, pas pour Google.
+Utilisez-les dans les posts, les réponses aux avis, les services et le site, **jamais dans le nom** de la fiche. Une expression par post suffit ; écrivez pour les parents, pas pour Google.
 
 **Expressions principales** (les recherches les plus directes)
 - prof de maths à domicile Paris
@@ -253,14 +253,14 @@ Utilisez-les dans les posts, les réponses aux avis, les services et le site, **
 - soutien scolaire Vincennes · cours de maths Montreuil
 
 **Expressions de réassurance** (les parents les tapent quand ils comparent)
-- cours particuliers crédit d’impôt Avance Immédiate
-- cours particuliers 50 % déduit URSSAF
+- cours particuliers crédit d’impôt immédiat
+- cours à domicile crédit d’impôt immédiat
 - prof particulier avec suivi en ligne pour les parents
 
 ---
 
-## 12. La routine (20 min par semaine)
+## 12. La routine (20 min par semaine)
 
-- **Lundi, 10 min** : publier le post de la semaine, ajouter 1 photo.
-- **Mercredi, 5 min** : répondre aux avis et aux messages reçus.
-- **Dimanche, 5 min** : relever dans Notion les vues de la fiche, les appels et les clics sur l’itinéraire ou le site (onglet « Performances ») pour suivre la progression.
+- **Lundi, 10 min** : publier le post de la semaine, ajouter 1 photo.
+- **Mercredi, 5 min** : répondre aux avis et aux messages reçus.
+- **Dimanche, 5 min** : relever dans Notion les vues de la fiche, les appels et les clics sur l’itinéraire ou le site (onglet « Performances ») pour suivre la progression.

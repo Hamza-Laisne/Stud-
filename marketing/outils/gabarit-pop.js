@@ -15,7 +15,7 @@ const LOGO = { dark: 'logo-stud-plus-fond-sombre.svg', blue: 'logo-stud-plus-bla
 
 function page({ nom, titre, niveau = '', gen = 'generer-serie-pop.js', bg, pill, pillCls = 'pill-yellow', count, next, body, css = '', deco = '', note = '' }) {
   const foot = next === 'CTA'
-    ? `<div class="foot"><span class="count muted">${count}</span><span class="swipe">${WA}07 82 92 38 89</span></div>`
+    ? `<div class="foot"><span class="count muted">${count}</span><span class="swipe">studplus.fr</span></div>`
     : next === 'SAVE'
       ? `<div class="foot"><span class="count muted">${count}</span><span class="save">${BOOKMARK}Enregistrez-le</span></div>`
       : `<div class="foot"><span class="count muted">${count}</span><span class="swipe">${next}${ARROW}</span></div>`;

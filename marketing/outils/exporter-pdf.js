@@ -9,7 +9,6 @@ const { chromium } = require('playwright');
 const dir = path.join(__dirname, '..', 'print');
 const supports = [
   'flyer-a5',          // A5 recto-verso (2 pages)
-  'affiche-pack-noel', // A4
   'carte-parrainage',  // 85 × 55 mm recto-verso (2 pages)
 ];
 
