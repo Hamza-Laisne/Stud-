@@ -10,7 +10,7 @@ exports.DEMO = {
 .sm{position:absolute;left:120px;top:1255px;font:800 170px/1 var(--font-display);letter-spacing:-.03em;white-space:nowrap}
 .rs{top:1215px;font:800 124px/1 var(--font-display);letter-spacing:-.04em;white-space:nowrap}.nt{top:1400px;font:700 50px/1.25 var(--font-display);letter-spacing:-.01em}
 @keyframes ga{from{transform:none}to{transform:translateX(-45px)}}@keyframes dr{from{transform:none}to{transform:translateX(240px)}}
-.pt{font-size:84px}.fn{top:620px;font:800 118px/1.08 var(--font-display);letter-spacing:-.035em;text-wrap:balance}@keyframes deux{from{transform:translate(345px,400px) scale(.6)}to{transform:none}}@keyframes un{0%{transform:translate(470px,400px) scale(.6)}70%{transform:translate(0,0) scale(.6)}100%{transform:scale(.6)}}
+.pt{font-size:84px}.fn{top:620px;font:800 180px/1.04 var(--font-display);letter-spacing:-.035em;text-wrap:balance}@keyframes deux{from{transform:translate(345px,400px) scale(.6)}to{transform:none}}@keyframes un{0%{transform:translate(470px,400px) scale(.6)}70%{transform:translate(0,0) scale(.6)}100%{transform:scale(.6)}}
 @keyframes monte{0%{transform:translate(290px,400px)}100%{transform:none}}`;
     const montre = (a, t, c, b = .3) => `animation:up ${b}s ${a}s both${t ? `,out .15s ${t}s forwards` : ''}${c ? ',' + c : ''}`;
     // o : apparition ; s : les chiffres s'écartent ; f : disparition
@@ -49,7 +49,7 @@ ${chiffres(5, 7, X + .1, X + 3.7, Z - .15)}
 ${chiffres(4, 5, Z, R, R + 2.95)}<div class="ch jn" style="left:400px;animation:pop .4s ${R + .7}s both">9</div></div>
 <div class="t" style="top:1260px;animation:up .3s ${Z + .6}s both,out .15s ${R - .1}s forwards"><i style="animation:bar 5s ${R - 5}s linear forwards"></i></div>
 <p class="a rs" style="${montre(R + 1, R + 2.95, '', .35)}">45 × 11 = <em>495</em></p>
-<p class="a fn" style="animation:up .35s ${R + 3.1}s both">Maintenant, tu es capable de multiplier n’importe quel nombre à deux chiffres <em>par 11&nbsp;!</em></p>`;
+<p class="a fn" style="animation:up .35s ${R + 3.1}s both">Tu sais multiplier <em>par&nbsp;11&nbsp;!</em></p>`;
     return { D: p2(R + 8.1), cover: .5, css, corps: corps.replace(/(\d+\.\d{3,})s/g, (_, x) => p2(+x) + 's'),
       voix: [v('exemple', .2), v('depasse', X + .06), v('a-toi', Z + .1), v('reponse', R + .1), v('fin', R + 3.1)].map(([c, t]) => [c, p2(t)]),
       sfx: [[2.95, 'whoosh', .6, 1.2], [5.4, 'whoosh', .7, 1], [8.2, 'pop', .7, 1], [9.25, 'pop', .8, 1.2], [10.2, 'whoosh', .7, 1.2], [11.4, 'ding', .7, 1], [X - .1, 'whoosh', .7, 1.1], [X + 3.7, 'whoosh', .7, 1], [X + 5, 'pop', .8, 1.2], [X + 5.9, 'whoosh', .7, 1.2], [X + 7.15, 'pop', .6, 1], [X + 8.9, 'whoosh', .6, 1.3], [X + 10.15, 'pop', .8, 1.3], [X + 10.95, 'ding', .7, 1], [Z - .1, 'whoosh', .7, 1.1], ...[0, 1, 2, 3, 4].map((k) => [R - 5 + k, 'tick', k === 4 ? 1.3 : 1, k === 4 ? 1.35 : 1]), [R, 'whoosh', .7, 1.2], [R + .7, 'pop', .8, 1.2], [R + 1, 'ding', .8, 1], [R + 3, 'whoosh', .7, 1.1]].map(([t, ...x]) => [p2(t), ...x]) };
