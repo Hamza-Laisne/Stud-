@@ -165,7 +165,8 @@ json.dump(dict(plan=sortie, toutes=list(P.values())), open(f'{R}/lancement/publi
 # --- TikTok, mode intensif : toutes les vidéos et les posts en mode photo, 10 par jour
 H8 = ['7 h 15', '8 h 30', '10 h', '12 h 15', '13 h 30', '16 h', '17 h 15', '18 h 30', '20 h', '21 h 30']
 QZ = [f'video-{n:02d}' for n in (4, 9, 5, 6, 3, 10, 7, 1, 8, 2, 11, 13, 14, 22, 12, 16, 18, 20, 15, 19, 21, 17, 23, 24,
-                                   27, 33, 29, 28, 34, 30, 26, 32, 31, 35, 25, 36, 39, 45, 41, 40, 46, 42, 38, 44, 43, 47, 37, 48)]
+                                   27, 33, 29, 28, 34, 30, 26, 32, 31, 35, 25, 36, 39, 45, 41, 40, 46, 42, 38, 44, 43, 47, 37, 48,
+                                   52, 57, 53, 58, 50, 59, 54, 56, 51, 60, 55, 49)]
 photos = [x for _, j in JOURS for x in j if x.startswith('post-')]
 SIMPLES = mele(['serie-01'] + [x for x in SV['vf'] if x != 'serie-01'], SV['duel']); QZ = QZ[:]
 flux = mele(SIMPLES, QZ, ['film-01'] + SEULES, photos)

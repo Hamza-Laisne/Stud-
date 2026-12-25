@@ -1,4 +1,4 @@
-// QCM : 48 vidéos de 4 questions, 3 réponses au choix, chacune d'un seul niveau. Format validé par Hamza le 24 décembre 2026.
+// QCM : 60 vidéos de 4 questions, 3 réponses au choix, chacune d'un seul niveau. Format validé par Hamza le 24 décembre 2026.
 // Chaque question doit pouvoir se faire de tête en 5 secondes.
 const N = { '6e': '6<sup>e</sup>', '5e': '5<sup>e</sup>', '4e': '4<sup>e</sup>', '3e': '3<sup>e</sup>', '2nde': '2<sup>nde</sup>', '1re': '1<sup>re</sup>', tle: 'Terminale' };
 const n = (x) => `<sup>${x}</sup>`, b = (x) => `<sub>${x}</sub>`;
@@ -292,6 +292,79 @@ const T = [
     [`La radioactivité β${n('−')} émet ?`, ['Un proton', 'Un électron', 'Un neutron'], 1, 'Un électron', 'Un neutron se change en proton.', 'Et un antineutrino part aussi.'],
     ['La lumière dans le vide ?', ['3 × 10⁵ m/s', '3 × 10⁶ m/s', '3 × 10⁸ m/s'], 2, '3 × 10⁸ m/s', 'Soit 300 000 km/s.', '3 × 10⁵, c’est en km/s.'],
     ['1 A pendant 10 s ?', ['10 C', '0,1 C', '1 C'], 0, '1 × 10 = 10 C', 'Q = I × t', 'Ampères × secondes = coulombs.'],
+  ]],
+  // Cinquième tour, ajouté le 25 décembre 2026 : une vidéo par classe et par matière.
+  [49, '6e', 'm', [
+    ['La moitié de 9 ?', ['4', '4,5', '5,5'], 1, '9 ÷ 2 = 4,5', '8 ÷ 2 = 4, et 1 ÷ 2 = 0,5.', 'On vérifie : 4,5 + 4,5 = 9.'],
+    ['15 × 4 ?', ['60', '45', '64'], 0, '15 × 4 = 60', 'On double deux fois : 30, puis 60.', '45, c’est 15 × 3.'],
+    ['3 dizaines + 12 unités ?', ['312', '15', '42'], 2, '30 + 12 = 42', '3 dizaines, c’est 30.', '12 unités, c’est 1 dizaine et 2 unités.'],
+    ['Rectangle 5 × 2 : périmètre ?', ['14', '7', '10'], 0, '5 + 2 + 5 + 2 = 14', 'On fait tout le tour.', '10, c’est l’aire : 5 × 2.'],
+  ]],
+  [50, '5e', 'm', [
+    ['(−3) + (−5) ?', ['−8', '8', '2'], 0, '(−3) + (−5) = −8', 'De −3, on descend de 5.', 'Perdre 3 €, puis 5 € : 8 € perdus.'],
+    ['Les 3/4 de 20 ?', ['5', '15', '12'], 1, '3 × 5 = 15', 'Un quart de 20, c’est 5.', 'Trois quarts, c’est 3 fois plus.'],
+    ['2 + 6 ÷ 2 ?', ['4', '3', '5'], 2, '2 + 3 = 5', 'La division d’abord : 6 ÷ 2 = 3.', '4, c’est (2 + 6) ÷ 2.'],
+    ['0,5 h en minutes ?', ['50 min', '30 min', '5 min'], 1, '60 ÷ 2 = 30 min', '0,5 h, c’est la moitié d’une heure.', 'Une heure, c’est 60 min, pas 100.'],
+  ]],
+  [51, '4e', 'm', [
+    [`3${n('0')} ?`, ['0', '3', '1'], 2, `3${n('0')} = 1`, 'On divise par 3 à chaque fois : 9, 3, 1.', `Pareil : 10${n('0')} = 1.`],
+    ['2x − 4 = 10 ?', ['x = 7', 'x = 3', 'x = 12'], 0, 'x = 14 ÷ 2 = 7', 'On ajoute 4 des deux côtés : 2x = 14.', 'On vérifie : 14 − 4 = 10.'],
+    ['3/4 ÷ 1/2 ?', ['3/8', '3/2', '2/3'], 1, '3/4 × 2 = 6/4 = 3/2', 'Diviser par 1/2, c’est multiplier par 2.', '3/8, c’est 3/4 × 1/2.'],
+    ['−x, avec x = −4 ?', ['4', '−4', '0'], 0, '−(−4) = 4', '−x, c’est l’opposé de x.', '−x n’est donc pas toujours négatif.'],
+  ]],
+  [52, '3e', 'm', [
+    ['Arête × 2 : le volume du cube ?', ['× 2', '× 4', '× 8'], 2, '2 × 2 × 2 = 8', 'Longueur, largeur et hauteur doublent.', 'Arête 1 : volume 1. Arête 2 : volume 8.'],
+    ['x² + 5x, factorisé ?', ['x(x + 5)', '5x³', 'x(x + 5x)'], 0, 'x² + 5x = x(x + 5)', 'x est dans les deux termes.', 'Test avec x = 1 : 6 et 6.'],
+    ['Le PGCD de 12 et 18 ?', ['2', '6', '36'], 1, 'Le PGCD est 6.', '12 = 6 × 2 et 18 = 6 × 3.', 'PGCD : plus grand commun diviseur.'],
+    ['f(x) = 2x : l’antécédent de 10 ?', ['5', '20', '12'], 0, '2 × 5 = 10', 'On cherche x pour que f(x) = 10.', '20, c’est l’image de 10.'],
+  ]],
+  [53, '2nde', 'm', [
+    ['A(0 ; 2), B(4 ; 6) : le milieu ?', ['(4 ; 8)', '(2 ; 4)', '(2 ; 2)'], 1, 'Le milieu : (2 ; 4)', '(0 + 4) ÷ 2 = 2 et (2 + 6) ÷ 2 = 4.', '(4 ; 8), c’est sans diviser par 2.'],
+    ['−2x > 6 ?', ['x < −3', 'x > −3', 'x < 3'], 0, 'x < −3', 'On divise par −2 : le sens change.', 'Test avec x = −4 : 8 > 6.'],
+    ['+ 10 %, puis + 10 % ?', ['+ 20 %', '+ 100 %', '+ 21 %'], 2, '1,1 × 1,1 = 1,21', 'Le deuxième porte sur le nouveau prix.', '100 €, puis 110 €, puis 121 €.'],
+    ['Dans [1 ; 4[, il y a… ?', ['1 et 4', '1, mais pas 4', '4, mais pas 1'], 1, '1 est dedans, pas 4.', '[1 : crochet fermé, 1 est compris.', '4[ : crochet ouvert, 4 est exclu.'],
+  ]],
+  [54, '1re', 'm', [
+    ['x² − 4x + 3 : Δ ?', ['4', '28', '−4'], 0, 'Δ = 16 − 12 = 4', 'Δ = b² − 4ac = (−4)² − 4 × 1 × 3.', 'Δ > 0 : deux solutions, 1 et 3.'],
+    [`u${b(0)} = 2, on ajoute 3 : u${b(2)} ?`, ['5', '11', '8'], 2, '2 + 3 + 3 = 8', `De u${b(0)} à u${b(2)}, il y a 2 étapes.`, `5, c’est u${b(1)}.`],
+    ['Produit scalaire nul ?', ['Colinéaires', 'Orthogonaux', 'Égaux'], 1, 'Ils sont orthogonaux.', 'Ils forment un angle droit.', 'Car cos(90°) = 0.'],
+    ['π radians, en degrés ?', ['180°', '360°', '90°'], 0, 'π rad = 180°', 'C’est un demi-tour.', '2π : un tour complet, 360°.'],
+  ]],
+  [55, 'tle', 'm', [
+    ['Limite de 2 + 1/x en +∞ ?', ['2', '+∞', '3'], 0, 'La limite est 2.', '1/x tend vers 0.', 'Pour x = 1 000 : 2,001.'],
+    ['2 parmi 4 ?', ['8', '2', '6'], 2, '(4 × 3) ÷ 2 = 6', '4 choix, puis 3. On divise par 2.', 'Car l’ordre ne compte pas.'],
+    ['f″ > 0 : f est… ?', ['Concave', 'Convexe', 'Croissante'], 1, 'Elle est convexe.', 'Courbe au-dessus de ses tangentes.', 'Exemple : x², de dérivée seconde 2.'],
+    ['ln(x) = 2 ?', ['x = e²', 'x = 2e', 'x = ln(2)'], 0, 'x = e²', 'On applique exp des deux côtés.', 'On vérifie : ln(e²) = 2.'],
+  ]],
+  [56, '4e', 'p', [
+    ['6 V et 2 A : la résistance ?', ['3 Ω', '12 Ω', '8 Ω'], 0, '6 ÷ 2 = 3 Ω', 'U = R × I, donc R = U ÷ I.', '12, c’est en multipliant.'],
+    [C, 'Il trouble l’eau de chaux ?', ['Le dioxygène', 'Le diazote', `Le CO${b(2)}`], 2, 'Le dioxyde de carbone', 'L’eau de chaux devient blanche.', 'C’est le test pour le reconnaître.'],
+    ['En dérivation, une lampe grille ?', ['Tout s’éteint', 'Les autres brillent', 'Tout grille'], 1, 'Les autres brillent.', 'Chaque lampe a sa propre branche.', 'En série, tout s’éteindrait.'],
+    [C, `3 H${b(2)}O : combien d’atomes H ?`, ['6', '3', '5'], 0, '3 × 2 = 6', '3 molécules, avec 2 H dans chacune.', 'Et 3 atomes d’oxygène.'],
+  ]],
+  [57, '3e', 'p', [
+    ['En chute, l’énergie cinétique ?', ['Diminue', 'Ne change pas', 'Augmente'], 2, 'Elle augmente.', 'L’objet va de plus en plus vite.', 'L’énergie de position, elle, diminue.'],
+    [C, 'L’ion cuivre II ?', ['Cu', `Cu${n('2+')}`, `Cu${n('2−')}`], 1, `Cu${n('2+')}`, 'L’atome Cu a perdu 2 électrons.', 'Avec la soude : un précipité bleu.'],
+    ['La gravitation est… ?', ['Attractive', 'Répulsive', 'Les deux'], 0, 'Toujours attractive', 'Deux masses s’attirent.', 'C’est elle qui retient la Lune.'],
+    [C, 'Acide chlorhydrique + fer : quel gaz ?', ['Dioxygène', 'Dihydrogène', 'Diazote'], 1, `Du dihydrogène, H${b(2)}`, 'Il fait « pop » près d’une flamme.', `Il se forme aussi des ions Fe${n('2+')}.`],
+  ]],
+  [58, '2nde', 'p', [
+    [C, 'Néon, Z = 10 : électrons externes ?', ['8', '10', '2'], 0, '2 + 6 = 8', `1s${n('2')} 2s${n('2')} 2p${n('6')} : couche externe : 2s et 2p.`, '10, c’est le total.'],
+    ['3 périodes en 6 s : T ?', ['18 s', '0,5 s', '2 s'], 2, '6 ÷ 3 = 2 s', 'Une période dure 2 secondes.', '3 ÷ 6 = 0,5 : c’est la fréquence, en Hz.'],
+    [C, 'La glace qui fond, c’est… ?', ['Chimique', 'Physique', 'Nucléaire'], 1, 'Transformation physique', `Avant et après, c’est toujours H${b(2)}O.`, 'Chimique : de nouvelles molécules.'],
+    ['5 cm en mètres ?', ['0,05 m', '0,5 m', '0,005 m'], 0, '5 ÷ 100 = 0,05 m', '« Centi » : un centième.', '0,005 m, c’est 5 mm.'],
+  ]],
+  [59, '1re', 'p', [
+    [C, 'Le groupe –COOH ?', ['Un alcool', 'Un acide carboxylique', 'Une cétone'], 1, 'Acide carboxylique', 'Exemple : l’acide éthanoïque.', 'C’est celui du vinaigre.'],
+    ['Deux charges positives ?', ['S’attirent', 'Ne font rien', 'Se repoussent'], 2, 'Elles se repoussent.', 'Même signe : répulsion.', 'Signes contraires : attraction.'],
+    ['Rendement : 40 J sur 100 J ?', ['40 %', '60 %', '140 %'], 0, '40 ÷ 100 = 40 %', 'Énergie utile ÷ énergie reçue.', 'Les 60 % restants sont perdus.'],
+    [C, 'Le réactif limitant ?', ['Reste à la fin', 'S’épuise en premier', 'Ne réagit pas'], 1, 'Il s’épuise en premier.', 'Quand il n’y en a plus, tout s’arrête.', 'L’autre réactif est en excès.'],
+  ]],
+  [60, 'tle', 'p', [
+    [C, 'Acide fort de pH 2, dilué 10 fois ?', ['pH 1', 'pH 3', 'pH 12'], 1, 'Le pH passe à 3.', `[H${b(3)}O${n('+')}] est divisée par 10.`, `De 10${n('−2')} à 10${n('−3')} mol/L.`],
+    ['Cercle à vitesse constante : a ?', ['Vers le centre', 'Nulle', 'Vers l’avant'], 0, 'Vers le centre', 'La direction de la vitesse change.', `Sa valeur : a = v${n('2')} ÷ R.`],
+    ['Deux sons de 60 dB ensemble ?', ['120 dB', '60 dB', '63 dB'], 2, '60 + 3 = 63 dB', 'Intensité sonore × 2 : + 3 dB.', 'Les décibels ne s’additionnent pas.'],
+    [C, `À l’équilibre, Q${b('r')} = … ?`, ['K', '0', '1'], 0, `Q${b('r')} = K`, 'C’est ce qui définit l’équilibre.', `Si Q${b('r')} < K : sens direct.`],
   ]],
 ];
 const vus = {};
