@@ -140,7 +140,7 @@ sup{font-size:.6em;line-height:0}
 @media(max-width:900px){.hero-grid{grid-template-columns:minmax(0,1fr)}}
 
 /* Exemple d'espace de suivi */
-.app{padding:0;overflow:hidden}
+.app{padding:0;overflow:hidden;transform:rotate(1.5deg)}
 .app-bar{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:3px solid var(--ink);background:var(--blue);color:#fff}
 .app-bar b{font:800 18px/1.1 var(--d)}
 .app-bar span{display:block;font-size:13px;font-weight:600;color:#fff}
@@ -403,17 +403,17 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
 .ul{position:relative;white-space:nowrap}
 .ul svg{position:absolute;left:-2%;bottom:-.12em;width:104%;height:.32em;overflow:visible}
 .ul path{fill:none;stroke:var(--coral);stroke-width:7;stroke-linecap:round;stroke-dasharray:420;stroke-dashoffset:420}
-@media(min-width:901px){.float{animation:float 6s ease-in-out infinite}}
+.float{animation:float 6s ease-in-out infinite}
 @keyframes float{50%{transform:translateY(-10px)}}
 .panel:not([hidden]){animation:pin .35s ease both}
 @keyframes pin{from{opacity:0;transform:translateY(8px)}}
 .chart .line{stroke-dasharray:400;stroke-dashoffset:400}
 .panel:not([hidden]) .chart .line{animation:draw 1.2s .15s ease forwards}
 @keyframes draw{to{stroke-dashoffset:0}}
-.tabs .tab{position:relative;overflow:hidden}
-.app.auto .tab[aria-selected="true"]::after{content:"";position:absolute;left:18px;right:18px;bottom:4px;height:2px;border-radius:2px;background:var(--yellow);transform-origin:left;animation:tprog 4s linear forwards}
+.tabs .tab{position:relative}
+.app.auto .tab[aria-selected="true"]::after{content:"";position:absolute;left:18px;width:calc(100% - 36px);bottom:4px;height:2.5px;border-radius:2px;background:var(--yellow);animation:tprog 4s linear forwards}
 .app.auto.hold .tab[aria-selected="true"]::after{animation-play-state:paused}
-@keyframes tprog{from{transform:scaleX(0)}}
+@keyframes tprog{from{width:0}}
 .lift{transition:transform .2s,box-shadow .2s,opacity .5s}
 @media(hover:hover){.lift:hover{transform:translate(-3px,-3px)!important;box-shadow:calc(var(--shx,8px) + 4px) calc(var(--shx,8px) + 4px) 0 var(--ink)}}
 .prog.sw>*{animation:pin .4s ease both}
