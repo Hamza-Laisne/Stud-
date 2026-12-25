@@ -134,40 +134,44 @@ exports.DEMO2 = {
     const tri = (o, a, h, lab = {}) => { const c = (on) => (on ? '#FFC12E' : '#fff'), t = (x, y, txt, on) => `<g><rect x="${x - 6}" y="${y - 62}" width="${txt.length * 31 + 34}" height="84" rx="20" fill="${on ? '#FFC12E' : '#fff'}" stroke="#0A0D1C" stroke-width="5"/><text x="${x + 11}" y="${y}" font-size="54" font-weight="800" font-family="Bricolage Grotesque" fill="#0A0D1C">${txt}</text></g>`;
       const seg = (d, on) => `<path d="${d}" stroke="#0A0D1C" stroke-width="${on ? 30 : 10}" stroke-linecap="round"/>${on ? `<path d="${d}" stroke="${c(1)}" stroke-width="17" stroke-linecap="round"/>` : ''}`;
       return `<svg width="900" height="545" viewBox="0 0 900 545" fill="none"><path d="M60 420H640V60Z" fill="#fff"/><path d="M588 420v-52h52" stroke="#0A0D1C" stroke-width="8"/><path d="M170 420a110 110 0 0 0-16.500-58" stroke="#0A0D1C" stroke-width="8"/>${seg('M60 420H640', a)}${seg('M640 420V60', o)}${seg('M60 420L640 60', h)}${t(lab.o ? 680 : 672, 262, lab.o || 'opposé', o)}${t(270, 506, lab.a || 'adjacent', a)}${t(lab.h ? 235 : 20, 195, lab.h || 'hypoténuse', h)}</svg>`; };
-    return video('65', 'Sinus, cosinus, tangente&nbsp;: <em>un&nbsp;seul&nbsp;mot.</em>', 'Tu sais choisir <em>la&nbsp;formule&nbsp;!</em>',
-      ({ E, vu, el, son }) => { const t = E(4, "l'opposé") - .1; vu(tri(0, 0, 0, { o: '3', h: '5' }), '', 80, 720, t, E(4, 'trois') - .05); vu(tri(1, 0, 0, { o: '3', h: '5' }), '', 80, 720, E(4, 'trois'), E(4, 'cinq') - .05); vu(tri(1, 0, 1, { o: '3', h: '5' }), '', 80, 720, E(4, 'cinq')); vu('sinus = ?', 'tx', 80, 1280, E(4, 'combien')); son(t); son(E(4, 'trois'), 'pop', .8, 1.1); son(E(4, 'cinq'), 'pop', .8, 1.2); son(E(4, 'combien'), 'pop', .8, 1.3); },
+    const trio = (n) => ['CAH', 'SOH', 'TOA'].map((m, i) => (i === n ? `<em>${m}</em>` : m)).join('&ensp;');
+    return video('65', 'Cosinus, sinus, tangente&nbsp;: <em>trois&nbsp;mots.</em>', 'Tu sais choisir <em>la&nbsp;formule&nbsp;!</em>',
+      ({ E, vu, son }) => { const t = E(4, "l'opposé") - .1; vu(tri(0, 0, 0, { o: '3', h: '5' }), '', 80, 720, t, E(4, 'trois') - .05); vu(tri(1, 0, 0, { o: '3', h: '5' }), '', 80, 720, E(4, 'trois'), E(4, 'cinq') - .05); vu(tri(1, 0, 1, { o: '3', h: '5' }), '', 80, 720, E(4, 'cinq')); vu('sinus = ?', 'tx', 80, 1280, E(4, 'combien')); son(t); son(E(4, 'trois'), 'pop', .8, 1.1); son(E(4, 'cinq'), 'pop', .8, 1.2); son(E(4, 'combien'), 'pop', .8, 1.3); },
       ({ E, el, vu, cap, caps, son, X, Z, R, F }) => {
-        const mot = E(0, 'socatoa') - .1, s = [E(0, 'so'), E(0, 'ca'), E(0, 'toa')], o1 = E(0, 'opposé'), h1 = E(0, 'hypoténuse'), a2 = E(0, 'adjacent'), h2 = E(0, 'hypoténuse', 2), o3 = E(0, 'opposé', 2), a3 = E(0, 'adjacent', 2);
-        cap('Un seul mot&nbsp;:', E(0, 'un'), s[0] - .15); [['SOH', 0], ['CAH', 1], ['TOA', 2]].forEach(([m, i]) => { vu(m, 'nb', 80, 760 + i * 290, mot + i * .22, s[0] - .15); son(mot + i * .22, 'pop', .8, 1 + i * .12); });
-        caps([[s[0], '<em>SOH</em>&ensp;CAH&ensp;TOA'], [s[1], 'SOH&ensp;<em>CAH</em>&ensp;TOA'], [s[2], 'SOH&ensp;CAH&ensp;<em>TOA</em>']], X);
-        const etats = [[s[0], 0, 0, 0], [o1, 1, 0, 0], [h1, 1, 0, 1], [s[1], 0, 0, 0], [a2, 0, 1, 0], [h2, 0, 1, 1], [s[2], 0, 0, 0], [o3, 1, 0, 0], [a3, 1, 1, 0], [X - .15]];
-        etats.slice(0, -1).forEach(([t, o, a, h], i) => { el(tri(o, a, h), '', [[t - .02, .02, { x: 80, y: 710 }], [etats[i + 1][0], .02, { o: 0 }]]); if (o || a || h) son(t, 'pop', .7, 1 + .1 * (o + a + h)); });
-        [[SI, E(0, 'sinus', 2)], [CO, E(0, 'cosinus', 2)], [TA, E(0, 'tangente', 2)]].forEach(([m, t], i) => vu(m, 'tx r', 80, 1275 + i * 100, t, X - .15));
-        caps([[X, 'Comment choisir&nbsp;?'], [E(1, 'regarde'), 'Regarde ce que tu connais', 76], [E(1, "c'est") - .05, 'SOH&ensp;<em>CAH</em>&ensp;TOA']], Z);
+        const mots = [['CAH', E(0, 'ca', 2), ['cosinus', 'adjacent', 'hypoténuse'], CO, E(0, 'cosinus', 3)], ['SOH', E(0, 'so', 2), ['sinus', 'opposé', 'hypoténuse'], SI, E(0, 'sinus', 3)], ['TOA', E(0, 'toa', 2), ['tangente', 'opposé', 'adjacent'], TA, E(0, 'tangente', 3)]];
+        cap('Trois mots&nbsp;:', E(0, 'trois'), mots[0][1] - .15); ['ca', 'so', 'toa'].forEach((m, i) => { vu(mots[i][0], 'nb', 80, 760 + i * 290, E(0, m) - .05, mots[0][1] - .15); son(E(0, m) - .05, 'pop', .8, 1 + i * .12); });
+        // Une lettre à la fois : la carte s'allume, le mot s'écrit dessous, le côté s'allume. Tout s'efface avant le mot suivant.
+        mots.forEach(([m, t0, noms, form, tf], i) => {
+          const fin = (mots[i + 1] ? mots[i + 1][1] : X) - .15, tl = [1, 2, 3].map((n) => E(0, 'comme', i * 3 + n) - .28), cote = (n) => tri(...['opposé', 'adjacent', 'hypoténuse'].map((c) => +noms.slice(0, n + 1).includes(c)));
+          [...m].forEach((c, n) => { const x = 80 + n * 300; vu(c, 'nb m', x, 605, t0 + n * .08, fin); vu(c, 'nb m jn', x, 605, tl[n], fin); vu(noms[n], 'tx n', x, 812, tl[n] + .3, fin); son(tl[n], 'pop', .7, 1 + n * .12); });
+          [t0 + .2, tl[1], tl[2], fin].forEach((t, n, T) => { if (T[n + 1]) el(n ? cote(n) : tri(0, 0, 0), '', [[t, .02, { x: 80, y: 872 }], [T[n + 1], .02, { o: 0 }]]); });
+          vu(form, 'tx r', 80, 1445, tf, fin); son(t0); son(tf, 'ding', .7, 1);
+        });
+        caps([[X, 'Comment choisir&nbsp;?'], [E(1, 'regarde'), 'Regarde ce que tu connais', 76], [E(1, 'a') - .1, 'A et H'], [E(1, "c'est") - .05, trio(0)]], Z);
         const c1 = E(1, "l'adjacent"), c2 = E(1, "l'hypoténuse"); [[X, 0, 0, 0], [c1, 0, 1, 0], [c2, 0, 1, 1], [Z - .15]].forEach(([t, o, a, h], i, T) => { if (T[i + 1]) el(tri(o, a, h), '', [[t, .02, { x: 80, y: 710 }], [T[i + 1][0], .02, { o: 0 }]]); });
         son(c1, 'pop', .7, 1.1); son(c2, 'pop', .7, 1.2); vu(CO, 'tx r', 80, 1300, E(1, 'cosinus'), Z - .15); son(E(1, 'cosinus'), 'ding', .7, 1);
         cap('<em>À toi&nbsp;!</em> Tu prends quoi&nbsp;?', Z, R - .1, 78); const d1 = E(2, "l'opposé"), d2 = E(2, "l'adjacent"); [[Z, 0, 0, 0], [d1, 1, 0, 0], [d2, 1, 1, 0], [F - .1]].forEach(([t, o, a, h], i, T) => { if (T[i + 1]) el(tri(o, a, h), '', [[t, .02, { x: 80, y: 710 }], [T[i + 1][0], .02, { o: 0 }]]); });
-        son(d1, 'pop', .7, 1.1); son(d2, 'pop', .7, 1.2); const g = E(3, 'tangente'); cap('SOH&ensp;CAH&ensp;<em>TOA</em>', R, F - .1); vu(TA, 'tx r', 80, 1300, g, F - .1); son(g, 'ding', .9, 1);
-      }, { rep: 1450, barre: 1330, pause: 1.15, ex: ['un'] });
+        son(d1, 'pop', .7, 1.1); son(d2, 'pop', .7, 1.2); cap(trio(2), E(3, 'toa'), F - .1); vu(TA, 'tx r', 80, 1300, E(3, 'tangente'), F - .1); son(E(3, 'toa'), 'ding', .9, 1);
+      }, { rep: 1450, barre: 1330, pause: 1.15, ex: ['trois'] });
   })(),
 
   // Vérifier une équation : la valeur trouvée prend la place de x
   '66-verifier-equation': video('66', 'Vérifie ton équation <em>en&nbsp;10&nbsp;secondes.</em>', 'Tu sais vérifier <em>une&nbsp;équation&nbsp;!</em>',
     ({ E, vu, son }) => { const t = E(4, 'quatre') - .1; vu('4x + 1 = 19', 'tx', 80, 780, t); vu('x = 5&nbsp;?', 'tx', 80, 960, E(4, 'x', 2) - .05); son(t, 'pop', .8, 1.2); son(E(4, 'x', 2), 'pop', .8, 1.3); },
     ({ E, el, vu, cap, caps, son, X, Z, R, F }) => {
-      const a = E(0, 'par') - .05, eq = E(0, 'deux') - .1, tr = E(0, 'x', 2), re = E(0, 'remplace'), b = X - .15;
+      // Même déroulé pour le bon et le mauvais exemple : on remplace, on calcule, puis on compare « on voulait » et « on trouve ».
+      const cas = (v, prod, tot, ok, t, b) => {
+        vu('2', 'tx g', 80, 780, t.eq, b); vu('x', 'nb m', 200, 770, t.eq + .1, b); vu('+ 3 = 11', 'tx g', 400, 780, t.eq + .3, b); son(t.eq);
+        const c = t.voulait - .2; el(v, 'nb m jn', [[t.v, .3, { x: 700, y: 1010 }], [t.par, .6, { x: 240, y: 1010 }], [c, .15, { o: 0 }]]); vu('x =', 'tx', 480, 1035, t.x, t.rempl - .1); son(t.v, 'pop', .8, 1.2); son(t.par, 'whoosh', .7, 1.2);
+        vu('2 ×', 'tx', 80, 1035, t.par + .5, c); vu('+ 3', 'tx', 440, 1035, t.par + .6, c); vu(`x devient ${v}`, 'tx n', 660, 1070, t.par + .6, c);
+        vu(prod, 'tx', 80, 1270, t.prod, c); vu(`2 × ${v} = ${prod}`, 'tx n', 80, 1410, t.prod, c); vu('+ 3', 'tx', prod.length > 1 ? 260 : 190, 1270, t.plus, c); vu(`= <em>${tot}</em>`, 'tx', prod.length > 1 ? 500 : 440, 1270, t.tot, c); son(t.prod, 'pop', .7, 1); son(t.tot, 'pop', .8, 1.3);
+        vu('on voulait', 'tx n', 80, 1040, t.voulait, b); vu('11', 'nb', 80, 1120, t.v11, b); vu('on trouve', 'tx n', 600, 1040, t.trouve, b); vu(tot, `nb ${ok ? 'jn' : 'nr'}`, 600, 1120, t.t11, b); vu(ok ? '=' : '≠', 'tx g', 420, 1160, t.fin, b); son(t.v11); son(t.t11, 'pop', .8, 1.2); son(t.fin, ok ? 'ding' : 'whoosh', .8, 1); };
+      const a = E(0, 'par') - .05;
       caps([[a, 'Exemple'], [E(0, 'tu') - .05, 'x = 4, c’est juste&nbsp;?'], [E(0, "c'est"), 'x = 4, <em>c’est juste&nbsp;!</em>']], X);
-      vu('2', 'tx g', 80, 800, eq, b); vu('x', 'nb m', 200, 790, eq + .1, b); vu('+ 3 = 11', 'tx g', 400, 800, eq + .3, b); son(eq);
-      el('4', 'nb m jn', [[E(0, 'quatre'), .3, { x: 700, y: 1030 }], [E(0, 'quatre', 2) - .1, .6, { x: 240, y: 1030 }], [b, .15, { o: 0 }]]); vu('x =', 'tx', 480, 1055, tr, re - .1); son(E(0, 'quatre'), 'pop', .8, 1.2); son(E(0, 'quatre', 2) - .1, 'whoosh', .7, 1.2);
-      vu('2 ×', 'tx', 80, 1055, E(0, 'deux', 2) - .1, b); vu('+ 3', 'tx', 440, 1055, E(0, 'deux', 2), b); vu('x devient 4', 'tx n', 660, 1090, E(0, 'deux', 2) + .2, b); vu('2 × 4 = 8', 'tx n', 80, 1430, E(0, 'huit') + .1, b);
-      const h = E(0, 'huit'); vu('8', 'tx', 80, 1290, h, b); vu('+ 3', 'tx', 190, 1290, E(0, 'plus', 2), b); vu('= <em>11</em>', 'tx', 440, 1290, E(0, 'onze', 2), b); son(h, 'pop', .7, 1); son(E(0, 'onze', 2), 'pop', .8, 1.3); son(E(0, "c'est"), 'ding', .8, 1);
-      // x des deux côtés : gauche et droite
-      const c = E(1, 'trois') - .1, z = Z - .15, g = E(1, 'gauche'), d = E(1, 'droite');
-      caps([[X, 'Et des x des deux côtés&nbsp;?', 78], [E(1, 'par') - .05, 'Exemple'], [E(1, 'avec') - .05, 'x = 4, c’est juste&nbsp;?'], [E(1, 'pareil') - .15, 'x = 4, <em>c’est juste&nbsp;!</em>']], Z);
-      vu('3x − 1', 'tx', 80, 790, c, z); vu('=', 'tx', 505, 790, E(1, 'égale'), z); vu('x + 7', 'tx', 620, 790, E(1, 'x', 3) - .05, z); son(c); el('', '', [[g - .1, .2, { x: 524, y: 980 }], [z, .15, { o: 0 }]], 'width:8px;height:480px;background:var(--ink);border-radius:4px');
-      vu('3 × 4 − 1', 'tx p', 80, 980, g, z); vu('12 − 1', 'tx p', 80, 1105, E(1, 'douze'), z); vu('11', 'nb jn', 110, 1230, E(1, 'onze'), z); vu('4 + 7', 'tx p', 620, 980, E(1, 'quatre', 2), z); vu('11', 'nb jn', 640, 1230, E(1, 'onze', 2), z);
-      son(E(1, 'douze')); son(E(1, 'onze'), 'pop', .8, 1.3); son(E(1, 'quatre', 2)); son(E(1, 'onze', 2), 'pop', .8, 1.3); son(E(1, 'pareil'), 'ding', .8, 1);
+      cas('4', '8', '11', 1, { eq: E(0, 'deux') - .1, x: E(0, 'x', 2), v: E(0, 'quatre'), rempl: E(0, 'remplace'), par: E(0, 'par', 2), prod: E(0, 'huit'), plus: E(0, 'plus', 2), tot: E(0, 'onze', 2), voulait: E(0, 'voulait') - .1, v11: E(0, 'onze', 3), trouve: E(0, 'trouve') - .1, t11: E(0, 'onze', 4), fin: E(0, "c'est") }, X - .15);
+      caps([[X, 'Et si on s’est trompé&nbsp;?'], [E(1, 'tu') - .05, 'x = 5, c’est juste&nbsp;?'], [E(1, "c'est"), 'x = 5, <em>c’est faux&nbsp;!</em>']], Z);
+      cas('5', '10', '13', 0, { eq: E(1, 'même') - .05, x: E(1, 'x'), v: E(1, 'cinq'), rempl: E(1, 'remplace'), par: E(1, 'par'), prod: E(1, 'dix'), plus: E(1, 'plus'), tot: E(1, 'treize'), voulait: E(1, 'voulait') - .1, v11: E(1, 'onze'), trouve: E(1, 'trouve') - .1, t11: E(1, 'treize', 2), fin: E(1, "c'est") }, Z - .15);
       cap('<em>À toi&nbsp;!</em>', Z, R - .1); const q = E(2, 'cinq') - .1; vu('5x − 2 = 13', 'tx', 80, 800, q, F - .1); vu('x = 3, c’est juste&nbsp;?', 'tx p', 80, 1010, E(2, 'x', 2) - .05, R - .1); son(q); son(E(2, 'x', 2), 'pop', .8, 1.2);
-      caps([[R, 'x = 3, c’est juste&nbsp;?'], [E(3, 'oui') - .05, 'x = 3, <em>c’est juste&nbsp;!</em>']], F); son(E(3, 'oui'), 'ding', .9, 1); vu('5 ×', 'tx', 80, 1010, R + .2, F - .1); vu('3', 'nb m jn', 240, 985, R + .2, F - .1); vu('− 2', 'tx', 440, 1010, R + .2, F - .1); vu('x devient 3', 'tx n', 660, 1045, R + .35, F - .1); vu('15 − 2 = <em>13</em>', 'tx', 80, 1240, E(3, 'quinze'), F - .1);
+      caps([[R, 'x = 3, c’est juste&nbsp;?'], [E(3, 'oui') - .05, 'x = 3, <em>c’est juste&nbsp;!</em>']], F); son(E(3, 'oui'), 'ding', .9, 1); vu('5 ×', 'tx', 80, 1010, R + .2, F - .1); vu('3', 'nb m jn', 240, 985, R + .2, F - .1); vu('− 2', 'tx', 440, 1010, R + .2, F - .1); vu('x devient 3', 'tx n', 660, 1045, R + .35, F - .1); vu('15', 'tx', 80, 1240, E(3, 'quinze'), F - .1); vu('− 2', 'tx', 250, 1240, E(3, 'moins'), F - .1); vu('= <em>13</em>', 'tx', 480, 1240, E(3, 'treize'), F - .1); son(E(3, 'quinze')); son(E(3, 'treize'), 'pop', .8, 1.3);
     }, { rep: 1180, pause: 1.15, fn: 145 }),
 };
