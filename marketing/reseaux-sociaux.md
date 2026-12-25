@@ -14,7 +14,7 @@
 > Maths et physique-chimie à domicile
 > 6e → terminale · Paris et Île-de-France
 > 25 € de l’heure après crédit d’impôt immédiat
-> 👇 studplus.fr
+> 💬 Envoyez-moi un message
 
 **Bio TikTok** (80 caractères au maximum)
 > Maths et physique-chimie, 6e → terminale 📍 Paris et Île-de-France

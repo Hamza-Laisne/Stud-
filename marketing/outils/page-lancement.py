@@ -17,9 +17,9 @@ D = json.load(open(f'{R}/lancement/publications.json'))
 fiche = lambda i: dict(id=i['id'], t=i['titre'], g=i['genre'], p=i['public'], x=i['texte'], f=[med(m) for m in i['medias']])
 J = dict(f=[fiche(i) for i in D['toutes']], i=[dict(j=d['jour'], i=[[i['id'], i['heure']] for i in d['items']]) for d in D['plan']])
 K = [dict(j=d['jour'], i=[[i['id'], i['heure']] for i in d['items']]) for d in json.load(open(f'{R}/lancement/tiktok.json'))]
-IG = "Maths et physique-chimie à domicile\n6e → terminale · Paris et Île-de-France\n25 € de l’heure après crédit d’impôt immédiat\n💬 Envoyez-nous un message"
+IG = "Maths et physique-chimie à domicile\n6e → terminale · Paris et Île-de-France\n25 € de l’heure après crédit d’impôt immédiat\n💬 Envoyez-moi un message"
 TT = "Maths et physique-chimie, 6e → terminale 📍 Paris et Île-de-France"
-LG = "Stud+, ce sont des cours particuliers de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France.\n\nSéances de 2 h, compte rendu en ligne dans les 24 h après chaque séance, sans engagement ni acompte. 25 € de l’heure, après crédit d’impôt immédiat.\n\n💬 Envoyez-nous un message\n🌐 https://studplus.fr\n✉️ contact@studplus.fr"
+LG = "Stud+, ce sont des cours particuliers de maths et de physique-chimie à domicile, de la 6e à la terminale, à Paris et dans toute l’Île-de-France.\n\nSéances de 2 h, compte rendu en ligne dans les 24 h après chaque séance, sans engagement ni acompte. 25 € de l’heure, après crédit d’impôt immédiat.\n\n💬 Envoyez-moi un message\n🌐 https://studplus.fr\n✉️ contact@studplus.fr"
 assert len(IG) <= 150 and len(TT) <= 80, (len(IG), len(TT))
 p = lambda *n: [med(f'profils/{x}.png') for x in n]
 B = [dict(n='Photo de profil', f=p('photo-de-profil')), dict(n='Bio Instagram', t=IG), dict(n='Bio TikTok', t=TT), dict(n='Description Facebook et YouTube', t=LG), dict(n='Lien à mettre partout', t='https://studplus.fr'),
