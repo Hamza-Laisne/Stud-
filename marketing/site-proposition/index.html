@@ -443,39 +443,12 @@ footer{background:var(--yellow);border-top:3px solid var(--ink);padding-block:28
   .lift,.vids figure,.nav,.nav-in,.js .mbar{transition:none}
 }
 
-/* Version sobre : blanc, encre, jaune en accent ; filets fins, rien d’incliné */
-:root{--line:#E4E3DC;--paper:#fff;--creme:#FBF8F0;--muted:#474C5E;--sh:0 1px 2px rgba(10,15,31,.04),0 10px 30px -14px rgba(10,15,31,.18);--blue-700:var(--ink)}
-.grid-y,.grid-b,.grid-c,.grid-p{background-image:none!important;color:var(--ink)}
-.hero,.grid-p,#tarifs{background:var(--creme)!important}#suivi,.grid-b,.grid-c{background:#fff!important}
-#programme{background:#fff!important}#stages{background:#fff!important}#contact{background:#FFE9B0!important}
-.plus-d,.scrib,.hl.ul svg,.plan .sticker{display:none!important}
-.slab,.creds li,.faq details,.vids figure{border:1px solid var(--line)!important;box-shadow:var(--sh)!important;border-radius:16px!important;transform:none!important}
-.slab.y,.slab.b,.slab.c,.bento .slab,.steps .slab,.creds li,.creds li:first-child,.prog .goal,.stack .slab{background:#fff!important;color:var(--ink)!important}
-.bento .slab *,.steps .slab p,.creds span,.stack .slab p{color:inherit}.bento .slab p,.steps .slab p,.creds li span,.creds li:first-child span,.stack p{color:var(--muted)!important}
-.hl,.grid-b .hl,.grid-c .hl{color:var(--ink)!important;background:linear-gradient(transparent 64%,#FFD466 64%,#FFD466 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
-#contact .hl{background:linear-gradient(transparent 64%,#fff 64%,#fff 94%,transparent 94%)}
-h1,h2,h3{font-weight:700}.hero h1{font-size:clamp(38px,5.6vw,68px)!important;line-height:1.06;letter-spacing:-.03em}.head h2,.prof h2{font-size:clamp(30px,4.2vw,44px)!important;line-height:1.12}.contact h2{font-size:clamp(32px,4.6vw,50px)!important;line-height:1.12}
-.tag:not(.app .tag),.kicker:not(.slab > .kicker),.grid-b .kicker:not(.slab > .kicker){background:none!important;color:var(--muted)!important;transform:none!important;padding:0!important;text-transform:none;letter-spacing:0;font-size:15px!important;font-weight:600}
-.head p,.grid-b .head p,.contact .lead,.mail,.mail a,.reply{color:var(--ink)!important;opacity:1}.head p,.contact .lead{color:var(--muted)!important}
-.btn,.lv,.menu,.stepper button,.copy,.seg,.res .tot{border-width:1px!important;box-shadow:none!important;transform:none!important}
-.btn{border-radius:12px;font-weight:700;font-size:16px}.btn-w,.lv,.copy,.menu,.stepper button{border-color:#C9C8C0!important}.btn-wa{background:var(--ink)!important;color:#fff!important}.btn:hover{opacity:.88}.nav .btn{background:var(--yellow)!important;color:var(--ink)!important;border-color:var(--yellow)!important}
-.nav{border-bottom:1px solid var(--line)!important}.nav ul a{font-weight:600}
-.seg,.res .tot{border-color:var(--line)!important}.seg label+input+label{border-left:1px solid var(--line)}.res .tot{background:#FFF3D1}.lv[aria-selected="true"]{background:var(--ink)!important;color:#fff;border-color:var(--ink)!important}.seg input:checked+label{background:var(--ink);color:#fff}
-.app-bar{background:#fff!important;color:var(--ink)!important;border-bottom:1px solid var(--line)!important}.app-bar span{color:var(--muted)!important}.app-bar .tag{background:#FFF3D1!important;color:var(--ink)!important;text-transform:none;letter-spacing:0}
-.tab,.cr div,.hw div,.skills li,.ai li{border:1px solid var(--line)!important}.tab{font-weight:600}.tab[aria-selected="true"]{color:#fff!important}.ai li,.ai li:nth-child(3){background:#fff!important}
-.it,.it.m,.it.c,.it.b,.steps li::before,.ai li b::before,.ai li:nth-child(n) b::before,.faq summary::after{background:#FFF3D1!important;color:var(--ink)!important;border:0!important}
-.steps li:nth-child(n)::before{background:#FFF3D1!important;color:var(--ink)!important}.steps li::after{display:none!important}
-.price{right:-14px!important;bottom:-62px!important}.price b{font-size:40px}.price span{font-size:15px;font-weight:600;font-family:var(--b);line-height:1.3}
-.facts{margin-top:0;display:none}.plan .amount,.offer .pr b{font-weight:700}.plan .name,.lab,.kicker{letter-spacing:.02em!important;text-transform:none!important}
-.prog h3 i{display:none}.prog li::marker{color:var(--ink)}.plan{border-top:4px solid var(--yellow)!important}.plan+.plan{border-top:1px solid var(--line)!important}
-.contact .phone,.contact .slab{background:#fff!important}.reply i{display:none}
-form input,form select,form textarea{border:1px solid #BDBCB4!important}
-#defis,.defis{display:none!important}
-footer{background:var(--creme)!important;background-image:none!important;border-top:1px solid var(--line)!important}
-section{border:0!important}
-.prog li::before,#pp li::before{background:var(--yellow)!important;border:0!important;border-radius:3px!important;width:9px!important;height:9px!important;margin-top:.5em}
-.creds li:nth-child(n){margin-left:0!important}
-.price{bottom:-84px!important}.float{margin-bottom:84px}
+/* Mêmes fonds du haut en bas : jaune, blanc, papier */
+.price b{font-size:clamp(34px,3.6vw,42px)}.price span{font-size:15px}
+.grid-y .plus-d{color:#fff!important}.white .plus-d{color:var(--yellow)!important}
+#contact .lead,#contact .mail,#contact .mail a,#contact .reply{color:var(--ink)}
+#contact .phone{background:#fff}#stages .stack .slab.y{background:var(--blue);color:#fff}#stages .stack .slab.y p,#stages .stack .slab.y .kicker{color:#fff!important;opacity:1}
+footer{background-color:#fff!important;background-image:none!important;border-top:3px solid var(--ink)}
 </style>
 </head>
 <body>
@@ -654,7 +627,7 @@ section{border:0!important}
   </div>
 </section>
 
-<section class="band grid-b" id="programme">
+<section class="band white" id="programme">
   <svg class="plus-d" style="--s:120px;right:5%;top:40px" aria-hidden="true"><use href="#i-plus"/></svg>
   <div class="wrap">
     <div class="head rv">
@@ -752,7 +725,7 @@ section{border:0!important}
   </div>
 </section>
 
-<section class="band grid-c" id="stages">
+<section class="band grid-y" id="stages">
   <svg class="plus-d" style="--s:110px;right:4%;top:36px" aria-hidden="true"><use href="#i-plus"/></svg>
   <div class="wrap">
     <div class="head rv">
@@ -789,7 +762,21 @@ section{border:0!important}
   </div>
 </section>
 
-
+<section class="band grid-p" id="defis">
+  <div class="wrap">
+    <div class="head rv">
+      <span class="kicker">Les défis Stud+</span>
+      <h2>4 défis, 5 secondes chacun. <span class="hl">As‑tu le niveau&nbsp;?</span></h2>
+      <p>Chaque semaine, des défis sans calculatrice en vidéo, de la 6<sup>e</sup> à la terminale, à retrouver sur TikTok et Instagram.</p>
+    </div>
+    <div class="vids">
+      <figure class="rv" style="--r:-2deg"><button class="vplay" type="button" aria-label="Mettre la vidéo en pause"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M7 5h3.5v14H7zM13.5 5H17v14h-3.5z"/><path class="i-play" d="M8 5.5v13l10.5-6.5z"/></svg></button><video src="img/video-01-defis-5e.mp4" poster="img/video-01-defis-5e.webp" muted loop playsinline autoplay preload="metadata"></video><figcaption class="sr">Défi vidéo : as-tu vraiment le niveau 5e ?</figcaption></figure>
+      <figure class="rv" style="--r:2deg"><img src="img/video-02-defis-4e.webp" alt="Défi vidéo : as-tu vraiment le niveau 4e ?" loading="lazy" decoding="async" width="540" height="960"></figure>
+      <figure class="rv" style="--r:-1deg"><img src="img/video-07-defis-tle.webp" alt="Défi vidéo : as-tu vraiment le niveau terminale ?" loading="lazy" decoding="async" width="540" height="960"></figure>
+      <figure class="rv" style="--r:3deg"><img src="img/video-12-pc-tle.webp" alt="Défi vidéo de physique-chimie : as-tu vraiment le niveau terminale ?" loading="lazy" decoding="async" width="540" height="960"></figure>
+    </div>
+  </div>
+</section>
 
 <section class="band white" id="faq">
   <div class="wrap faq-grid">
@@ -811,7 +798,7 @@ section{border:0!important}
   </div>
 </section>
 
-<section class="band grid-b contact" id="contact">
+<section class="band grid-y contact" id="contact">
   <svg class="plus-d" style="--s:130px;right:4%;bottom:40px" aria-hidden="true"><use href="#i-plus"/></svg>
   <div class="wrap contact-grid">
     <div class="rv">
