@@ -94,6 +94,8 @@ PARENTS.forEach(([nom, acc, tit, li, , prix], i) => {
 <div class="a li" style="animation:out .15s ${F - .15}s forwards"><h2 style="animation:up .35s ${A}s both">${tit}</h2>${li.map((t, k) => `<div style="animation:up .35s ${pas[k].toFixed(2)}s both"><i>${k + 1}</i><span>${t}</span></div>`).join('')}</div>
 <div class="a px" style="animation:up .4s ${F}s both"><b>${prix || 25}&nbsp;€<small> de l’heure</small></b><p>${prix ? 'pour deux enfants, ' : ''}après crédit d’impôt immédiat, cours à domicile</p><p>Maths et physique-chimie, de la 6<sup>e</sup> à la terminale, à Paris et en Île-de-France.</p><span class="tel">07&nbsp;82&nbsp;92&nbsp;38&nbsp;89</span></div>`, 'court-', parle(nom));
 });
+// La vraie vidéo pour les parents : comment on travaille, animée sur la voix
+{ const { PARENTS_FILM } = require('./courtes-libre'), d = PARENTS_FILM(`${decor(3, false, false)}${logo(false)}`, '<span class="niv">Pour les parents</span>'); html('01-parents-comment-on-travaille', 'Parents · comment on travaille', d.D, d.cover, d.sfx, false, `<style>${d.css}</style>${d.corps}`, 'film-', d.voix); }
 // Duel « A ou B » : même rythme que les vrai ou faux
 DUEL.forEach((l, i) => { const j = i % 3 !== 2; html(l[0], `A ou B · ${l[0]}`, 12.5, 1.1, sonDuel(), j, `${decor(i + 3, l[1] !== 'Maths', j)}${logo(j)}${corpsDuel(l)}`); });
 // Séries : 4 questions du même type à la suite, de niveaux proches, avec un compteur. Intro validée des quiz (voix du niveau, « Réponds en 5 secondes »), puis 10,2 s par question dont 5 s pour répondre, puis la question finale parlée.

@@ -1,5 +1,5 @@
 """Découpe les voix des astuces (une seule prise) en 5 morceaux : exemple, cas difficile, « À toi ! », réponse, fin.
-Usage : decouper-voix.py <réponse ElevenLabs .json> <dossier des mp3> nom=identifiant...
+Usage : decouper-voix.py <réponse ElevenLabs .json> <dossier des mp3> nom=identifiant... (nom=identifiant:entier : garde la voix d'un seul tenant)
 Écrit videos/audio/voix-<n>-<morceau>.mp3 et outils/voix-mots.json (minutage des mots, repris par courtes-demo2.js)."""
 import json, os, re, subprocess, sys
 ici = os.path.dirname(os.path.abspath(__file__)); aud = os.path.join(ici, '../videos/audio'); fj = os.path.join(ici, 'voix-mots.json')
@@ -7,11 +7,15 @@ rep = json.load(open(sys.argv[1])); dos = sys.argv[2]
 tout = json.load(open(fj)) if os.path.exists(fj) else {}
 norm = lambda t: re.sub(r"[^\w'-]", '', t.lower().replace('’', "'"))
 for a in sys.argv[3:]:
-    nom, gid = a.split('='); m = next(x for x in rep['media'] if x['generation_id'] == gid)
+    nom, gid = a.split('='); entier = gid.endswith(':entier'); gid = gid.split(':')[0]; m = next(x for x in rep['media'] if x['generation_id'] == gid)
     url = next(x['fallback_download_url'] for x in rep['generation_links'] if x['generation_id'] == gid)
     src = os.path.join(dos, nom + '.mp3')
     if not os.path.exists(src): subprocess.run(['curl', '-sSf', '-o', src, url], check=True)
     W = [[norm(w['text']), w['start'], w['end']] for w in m['words'] if norm(w['text'])]
+    if entier:
+        f = f'voix-{nom}.mp3'; subprocess.run(['cp', src, os.path.join(aud, f)], check=True)
+        d = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src], capture_output=True, text=True).stdout)
+        tout[nom] = [{'f': f, 'd': round(d, 2), 'mots': [[w[0], round(w[1], 2)] for w in W]}]; print(nom, round(d, 1), 'entier'); continue
     log = subprocess.run(['ffmpeg', '-nostdin', '-i', src, '-af', 'silencedetect=n=-33dB:d=0.12', '-f', 'null', '-'], capture_output=True, text=True).stderr
     sil = [(float(x), float(y)) for x, y in zip(re.findall(r'silence_start: ([\d.]+)', log), re.findall(r'silence_end: ([\d.]+)', log))]
     def debut(*s, apres=0): return next(i for i in range(apres, len(W)) if [w[0] for w in W[i:i + len(s)]] == list(s))

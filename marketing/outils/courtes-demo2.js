@@ -30,7 +30,7 @@ const video = (num, titre, sait, dernier, scenes, opt = {}) => (fond, niv) => {
     K.push(`100%{${val(e)}}`);
     css += `\n@keyframes ${nom}{${K.join('')}}`; H += `<div class="o ${cls}" style="animation:${nom} ${D}s linear both;${style}">${html}</div>\n`;
   };
-  const vu = (html, cls, x, y, a, b, s = 1) => el(html, cls, [[a, .3, { x, y, s }], ...(b ? [[b, .15, { o: 0 }]] : [])]);
+  const vu = (html, cls, x, y, a, b, s = 1) => el(html, cls, [[a, /\bfx\b/.test(cls) ? .02 : .3, { x, y, s }], ...(b ? [[b, .15, { o: 0 }]] : [])]);
   const cap = (t, a, b, taille) => { H += `<p class="a cap" style="${taille ? `font-size:${taille}px;` : ''}animation:up .3s ${p2(a)}s both${b ? `,out .15s ${p2(b)}s forwards` : ''}">${t}</p>\n`; };
   const son = (t, n = 'pop', vol = .8, h = 1) => sfx.push([p2(t), n, vol, h]);
   // caps : suite de légendes qui se remplacent
@@ -48,6 +48,12 @@ const video = (num, titre, sait, dernier, scenes, opt = {}) => (fond, niv) => {
 };
 const grand = (txt, mot, n = 1, taille = 230) => ({ E, vu, son }) => { const t = E(4, mot, n) - .1; vu(txt, 'tx', 80, 800, t); son(t, 'pop', .8, 1.2); };
 const nb = (t) => `<span>${t}</span>`;
+
+// Fraction écrite avec une barre, et formules sur une ligne
+const fr = (h, b, c = '') => `<span class="fr ${c}"><span>${h}</span><i></i><span>${b}</span></span>`;
+const FRCSS = `.eq{display:flex;align-items:center;gap:.24em;font:800 150px/1.08 var(--font-display);letter-spacing:-.035em}.eq.m{font-size:92px;letter-spacing:-.03em}.eq.m.s{font-size:71px}.eq.d{font-size:125px}.fr .jn2{line-height:.92}.rond{width:104px;height:104px;border-radius:50%;border:6px solid var(--ink);display:grid;place-items:center;font:800 64px/1 var(--font-display);background:#FFD9D4}.rond.ok{background:var(--mint)}.eq .jn2{font-weight:800;background:var(--yellow);border-radius:.14em;padding:0 .14em .05em}
+.fr{display:inline-flex;flex-direction:column;align-items:center;font-size:.86em}.fr>span{padding:0 .1em}.fr>i{align-self:stretch;height:9px;border-radius:5px;background:var(--ink);margin:10px 0 8px}.fr.sb>i{opacity:0}.eq s{text-decoration:line-through;text-decoration-thickness:.1em;text-decoration-color:#D93A2B;color:#8A8D9B}
+.eq.res{background:var(--ink);color:var(--yellow);border-radius:34px;padding:14px 40px 22px;margin-left:-6px;font-size:112px}.eq.m.res{font-size:84px}.eq.res .fr>i{background:var(--yellow)}.tx.r2{font-size:70px;letter-spacing:-.03em}`;
 
 exports.DEMO2 = {
   // 15 % : une barre de 10 cases ; une case, puis une demi-case
@@ -176,4 +182,64 @@ exports.DEMO2 = {
       cap('<em>À toi&nbsp;!</em>', Z, R - .1); const q = E(2, 'cinq') - .1; vu('5x − 2 = 13', 'tx', 80, 800, q, F - .1); vu('x = 3, c’est juste&nbsp;?', 'tx p', 80, 1010, E(2, 'x', 2) - .05, R - .1); son(q); son(E(2, 'x', 2), 'pop', .8, 1.2);
       caps([[R, 'x = 3, c’est juste&nbsp;?'], [E(3, 'oui') - .05, 'x = 3, <em>c’est juste&nbsp;!</em>']], F); son(E(3, 'oui'), 'ding', .9, 1); vu('5 ×', 'tx', 80, 1010, R + .2, F - .1); vu('3', 'nb m jn', 240, 985, R + .2, F - .1); vu('− 2', 'tx', 440, 1010, R + .2, F - .1); vu('x devient 3', 'tx n', 660, 1045, R + .35, F - .1); vu('15', 'tx', 80, 1240, E(3, 'quinze'), F - .1); vu('− 2', 'tx', 250, 1240, E(3, 'moins'), F - .1); vu('= <em>13</em>', 'tx', 480, 1240, E(3, 'treize'), F - .1); son(E(3, 'quinze')); son(E(3, 'treize'), 'pop', .8, 1.3);
     }, { rep: 1180, pause: 1.15, fn: 145 }),
+
+  // km/h → m/s : diviser par 3,6, puis d'où vient ce 3,6, puis l'autre sens
+  '64-kmh-ms': video('64', 'Des km/h aux m/s, <em>sans se tromper.</em>', 'Tu sais convertir <em>une&nbsp;vitesse&nbsp;!</em>',
+    ({ E, vu, son }) => { const t = E(4, 'cent') - .1; vu('108 km/h', 'tx g', 80, 760, t); vu('en m/s&nbsp;?', 'tx', 80, 960, E(4, 'combien') - .1); son(t, 'pop', .8, 1.2); son(E(4, 'combien'), 'pop', .8, 1.3); },
+    ({ E, vu, cap, caps, son, X, Z, R, F }) => {
+      const ligne = (y, t, v, tt, tv, b, c = 'jn', u = '') => { vu(t, 'tx', 80, y + 14, tt, b); vu('=', 'tx', 500, y + 14, tv - .12, b); vu(v, `nb l ${c}`, 600, y, tv, b); if (u) vu(u, 'tx p', v.length > 2 ? 905 : 825, y + 44, tv + .1, b); son(tt, 'pop', .7, 1); son(tv, c === 'nr' ? 'ding' : 'pop', .8, c === 'nr' ? 1 : 1.25); };
+      const a = E(0, 'par', 3) - .05, q = E(0, 'pourquoi') - .05;
+      caps([[a, '72 km/h = ? m/s'], [E(0, 'vingt') + .1, '72 km/h = <em>20 m/s</em>'], [q, 'Pourquoi 3,6&nbsp;?']], X);
+      vu('72 km/h', 'tx g', 80, 850, a + .1, E(0, 'divise') - .15); son(a + .1); ligne(850, '72 ÷ 3,6', '20', E(0, 'divise'), E(0, 'vingt'), q - .1, 'nr', 'm/s');
+      const l2 = (y, t, v, tt, tv, b) => { vu(t, 'tx', 80, y + 14, tt, b); vu('=', 'tx', 330, y + 14, tv - .12, b); vu(v, 'nb l jn', 430, y, tv, b); son(tt, 'pop', .7, 1); son(tv, 'pop', .8, 1.2); };
+      l2(800, '1 km', '1&nbsp;000 m', E(0, 'un'), E(0, 'mille'), X - .15); l2(1010, '1 h', '3&nbsp;600 s', E(0, 'une', 2), E(0, 'trois', 3), X - .15);
+      vu('3&nbsp;600 ÷ 1&nbsp;000', 'tx p', 80, 1290, E(0, 'trois', 4), X - .15); vu('=', 'tx p', 625, 1290, E(0, 'trois', 5) - .12, X - .15); vu('3,6', 'nb l nr', 700, 1250, E(0, 'trois', 5), X - .15); son(E(0, 'trois', 4)); son(E(0, 'trois', 5), 'ding', .8, 1);
+      const p = E(1, 'par', 2) - .05;
+      caps([[X, 'Et dans l’autre sens&nbsp;?'], [p, '5 m/s = ? km/h'], [E(1, 'dix-huit') + .1, '5 m/s = <em>18 km/h</em>']], Z);
+      vu('× 3,6', 'nb jn', 80, 820, E(1, 'multiplie'), p - .1); son(E(1, 'multiplie')); vu('5 m/s', 'tx g', 80, 850, p + .1, E(1, 'dix-huit') - .75);
+      ligne(850, '5 × 3,6', '18', E(1, 'dix-huit') - .6, E(1, 'dix-huit'), Z - .15, 'nr', 'km/h');
+      cap('<em>À toi&nbsp;!</em>', Z, R - .1); const t = E(2, 'trente-six') - .1; vu('36 km/h', 'tx g', 80, 820, t, R - .1); vu('en m/s&nbsp;?', 'tx', 80, 1030, E(2, 'en') - .05, R - .1); son(t); son(E(2, 'en'), 'pop', .8, 1.2);
+      const d = E(3, 'dix'); caps([[R, '36 km/h = ? m/s'], [d + .05, '36 km/h = <em>10 m/s</em>']], F); ligne(850, '36 ÷ 3,6', '10', R + .2, d, F - .1, 'nr', 'm/s');
+    }, { pause: 1.25, rep: 1150, ex: ['par', 3], css: '.nb.l{white-space:nowrap}' }),
+
+  // Isoler : une ligne par étape, comme sur la feuille ; la lettre cherchée reste en jaune
+  '67-isoler': video('67', 'Isoler une lettre <em>dans une formule.</em>', 'Tu sais isoler <em>une&nbsp;lettre&nbsp;!</em>',
+    ({ E, vu, son }) => { const t = E(4, 'masse') - .1; vu('masse =', 'tx p', 80, 760, t); vu('masse volumique × volume', 'tx r2', 80, 875, t + .3, 0); vu('volume = ?', 'tx', 80, 1040, E(4, 'comment') - .05); son(t, 'pop', .8, 1.2); son(E(4, 'comment'), 'pop', .8, 1.3); },
+    ({ E, vu, cap, caps, son, X, Z, R, F }) => {
+      const I = '<b class="jn2">I</b>', U = '<b class="jn2">U</b>', T = '<b class="jn2">temps</b>', fin = X - .15;
+      const note = (t, y, a, b) => vu(t, 'tx n', 80, y, a, b);
+      caps([[E(0, 'par') - .05, 'Exemple'], [E(0, 'veut') - .05, 'On veut <em>I</em>']], X);
+      vu('U = R × I', 'eq', 80, 750, E(0, 'u') - .05, E(0, 'veut') - .02); vu(`U = R × ${I}`, 'eq', 80, 750, E(0, 'veut'), fin); son(E(0, 'u')); son(E(0, 'veut'), 'pop', .8, 1.2);
+      const dv = E(0, 'divise'); note('on divise par R des deux côtés', 935, dv, fin); const t1 = E(0, "s'en") - .1;
+      vu(`${fr('U', 'R')} = ${fr(`R × ${I}`, 'R')}`, 'eq d', 80, 1000, dv + .3, t1); vu(`${fr('U', 'R')} = ${fr(`<s>R</s> × ${I}`, '<s>R</s>')}`, 'eq d fx', 80, 1000, t1, fin); son(dv, 'whoosh', .7, 1.2); son(t1, 'whoosh', .7, 1.4);
+      const re = E(0, 'reste'); vu(`I = ${fr('U', 'R')}`, 'eq res', 80, 1310, re, fin); son(re, 'ding', .8, 1);
+      const p = E(1, 'par') - .05; caps([[X, 'Et si la lettre est en bas&nbsp;?', 74], [p, 'Exemple'], [E(1, 'veut') - .05, 'On veut <em>le temps</em>']], Z);
+      const g = Z - .15; vu(`vitesse = ${fr('distance', 'temps')}`, 'eq m', 80, 740, p + .1, E(1, 'veut') - .02); vu(`vitesse = ${fr('distance', T)}`, 'eq m fx', 80, 740, E(1, 'veut'), g); son(p); son(E(1, 'veut'), 'pop', .8, 1.2);
+      const mu = E(1, 'multiplie'), v2 = E(1, 'vitesse', 2) - .05, d2 = E(1, 'divise'), r2 = E(1, 'temps', 5) - .05;
+      note('on multiplie par le temps', 965, mu, g); vu(`vitesse × ${T} = distance`, 'eq m s', 80, 1045, v2, g); note('on divise par la vitesse', 1180, d2, g); vu(`temps = ${fr('distance', 'vitesse')}`, 'eq m res', 80, 1260, r2, g); son(mu, 'whoosh', .7, 1.2); son(v2); son(d2, 'whoosh', .7, 1.2); son(r2, 'ding', .8, 1);
+      cap('<em>À toi&nbsp;!</em>', Z, R - .1); const a = E(2, 'p') - .1; vu('P = U × I', 'eq', 80, 790, a, E(2, 'trouve-moi') - .02); vu(`P = ${U} × I`, 'eq fx', 80, 790, E(2, 'trouve-moi'), R - .1); vu('U = ?', 'eq', 80, 1010, E(2, 'trouve-moi') + .1, R - .1); son(a); son(E(2, 'trouve-moi'), 'pop', .8, 1.2);
+      cap('On divise par I', R, F - .1); vu(`P = ${U} × I`, 'eq', 80, 780, R + .1, F - .1); vu(`U = ${fr('P', 'I')}`, 'eq res', 80, 1010, E(3, 'p') - .05, F - .1); son(E(3, 'p'), 'ding', .9, 1);
+    }, { pause: 1.3, rep: 1220, css: FRCSS }),
+
+  // Unités : la formule, les unités juste en dessous, puis on compare avec ce qu'on cherche
+  '68-unites': video('68', 'Une formule fausse&nbsp;? <em>Regarde les unités.</em>', 'Tu sais repérer <em>une formule fausse&nbsp;!</em>',
+    ({ E, vu, son }) => { const t = E(4, 'vitesse') - .1; vu(`vitesse = ${fr('temps', 'distance')}`, 'eq m', 80, 780, t); vu('Les unités sont bonnes&nbsp;?', 'tx r2', 80, 1040, E(4, 'unités') - .1); son(t, 'pop', .8, 1.2); son(E(4, 'unités'), 'pop', .8, 1.3); },
+    ({ E, vu, cap, caps, son, X, Z, R, F }) => {
+      const ms = fr('m', 's');
+      const bas = (t, u, ok, tt, tk, b) => { vu(t, 'tx n', 80, 1352, tt, b); vu(u, 'nb l', 440, 1315, tt + .1, b); vu(ok ? '✓' : '✗', `rond ${ok ? 'ok' : ''}`, 740, 1340, tk, b); son(tt); son(tk, ok ? 'ding' : 'whoosh', .8, 1); };
+      const p = E(0, 'par') - .05, g = X - .15, ok = E(0, 'unités', 3) - .1;
+      caps([[p, 'La formule est bonne&nbsp;?'], [E(0, 'remplace') - .05, 'On regarde les unités'], [ok, 'Les unités sont <em>bonnes&nbsp;!</em>', 80]], X);
+      vu(`vitesse = ${fr('distance', 'temps')}`, 'eq m', 80, 740, E(0, 'vitesse') - .05, g); son(E(0, 'vitesse'));
+      const m1 = E(0, 'mètres'), d1 = E(0, 'divisés'), s1 = E(0, 'secondes'); vu(fr('m', '&nbsp;', 'sb'), 'eq', 80, 990, m1, d1 - .02); vu(fr('m', '&nbsp;'), 'eq fx', 80, 990, d1, s1 - .02); vu(ms, 'eq fx', 80, 990, s1, g); son(m1); son(s1, 'pop', .8, 1.1);
+      const t1 = E(0, 'mètres', 2); vu('=', 'eq', 260, 1045, t1 - .1, g); vu('m/s', 'nb m jn', 390, 1030, t1, g); son(t1, 'pop', .8, 1.3); bas('une vitesse,<br>c’est en', 'm/s', 1, E(0, "c'est"), ok, g);
+      const p2 = E(1, 'par') - .05, h = Z - .15, fx = E(1, 'fausse');
+      caps([[X, 'Et si on s’est trompé&nbsp;?'], [p2, 'La formule est bonne&nbsp;?'], [E(1, 'donc'), 'La formule est <em>fausse&nbsp;!</em>', 80]], Z);
+      vu('temps = distance × vitesse', 'eq m s', 80, 770, p2 + .1, h); son(p2 + .1);
+      const m2 = E(1, 'mètres'), m3 = E(1, 'mètres', 2); vu('m', 'eq', 80, 1045, m2, h); vu(`× ${ms}`, 'eq', 220, 990, m3, h); son(m2); son(m3, 'pop', .8, 1.1);
+      const t2 = E(1, 'ça'); vu('=', 'eq', 490, 1045, t2 - .1, h); vu('<span>m²/s</span>', 'nb m jn', 600, 1030, t2, h); son(t2, 'pop', .8, 1.3); bas('un temps,<br>c’est en', 's', 0, E(1, 'secondes'), E(1, 'donc') - .1, h);
+      cap('<em>À toi&nbsp;!</em>', Z, R - .1); const d = E(2, 'distance') - .1; vu('distance = vitesse × temps', 'eq m s', 80, 800, d, F - .1); vu('Les unités sont bonnes&nbsp;?', 'tx r2', 80, 1000, E(2, 'unités') - .1, R - .1); son(d); son(E(2, 'unités'), 'pop', .8, 1.2);
+      cap('Les unités sont <em>bonnes&nbsp;!</em>', E(3, 'oui') - .05, F - .1, 80); son(E(3, 'oui'), 'ding', .9, 1);
+      vu(ms, 'eq', 80, 960, E(3, 'mètres'), F - .1); vu('× s', 'eq', 235, 1015, E(3, 'fois'), F - .1); vu('=', 'eq', 480, 1015, E(3, 'mètres', 2) - .12, F - .1); vu('m', 'nb m jn', 600, 1000, E(3, 'mètres', 2), F - .1); son(E(3, 'mètres')); son(E(3, 'fois')); son(E(3, 'mètres', 2), 'pop', .8, 1.3);
+    }, { pause: 1.25, rep: 1190, fn: 150, css: FRCSS }),
 };
+Object.assign(exports, { CSS, FRCSS, fr });
