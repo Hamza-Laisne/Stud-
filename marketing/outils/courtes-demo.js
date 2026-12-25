@@ -49,9 +49,12 @@ ${chiffres(5, 7, X + .1, X + 3.7, Z - .15)}
 ${chiffres(4, 5, Z, R, R + 2.95)}<div class="ch jn" style="left:400px;animation:pop .4s ${R + .7}s both">9</div></div>
 <div class="t" style="top:1260px;animation:up .3s ${Z + .6}s both,out .15s ${R - .1}s forwards"><i style="animation:bar 5s ${R - 5}s linear forwards"></i></div>
 <p class="a rs" style="${montre(R + 1, R + 2.95, '', .35)}">45 × 11 = <em>495</em></p>
-<p class="a fn" style="animation:up .35s ${R + 3.1}s both">Tu sais multiplier <em>par&nbsp;11&nbsp;!</em></p>`;
-    return { D: p2(R + 8.1), cover: .5, css, corps: corps.replace(/(\d+\.\d{3,})s/g, (_, x) => p2(+x) + 's'),
+<p class="a fn" style="${montre(R + 3.1, R + 5.3, '', .35)}">Tu sais multiplier <em>par&nbsp;11&nbsp;!</em></p>
+<p class="a cap" style="animation:up .35s ${R + 5.45}s both">Un dernier pour la route</p>
+<p class="a fn" style="top:790px;font-size:250px;white-space:nowrap;animation:pop .4s ${R + 7.8}s both">68 × 11&nbsp;?</p>
+<p class="a cap" style="top:1150px;animation:up .35s ${R + 9.35}s both"><em>Réponds en commentaire</em></p>`;
+    return { D: p2(R + 11.8), cover: .5, css, corps: corps.replace(/(\d+\.\d{3,})s/g, (_, x) => p2(+x) + 's'),
       voix: [v('exemple', .2), v('depasse', X + .06), v('a-toi', Z + .1), v('reponse', R + .1), v('fin', R + 3.1)].map(([c, t]) => [c, p2(t)]),
-      sfx: [[2.95, 'whoosh', .6, 1.2], [5.4, 'whoosh', .7, 1], [8.2, 'pop', .7, 1], [9.25, 'pop', .8, 1.2], [10.2, 'whoosh', .7, 1.2], [11.4, 'ding', .7, 1], [X - .1, 'whoosh', .7, 1.1], [X + 3.7, 'whoosh', .7, 1], [X + 5, 'pop', .8, 1.2], [X + 5.9, 'whoosh', .7, 1.2], [X + 7.15, 'pop', .6, 1], [X + 8.9, 'whoosh', .6, 1.3], [X + 10.15, 'pop', .8, 1.3], [X + 10.95, 'ding', .7, 1], [Z - .1, 'whoosh', .7, 1.1], ...[0, 1, 2, 3, 4].map((k) => [R - 5 + k, 'tick', k === 4 ? 1.3 : 1, k === 4 ? 1.35 : 1]), [R, 'whoosh', .7, 1.2], [R + .7, 'pop', .8, 1.2], [R + 1, 'ding', .8, 1], [R + 3, 'whoosh', .7, 1.1]].map(([t, ...x]) => [p2(t), ...x]) };
+      sfx: [[2.95, 'whoosh', .6, 1.2], [5.4, 'whoosh', .7, 1], [8.2, 'pop', .7, 1], [9.25, 'pop', .8, 1.2], [10.2, 'whoosh', .7, 1.2], [11.4, 'ding', .7, 1], [X - .1, 'whoosh', .7, 1.1], [X + 3.7, 'whoosh', .7, 1], [X + 5, 'pop', .8, 1.2], [X + 5.9, 'whoosh', .7, 1.2], [X + 7.15, 'pop', .6, 1], [X + 8.9, 'whoosh', .6, 1.3], [X + 10.15, 'pop', .8, 1.3], [X + 10.95, 'ding', .7, 1], [Z - .1, 'whoosh', .7, 1.1], ...[0, 1, 2, 3, 4].map((k) => [R - 5 + k, 'tick', k === 4 ? 1.3 : 1, k === 4 ? 1.35 : 1]), [R, 'whoosh', .7, 1.2], [R + .7, 'pop', .8, 1.2], [R + 1, 'ding', .8, 1], [R + 3, 'whoosh', .7, 1.1], [R + 5.35, 'whoosh', .7, 1.2], [R + 7.8, 'pop', .8, 1.2], [R + 9.3, 'pop', .6, 1]].map(([t, ...x]) => [p2(t), ...x]) };
   },
 };
