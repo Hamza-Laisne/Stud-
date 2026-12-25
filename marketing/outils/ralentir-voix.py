@@ -9,7 +9,7 @@ for m, L in par.items():
     log = run('-i', f, '-af', 'silencedetect=n=-33dB:d=0.08', '-f', 'null', '-').stderr
     sil = list(zip(map(float, re.findall(r'silence_start: ([\d.]+)', log)), map(float, re.findall(r'silence_end: ([\d.]+)', log)))); P = []
     for mot, n, s in L:
-        t = [x[1] for x in c['mots'] if x[0] == mot][n - 1]; a, b = min(sil, key=lambda z: abs(z[1] - t)); assert abs(b - t) < .3, (mot, t, a, b); P.append(((a + b) / 2, s, mot))
+        t = [x[1] for x in c['mots'] if x[0] == mot][n - 1]; a, b = min(sil, key=lambda z: abs(z[1] - t)); ok = abs(b - t) < .3; print('' if ok else f'pas de silence avant {mot} {n} : pause ignorée', end=''); ok and P.append(((a + b) / 2, s, mot))
     P.sort(); b = [0] + [p[0] for p in P] + [c['d']]; k = len(b) - 1
     g = ';'.join(f"[0]atrim={b[i]:.3f}:{b[i+1]:.3f},asetpts=PTS-STARTPTS" + (',afade=t=in:d=0.02' if i else '') + (f",afade=t=out:st={b[i+1]-b[i]-.02:.3f}:d=0.02,apad=pad_dur={P[i][1]}" if i < k - 1 else '') + f'[s{i}]' for i in range(k)) + ';' + ''.join(f'[s{i}]' for i in range(k)) + f'concat=n={k}:v=0:a=1'
     r = run('-v', 'error', '-y', '-i', f, '-filter_complex', g, '-b:a', '192k', f + '.tmp.mp3'); assert r.returncode == 0, r.stderr; os.replace(f + '.tmp.mp3', f)
