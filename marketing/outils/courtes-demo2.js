@@ -99,17 +99,17 @@ exports.DEMO2 = {
   '62-fois-vingt-cinq': video('62', 'Astuce pour multiplier par 25 <em>de&nbsp;tête.</em>', 'Tu sais multiplier <em>par&nbsp;25&nbsp;!</em>', ({ E, vu, son }) => { const t = E(4, 'quarante-quatre') - .1; vu('44 × 25&nbsp;?', 'tx g', 80, 840, t); son(t, 'pop', .8, 1.2); },
     ({ E, el, vu, cap, caps, son, X, Z, R, F }) => {
       const ligne = (y, t, v, tt, tv, b, c) => { vu(t, 'tx', 80, y + 14, tt, b); vu('=', 'tx', 545, y + 14, tv - .12, b); vu(v, `nb l ${c}`, 640, y, tv, b); son(tt, 'pop', .7, 1); son(tv, c === 'nr' ? 'ding' : 'pop', .8, c === 'nr' ? 1 : 1.25); };
-      const calc = (n, q, res, t1, v1, t2, v2, b) => { ligne(1000, `${n} ÷ 4`, q, t1, v1, b, 'jn'); ligne(1210, `${q} × 100`, res, t2, v2, b, 'nr'); };
+      const calc = (n, q, res, t1, v1, t2, v2, b) => { ligne(810, `${n} ÷ 4`, q, t1, v1, b, 'jn'); ligne(1020, `${q} × 100`, res, t2, v2, b, 'nr'); };
       const idee = (a, b) => vu('25 = 100 ÷ 4', 'tx', 80, 790, a, b);
       const a = E(0, 'par', 2) - .05, v = E(0, 'vingt-cinq', 3), d = E(0, 'donc');
       caps([[a, '36 × 25 = ?'], [E(0, 'neuf', 2) + .1, '36 × 25 = <em>900</em>']], X);
-      vu('36 × 25', 'tx g', 80, 850, a + .1, v - .15); idee(v, X - .15); son(v);
+      vu('36 × 25', 'tx g', 80, 850, a + .1, v - .15); idee(v, E(0, 'divise') - .2); son(v);
       vu('100', 'nb', 80, 1040, E(0, 'cent') - .1, E(0, 'divise') - .2); son(E(0, 'cent') - .1); [0, 1, 2, 3].forEach((i) => { const t = E(0, 'divisé') + i * .1; el('25', 'nb p jn', [[t, .2, { x: 210, y: 1100, s: .8 }], [t + .2, .4, { x: 520 + (i % 2) * 190, y: 1015 + (i >> 1) * 165, s: 1 }], [E(0, 'divise') - .2, .15, { o: 0 }]]); }); son(E(0, 'divisé'), 'whoosh', .7, 1.2);
       calc('36', '9', '900', E(0, 'divise'), E(0, 'neuf'), E(0, 'multiplie'), E(0, 'neuf', 2), X - .15);
       caps([[X, 'Et si ça ne tombe pas juste&nbsp;?', 72], [E(1, 'par') - .05, '18 × 25 = ?'], [E(1, 'quatre', 3) + .1, '18 × 25 = <em>450</em>']], Z);
-      idee(E(1, 'par') + .1, Z - .15); calc('18', '4,5', '450', E(1, 'dix-huit', 2), E(1, 'quatre', 2), E(1, 'multiplie'), E(1, 'quatre', 3), Z - .15);
+      vu('18 × 25', 'tx g', 80, 850, E(1, 'par') + .1, E(1, 'dix-huit', 2) - .2); calc('18', '4,5', '450', E(1, 'dix-huit', 2), E(1, 'quatre', 2), E(1, 'multiplie'), E(1, 'quatre', 3), Z - .15);
       cap('<em>À toi&nbsp;!</em>', Z, R - .1); vu('24 × 25&nbsp;?', 'tx g', 80, 850, E(2, 'vingt-quatre') - .1, R - .1); son(E(2, 'vingt-quatre') - .1);
-      const s = E(3, 'six'); caps([[R, '24 × 25 = ?'], [s, '24 × 25 = <em>600</em>']], F); idee(R + .05, F - .1); calc('24', '6', '600', R + .2, R + .5, R + .8, s, F - .1);
+      const s = E(3, 'six'); caps([[R, '24 × 25 = ?'], [s, '24 × 25 = <em>600</em>']], F); calc('24', '6', '600', R + .2, R + .5, R + .8, s, F - .1);
     }, { css: '.nb .v{letter-spacing:-.08em}', pause: 1.25, ex: ['par', 2] }),
 
   // Carré d'un nombre qui finit par 5 : le début × le suivant, puis 25 vient se coller derrière
