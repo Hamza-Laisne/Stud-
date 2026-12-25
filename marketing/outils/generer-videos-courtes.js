@@ -120,7 +120,7 @@ ${q4.map((l, k) => `<section style="animation:inn .2s ${n2(A + k * Q)}s both,out
 SERIES.forEach(ecrireSerie);
 QCM.forEach(([nom, mat, niv, qs], i) => ecrireSerie(['qcm', mat === 'Maths' ? 'Maths' : 'Physique-chimie', qs.map((q) => ['', ...(q[0] === 'Chimie' ? ['Chimie', niv, ...q.slice(1)] : [mat, niv, ...q])]), nom], i + 1));
 ASTUCES.forEach(([nom, mat, niv, acc, tit, li], i) => {
-  if (DEMO[nom]) { const j = i % 3 !== 0, d = DEMO[nom](`${decor(i + 1, mat === 'Physique', j)}${logo(j)}`, `<span class="niv">${mat === 'Méthode' ? 'Méthode' : 'Astuce ' + (mat === 'Maths' ? 'maths' : 'physique')} · ${niv}</span>`);
+  if (DEMO[nom]) { const j = false, d = DEMO[nom](`${decor(i + 1, mat === 'Physique', j)}${logo(j)}`, `<span class="niv">${mat === 'Méthode' ? 'Méthode' : 'Astuce ' + (mat === 'Maths' ? 'maths' : 'physique')} · ${niv}</span>`);
     return html(nom, `Astuce · ${nom}`, d.D, d.cover, d.sfx, j, `<style>${d.css}</style>${d.corps}`, 'court-', d.voix); }
   const j = i % 3 !== 0, f0 = +(3.8 + li.length * 1.6).toFixed(1), { A, F, D, pas } = VOIX[nom] || { A: 2.6, F: f0, D: f0 + 3.4, pas: li.map((_, k) => 3.1 + k * 1.6) };
   const s = [[A - .1, 'whoosh', .8, 1.2], ...li.map((_, k) => [pas[k], 'pop', .8, 1 + k * .08]), [F, 'ding', .8, 1]];

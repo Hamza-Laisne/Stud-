@@ -2,6 +2,7 @@
 // Chaque élément reçoit { decor, logo } et renvoie { D, cover, sfx, voix, corps, css }.
 const v = (n, t) => [`../audio/voix-59-${n}.mp3`, t];
 exports.DEMO = {
+  ...require('./courtes-demo2').DEMO2,
   '59-fois-onze': (fond, niv) => {
     const css = `.cap{top:600px;font:800 92px/1.05 var(--font-display);letter-spacing:-.035em;white-space:nowrap}
 .ch{position:absolute;top:800px;width:240px;height:290px;background:#fff;border:7px solid var(--ink);border-radius:38px;box-shadow:11px 11px 0 var(--ink);display:grid;place-items:center;font:800 220px/1 var(--font-display);padding-bottom:26px}
