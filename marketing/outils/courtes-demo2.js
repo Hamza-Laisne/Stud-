@@ -130,7 +130,9 @@ exports.DEMO2 = {
 
   // SOH CAH TOA : un triangle dont les côtés s'allument
   '65-soh-cah-toa': (() => {
-    const [SI, CO, TA] = ['<u>S</u>inus = <u>O</u>pposé ÷ <u>H</u>ypoténuse', '<u>C</u>osinus = <u>A</u>djacent ÷ <u>H</u>ypoténuse', '<u>T</u>angente = <u>O</u>pposé ÷ <u>A</u>djacent'];
+    // Formule en vraie fraction, posée morceau par morceau : [nom, haut, bas], instants [nom, haut, barre, bas]
+    const u = (m) => `<u>${m[0]}</u>${m.slice(1)}`, FO = [['Cosinus', 'Adjacent', 'Hypoténuse'], ['Sinus', 'Opposé', 'Hypoténuse'], ['Tangente', 'Opposé', 'Adjacent']];
+    const frac = (vu, [n, h, b], y, [tn, th, tb, tbas], fin) => { const x = { Cosinus: 440, Sinus: 360, Tangente: 485 }[n]; vu(`${u(n)} =`, 'tx f', 80, y + 57, tn, fin); vu(u(h), 'tx f c', x, y - 4, th, fin); vu('', 'bf', x, y + 86, tb, fin); vu(u(b), 'tx f c', x, y + 113, tbas, fin); };
     const tri = (o, a, h, lab = {}) => { const c = (on) => (on ? '#FFC12E' : '#fff'), t = (x, y, txt, on) => `<g><rect x="${x - 6}" y="${y - 62}" width="${txt.length * 31 + 34}" height="84" rx="20" fill="${on ? '#FFC12E' : '#fff'}" stroke="#0A0D1C" stroke-width="5"/><text x="${x + 11}" y="${y}" font-size="54" font-weight="800" font-family="Bricolage Grotesque" fill="#0A0D1C">${txt}</text></g>`;
       const seg = (d, on) => `<path d="${d}" stroke="#0A0D1C" stroke-width="${on ? 30 : 10}" stroke-linecap="round"/>${on ? `<path d="${d}" stroke="${c(1)}" stroke-width="17" stroke-linecap="round"/>` : ''}`;
       return `<svg width="900" height="545" viewBox="0 0 900 545" fill="none"><path d="M60 420H640V60Z" fill="#fff"/><path d="M588 420v-52h52" stroke="#0A0D1C" stroke-width="8"/><path d="M170 420a110 110 0 0 0-16.500-58" stroke="#0A0D1C" stroke-width="8"/>${seg('M60 420H640', a)}${seg('M640 420V60', o)}${seg('M60 420L640 60', h)}${t(lab.o ? 680 : 672, 262, lab.o || 'opposé', o)}${t(270, 506, lab.a || 'adjacent', a)}${t(lab.h ? 235 : 20, 195, lab.h || 'hypoténuse', h)}</svg>`; };
@@ -138,21 +140,21 @@ exports.DEMO2 = {
     return video('65', 'Cosinus, sinus, tangente&nbsp;: <em>trois&nbsp;mots.</em>', 'Tu sais choisir <em>la&nbsp;formule&nbsp;!</em>',
       ({ E, vu, son }) => { const t = E(4, "l'opposé") - .1; vu(tri(0, 0, 0, { o: '3', h: '5' }), '', 80, 720, t, E(4, 'trois') - .05); vu(tri(1, 0, 0, { o: '3', h: '5' }), '', 80, 720, E(4, 'trois'), E(4, 'cinq') - .05); vu(tri(1, 0, 1, { o: '3', h: '5' }), '', 80, 720, E(4, 'cinq')); vu('sinus = ?', 'tx', 80, 1280, E(4, 'combien')); son(t); son(E(4, 'trois'), 'pop', .8, 1.1); son(E(4, 'cinq'), 'pop', .8, 1.2); son(E(4, 'combien'), 'pop', .8, 1.3); },
       ({ E, el, vu, cap, caps, son, X, Z, R, F }) => {
-        const mots = [['CAH', E(0, 'ka', 2), ['cosinus', 'adjacent', 'hypoténuse'], CO, E(0, 'cosinus', 3)], ['SOH', E(0, 'so', 2), ['sinus', 'opposé', 'hypoténuse'], SI, E(0, 'sinus', 3)], ['TOA', E(0, 'toa', 2), ['tangente', 'opposé', 'adjacent'], TA, E(0, 'tangente', 3)]];
+        const mots = [['CAH', E(0, 'ka', 2), ['cosinus', 'adjacent', 'hypoténuse'], E(0, 'cosinus', 3), [E(0, 'adjacent', 2), E(0, 'sur'), E(0, 'hypoténuse', 2)]], ['SOH', E(0, 'so', 2), ['sinus', 'opposé', 'hypoténuse'], E(0, 'sinus', 3), [E(0, 'opposé', 2), E(0, 'sur', 2), E(0, 'hypoténuse', 4)]], ['TOA', E(0, 'toa', 2), ['tangente', 'opposé', 'adjacent'], E(0, 'tangente', 3), [E(0, 'opposé', 4), E(0, 'sur', 3), E(0, 'adjacent', 4)]]];
         cap('Trois mots&nbsp;:', E(0, 'trois'), mots[0][1] - .15); ['ka', 'so', 'toa'].forEach((m, i) => { vu(mots[i][0], 'nb', 80, 760 + i * 290, E(0, m) - .05, mots[0][1] - .15); son(E(0, m) - .05, 'pop', .8, 1 + i * .12); });
         // Une lettre à la fois : la carte s'allume, le mot s'écrit dessous, le côté s'allume. Tout s'efface avant le mot suivant.
-        mots.forEach(([m, t0, noms, form, tf], i) => {
+        mots.forEach(([m, t0, noms, tf, tx], i) => {
           const fin = (mots[i + 1] ? mots[i + 1][1] : X) - .15, tl = [1, 2, 3].map((n) => E(0, 'comme', i * 3 + n) - .28), cote = (n) => tri(...['opposé', 'adjacent', 'hypoténuse'].map((c) => +noms.slice(0, n + 1).includes(c)));
           [...m].forEach((c, n) => { const x = 80 + n * 300; vu(c, 'nb m', x, 605, t0 + n * .08, fin); vu(c, 'nb m jn', x, 605, tl[n], fin); vu(noms[n], 'tx n', x, 812, tl[n] + .3, fin); son(tl[n], 'pop', .7, 1 + n * .12); });
-          [t0 + .2, tl[1], tl[2], fin].forEach((t, n, T) => { if (T[n + 1]) el(n ? cote(n) : tri(0, 0, 0), '', [[t, .02, { x: 80, y: 872 }], [T[n + 1], .02, { o: 0 }]]); });
-          vu(form, 'tx r', 80, 1445, tf, fin); son(t0); son(tf, 'ding', .7, 1);
+          [t0 + .2, tl[1], tl[2], fin].forEach((t, n, T) => { if (T[n + 1]) el(n ? cote(n) : tri(0, 0, 0), '', [[t, .02, { x: 13, y: 815, s: .85 }], [T[n + 1], .02, { o: 0 }]]); });
+          frac(vu, FO[i], 1340, [tf, ...tx], fin); son(t0); son(tf); son(tx[0], 'pop', .7, 1.1); son(tx[2], 'ding', .7, 1);
         });
         caps([[X, 'Comment choisir&nbsp;?'], [E(1, 'regarde'), 'Regarde ce que tu connais', 76], [E(1, 'a') - .1, 'A et H'], [E(1, "c'est") - .05, trio(0)]], Z);
         const c1 = E(1, "l'adjacent"), c2 = E(1, "l'hypoténuse"); [[X, 0, 0, 0], [c1, 0, 1, 0], [c2, 0, 1, 1], [Z - .15]].forEach(([t, o, a, h], i, T) => { if (T[i + 1]) el(tri(o, a, h), '', [[t, .02, { x: 80, y: 710 }], [T[i + 1][0], .02, { o: 0 }]]); });
-        son(c1, 'pop', .7, 1.1); son(c2, 'pop', .7, 1.2); vu(CO, 'tx r', 80, 1300, E(1, 'cosinus'), Z - .15); son(E(1, 'cosinus'), 'ding', .7, 1);
+        son(c1, 'pop', .7, 1.1); son(c2, 'pop', .7, 1.2); frac(vu, FO[0], 1290, Array(4).fill(E(1, "c'est")), Z - .15); son(E(1, 'cosinus'), 'ding', .7, 1);
         cap('<em>À toi&nbsp;!</em> Tu prends quoi&nbsp;?', Z, R - .1, 78); const d1 = E(2, "l'opposé"), d2 = E(2, "l'adjacent"); [[Z, 0, 0, 0], [d1, 1, 0, 0], [d2, 1, 1, 0], [F - .1]].forEach(([t, o, a, h], i, T) => { if (T[i + 1]) el(tri(o, a, h), '', [[t, .02, { x: 80, y: 710 }], [T[i + 1][0], .02, { o: 0 }]]); });
-        son(d1, 'pop', .7, 1.1); son(d2, 'pop', .7, 1.2); cap(trio(2), E(3, 'toa'), F - .1); vu(TA, 'tx r', 80, 1300, E(3, 'tangente'), F - .1); son(E(3, 'toa'), 'ding', .9, 1);
-      }, { rep: 1450, barre: 1330, pause: 1.15, ex: ['trois'] });
+        son(d1, 'pop', .7, 1.1); son(d2, 'pop', .7, 1.2); cap(trio(2), E(3, 'toa'), F - .1); frac(vu, FO[2], 1290, Array(4).fill(E(3, 'toa') + .1), F - .1); son(E(3, 'toa'), 'ding', .9, 1);
+      }, { rep: 1450, barre: 1330, pause: 1.25, ex: ['trois'], css: '.tx.f{font-size:72px;letter-spacing:-.03em}.tx.c{width:470px;text-align:center}.bf{width:470px;height:9px;border-radius:5px;background:var(--ink)}' });
   })(),
 
   // Vérifier une équation : la valeur trouvée prend la place de x
