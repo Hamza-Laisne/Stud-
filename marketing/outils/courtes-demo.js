@@ -46,9 +46,9 @@ ${chiffres(5, 7, X, X + 1.7, Z - .15)}
 ${chiffres(4, 5, Z, R, 0)}<div class="ch jn" style="left:400px;animation:pop .4s ${R + .9}s both">9</div></div>
 <div class="t" style="top:1260px;animation:up .3s ${Z + .6}s both,out .15s ${R - .1}s forwards"><i style="animation:bar 5s ${R - 5}s linear forwards"></i></div>
 <p class="a rs" style="animation:up .35s ${R + 1.3}s both">45 × 11 = <em>495</em></p>`;
-    const p2 = (x) => +x.toFixed(2);
-    return { D: p2(R + 4.2), cover: .5, css, corps: corps.replace(/(\d+\.\d{3,})s/g, (_, x) => p2(+x) + 's'),
-      voix: [v('titre', .2), v('exemple', 2.8), v('un', 5.5), v('deux', 8.8), v('cinq', 10.6), v('trois', 13), v('resultat', 15.4), v('si', X + .2), v('additionne', X + 2.1), v('place', X + 4.3), v('retient', X + 5.9), v('a-toi', Z + .5)].map(([c, t]) => [c, p2(t)]),
-      sfx: [[2.6, 'whoosh', .7, 1.2], [6.3, 'whoosh', .8, 1], [9.6, 'pop', .8, 1], [11.65, 'pop', .9, 1.2], [14, 'whoosh', .8, 1.2], [15.3, 'ding', .8, 1], [X - .1, 'whoosh', .8, 1.1], [X + 1.7, 'whoosh', .8, 1], [X + 2.2, 'pop', .8, 1], [X + 3.1, 'pop', .9, 1.2], [X + 4.4, 'whoosh', .8, 1.2], [X + 6.1, 'whoosh', .7, 1.3], [X + 7.1, 'pop', .9, 1.3], [X + 7.8, 'ding', .8, 1], [Z - .1, 'whoosh', .8, 1.1], ...[0, 1, 2, 3, 4].map((k) => [R - 5 + k, 'tick', k === 4 ? 1.3 : 1, k === 4 ? 1.35 : 1]), [R, 'whoosh', .8, 1.2], [R + .9, 'ding', 1, 1]].map(([t, ...x]) => [p2(t), ...x]) };
+    const av = (x) => (x >= 2.4 ? x - .7 : x), p2 = (x) => +x.toFixed(2); // av : tout ce qui suit le titre avance de 0,7 s
+    return { D: p2(av(R + 3.4)), cover: .5, css, corps: corps.replace(/(?<!bar )(?<![\d.])(\d+(?:\.\d+)?)s(?=[ "])/g, (_, x) => p2(av(+x)) + 's'),
+      voix: [v('titre', .2), v('exemple', 2.8), v('un', 5.5), v('deux', 8.8), v('cinq', 10.6), v('trois', 13), v('resultat', 15.4), v('si', X + .2), v('additionne', X + 2.1), v('place', X + 4.3), v('retient', X + 5.9), v('a-toi', Z + .5)].map(([c, t]) => [c, p2(av(t))]),
+      sfx: [[2.6, 'whoosh', .7, 1.2], [6.3, 'whoosh', .8, 1], [9.6, 'pop', .8, 1], [11.65, 'pop', .9, 1.2], [14, 'whoosh', .8, 1.2], [15.3, 'ding', .8, 1], [X - .1, 'whoosh', .8, 1.1], [X + 1.7, 'whoosh', .8, 1], [X + 2.2, 'pop', .8, 1], [X + 3.1, 'pop', .9, 1.2], [X + 4.4, 'whoosh', .8, 1.2], [X + 6.1, 'whoosh', .7, 1.3], [X + 7.1, 'pop', .9, 1.3], [X + 7.8, 'ding', .8, 1], [Z - .1, 'whoosh', .8, 1.1], ...[0, 1, 2, 3, 4].map((k) => [R - 5 + k, 'tick', k === 4 ? 1.3 : 1, k === 4 ? 1.35 : 1]), [R, 'whoosh', .8, 1.2], [R + .9, 'ding', 1, 1]].map(([t, ...x]) => [p2(av(t)), ...x]) };
   },
 };
