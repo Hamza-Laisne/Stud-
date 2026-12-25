@@ -17,7 +17,7 @@ exports.DEMO = {
     const chiffres = (x, y, o, s, f) => `<div style="${f ? `animation:out .15s ${f}s forwards` : ''}"><div class="trou" style="animation:up .3s ${s + .5}s both"></div>
 <div style="animation:up .3s ${o}s both"><div class="ch" style="left:165px;animation:ga .6s ${s}s cubic-bezier(.3,1.3,.5,1) both">${x}</div><div class="ch" style="left:440px;animation:dr .6s ${s}s cubic-bezier(.3,1.3,.5,1) both">${y}</div><span class="fx" style="animation:out .15s ${s - .1}s forwards">×&nbsp;11</span></div>`;
     // La voix est une seule prise, coupée en 4 pour laisser le temps de lire. X : le cas où la somme dépasse 9 ; Z : « À toi ! » ; R : la réponse
-    const X = 14.6, Z = X + 11.2, R = Z + 7, p2 = (x) => +x.toFixed(2);
+    const X = 13.8, Z = X + 10.4, R = Z + 7, p2 = (x) => +x.toFixed(2);
     const corps = `${fond}${niv}
 <p class="a ph" style="animation:out .15s 2.85s forwards">Astuce pour multiplier par 11 <em>de&nbsp;tête.</em></p>
 <p class="a cap" style="${montre(3.05, 5)}">Exemple&nbsp;: 23 × 11</p>
@@ -29,7 +29,7 @@ ${chiffres(2, 3, 3.05, 5.4, X - .15)}
 <div style="animation:pop .4s 9.25s both"><div class="ch jn" style="left:400px;animation:monte .8s 10.2s cubic-bezier(.4,0,.2,1) both">5</div></div></div>
 <div style="animation:out .15s 10.1s forwards"><span class="sm" style="animation:up .3s 8.2s both">2 + 3</span><span class="sm" style="left:530px;animation:up .3s 9.05s both">=</span></div>
 <p class="a rs" style="${montre(11.5, X - .15, '', .35)}">23 × 11 = <em>253</em></p>
-<p class="a nt" style="${montre(12.5, X - .15)}">On vérifie&nbsp;: 230 + 23 = 253</p>
+<p class="a nt" style="${montre(11.9, X - .15)}">On vérifie&nbsp;: 230 + 23 = 253</p>
 <p class="a cap" style="${montre(X, X + 3)}">Et si ça dépasse 9&nbsp;?</p>
 <p class="a cap" style="${montre(X + 3.15, X + 4.95)}">On additionne</p>
 <p class="a cap pt" style="${montre(X + 5.1, X + 6.25)}">On met le 2 au milieu</p>
@@ -41,7 +41,7 @@ ${chiffres(5, 7, X, X + 2.9, Z - .15)}
 <div style="animation:out .15s ${X + 7.55}s forwards"><div style="animation:pop .4s ${X + 4.35}s both"><div class="ch jn" style="left:120px;animation:un .9s ${X + 6.6}s cubic-bezier(.4,0,.2,1) both">1</div></div></div></div>
 <div style="animation:out .15s ${X + 5.1}s forwards"><span class="sm" style="animation:up .3s ${X + 3.25}s both">5 + 7</span><span class="sm" style="left:505px;animation:up .3s ${X + 4.15}s both">=</span></div>
 <p class="a rs" style="${montre(X + 8.2, Z - .15, '', .35)}">57 × 11 = <em>627</em></p>
-<p class="a nt" style="${montre(X + 9.1, Z - .15)}">On vérifie&nbsp;: 570 + 57 = 627</p>
+<p class="a nt" style="${montre(X + 8.6, Z - .15)}">On vérifie&nbsp;: 570 + 57 = 627</p>
 <p class="a cap" style="${montre(Z, R - .1)}"><em>À toi&nbsp;!</em>&ensp;45 × 11&nbsp;?</p>
 <p class="a cap" style="${montre(R)}">4 + 5 = 9</p>
 ${chiffres(4, 5, Z, R, 0)}<div class="ch jn" style="left:400px;animation:pop .4s ${R + .75}s both">9</div></div>
