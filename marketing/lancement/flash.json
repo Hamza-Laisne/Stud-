@@ -1,0 +1,878 @@
+[
+ {
+  "id": "flash-maths-6e-1",
+  "type": "flash",
+  "niv": "6e",
+  "mat": "maths",
+  "questions": [
+   "Le double de 26 ?",
+   "36 ÷ 4 ?",
+   "0,5 × 8 ?"
+  ]
+ },
+ {
+  "id": "flash-maths-6e-2",
+  "type": "flash",
+  "niv": "6e",
+  "mat": "maths",
+  "questions": [
+   "6 × 8 ?",
+   "3 h en minutes ?",
+   "1,2 + 0,9 ?"
+  ]
+ },
+ {
+  "id": "flash-maths-6e-3",
+  "type": "flash",
+  "niv": "6e",
+  "mat": "maths",
+  "questions": [
+   "Le tiers de 27 ?",
+   "5 m en centimètres ?",
+   "2,5 × 4 ?"
+  ]
+ },
+ {
+  "id": "flash-maths-6e-4",
+  "type": "flash",
+  "niv": "6e",
+  "mat": "maths",
+  "questions": [
+   "Le chiffre des dizaines de 482 ?",
+   "1 000 − 250 ?",
+   "4,5 × 10 ?"
+  ]
+ },
+ {
+  "id": "flash-maths-6e-5",
+  "type": "flash",
+  "niv": "6e",
+  "mat": "maths",
+  "questions": [
+   "Un pentagone a… ?",
+   "56 ÷ 7 ?",
+   "3,4 = … ?"
+  ]
+ },
+ {
+  "id": "flash-maths-5e-1",
+  "type": "flash",
+  "niv": "5e",
+  "mat": "maths",
+  "questions": [
+   "−3 − 4 ?",
+   "30 % de 200 ?",
+   "2/3 + 1/3 ?"
+  ]
+ },
+ {
+  "id": "flash-maths-5e-2",
+  "type": "flash",
+  "niv": "5e",
+  "mat": "maths",
+  "questions": [
+   "−8 + 8 ?",
+   "Les 2/5 de 50 ?",
+   "20 − 3 × 5 ?"
+  ]
+ },
+ {
+  "id": "flash-maths-5e-3",
+  "type": "flash",
+  "niv": "5e",
+  "mat": "maths",
+  "questions": [
+   "5/10 = … ?",
+   "Un triangle : 50°, 60° et… ?",
+   "12 ÷ (2 + 4) ?"
+  ]
+ },
+ {
+  "id": "flash-maths-5e-4",
+  "type": "flash",
+  "niv": "5e",
+  "mat": "maths",
+  "questions": [
+   "−1 − 1 ?",
+   "1/5 en décimal ?",
+   "2x + 1, avec x = 4 ?"
+  ]
+ },
+ {
+  "id": "flash-maths-5e-5",
+  "type": "flash",
+  "niv": "5e",
+  "mat": "maths",
+  "questions": [
+   "5 × 0,1 ?",
+   "Plan au 1/100 : 1 cm, c’est… ?",
+   "10 − 2 × 3 + 1 ?"
+  ]
+ },
+ {
+  "id": "flash-maths-4e-1",
+  "type": "flash",
+  "niv": "4e",
+  "mat": "maths",
+  "questions": [
+   "−6 × 3 ?",
+   "x + 7 = 3 ?",
+   "(−2)³ ?"
+  ]
+ },
+ {
+  "id": "flash-maths-4e-2",
+  "type": "flash",
+  "niv": "4e",
+  "mat": "maths",
+  "questions": [
+   "5(x − 1) ?",
+   "(10²)³ ?",
+   "2/3 × 3/4 ?"
+  ]
+ },
+ {
+  "id": "flash-maths-4e-3",
+  "type": "flash",
+  "niv": "4e",
+  "mat": "maths",
+  "questions": [
+   "x/2 = 8 ?",
+   "Côtés 6 et 8 : hypoténuse ?",
+   "−(x − 3) ?"
+  ]
+ },
+ {
+  "id": "flash-maths-4e-4",
+  "type": "flash",
+  "niv": "4e",
+  "mat": "maths",
+  "questions": [
+   "105 ÷ 10² ?",
+   "De 50 € à 60 € : la hausse ?",
+   "7x − 7 + x ?"
+  ]
+ },
+ {
+  "id": "flash-maths-4e-5",
+  "type": "flash",
+  "niv": "4e",
+  "mat": "maths",
+  "questions": [
+   "−9 ÷ (−3) ?",
+   "0,003 = … ?",
+   "1/2 − 1/3 ?"
+  ]
+ },
+ {
+  "id": "flash-maths-3e-1",
+  "type": "flash",
+  "niv": "3e",
+  "mat": "maths",
+  "questions": [
+   "f(x) = x² + 1. f(−3) ?",
+   "(x − 3)² ?",
+   "√50 = … ?"
+  ]
+ },
+ {
+  "id": "flash-maths-3e-2",
+  "type": "flash",
+  "niv": "3e",
+  "mat": "maths",
+  "questions": [
+   "Multiplier par 0,75, c’est… ?",
+   "2x + 3 = x + 7 ?",
+   "x² = 16 ?"
+  ]
+ },
+ {
+  "id": "flash-maths-3e-3",
+  "type": "flash",
+  "niv": "3e",
+  "mat": "maths",
+  "questions": [
+   "(2x)² ?",
+   "Tirer un as, dans 32 cartes ?",
+   "(x − 2)(x + 5) = 0 ?"
+  ]
+ },
+ {
+  "id": "flash-maths-3e-4",
+  "type": "flash",
+  "niv": "3e",
+  "mat": "maths",
+  "questions": [
+   "Adjacent ÷ hypoténuse ?",
+   "−2x = 10 ?",
+   "Le PGCD de 20 et 30 ?"
+  ]
+ },
+ {
+  "id": "flash-maths-3e-5",
+  "type": "flash",
+  "niv": "3e",
+  "mat": "maths",
+  "questions": [
+   "Longueurs × 3 : l’aire ?",
+   "x² − 16 = … ?",
+   "60 en nombres premiers ?"
+  ]
+ },
+ {
+  "id": "flash-maths-2nde-1",
+  "type": "flash",
+  "niv": "2nde",
+  "mat": "maths",
+  "questions": [
+   "|3 − 8| ?",
+   "La pente de y = 5 − 2x ?",
+   "√12 = … ?"
+  ]
+ },
+ {
+  "id": "flash-maths-2nde-2",
+  "type": "flash",
+  "niv": "2nde",
+  "mat": "maths",
+  "questions": [
+   "f(x) = x² − 1. f(−1) ?",
+   "A(1 ; 2), B(4 ; 6) : vecteur AB ?",
+   "1/(x − 3) : valeur interdite ?"
+  ]
+ },
+ {
+  "id": "flash-maths-2nde-3",
+  "type": "flash",
+  "niv": "2nde",
+  "mat": "maths",
+  "questions": [
+   "Vecteurs : AB + BC ?",
+   "− 50 %, puis + 50 % ?",
+   "−x < 4 ?"
+  ]
+ },
+ {
+  "id": "flash-maths-2nde-4",
+  "type": "flash",
+  "niv": "2nde",
+  "mat": "maths",
+  "questions": [
+   "x² = 7 ?",
+   "x² sur ]−∞ ; 0] ?",
+   "(x + 1)² − x² ?"
+  ]
+ },
+ {
+  "id": "flash-maths-2nde-5",
+  "type": "flash",
+  "niv": "2nde",
+  "mat": "maths",
+  "questions": [
+   "1/3 est… ?",
+   "y = 2x − 3 coupe l’axe (Oy) en… ?",
+   "x < 5, en intervalle ?"
+  ]
+ },
+ {
+  "id": "flash-maths-1re-1",
+  "type": "flash",
+  "niv": "1re",
+  "mat": "maths",
+  "questions": [
+   "La dérivée de x³ + 2x ?",
+   "u₀ = 3, on double : u₂ ?",
+   "cos(π/3) ?"
+  ]
+ },
+ {
+  "id": "flash-maths-1re-2",
+  "type": "flash",
+  "niv": "1re",
+  "mat": "maths",
+  "questions": [
+   "e5 ÷ e² ?",
+   "x² − 5x + 6 = 0 ?",
+   "La dérivée de √x ?"
+  ]
+ },
+ {
+  "id": "flash-maths-1re-3",
+  "type": "flash",
+  "niv": "1re",
+  "mat": "maths",
+  "questions": [
+   "Δ = 9 : combien de racines ?",
+   "sin(π) ?",
+   "La dérivée de x eˣ ?"
+  ]
+ },
+ {
+  "id": "flash-maths-1re-4",
+  "type": "flash",
+  "niv": "1re",
+  "mat": "maths",
+  "questions": [
+   "La dérivée de 4x − 7 ?",
+   "u₀ = 5, on ajoute 4 : u₁₀ ?",
+   "Indépendants, 0,5 et 0,4 : P(A∩B) ?"
+  ]
+ },
+ {
+  "id": "flash-maths-1re-5",
+  "type": "flash",
+  "niv": "1re",
+  "mat": "maths",
+  "questions": [
+   "Tangente horizontale : f′(a) ?",
+   "(2 ; 3) · (4 ; −1) ?",
+   "e⁻¹ = … ?"
+  ]
+ },
+ {
+  "id": "flash-maths-terminale-1",
+  "type": "flash",
+  "niv": "Terminale",
+  "mat": "maths",
+  "questions": [
+   "ln(1/2) ?",
+   "Limite de (2x + 1)/x en +∞ ?",
+   "La dérivée de ln(2x) ?"
+  ]
+ },
+ {
+  "id": "flash-maths-terminale-2",
+  "type": "flash",
+  "niv": "Terminale",
+  "mat": "maths",
+  "questions": [
+   "Une primitive de eˣ ?",
+   "ln(x²), avec x > 0 ?",
+   "3 parmi 5 ?"
+  ]
+ },
+ {
+  "id": "flash-maths-terminale-3",
+  "type": "flash",
+  "niv": "Terminale",
+  "mat": "maths",
+  "questions": [
+   "Intégrale de 3, de 0 à 4 ?",
+   "Limite de x e⁻ˣ en +∞ ?",
+   "La dérivée de (x² + 1)³ ?"
+  ]
+ },
+ {
+  "id": "flash-maths-terminale-4",
+  "type": "flash",
+  "niv": "Terminale",
+  "mat": "maths",
+  "questions": [
+   "La dérivée de cos(x) ?",
+   "e2 ln(3) ?",
+   "f″ change de signe en a ?"
+  ]
+ },
+ {
+  "id": "flash-maths-terminale-5",
+  "type": "flash",
+  "niv": "Terminale",
+  "mat": "maths",
+  "questions": [
+   "ln(x) > 0 quand… ?",
+   "Une primitive de x² ?",
+   "B(10 ; 0,3) : l’espérance ?"
+  ]
+ },
+ {
+  "id": "flash-pc-4e-1",
+  "type": "flash",
+  "niv": "4e",
+  "mat": "pc",
+  "questions": [
+   "Le symbole de l’hydrogène ?",
+   "Pour mesurer un volume ?",
+   "150 km en 2 h ?"
+  ]
+ },
+ {
+  "id": "flash-pc-4e-2",
+  "type": "flash",
+  "niv": "4e",
+  "mat": "pc",
+  "questions": [
+   "La molécule de dihydrogène ?",
+   "Une pile de 4,5 V : 4,5 V, c’est… ?",
+   "2 CO₂ : combien d’atomes O ?"
+  ]
+ },
+ {
+  "id": "flash-pc-4e-3",
+  "type": "flash",
+  "niv": "4e",
+  "mat": "pc",
+  "questions": [
+   "0,5 A en milliampères ?",
+   "Combustion : le gaz consommé ?",
+   "5 Ω et 3 A : la tension ?"
+  ]
+ },
+ {
+  "id": "flash-pc-4e-4",
+  "type": "flash",
+  "niv": "4e",
+  "mat": "pc",
+  "questions": [
+   "Une seule boucle : un circuit… ?",
+   "La plus grosse planète ?",
+   "À 340 m/s, le son en 2 s ?"
+  ]
+ },
+ {
+  "id": "flash-pc-4e-5",
+  "type": "flash",
+  "niv": "4e",
+  "mat": "pc",
+  "questions": [
+   "Le symbole de l’azote ?",
+   "Huile et eau : un mélange… ?",
+   "1 h 30, en heures ?"
+  ]
+ },
+ {
+  "id": "flash-pc-3e-1",
+  "type": "flash",
+  "niv": "3e",
+  "mat": "pc",
+  "questions": [
+   "Le symbole du cuivre ?",
+   "pH 13 : la solution est… ?",
+   "2 kg à 3 m/s : énergie cinétique ?"
+  ]
+ },
+ {
+  "id": "flash-pc-3e-2",
+  "type": "flash",
+  "niv": "3e",
+  "mat": "pc",
+  "questions": [
+   "L’ion sodium ?",
+   "230 V et 2 A : la puissance ?",
+   "20 g pour 10 cm³ ?"
+  ]
+ },
+ {
+  "id": "flash-pc-3e-3",
+  "type": "flash",
+  "niv": "3e",
+  "mat": "pc",
+  "questions": [
+   "11 électrons dans un atome : protons ?",
+   "On dilue un acide : son pH ?",
+   "72 km/h en m/s ?"
+  ]
+ },
+ {
+  "id": "flash-pc-3e-4",
+  "type": "flash",
+  "niv": "3e",
+  "mat": "pc",
+  "questions": [
+   "Pour mesurer un poids ?",
+   "0,5 kWh en wattheures ?",
+   "Énergie de position : elle dépend de… ?"
+  ]
+ },
+ {
+  "id": "flash-pc-3e-5",
+  "type": "flash",
+  "niv": "3e",
+  "mat": "pc",
+  "questions": [
+   "Vitesse constante : mouvement… ?",
+   "60 W pendant 10 h ?",
+   "Plus de HO⁻ que de H⁺ ?"
+  ]
+ },
+ {
+  "id": "flash-pc-2nde-1",
+  "type": "flash",
+  "niv": "2nde",
+  "mat": "pc",
+  "questions": [
+   "Z = 17, A = 35 : neutrons ?",
+   "5 g dans 250 mL ?",
+   "f = 100 Hz : la période ?"
+  ]
+ },
+ {
+  "id": "flash-pc-2nde-2",
+  "type": "flash",
+  "niv": "2nde",
+  "mat": "pc",
+  "questions": [
+   "L’ion calcium ?",
+   "Oxygène (Z = 8) : électrons de valence ?",
+   "1s² 2s² 2p² : Z ?"
+  ]
+ },
+ {
+  "id": "flash-pc-2nde-3",
+  "type": "flash",
+  "niv": "2nde",
+  "mat": "pc",
+  "questions": [
+   "L’indice de l’eau ?",
+   "10 mL complétés à 100 mL : dilué… ?",
+   "10 kg sur la Lune : son poids ?"
+  ]
+ },
+ {
+  "id": "flash-pc-2nde-4",
+  "type": "flash",
+  "niv": "2nde",
+  "mat": "pc",
+  "questions": [
+   "Un son de 10 Hz ?",
+   "0,1 mol d’eau, à 18 g/mol ?",
+   "H₂O : doublets non liants ?"
+  ]
+ },
+ {
+  "id": "flash-pc-2nde-5",
+  "type": "flash",
+  "niv": "2nde",
+  "mat": "pc",
+  "questions": [
+   "Un gaz devient liquide ?",
+   "CH₄ + 2 O₂ → CO₂ + … ?",
+   "200 000 km/s dans un verre : l’indice ?"
+  ]
+ },
+ {
+  "id": "flash-pc-1re-1",
+  "type": "flash",
+  "niv": "1re",
+  "mat": "pc",
+  "questions": [
+   "Un réducteur, les électrons ?",
+   "0,1 mol/L et 0,5 L : n ?",
+   "Trajet horizontal : travail du poids ?"
+  ]
+ },
+ {
+  "id": "flash-pc-1re-2",
+  "type": "flash",
+  "niv": "1re",
+  "mat": "pc",
+  "questions": [
+   "T = 0,02 s : la fréquence ?",
+   "Le groupe –CHO ?",
+   "Cu²⁺ + 2 e⁻ → … ?"
+  ]
+ },
+ {
+  "id": "flash-pc-1re-3",
+  "type": "flash",
+  "niv": "1re",
+  "mat": "pc",
+  "questions": [
+   "La molécule polaire ?",
+   "E = 12 V, r = 1 Ω, I = 2 A : U ?",
+   "Objet très loin : image par la lentille ?"
+  ]
+ },
+ {
+  "id": "flash-pc-1re-4",
+  "type": "flash",
+  "niv": "1re",
+  "mat": "pc",
+  "questions": [
+   "L’unité du champ électrique ?",
+   "v = 340 m/s, f = 170 Hz : λ ?",
+   "Freinage : travail des frottements ?"
+  ]
+ },
+ {
+  "id": "flash-pc-1re-5",
+  "type": "flash",
+  "niv": "1re",
+  "mat": "pc",
+  "questions": [
+   "Une solution bleue absorbe surtout… ?",
+   "Grandissement −2 : l’image est… ?",
+   "1 000 kg à 10 m/s : énergie cinétique ?"
+  ]
+ },
+ {
+  "id": "flash-pc-terminale-1",
+  "type": "flash",
+  "niv": "Terminale",
+  "mat": "pc",
+  "questions": [
+   "De pH 2 à pH 3 : [H₃O⁺] ?",
+   "Demi-vie 8 jours : après 24 jours ?",
+   "a = 2 m/s², départ arrêté, t = 3 s : v ?"
+  ]
+ },
+ {
+  "id": "flash-pc-terminale-2",
+  "type": "flash",
+  "niv": "Terminale",
+  "mat": "pc",
+  "questions": [
+   "R = 1 kΩ, C = 1 µF : τ ?",
+   "Un Ka plus grand : un acide… ?",
+   "À l’équivalence d’un titrage ?"
+  ]
+ },
+ {
+  "id": "flash-pc-terminale-3",
+  "type": "flash",
+  "niv": "Terminale",
+  "mat": "pc",
+  "questions": [
+   "Le noyau d’hélium 4 ?",
+   "Intensité sonore × 10 : le niveau ?",
+   "Qr < K : la réaction va… ?"
+  ]
+ },
+ {
+  "id": "flash-pc-terminale-4",
+  "type": "flash",
+  "niv": "Terminale",
+  "mat": "pc",
+  "questions": [
+   "L’énergie d’un photon ?",
+   "Satellite plus haut : sa période ?",
+   "Lunette afocale : le grossissement ?"
+  ]
+ },
+ {
+  "id": "flash-pc-terminale-5",
+  "type": "flash",
+  "niv": "Terminale",
+  "mat": "pc",
+  "questions": [
+   "Désintégration α : A diminue de… ?",
+   "Ester + eau donne… ?",
+   "Projectile : vitesse horizontale ?"
+  ]
+ },
+ {
+  "id": "erreur-01",
+  "type": "erreur",
+  "niv": "4e",
+  "mat": "maths",
+  "questions": [
+   "3(x + 4) = 18"
+  ]
+ },
+ {
+  "id": "erreur-02",
+  "type": "erreur",
+  "niv": "3e",
+  "mat": "maths",
+  "questions": [
+   "Une baisse de 25 %, puis + 25 %, sur 40 €"
+  ]
+ },
+ {
+  "id": "erreur-03",
+  "type": "erreur",
+  "niv": "4e",
+  "mat": "pc",
+  "questions": [
+   "Vitesse : 100 km en 1 h 15"
+  ]
+ },
+ {
+  "id": "erreur-04",
+  "type": "erreur",
+  "niv": "3e",
+  "mat": "maths",
+  "questions": [
+   "Développer (x + 5)² − 25"
+  ]
+ },
+ {
+  "id": "erreur-05",
+  "type": "erreur",
+  "niv": "4e",
+  "mat": "maths",
+  "questions": [
+   "Angle droit entre 5 et 12 : hypoténuse h"
+  ]
+ },
+ {
+  "id": "erreur-06",
+  "type": "erreur",
+  "niv": "2nde",
+  "mat": "maths",
+  "questions": [
+   "Résoudre x² = 5x"
+  ]
+ },
+ {
+  "id": "erreur-07",
+  "type": "erreur",
+  "niv": "6e",
+  "mat": "maths",
+  "questions": [
+   "Durée totale : 3 h 40 + 1 h 30"
+  ]
+ },
+ {
+  "id": "erreur-08",
+  "type": "erreur",
+  "niv": "3e",
+  "mat": "pc",
+  "questions": [
+   "Le poids de 500 g sur Terre"
+  ]
+ },
+ {
+  "id": "erreur-09",
+  "type": "erreur",
+  "niv": "4e",
+  "mat": "maths",
+  "questions": [
+   "5x + 3 = 2x + 15"
+  ]
+ },
+ {
+  "id": "erreur-10",
+  "type": "erreur",
+  "niv": "1re",
+  "mat": "maths",
+  "questions": [
+   "x² + 2x + 5 = 0"
+  ]
+ },
+ {
+  "id": "erreur-11",
+  "type": "erreur",
+  "niv": "5e",
+  "mat": "maths",
+  "questions": [
+   "Calculer 2/3 + 1/6"
+  ]
+ },
+ {
+  "id": "erreur-12",
+  "type": "erreur",
+  "niv": "Terminale",
+  "mat": "maths",
+  "questions": [
+   "ln(x) + ln(2) = ln(6)"
+  ]
+ },
+ {
+  "id": "erreur-13",
+  "type": "erreur",
+  "niv": "4e",
+  "mat": "maths",
+  "questions": [
+   "Calculer −3 − (−5) × 2"
+  ]
+ },
+ {
+  "id": "erreur-14",
+  "type": "erreur",
+  "niv": "3e",
+  "mat": "pc",
+  "questions": [
+   "Énergie cinétique : 2 kg à 5 m/s"
+  ]
+ },
+ {
+  "id": "erreur-15",
+  "type": "erreur",
+  "niv": "2nde",
+  "mat": "maths",
+  "questions": [
+   "Résoudre −3x > 12"
+  ]
+ },
+ {
+  "id": "erreur-16",
+  "type": "erreur",
+  "niv": "6e",
+  "mat": "maths",
+  "questions": [
+   "Périmètre : rectangle de 6 cm sur 4 cm"
+  ]
+ },
+ {
+  "id": "erreur-17",
+  "type": "erreur",
+  "niv": "3e",
+  "mat": "maths",
+  "questions": [
+   "Calculer √25 + √144"
+  ]
+ },
+ {
+  "id": "erreur-18",
+  "type": "erreur",
+  "niv": "2nde",
+  "mat": "pc",
+  "questions": [
+   "Concentration : 5 g dans 200 mL"
+  ]
+ },
+ {
+  "id": "erreur-19",
+  "type": "erreur",
+  "niv": "4e",
+  "mat": "maths",
+  "questions": [
+   "−2x + 1 = 7"
+  ]
+ },
+ {
+  "id": "erreur-20",
+  "type": "erreur",
+  "niv": "1re",
+  "mat": "maths",
+  "questions": [
+   "x² − 3x − 4 = 0"
+  ]
+ },
+ {
+  "id": "erreur-21",
+  "type": "erreur",
+  "niv": "1re",
+  "mat": "pc",
+  "questions": [
+   "Énergie cinétique : 1 000 kg à 72 km/h"
+  ]
+ },
+ {
+  "id": "erreur-22",
+  "type": "erreur",
+  "niv": "2nde",
+  "mat": "maths",
+  "questions": [
+   "Développer (2x − 1)²"
+  ]
+ },
+ {
+  "id": "erreur-23",
+  "type": "erreur",
+  "niv": "Terminale",
+  "mat": "maths",
+  "questions": [
+   "Résoudre e²ˣ = 9"
+  ]
+ },
+ {
+  "id": "erreur-24",
+  "type": "erreur",
+  "niv": "1re",
+  "mat": "maths",
+  "questions": [
+   "La dérivée de (3x + 1)²"
+  ]
+ }
+]

@@ -57,7 +57,7 @@ const filtre = process.argv[2] || '';
       execFileSync('python3', ['-I', path.join(__dirname, 'mixer-son.py'), path.join(tmp, 'reperes.json'), wav, String(duree), ...(musique ? [musique] : [])]);
       const sortie = path.join(RACINE, nom + suffixe + '.mp4');
       execFileSync('ffmpeg', ['-y', '-loglevel', 'error', '-framerate', String(FPS), '-i', path.join(tmp, '%05d.jpg'), '-i', wav, '-t', String(duree), '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '44100',
-        '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '18', '-preset', 'medium', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', sortie]);
+        '-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', process.env.CRF || '18', '-preset', 'medium', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', sortie]);
       console.log('MP4 : ' + path.relative(process.cwd(), sortie) + ' (' + duree + ' s)');
     }
     // Couverture (image fixe pour la grille du profil) : l'instant donné par data-cover.

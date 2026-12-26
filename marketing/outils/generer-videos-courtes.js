@@ -140,3 +140,6 @@ fs.writeFileSync(path.join(__dirname, '../lancement/courtes.json'), JSON.stringi
 fs.writeFileSync(path.join(__dirname, '../lancement/series.json'), JSON.stringify(SERIES.map(([type, mat, qs], i) => { const r = qs.map((l) => rang(l[2])); return { nom: `serie-${String(i + 1).padStart(2, '0')}-${type}`, type, mat, niv: Math.max(...r) < 4 ? 'collège' : Math.min(...r) >= 3 ? 'lycée' : 'collège et lycée', classe: ['6e', '5e', '4e', '3e', '2nde', '1re', 'terminale'][Math.ceil(Math.max(...r))],
   q: qs.map((l) => (estVF(l) ? nu(l[3]).replace(/\.$/, '') : `${nu(l[3]).replace(/ \?$/, '')} : ${nu(l[4])} ou ${nu(l[5])}`)) }; }), null, 1));
 console.log(SERIES.length, 'séries ;', DUEL.length + ASTUCES.length + VF.length + PARENTS.length, 'vidéos courtes');
+
+// Réutilisé par generer-flash.js
+module.exports = { decor, logo, corpsQcm, sonDuel, html, nu, n2, ins };

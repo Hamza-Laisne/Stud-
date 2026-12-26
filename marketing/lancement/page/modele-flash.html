@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Nouvelles vidéos TikTok</title>
+<meta name="claude:search" content="Calendrier de vidéos TikTok, jour par jour et heure par heure : chaque quiz de maths ou de physique-chimie avec sa vidéo à enregistrer, sa légende à copier et une case à cocher. Page jaune, noire et blanche.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@800&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--j:#FFC531;--n:#0A0F1F;--g:#5b6070}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--n);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:800;line-height:1.1;margin:0;letter-spacing:-.02em}
+h1{font-size:clamp(32px,6vw,46px)}h2{font-size:26px}h3{font-size:18px}p{margin:0}
+.w{max-width:1100px;margin:0 auto;padding-inline:max(5vw,16px)}
+header{background:var(--j);border-bottom:3px solid var(--n);padding-block:26px}header .logo{width:140px;display:block;margin-bottom:18px}header p{margin-top:10px}
+section{padding-block:28px 6px}.g{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px;margin-top:16px}
+.c{display:grid;grid-template-columns:128px minmax(0,1fr);gap:14px;border:3px solid var(--n);border-radius:18px;padding:14px;box-shadow:5px 5px 0 var(--n)}
+.c.ok{box-shadow:none;opacity:.5}.c video{width:100%;aspect-ratio:9/16;object-fit:cover;border:2px solid var(--n);border-radius:12px;background:var(--j);display:block}
+.d{display:flex;flex-direction:column;gap:8px}.d b{font-size:15px}
+button{font:600 15px Inter,sans-serif;color:var(--n);background:#fff;border:2.5px solid var(--n);border-radius:12px;min-height:44px;padding:0 10px;cursor:pointer}button.p{background:var(--j)}
+button:focus-visible,input:focus-visible{outline:3px solid #2B4A9E;outline-offset:2px}
+label{display:flex;gap:8px;align-items:center;min-height:36px;font-weight:600;font-size:15px;cursor:pointer}input{width:22px;height:22px;accent-color:var(--n)}
+.x{grid-column:1/-1;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px;color:var(--g)}
+#dit{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--n);color:#fff;padding:12px 18px;border-radius:12px;font-weight:600;width:max-content;max-width:90vw}
+[hidden]{display:none!important}
+</style></head><body>
+<header><div class="w"><span class="logo">__LOGO__</span><h1>Nouvelles vidéos TikTok</h1><p>Enregistre la vidéo, copie la légende, publie, coche.</p><p><b id="nb"></b></p></div></header>
+<main class="w" id="jours"></main><div style="height:60px"></div><div id="dit" role="status" hidden></div>
+<script>{
+const D=__DATA__,CLE='studplus-flash-1',$=i=>document.getElementById(i),E=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k);return e};
+let fait={};try{fait=JSON.parse(localStorage.getItem(CLE))||{}}catch{}
+let min;const dit=t=>{$('dit').textContent=t;$('dit').hidden=false;clearTimeout(min);min=setTimeout(()=>$('dit').hidden=true,3500)};
+let dl=null;if(self.claude?.use)claude.use('downloads').then(d=>dl=d);
+const sauver=n=>async()=>{if(!dl)return dit('Ouvre la page sur claude.ai pour enregistrer.');dit('Préparation…');let b;try{const r=await fetch('m/'+n+'.mp4');if(!r.ok)throw 0;b=await r.blob()}catch{return dit('Vidéo non chargée. Réessaie.')}try{await dl.save({filename:n+'.mp4',data:b});dit('Enregistré.')}catch(e){if(e.code!=='declined')dit('Échec de l’enregistrement. Réessaie.')}};
+const copier=t=>async()=>{try{await navigator.clipboard.writeText(t);dit('Légende copiée.')}catch{dit('Copie refusée : sélectionne le texte à la main.')}};
+const T=D.flatMap(d=>d.i),compte=()=>$('nb').textContent=T.filter(i=>fait[i.n]).length+' publiées sur '+T.length;
+for(const d of D)$('jours').append(E('section',{},E('h2',{textContent:d.j}),E('div',{className:'g'},...d.i.map(i=>{
+const k=E('input',{type:'checkbox',id:'k-'+i.n,checked:!!fait[i.n]}),c=E('article',{className:'c'+(fait[i.n]?' ok':'')});
+k.onchange=()=>{fait[i.n]=k.checked;c.classList.toggle('ok',k.checked);try{localStorage.setItem(CLE,JSON.stringify(fait))}catch{}compte()};
+c.append(E('video',{src:'m/'+i.n+'.mp4',poster:'m/'+i.n+'.jpg',controls:true,preload:'none',playsInline:true}),E('div',{className:'d'},E('h3',{textContent:i.h}),E('b',{textContent:i.t}),E('button',{type:'button',className:'p',textContent:'Enregistrer',onclick:sauver(i.n)}),E('button',{type:'button',textContent:'Copier la légende',onclick:copier(i.x)}),E('label',{},k,'Publié')),E('p',{className:'x',textContent:i.x}));return c}))));
+compte()}</script></body></html>
