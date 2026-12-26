@@ -29,11 +29,11 @@ const D=__DATA__,CLE='studplus-flash-1',$=i=>document.getElementById(i),E=(t,p={
 let fait={};try{fait=JSON.parse(localStorage.getItem(CLE))||{}}catch{}
 let min;const dit=t=>{$('dit').textContent=t;$('dit').hidden=false;clearTimeout(min);min=setTimeout(()=>$('dit').hidden=true,3500)};
 let dl=null;if(self.claude?.use)claude.use('downloads').then(d=>dl=d);
-const sauver=n=>async()=>{if(!dl)return dit('Ouvre la page sur claude.ai pour enregistrer.');dit('Préparation…');let b;try{const r=await fetch('m/'+n+'.mp4');if(!r.ok)throw 0;b=await r.blob()}catch{return dit('Vidéo non chargée. Réessaie.')}try{await dl.save({filename:n+'.mp4',data:b});dit('Enregistré.')}catch(e){if(e.code!=='declined')dit('Échec de l’enregistrement. Réessaie.')}};
+const sauver=(n,f)=>async()=>{if(!dl)return dit('Ouvre la page sur claude.ai pour enregistrer.');dit('Préparation…');let b;try{const r=await fetch(f);if(!r.ok)throw 0;b=await r.blob()}catch{return dit('Vidéo non chargée. Réessaie.')}try{await dl.save({filename:n+'.mp4',data:b});dit('Enregistré.')}catch(e){if(e.code!=='declined')dit('Échec de l’enregistrement. Réessaie.')}};
 const copier=t=>async()=>{try{await navigator.clipboard.writeText(t);dit('Légende copiée.')}catch{dit('Copie refusée : sélectionne le texte à la main.')}};
 const T=D.flatMap(d=>d.i),compte=()=>$('nb').textContent=T.filter(i=>fait[i.n]).length+' publiées sur '+T.length;
 for(const d of D)$('jours').append(E('section',{},E('h2',{textContent:d.j}),E('div',{className:'g'},...d.i.map(i=>{
 const k=E('input',{type:'checkbox',id:'k-'+i.n,checked:!!fait[i.n]}),c=E('article',{className:'c'+(fait[i.n]?' ok':'')});
 k.onchange=()=>{fait[i.n]=k.checked;c.classList.toggle('ok',k.checked);try{localStorage.setItem(CLE,JSON.stringify(fait))}catch{}compte()};
-c.append(E('video',{src:'m/'+i.n+'.mp4',poster:'m/'+i.n+'.jpg',controls:true,preload:'none',playsInline:true}),E('div',{className:'d'},E('h3',{textContent:i.h}),E('b',{textContent:i.t}),E('button',{type:'button',className:'p',textContent:'Enregistrer',onclick:sauver(i.n)}),E('button',{type:'button',textContent:'Copier la légende',onclick:copier(i.x)}),E('label',{},k,'Publié')),E('p',{className:'x',textContent:i.x}));return c}))));
+c.append(E('video',{src:i.f,poster:i.c,controls:true,preload:'none',playsInline:true}),E('div',{className:'d'},E('h3',{textContent:i.h}),E('b',{textContent:i.t}),E('button',{type:'button',className:'p',textContent:'Enregistrer',onclick:sauver(i.n,i.f)}),E('button',{type:'button',textContent:'Copier la légende',onclick:copier(i.x)}),E('label',{},k,'Publié')),E('p',{className:'x',textContent:i.x}));return c}))));
 compte()}</script></body></html>

@@ -1,5 +1,5 @@
 """Page privée des vidéos flash et « Où est l'erreur ? » : ordre de publication, vidéo, légende. python3 page-flash.py <dossier de sortie>"""
-import json, os, re, shutil, sys, itertools
+import base64, io, json, os, re, shutil, sys, itertools
 from PIL import Image
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); O = sys.argv[1]; os.makedirs(O + '/m', exist_ok=True)
 L = json.load(open(f'{R}/lancement/flash.json'))
@@ -21,20 +21,19 @@ for i, v in enumerate(F):
 S += Er; assert len(S) == len(L) == len({v['id'] for v in S})
 H = {1: ['20 h 30'], 4: ['11 h', '14 h', '18 h', '20 h 30'], 5: ['10 h', '13 h', '16 h', '18 h', '20 h 30'], 8: ['9 h', '10 h 45', '12 h 30', '14 h 15', '16 h', '17 h 45', '19 h 30', '21 h']}
 J = [('Samedi 26 décembre', 1), ('Dimanche 27 décembre', 4), ('Lundi 28 décembre', 5), ('Mardi 29 décembre', 5), ('Mercredi 30 décembre', 5), ('Jeudi 31 décembre', 8)] + [(f'{j} {n} janvier', 8) for j, n in zip(itertools.cycle(['Vendredi', 'Samedi', 'Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi']), ['1er', *range(2, 16)])]
-D = []; it = iter(S); n = 0; manque = 0
+D = []; it = iter(S); n = 0
 for j, k in J:
     q = [v for v in itertools.islice(it, k)]
     if not q: break
     items = []
     for v, h in zip(q, H[k]):
         n += 1; nom = f"{n:02d}-{v['id']}"
-        for src, dst in ((f"{R}/videos/{v['id']}.mp4", f'{O}/m/{nom}.mp4'), (f"{R}/videos/{v['id']}-couverture.png", f'{O}/m/{nom}.jpg')):
-            if not os.path.exists(src): manque += 1; continue
-            shutil.copy(src, dst) if dst.endswith('mp4') else Image.open(src).convert('RGB').resize((432, 768)).save(dst, quality=82)
+        src = f"{R}/videos/{v['id']}"; shutil.copy(src + '.mp4', f'{O}/m/{n:02d}.mp4'); b = io.BytesIO()
+        Image.open(src + '-couverture.png').convert('RGB').resize((324, 576)).save(b, 'JPEG', quality=80)  # vignette dans la page : un seul fichier par vidéo à publier
         t = ('Maths' if v['mat'] == 'maths' else 'Physique-chimie') + ', ' + v['niv'].replace('Terminale', 'terminale')
-        items.append(dict(n=nom, h=h, t=('3 questions · ' if v['type'] == 'flash' else 'Où est l’erreur ? · ') + t, x=legende(v)))
+        items.append(dict(n=nom, f=f'm/{n:02d}.mp4', c='data:image/jpeg;base64,' + base64.b64encode(b.getvalue()).decode(), h=h, t=('3 questions · ' if v['type'] == 'flash' else 'Où est l’erreur ? · ') + t, x=legende(v)))
     D.append(dict(j=j, i=items))
 json.dump([dict(jour=d['j'], items=[dict(id=i['n'][3:], heure=i['h'], legende=i['x']) for i in d['i']]) for d in D], open(f'{R}/lancement/flash-calendrier.json', 'w'), ensure_ascii=False, indent=1)
 js = json.dumps(D, ensure_ascii=False, separators=(',', ':')).replace('<', '\\u003c')
 open(O + '/index.html', 'w').write(open(f'{R}/lancement/page/modele-flash.html').read().replace('__LOGO__', open(f'{R}/../brand/logo-stud-plus-sur-jaune.svg').read()).replace('__DATA__', js))
-print(n, 'vidéos', len(D), 'jours ; manquants', manque)
+print(n, 'vidéos', len(D), 'jours')
