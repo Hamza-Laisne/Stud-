@@ -23,6 +23,14 @@ const filtre = process.argv[2] || '';
     await page.goto('file://' + path.join(SRC, f), { waitUntil: 'networkidle' });
     await page.evaluate(() => document.fonts.ready);
     await page.waitForTimeout(400); // laisse les scripts d'ajustement finir
+    // Marge pour TikTok : sur un iPhone, la vidéo est agrandie et rognée d'environ 5 % de chaque côté.
+    // Le contenu est réduit à 90 % et décalé ; le fond et les signes ne bougent pas.
+    await page.evaluate(() => {
+      const d = document.createElement('div');
+      d.style.cssText = 'position:absolute;inset:0;transform-origin:0 0;transform:translate(40px,45px) scale(.9)';
+      [...document.body.children].filter((e) => !e.matches('.signes,script,style,link')).forEach((e) => d.append(e));
+      document.body.append(d);
+    });
     const duree = Number(await page.evaluate(() => document.body.dataset.duration || 10));
     const couv = Number(await page.evaluate(() => document.body.dataset.cover || 4));
     await page.evaluate(() => document.getAnimations().forEach((a) => a.pause()));
