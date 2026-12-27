@@ -100,3 +100,12 @@ exports.TRIOS = [
   [['√9 + √16 = 5', '√(9 + 16) = 5', '√25 = 5'], 0, '√9 + √16 = 7', '√9 = 3 et √16 = 4, donc 3 + 4 = 7.'],
 ]],
 ];
+
+// Vrai ou faux : [phrase, vrai ?, correction, pourquoi]
+exports.VRAIFAUX = [
+['Collège', [
+  ['−50 %, puis encore −50 % : c’est gratuit.', false, '40 € → 20 € → 10 €', 'La deuxième remise porte sur 20 €.'],
+  ['À 60 km/h, on fait 1 km par minute.', true, '60 km en 60 minutes', 'Donc 1 km chaque minute.'],
+  ['0,5 × 0,5, c’est plus grand que 0,5.', false, '0,5 × 0,5 = 0,25', 'La moitié d’une moitié, c’est un quart.'],
+]],
+];
