@@ -27,7 +27,7 @@ const accroche = (mat, niv, j) => `<style>@keyframes tampon{0%{transform:rotate(
 const rang = {}, liste = [];
 FLASH.forEach(([niv, qs], i) => {
   const maths = qs[0][0] === 'Maths', cle = (maths ? 'maths-' : 'pc-') + niv.toLowerCase(), v = rang[cle] = (rang[cle] || 0) + 1, nom = `flash-${cle}-${v}`;
-  const j = i % 2 === 0, R = 5.6, Q = 9.1, T = (k) => n2(A0 + k * Q), F = T(3), D = n2(F + 3.8);
+  const j = i % 2 === 1, R = 5.6, Q = 9.1, T = (k) => n2(A0 + k * Q), F = T(3), D = n2(F + 3.8);
   const L = qs.map(([mat, q, [bon, x, y], tit, ex, exe], k) => { const ok = PERM[(i * 5 + (i / 6 | 0)) % 6][k], ch = [x, y]; ch.splice(ok, 0, bon); return ['', mat, HTM[niv], q, ch, ok, tit, ex, exe]; });
   const pts = (k) => `<div class="pts">${[0, 1, 2].map((x) => `<i class="${x === k ? 'ici' : x < k ? 'fait' : ''}">${x + 1}</i>`).join('')}</div>`;
   const sons = [...L.flatMap((_, k) => [[n2(T(k) - .1), 'whoosh', .7, 1], ...sonVif(T(k), R, 5)]), [n2(F - .1), 'whoosh', .8, 1], [n2(F + .1), 'pop', .8, 1]];
