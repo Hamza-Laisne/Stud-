@@ -15,18 +15,23 @@ const vif = (h, o, R, n, y, fond) => h
   .replace(/animation:bar [\d.]+s [\d.]+s/, `animation:bar ${n}s ${n2(o + R - n)}s`)
   + `<div class="cpt" style="top:${y}px;animation:out .15s ${n2(o + R - .15)}s forwards">${Array.from({ length: n }, (_, k) => `<b style="animation:tape ${k ? 1 : n2(1 + R - n)}s ${n2(o + (k ? R - n + k : 0))}s forwards">${n - k}</b>`).join('')}</div>`;
 const sonVif = (o, R, n) => [...[.05, .21, .37].map((t, k) => [n2(o + t), 'pop', .7, 1 + k * .12]), ...Array.from({ length: n - 1 }, (_, k) => [n2(o + R - n + k + 1), 'tick', k === n - 2 ? 1.2 : .8, k === n - 2 ? 1.35 : 1]), [n2(o + R), 'ding', 1, 1], [n2(o + R + .7), 'pop', .7, 1]];
-const INTRO = { '6e': '6e', '5e': '5e', '4e': '4e', '3e': '3e', '2nde': '2nde', '1re': '1re', Terminale: 'tle' };
+// Accroche : « Contrôle surprise ! » seule à l'écran avec sa voix, puis la question et le minuteur en silence
+const A0 = 1.7;
+const accroche = (mat, niv, j) => `<style>@keyframes tampon{0%{transform:rotate(-5deg) scale(1.25)}28%{transform:rotate(-5deg) scale(.96)}45%{transform:rotate(-5deg) scale(1.02)}60%,100%{transform:rotate(-5deg)}}@keyframes sec{0%,100%{transform:none}20%,60%{transform:translateX(-14px)}40%,80%{transform:translateX(14px)}}
+.cs{position:absolute;left:70px;top:640px;width:900px;animation:sec .35s .18s linear both}.cs>div{animation:tampon .6s both;background:${j ? '#fff' : '#FFC531'};color:#0A0F1F;border:8px solid #0A0F1F;border-radius:38px;box-shadow:16px 16px 0 #0A0F1F;padding:54px 30px 62px;text-align:center;font:800 158px/.98 var(--font-display);letter-spacing:-.045em}.cs span{display:block}.csn{position:absolute;left:0;right:0;top:1140px;text-align:center;font:800 76px/1 var(--font-display);letter-spacing:-.02em;animation:up .3s .45s both}</style>
+<section style="animation:out .12s ${n2(A0 - .12)}s forwards"><div class="cs"><div><span>Contrôle</span><span>surprise&nbsp;!</span></div></div><p class="csn">${mat}, ${niv}</p></section>`;
 const rang = {}, liste = [];
 FLASH.forEach(([niv, qs], i) => {
   const maths = qs[0][0] === 'Maths', cle = (maths ? 'maths-' : 'pc-') + niv.toLowerCase(), v = rang[cle] = (rang[cle] || 0) + 1, nom = `flash-${cle}-${v}`;
-  const j = i % 2 === 0, R = 5.6, Q = 9.1, F = n2(3 * Q), D = n2(F + 3.8);
+  const j = i % 2 === 0, R = 5.6, Q = 9.1, T = (k) => n2(A0 + k * Q), F = T(3), D = n2(F + 3.8);
   const L = qs.map(([mat, q, [bon, x, y], tit, ex, exe], k) => { const ok = PERM[(i * 5 + (i / 6 | 0)) % 6][k], ch = [x, y]; ch.splice(ok, 0, bon); return ['', mat, HTM[niv], q, ch, ok, tit, ex, exe]; });
   const pts = (k) => `<div class="pts">${[0, 1, 2].map((x) => `<i class="${x === k ? 'ici' : x < k ? 'fait' : ''}">${x + 1}</i>`).join('')}</div>`;
-  const sons = [...L.flatMap((_, k) => [...(k ? [[n2(k * Q - .1), 'whoosh', .7, 1]] : []), ...sonVif(k * Q, R, 5)]), [n2(F - .1), 'whoosh', .8, 1], [n2(F + .1), 'pop', .8, 1]];
-  html(nom, `Flash · ${nom}`, D, 1, sons, j, `${VIF}${decor(i, !maths, j)}${logo(j)}
-${L.map((l, k) => `<section style="animation:${k ? `inn .2s ${n2(k * Q)}s both,` : ''}out .15s ${n2((k + 1) * Q - .15)}s forwards">${pts(k)}${vif(corpsQcm(l, k * Q, R), k * Q, R, 5, 1370, { k: 0 })}</section>`).join('\n')}
+  const sons = [[.02, 'pop', 1, .8], ...L.flatMap((_, k) => [[n2(T(k) - .1), 'whoosh', .7, 1], ...sonVif(T(k), R, 5)]), [n2(F - .1), 'whoosh', .8, 1], [n2(F + .1), 'pop', .8, 1]];
+  html(nom, `Flash · ${nom}`, D, .7, sons, j, `${VIF}${decor(i, !maths, j)}${logo(j)}
+${accroche(maths ? 'Maths' : 'Physique-chimie', niv === 'Terminale' ? 'terminale' : HTM[niv], j)}
+${L.map((l, k) => `<section style="animation:inn .15s ${T(k)}s both,out .15s ${n2(T(k + 1) - .15)}s forwards">${pts(k)}${vif(corpsQcm(l, T(k), R), T(k), R, 5, 1370, { k: 0 })}</section>`).join('\n')}
 <p class="a in" style="top:640px"><span style="animation:up .3s ${n2(F + .05)}s both">Alors,</span><span style="animation:up .3s ${n2(F + .3)}s both"><em>3 sur 3&nbsp;?</em></span><span style="animation:up .3s ${n2(F + 1.5)}s both;font-size:64px;letter-spacing:-.02em;margin-top:44px;white-space:nowrap">Ton score en commentaire.</span></p>`, '',
-  [[`../audio/voix-intro-${INTRO[niv]}.mp3`, .1], ...L.map((l, k) => voix(l[5], k * Q + R + .3)), ['../audio/voix-fin-a.mp3', n2(F + .3)]]);
+  [['../audio/voix-controle-surprise.mp3', .12], ...L.map((l, k) => voix(l[5], T(k) + R + .3)), ['../audio/voix-fin-a.mp3', n2(F + .3)]]);
   liste.push({ id: nom, type: 'flash', niv, mat: maths ? 'maths' : 'pc', questions: L.map((l) => `${nu(l[3])}`) });
 });
 const cssE = `<style>@keyframes err{to{background:#FF8A7E}}.en{position:absolute;left:80px;top:712px;width:880px;font:700 58px/1.1 var(--font-body);letter-spacing:-.02em;white-space:nowrap}.er .dch{min-height:140px;padding:12px 34px;font-size:84px}</style>
