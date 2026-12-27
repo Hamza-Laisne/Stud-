@@ -16,7 +16,7 @@ const vif = (h, o, R, n, y, fond) => h
   + `<div class="cpt" style="top:${y}px;animation:out .15s ${n2(o + R - .15)}s forwards">${Array.from({ length: n }, (_, k) => `<b style="animation:tape ${k ? 1 : n2(1 + R - n)}s ${n2(o + (k ? R - n + k : 0))}s forwards">${n - k}</b>`).join('')}</div>`;
 const sonVif = (o, R, n) => [...[.05, .21, .37].map((t, k) => [n2(o + t), 'pop', .7, 1 + k * .12]), ...Array.from({ length: n - 1 }, (_, k) => [n2(o + R - n + k + 1), 'tick', k === n - 2 ? 1.2 : .8, k === n - 2 ? 1.35 : 1]), [n2(o + R), 'ding', 1, 1], [n2(o + R + .7), 'pop', .7, 1]];
 // Accroche : « Contrôle surprise ! » seule à l'écran avec sa voix, puis la question et le minuteur en silence
-const A0 = 1.7;
+const A0 = +(process.env.A0 || 1.7), VOIX = process.env.VOIX || 'voix-controle-surprise';
 const accroche = (mat, niv, j) => `<style>@keyframes tampon{0%{transform:rotate(-5deg) scale(1.25)}28%{transform:rotate(-5deg) scale(.96)}45%{transform:rotate(-5deg) scale(1.02)}60%,100%{transform:rotate(-5deg)}}@keyframes sec{0%,100%{transform:none}20%,60%{transform:translateX(-14px)}40%,80%{transform:translateX(14px)}}
 .cs{position:absolute;left:70px;top:640px;width:900px;animation:sec .35s .18s linear both}.cs>div{animation:tampon .6s both;background:${j ? '#fff' : '#FFC531'};color:#0A0F1F;border:8px solid #0A0F1F;border-radius:38px;box-shadow:16px 16px 0 #0A0F1F;padding:54px 30px 62px;text-align:center;font:800 158px/.98 var(--font-display);letter-spacing:-.045em}.cs span{display:block}.csn{position:absolute;left:0;right:0;top:1140px;text-align:center;font:800 76px/1 var(--font-display);letter-spacing:-.02em;animation:up .3s .45s both}</style>
 <section style="animation:out .12s ${n2(A0 - .12)}s forwards"><div class="cs"><div><span>Contrôle</span><span>surprise&nbsp;!</span></div></div><p class="csn">${mat}, ${niv}</p></section>`;
@@ -31,7 +31,7 @@ FLASH.forEach(([niv, qs], i) => {
 ${accroche(maths ? 'Maths' : 'Physique-chimie', niv === 'Terminale' ? 'terminale' : HTM[niv], j)}
 ${L.map((l, k) => `<section style="animation:inn .15s ${T(k)}s both,out .15s ${n2(T(k + 1) - .15)}s forwards">${pts(k)}${vif(corpsQcm(l, T(k), R), T(k), R, 5, 1370, { k: 0 })}</section>`).join('\n')}
 <p class="a in" style="top:640px"><span style="animation:up .3s ${n2(F + .05)}s both">Alors,</span><span style="animation:up .3s ${n2(F + .3)}s both"><em>3 sur 3&nbsp;?</em></span><span style="animation:up .3s ${n2(F + 1.5)}s both;font-size:64px;letter-spacing:-.02em;margin-top:44px;white-space:nowrap">Ton score en commentaire.</span></p>`, '',
-  [['../audio/voix-controle-surprise.mp3', .12], ...L.map((l, k) => voix(l[5], T(k) + R + .3)), ['../audio/voix-fin-a.mp3', n2(F + .3)]]);
+  [[`../audio/${VOIX}.mp3`, .06], ...L.map((l, k) => voix(l[5], T(k) + R + .3)), ['../audio/voix-fin-a.mp3', n2(F + .3)]]);
   liste.push({ id: nom, type: 'flash', niv, mat: maths ? 'maths' : 'pc', questions: L.map((l) => `${nu(l[3])}`) });
 });
 const cssE = `<style>@keyframes err{to{background:#FF8A7E}}.en{position:absolute;left:80px;top:712px;width:880px;font:700 58px/1.1 var(--font-body);letter-spacing:-.02em;white-space:nowrap}.er .dch{min-height:140px;padding:12px 34px;font-size:84px}</style>
