@@ -8,7 +8,7 @@ def legende(v):
     n = v['niv']; niv = 'niveau ' + (n if n != 'Terminale' else 'terminale'); m = 'maths' if v['mat'] == 'maths' else 'physique-chimie'
     fin = '#brevet' if n == '3e' else '#college' if n in ('6e', '5e', '4e') else '#bac' if n == 'Terminale' else '#lycee'
     tags = f"{'#maths' if v['mat'] == 'maths' else '#physiquechimie'} {TAG[n]} #quiz {fin}"
-    if v['type'] == 'flash': return f"3 questions de {m}, {niv}. Tu fais 3 sur 3\u00a0? 👇\nDis ton score en commentaire.\n\n{tags}"
+    if v['type'] == 'flash': return f"Contrôle surprise\u00a0! 3 questions de {m}, {niv} 👇\nDis ta note sur 3 en commentaire.\n\n{tags}"
     return f"Une ligne est fausse. Tu la trouves\u00a0? 👇\nA, B ou C : réponds en commentaire.\n\n{tags}"
 # Ordre : les niveaux les plus demandés d'abord, maths et physique alternées, une « erreur » toutes les trois ou quatre vidéos
 N = [('maths', '3e'), ('pc', '2nde'), ('maths', '4e'), ('maths', '2nde'), ('pc', '3e'), ('maths', '1re'), ('maths', '5e'), ('pc', '4e'), ('maths', 'Terminale'), ('pc', '1re'), ('maths', '6e'), ('pc', 'Terminale')]
@@ -18,9 +18,9 @@ for i, v in enumerate(F):
     S.append(v)
     if i * NE // len(F) != (i + 1) * NE // len(F):
         e = next((x for x in Er if x['niv'] != v['niv']), Er[0]); Er.remove(e); S.append(e)
-S += Er; assert len(S) == len(L) == len({v['id'] for v in S})
-H = {1: ['20 h 30'], 4: ['11 h', '14 h', '18 h', '20 h 30'], 5: ['10 h', '13 h', '16 h', '18 h', '20 h 30'], 8: ['9 h', '10 h 45', '12 h 30', '14 h 15', '16 h', '17 h 45', '19 h 30', '21 h']}
-J = [('Samedi 26 décembre', 1), ('Dimanche 27 décembre', 4), ('Lundi 28 décembre', 5), ('Mardi 29 décembre', 5), ('Mercredi 30 décembre', 5), ('Jeudi 31 décembre', 8)] + [(f'{j} {n} janvier', 8) for j, n in zip(itertools.cycle(['Vendredi', 'Samedi', 'Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi']), ['1er', *range(2, 16)])]
+S += Er; q4 = next(v for v in S if v['id'] == 'flash-maths-4e-1'); S.remove(q4); S.insert(1, q4); assert len(S) == len(L) == len({v['id'] for v in S})
+H = {2: ['11 h 30', '18 h'], 5: ['10 h', '13 h', '16 h', '18 h', '20 h 30'], 8: ['9 h', '10 h 45', '12 h 30', '14 h 15', '16 h', '17 h 45', '19 h 30', '21 h']}
+J = [('Dimanche 27 décembre', 2), ('Lundi 28 décembre', 5), ('Mardi 29 décembre', 5), ('Mercredi 30 décembre', 5), ('Jeudi 31 décembre', 8)] + [(f'{j} {n} janvier', 8) for j, n in zip(itertools.cycle(['Vendredi', 'Samedi', 'Dimanche', 'Lundi', 'Mardi', 'Mercredi', 'Jeudi']), ['1er', *range(2, 16)])]
 D = []; it = iter(S); n = 0
 for j, k in J:
     q = [v for v in itertools.islice(it, k)]
