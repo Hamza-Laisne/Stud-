@@ -49,7 +49,7 @@ ERREURS.forEach(([niv, mat, enonce, li, ko, tit, ex, exe], i) => {
 <div class="a duel trois er" style="top:810px">${li.map((t, k) => `<div class="dch" style="animation:${k === ko ? 'err' : 'mal'} .35s ${R}s both"><i>${'ABC'[k]}</i><span>${ins(t)}</span></div>`).join('')}</div>
 <div class="t" style="top:1345px;animation:out .15s ${n2(R - .15)}s forwards"><i style="animation:bar 7s ${n2(AE + .6)}s linear forwards"></i></div>
 <div class="a car cd" style="top:1330px;animation:up .4s ${n2(R + .7)}s both"><b>${ins(tit)}</b><p>${ins(ex)}</p><p>${ins(exe)}</p></div>`, AE, 7.6, 7, 1410, { k: 0 }) + '</section>';
-  html(nom, `Où est l'erreur · ${nom}`, D, 1.2, [[.02, 'whoosh', .7, 1], [.55, 'pop', .6, .9], [n2(AE - .1), 'whoosh', .7, 1], ...sonVif(AE, 7.6, 7)], j, `${decor(i + 2, mat !== 'Maths', j)}${logo(j)}${corps}`, '', [[`../audio/${process.env.VE || 'voix-erreur-curieux'}.mp3`, .06], voix(ko, R + .3)]);
+  html(nom, `Où est l'erreur · ${nom}`, D, 1.2, [[.02, 'whoosh', .7, 1], [.55, 'pop', .6, .9], [n2(AE - .1), 'whoosh', .7, 1], ...sonVif(AE, 7.6, 7)], j, `${decor(i + 2, mat !== 'Maths', j)}${logo(j)}${corps}`, '', [[`../audio/${process.env.VE || 'voix-erreur-legere'}.mp3`, .06], voix(ko, R + .3)]);
   liste.push({ id: nom, type: 'erreur', niv, mat: mat === 'Maths' ? 'maths' : 'pc', questions: [nu(enonce)] });
 });
 fs.writeFileSync(path.join(__dirname, '../lancement/flash.json'), JSON.stringify(liste, null, 1));
