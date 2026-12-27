@@ -103,9 +103,54 @@ exports.TRIOS = [
 
 // Vrai ou faux : [phrase, vrai ?, correction, pourquoi]
 exports.VRAIFAUX = [
-['Collège', [
+[M, 'Collège', [
   ['−50 %, puis encore −50 % : c’est gratuit.', false, '40 € → 20 € → 10 €', 'La deuxième remise porte sur 20 €.'],
   ['À 60 km/h, on fait 1 km par minute.', true, '60 km en 60 minutes', 'Donc 1 km chaque minute.'],
   ['0,5 × 0,5, c’est plus grand que 0,5.', false, '0,5 × 0,5 = 0,25', 'La moitié d’une moitié, c’est un quart.'],
+]],
+[M, 'Collège', [
+  ['16 % de 25, c’est pareil que 25 % de 16.', true, 'Les deux font 4.', '25 % de 16, c’est 16 ÷ 4.'],
+  ['3 articles pour le prix de 2, c’est −50 %.', false, 'Environ −33 %', 'Un article offert sur trois.'],
+  ['Un prix qui double, c’est +200 %.', false, 'C’est +100 %.', '20 € → 40 € : on ajoute 20 €.'],
+]],
+[M, 'Collège', [
+  ['0,1 heure, c’est 10 minutes.', false, '0,1 h = 6 min', '60 × 0,1 = 6.'],
+  ['5 minutes, c’est 25 % de 20 minutes.', true, '20 ÷ 4 = 5', '25 %, c’est un quart.'],
+  ['Un million de secondes, c’est plus d’un an.', false, 'Environ 12 jours', 'Une journée dure 86 400 secondes.'],
+]],
+[M, 'Collège', [
+  ['0,12 est plus grand que 0,9.', false, '0,9 = 0,90', '90 centièmes, c’est plus que 12.'],
+  ['1 est un nombre premier.', false, '1 n’est pas premier.', 'Il a un seul diviseur. Il en faut deux.'],
+  ['−8 est plus petit que −3.', true, '−8 est plus petit.', '−8 °C, c’est plus froid que −3 °C.'],
+]],
+[M, 'Collège', [
+  ['Un carré est aussi un rectangle.', true, 'Il a 4 angles droits.', 'C’est tout ce qu’on lui demande.'],
+  ['Un triangle peut avoir deux angles droits.', false, '90° + 90° = 180°', 'Il ne reste rien pour le 3<sup>e</sup> angle.'],
+  ['On peut tracer un triangle de 2 cm, 3 cm et 6 cm.', false, '2 + 3 = 5, moins que 6', 'Les deux petits côtés ne se touchent pas.'],
+]],
+[M, 'Collège', [
+  ['Un tiers, c’est plus petit qu’un quart.', false, 'Un tiers est plus grand.', 'On partage en 3 au lieu de 4.'],
+  ['Trois quarts d’heure, c’est 45 minutes.', true, '3 × 15 min = 45 min', 'Un quart d’heure, c’est 15 min.'],
+  ['Diviser par 0,5, c’est multiplier par 2.', true, '6 ÷ 0,5 = 12', 'Il y a 12 moitiés dans 6.'],
+]],
+[M, 'Collège', [
+  ['Avec un dé, le 6 est plus dur à faire que le 1.', false, '1 chance sur 6', 'C’est pareil pour chaque face.'],
+  ['En 10 lancers, on a toujours 5 fois pile.', false, 'Pas toujours', '5, c’est le plus probable, pas garanti.'],
+  ['Faire pile deux fois de suite : 1 chance sur 4.', true, '0,5 × 0,5 = 0,25', 'Un quart, donc 1 chance sur 4.'],
+]],
+[P, 'Collège', [
+  ['La Lune fabrique sa propre lumière.', false, 'Elle renvoie celle du Soleil.', 'Le Soleil l’éclaire, comme la Terre.'],
+  ['Le Soleil est une étoile.', true, 'L’étoile la plus proche', 'Toutes les autres sont bien plus loin.'],
+  ['En juillet, la Terre est au plus près du Soleil.', false, 'C’est en janvier.', 'L’été vient de l’inclinaison de la Terre.'],
+]],
+[P, 'Collège', [
+  ['En haut d’une montagne, l’eau bout avant 100 °C.', true, 'Environ 85 °C au mont Blanc', 'Là-haut, la pression est plus faible.'],
+  ['Quand un glaçon fond, sa masse diminue.', false, 'La masse ne change pas.', '20 g de glace donnent 20 g d’eau.'],
+  ['La glace flotte car elle est moins dense que l’eau.', true, '0,92 g/cm³ contre 1 g/cm³', 'L’eau prend plus de place en gelant.'],
+]],
+[P, 'Collège', [
+  ['1 kg de plumes est plus léger qu’1 kg de plomb.', false, '1 kg = 1 kg', 'Les plumes prennent juste plus de place.'],
+  ['La Terre fait le tour du Soleil en 24 heures.', false, 'En 365 jours environ', '24 h, c’est un tour sur elle-même.'],
+  ['L’eau salée conduit mieux le courant que l’eau pure.', true, 'Le sel aide le courant.', 'Il apporte des ions dans l’eau.'],
 ]],
 ];
