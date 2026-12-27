@@ -91,3 +91,12 @@ exports.ERREURS = [
 ['Terminale', M, `Résoudre e${s('2x')} = 9`, ['2x = ln(9)', 'ln(9) = 2 ln(3)', 'x = 2 ln(3)'], 2, '2x = 2 ln(3), donc x = ln(3)', 'Il faut encore diviser par 2.', 'x ≈ 1,1.'],
 ['1re', M, `La dérivée de (3x + 1)${s(2)}`, [`= 9x${s(2)} + 6x + 1`, 'Dérivée : 18x + 6', 'Donc 2(3x + 1)'], 2, '18x + 6 = 6(3x + 1)', 'Il ne faut pas oublier × 3.', '2(3x + 1) = 6x + 2.'],
 ];
+
+// Trois manches : [trois égalités, place de la fausse, correction, pourquoi]
+exports.TRIOS = [
+['3e', M, [
+  [['2 × 0,3 = 0,6', '0,2 × 0,3 = 0,6', '0,2 × 3 = 0,6'], 1, '0,2 × 0,3 = 0,06', 'Des dixièmes × des dixièmes : centièmes.'],
+  [[`(−3)${s(2)} = 9`, `3${s(2)} = 9`, `−3${s(2)} = 9`], 2, `−3${s(2)} = −9`, 'Sans parenthèses, seul 3 est au carré.'],
+  [['√9 + √16 = 5', '√(9 + 16) = 5', '√25 = 5'], 0, '√9 + √16 = 7', '√9 = 3 et √16 = 4, donc 3 + 4 = 7.'],
+]],
+];

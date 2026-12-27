@@ -52,5 +52,20 @@ ERREURS.forEach(([niv, mat, enonce, li, ko, tit, ex, exe], i) => {
   html(nom, `Où est l'erreur · ${nom}`, D, 1.2, [[.02, 'whoosh', .7, 1], [.55, 'pop', .6, .9], [n2(AE - .1), 'whoosh', .7, 1], ...sonVif(AE, 7.6, 7)], j, `${decor(i + 2, mat !== 'Maths', j)}${logo(j)}${corps}`, '', [[`../audio/${process.env.VE || 'voix-erreur-legere'}.mp3`, .06], voix(ko, R + .3)]);
   liste.push({ id: nom, type: 'erreur', niv, mat: mat === 'Maths' ? 'maths' : 'pc', questions: [nu(enonce)] });
 });
+// « Où est l'erreur ? » en 3 manches : trois calculs presque identiques, un seul est faux
+const { TRIOS } = require('./flash-questions');
+TRIOS.forEach(([niv, mat, manches], i) => {
+  const nom = `trio-${niv.toLowerCase()}-${i + 1}`, j = i % 2 === 0, N = [4, 5, 5], T = [AE];
+  N.forEach((n, k) => T.push(n2(T[k] + n + 3.1)));
+  const D = n2(T[3] + .3), R = (k) => n2(N[k] + .5);
+  const css = `<style>@keyframes err{to{background:#FF8A7E}}.er .dch{min-height:160px;padding:14px 38px;font-size:88px;white-space:nowrap}</style>`;
+  const pts = (k) => `<div class="pts">${[0, 1, 2].map((x) => `<i class="${x === k ? 'ici' : x < k ? 'fait' : ''}">${x + 1}</i>`).join('')}</div>`;
+  const vue = ([li, ko, tit, ex], k) => `<section style="animation:inn .15s ${T[k]}s both${k < 2 ? `,out .15s ${n2(T[k + 1] - .15)}s forwards` : ''}">${pts(k)}` + vif(`<span class="niv">${mat} · ${HTM[niv]}</span><p class="a qd" style="top:585px">Laquelle est fausse&nbsp;?</p>
+<div class="a duel trois er" style="top:720px">${li.map((l, x) => `<div class="dch" style="animation:${x === ko ? 'err' : 'mal'} .35s ${n2(T[k] + R(k))}s both"><i>${'ABC'[x]}</i><span>${ins(l)}</span></div>`).join('')}</div>
+<div class="t" style="top:1320px;animation:out .15s ${n2(T[k] + R(k) - .15)}s forwards"><i style="animation:bar 5s 1s linear forwards"></i></div>
+<div class="a car cd" style="top:1310px;animation:up .3s ${n2(T[k] + R(k) + .4)}s both"><b>${ins(tit)}</b><p>${ins(ex)}</p></div>`, T[k], R(k), N[k], 1385, { k: 0 }) + '</section>';
+  const sons = [[.02, 'whoosh', .7, 1], [.55, 'pop', .6, .9], ...N.flatMap((n, k) => [[n2(T[k] - .1), 'whoosh', .7, 1], ...sonVif(T[k], R(k), n)])];
+  html(nom, `Où est l'erreur · ${nom}`, D, 1.2, sons, j, `${VIF}${css}${decor(i + 2, mat !== 'Maths', j)}${logo(j)}${accrocheE(mat, niv, j)}${manches.map(vue).join('\n')}`, '', [[`../audio/${process.env.VE || 'voix-erreur-legere'}.mp3`, .06], ...manches.map((m, k) => voix(m[1], T[k] + R(k) + .2))]);
+});
 fs.writeFileSync(path.join(__dirname, '../lancement/flash.json'), JSON.stringify(liste, null, 1));
 console.log(liste.length, 'vidéos');
