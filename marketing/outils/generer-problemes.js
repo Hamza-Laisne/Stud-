@@ -58,6 +58,7 @@ page('pizza', { fond: '#fff', qf: 6.32, rf: 34.56, couv: 6.2, titre: 'Même prix
 // — Vélo
 const roue = (x) => `<circle cx="${x}" cy="126" r="36" fill="#fff"/><path d="M${x} 94V158M${x - 32} 126H${x + 32}" stroke-width="4" style="transform-origin:${x}px 126px;ROUE"/>`;
 const velo = (r) => `<svg viewBox="0 0 200 170" width="200" height="170" fill="none" stroke="${N}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">${(roue(42) + roue(158)).replace(/ROUE/g, r)}<path d="M42 126L74 74H132L96 126ZM74 74L96 126M66 62H86M158 126L126 60H146"/><path d="M76 60L104 22L132 58" stroke="#1e4bff" stroke-width="18"/><path d="M78 60L112 88L96 122" stroke-width="13"/><circle cx="116" cy="4" r="16" fill="${RO}"/></svg>`;
+const heures = (W) => ({ a1: W(10.3), h: (W(14.35) - W(10.3)) / 3, d1: W(15.4) });
 // Fin du vélo : la réponse en grand, le cycliste qui roule, la question pour les commentaires.
 const finVelo = (F) => `<div class="z" style="left:-120px;top:-120px;width:1320px;height:2160px;overflow:hidden;background:${J};${kf([[0, 'transform:translateX(1400px)'], [F, 'transform:translateX(1400px)'], [F + .45, 'transform:translateX(0)']])}"><div style="position:absolute;left:120px;top:120px;width:1080px;height:1920px">`
   + `<img class="logo" src="../../../brand/logo-stud-plus-sur-jaune.svg" alt="Stud+">` + el(60, 400, '15 km/h', { t: F + .4, c: 'g c', w: 960, s: 'font-size:225px' })
@@ -66,14 +67,16 @@ const finVelo = (F) => `<div class="z" style="left:-120px;top:-120px;width:1320p
   + el(60, 1230, 'T’avais dit combien&nbsp;?', { t: F + .9, c: 'g c', w: 960, s: 'font-size:88px' }) + el(60, 1385, '<span class="p" style="display:inline-block;font-size:60px">Dis-le en commentaire</span>', { t: F + 2, c: 'c', w: 960 }) + '</div></div>';
 page('velo', { fin: { t: 35.78, h: finVelo }, fond: J, qf: 7.36, rf: 29.84, couv: 6.5, titre: 'Ta vitesse moyenne,<br>c’est combien&nbsp;?',
   extra: `.b{border:6px solid ${N};width:225px;height:112px;display:grid;place-items:center;font-size:46px;position:relative;overflow:hidden}.b i{position:absolute;inset:0;transform-origin:0 0}.b b{position:relative}.e.b{position:absolute}`,
-  sons: (W, Q) => [[Q(1.5)], [Q(4.4)], [W(.35)], [W(1.1), 'whoosh', .6], [W(1.95)], [W(2.6), 'ding', .8], [W(5)], [W(6.5)], [W(8.1)], [W(11.7)], [W(13.6)], [W(14.2)], [W(16.6)], [W(18.2)], [W(21)], [W(24)], [W(27.6), 'ding', .8]],
+  sons: (W, Q) => [[Q(1.5)], [Q(4.4)], [W(.35)], [W(1.1), 'whoosh', .6], [W(1.95)], [W(2.6), 'ding', .8], [W(5)], [W(6.5)], [W(8.1)], ...[1, 2, 3].map((i) => [heures(W).a1 + i * heures(W).h]), [heures(W).d1 + heures(W).h], [W(18.2)], [W(21)], [W(24)], [W(27.6), 'ding', .8]],
   corps: (W, Q, R) => {
     const u = (a) => T(80 + 250 * a, 791 - 157 * a, 1, 1, -32), v = (a) => T(500 + 300 * a, 622 + 188 * a, 1, 1, 32), sommet = T(420, 592);
-    const a1 = W(10.6), a2 = W(11.95), a3 = W(12.6), a4 = W(14.35), d1 = W(14.7), d2 = W(16.9);
-    const pos = kf([[0, u(0), 'linear'], [.7, u(0), 'linear'], [3.5, u(1), 'linear'], [3.9, sommet, 'linear'], [4.2, v(0), 'cubic-bezier(.4,0,.9,.8)'], [5.2, v(1)], [W(7.4), v(1)], [W(7.4) + .3, v(1).replace('opacity:1', 'opacity:0'), 'steps(1)'], [W(8), u(0).replace('opacity:1', 'opacity:0')], [W(8) + .4, u(0)], [a1, u(0), 'linear'], [a2, u(.36), 'linear'], [a3, u(.36), 'linear'], [a4 - .2, u(1), 'linear'], [a4, sommet, 'linear'], [d1, sommet, 'linear'], [d1 + .3, v(0), 'linear'], [d2, v(1)]]);
-    const rr = (g) => `transform:rotate(${g}deg)`, r = kf([[0, rr(0), 'linear'], [.7, rr(0), 'linear'], [4.2, rr(620), 'linear'], [5.2, rr(1240), 'linear'], [a1, rr(1240), 'linear'], [a2, rr(1500), 'linear'], [a3, rr(1500), 'linear'], [a4, rr(1960), 'linear'], [d1, rr(1960), 'linear'], [d2, rr(2700), 'linear']]);
-    const plein = (t, t2, c) => `<i style="background:${c};animation:pl ${(t2 - t).toFixed(2)}s ${t.toFixed(2)}s linear both"></i>`, t3 = (a4 - a3) / 2;
-    const blocs = [[a1, a2, '#fff'], [a3, a3 + t3, '#fff'], [a3 + t3, a4, '#fff'], [d1, d2, '#8fb4ff']].map(([t, t2, c], i) => el(60 + i * 219, 1080, `${plein(t, t2, c)}<b style="animation:in .3s ${(t2 - .1).toFixed(2)}s both">1 h</b>`, { t: W(9.6) + i * .08, c: 'b' })).join('');
+    // Allure constante : 1 h dure toujours h secondes ; la montée (3 h) et la descente (1 h) sont donc à l'échelle.
+    const { a1, h, d1 } = heures(W), a4 = a1 + 3 * h, d2 = d1 + h, lin = 'linear', vide = (s) => s.replace('opacity:1', 'opacity:0');
+    const trajet = (t0, t1, t2, t3) => [[t0, u(0), lin], [t0 + .75 * (t1 - t0), u(1), lin], [t1, sommet, lin], [t2, sommet, lin], [t2 + .19 * (t3 - t2), v(0), lin], [t3, v(1), lin]];
+    const pos = kf([[0, u(0), lin], ...trajet(.7, 3.6, 3.6, 4.57), [W(7.4), v(1)], [W(7.4) + .3, vide(v(1)), 'steps(1)'], [W(8), vide(u(0))], [W(8) + .4, u(0), lin], ...trajet(a1, a4, d1, d2)]);
+    const rr = (g) => `transform:rotate(${g}deg)`, r = kf([[0, rr(0), lin], [.7, rr(0), lin], [3.6, rr(627), lin], [4.57, rr(1326), lin], [a1, rr(1326), lin], [a4, rr(1953), lin], [d1, rr(1953), lin], [d2, rr(2652), lin]]);
+    const plein = (t, t2, c) => `<i style="background:${c};animation:pl ${(t2 - t).toFixed(2)}s ${t.toFixed(2)}s linear both"></i>`;
+    const blocs = [[a1, a1 + h, '#fff'], [a1 + h, a1 + 2 * h, '#fff'], [a1 + 2 * h, a4, '#fff'], [d1, d2, '#8fb4ff']].map(([t, t2, c], i) => el(60 + i * 219, 1080, `${plein(t, t2, c)}<b style="animation:in .3s ${(t2 - .1).toFixed(2)}s both">1 h</b>`, { t: W(9.6) + i * .08, c: 'b' })).join('');
     const f = W(3.55), b = W(7.3);
     css += '@keyframes pl{from{transform:scaleX(0)}}';
     return el(0, 746, `<svg width="1080" height="280"><path d="M40 272L520 -26L1000 272Z" fill="#fff" stroke="${N}" stroke-width="8" stroke-linejoin="round"/></svg>`)
