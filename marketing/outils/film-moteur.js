@@ -7,7 +7,7 @@ const sousTitre = (t) => {
 const vue = document.getElementById('v'), etiq = document.getElementById('etiq');
 window.rendre = (t) => {
   id = 0; const gele = GEL && t >= GEL[0] && t < GEL[1], ts = gele ? GEL[0] : t;
-  let i = 0; PLANS.forEach((p, k) => { if (ts >= p[0]) i = k; }); const [a, sc, x0, y0, z0, x1, y1, z1] = PLANS[i], b = PLANS[i + 1] ? PLANS[i + 1][0] : D, u = io(li(ts, a, b - a)), arrive = 1 + .05 * (1 - eo(li(ts, a, .3))) * (i > 0);
+  let i = 0; PLANS.forEach((p, k) => { if (ts >= p[0]) i = k; }); const [a, sc, x0, y0, z0, x1, y1, z1] = PLANS[i], b = PLANS[i + 1] ? PLANS[i + 1][0] : D, u = io(li(ts, a, b - a)), arrive = 1 + .05 * (1 - eo(li(ts, a, .3))) * (i > 0 && !PLANS[i][8]); // 9e valeur d'un plan : enchaîné sans à-coup
   let x = mix(x0, x1, u), y = mix(y0, y1, u), z = mix(z0, z1, u) * arrive; if (gele) z *= 1 + .14 * eo(li(t, GEL[0], .25));
   SECOUSSES.forEach(([q, d, f0]) => { const k = li(t, q, d); if (k > 0 && k < 1) { x += Math.sin(t * 91) * f0 * (1 - k); y += Math.cos(t * 77) * f0 * (1 - k); } });
   const rid = RIDEAUX.map((q) => { const k = (t - q + .2) / .4; if (k <= 0 || k >= 1) return ''; const X = mix(-2300, 1700, k); return `<path d="M${X} -300H${X + 1750}L${X + 2250} 2300H${X + 500}Z" fill="#ffc531" ${o(10)}/><path d="M${X + 1750} -300h90l500 2600h-90z" fill="#fff" ${o(8)}/>`; }).join('');
