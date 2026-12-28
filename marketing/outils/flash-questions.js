@@ -116,7 +116,7 @@ exports.VRAIFAUX = [
 [M, 'Collège', [
   ['0,1 heure, c’est 10 minutes.', false, '0,1 h = 6 min', '60 × 0,1 = 6.'],
   ['5 minutes, c’est 25 % de 20 minutes.', true, '20 ÷ 4 = 5', '25 %, c’est un quart.'],
-  ['Un million de secondes, c’est plus d’un an.', false, 'Environ 12 jours', 'Une journée dure 86 400 secondes.'],
+  ['Un film de 2 h 15 dure 215 minutes.', false, '2 h 15 = 135 min', '2 × 60 = 120, et 120 + 15 = 135.'],
 ]],
 [M, 'Collège', [
   ['0,12 est plus grand que 0,9.', false, '0,9 = 0,90', '90 centièmes, c’est plus que 12.'],
