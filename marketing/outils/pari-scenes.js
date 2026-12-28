@@ -1,16 +1,16 @@
 // Épisode « Le pari du prof »
-const T = { gel: 13.2, B: 14.95, C: 28.6, calc: 31.85, D: 35.75, E: 40.5, F: 43.5, G: 46.5 };
+const T = { gel: 11.8, B: 13.55, C: 27.2, calc: 30.45, D: 34.35, E: 39.1, F: 42.1, G: 45.1 };
 /* ---------- Scènes ---------- */
 const scA = (t) => {
-  const v = vx('p1', t), joie = t > 7.5 && t < 9.7, rit = t >= 9.55, h = li(t, 7.5, .15) * (1 - li(t, 9.5, .3));
-  const ecran = ecrit(t, C.p1 + .25, 2.2, 540, 408, 66, '2 anniversaires pareils', '#fff') + ecrit(t, C.p1 + 3.4, .7, 540, 498, 74, 'je gagne !', '#ffc531') + ecrit(t, C.p1 + 4.7, 1, 640, 640, 58, 'sinon…', '#cfe8dd', 'start') + ecrit(t, C.p1 + 6.1, .5, 640, 715, 58, 'pas de', '#fff', 'start') + ecrit(t, C.p1 + 6.5, .6, 640, 785, 58, 'contrôle !', '#fff', 'start');
-  return classe(t, { ecran, prof: PROF(t, { v, x: 90, y: 560, k: 1.75, yeux: t > 3.4 && t < 4.7 ? 'malin' : t > 9.6 ? 'malin' : 'points', bd: doigt(t, v) }),
+  const v = vx('p1', t), joie = t > 6.1 && t < 8.3, rit = t >= 8.15, h = li(t, 6.1, .15) * (1 - li(t, 8.1, .3)), ctrl = C.p1 + 3.33, sinon = C.p1 + 4.45, ouf = C.p1 + 5.03;
+  const ecran = ecrit(t, C.p1 + .85, 1.7, 540, 408, 66, '2 anniversaires pareils') + gros(540, 480, reb(t, ctrl), cr(540, 500, 80, '= contrôle demain', '#ff8d85')) + ecrit(t, sinon, .4, 650, 640, 66, 'Sinon', '#fff', 'start') + ecrit(t, ouf, .35, 650, 715, 62, '= pas de', '#ffc531', 'start') + ecrit(t, ouf + .4, .4, 650, 785, 62, 'contrôle !', '#ffc531', 'start');
+  return classe(t, { ecran, prof: PROF(t, { v, x: 90, y: 560, k: 1.75, yeux: t > ctrl && t < sinon ? 'malin' : t > 8.2 ? 'malin' : 'points', bd: doigt(t, v) }),
     etat: (i) => {
       if (joie) return { yeux: i === 1 ? 'rire' : 'etoiles', b: 'rire', v: i === 1 ? Math.max(.35, vx('g1', t)) : .7, dy: -Math.abs(Math.sin(t * 9 + i)) * 90 * h, r: Math.sin(t * 9 + i * 2) * 5, mains: deuxBras([E1, E2, E3][i].haut, [E1, E2, E3][i].peau, 1) };
       if (rit && i === 2) { const w = vx('b1', t); return { yeux: 'rire', b: 'rire', v: Math.max(.2, w), dy: -w * 26, r: Math.sin(t * 22) * 2.4 * w - 4, mains: bras('M196 290Q240 262 226 200', E3.haut, 222, 196, E3.peau).replace('', '') }; }
       if (rit) return { yeux: 'rire', b: 'rire', dy: -Math.abs(Math.sin(t * 11 + i)) * 12 };
-      if (t > C.p1 + 6.1) return { yeux: 'etoiles', b: 'oh', dy: -10 * li(t, C.p1 + 6.1, .2) };
-      return { yeux: t > 3.6 ? 'doute' : 'points', b: t > 3.6 ? 'plat' : 'sourire' };
+      if (t > ouf) return { yeux: 'etoiles', b: 'oh', dy: -10 * li(t, ouf, .2) };
+      return t > ctrl ? { yeux: 'ronds', b: 'non', dy: -26 * Math.sin(li(t, ctrl, .3) * 3.14) } : { yeux: t > 1.2 ? 'doute' : 'points', b: 'sourire' };
     } });
 };
 const cf = ['court', 'long', 'boucles', 'couettes', 'epis', 'chignon'], cc = ['#5a3524', '#2b1d1a', '#c26a30', '#2b1d1a', '#8a4a2b', '#e0a83e'], hh = ['#6fa8e8', '#f58bab', '#79c98d', '#ffc531', '#b697e6', '#ff946b'];
@@ -80,9 +80,9 @@ const scG = (t) => classe(t, { ecran: cr(540, 420, 78, 'Et dans ta classe ?') + 
   etat: (i) => ({ yeux: i === 1 ? 'rire' : 'points', b: i === 1 ? 'rire' : 'sourire', dy: -Math.abs(Math.sin(t * 5 + i)) * 14, mains: `<g transform="rotate(${Math.sin(t * 9 + i) * 14} 200 280)">${bras('M200 284Q256 250 252 170', [E1, E2, E3][i].haut, 252, 156, [E1, E2, E3][i].peau)}</g>` }) });
 /* ---------- Caméra : [début, scène, x, y, zoom au début, puis x, y, zoom à la fin] ---------- */
 const PLANS = [
-  [0, scA, 430, 800, 1.18, 460, 800, 1.24], [C.p1 + 4.45, scA, 540, 960, 1, 540, 960, 1.05], [7.45, scA, 540, 960, 1.05, 540, 960, 1], [9.5, scA, 800, 1240, 1.62, 800, 1230, 1.8],
+  [0, scA, 430, 800, 1.18, 460, 800, 1.24], [C.p1 + 4.4, scA, 540, 960, 1, 540, 960, 1.05], [6.05, scA, 540, 960, 1.05, 540, 960, 1], [8.1, scA, 800, 1240, 1.62, 800, 1230, 1.8],
   [T.B, scB, 540, 960, 1, 540, 960, 1], [T.C, scC, 540, 960, 1, 540, 960, 1.04], [T.calc, scC, 540, 960, 1, 540, 940, 1.05],
   [T.D, scD, 390, 1080, 1.28, 420, 1080, 1.34], [C.g2, scD, 660, 1080, 1.34, 660, 1080, 1.4], [C.g2 + 1.3, scD, 540, 960, 1.06, 540, 960, 1], [T.E, scE, 540, 960, 1, 540, 960, 1.05], [C.p2 + 1.6, scE, 540, 900, 1.22, 540, 900, 1.34],
   [T.F, scF, 540, 960, 1.03, 540, 960, 1], [T.G, scG, 540, 960, 1, 540, 960, 1.04]];
-const SECOUSSES = [[7.5, .5, 14], [T.gel, .25, 18], [R253, .4, 16], [C.g2 + 1.36, .4, 12], [C.p2 + 1.6, .55, 26]], RIDEAUX = [T.B, T.C, T.D, T.E, T.F, T.G];
-const GEL = [T.gel, T.B], ECLATS = [T.gel, C.p2 + 1.6], CACHE = [[9.5, T.B]];
+const SECOUSSES = [[C.p1 + 3.33, .3, 12], [6.1, .5, 14], [T.gel, .25, 18], [R253, .4, 16], [C.g2 + 1.36, .4, 12], [C.p2 + 1.6, .55, 26]], RIDEAUX = [T.B, T.C, T.D, T.E, T.F, T.G];
+const GEL = [T.gel, T.B], ECLATS = [T.gel, C.p2 + 1.6], CACHE = [[8.1, T.B]];
