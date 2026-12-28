@@ -16,7 +16,7 @@ repeating-linear-gradient(90deg,transparent 0 77.5px,#cfd4ee 77.5px 80px),#fdfcf
 .logo{position:absolute;left:76px;top:212px;height:92px;transform:rotate(-3deg)}
 .bande{position:absolute;left:232px;top:470px;width:700px;padding:28px 34px 32px;background:#fff;box-shadow:0 5px 14px rgba(20,20,50,.24);transform:rotate(-1deg);font:600 52px/1.32 Inter;color:#1b1d29}
 .el,.r{position:absolute;white-space:nowrap}.el{font:400 134px/1 'Patrick Hand';color:#2541b8;left:240px;top:753px;transform:rotate(-1.2deg);letter-spacing:.01em}
-.r{font:700 96px/1 Caveat;color:#d9202c}
+.r{font:700 92px/1 Caveat;color:#d9202c}.p{font-size:70px}
 .note{position:absolute;left:700px;top:196px;width:270px;height:230px;animation:note .35s cubic-bezier(.2,.9,.3,1.3) both;transform-origin:50% 60%}@keyframes note{from{transform:scale(1.35) rotate(-8deg)}to{transform:rotate(-5deg)}}
 .note b{position:absolute;inset:0;display:grid;place-items:center;font:700 176px/1 Caveat;color:#d9202c}
 svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible;fill:none;stroke:#d9202c;stroke-width:9;stroke-linecap:round}
@@ -28,10 +28,11 @@ svg{position:absolute;inset:0;width:1080px;height:1920px;overflow:visible;fill:n
 <div class="note"><b>0/2</b></div>
 <div class="bande">Un jean à 40&nbsp;€ est soldé<br>à −25&nbsp;%. Nouveau prix&nbsp;?</div>
 <div class="el">40 <span id="faute">− 25</span> = 15 €</div>
-<svg><path id="cercle"/><path id="trait"/></svg>
-<div class="r" id="e1" style="left:240px;top:962px;transform:rotate(-1.5deg)">25 %, pas 25 € !</div>
-<div class="r" id="e2" style="left:240px;top:1120px;transform:rotate(-1deg)">25 % de 40 € = 10 €</div>
-<div class="r" id="e3" style="left:240px;top:1280px;transform:rotate(-1deg)">40 − 10 = <span id="res">30 €</span></div>
+<svg><path id="cercle"/><path id="cadre" d="M244 1084L884 1078L887 1189L246 1194Z"/><path id="cloisons" d="M404 1082L406 1192M564 1081L562 1192M724 1080L726 1191"/><path id="croix" d="M738 1092L874 1180M870 1090L740 1182"/><path id="trait"/></svg>
+<div class="r" id="e1" style="left:240px;top:962px">25 % = un quart</div>
+<div class="r p" id="p1" style="left:272px;top:1102px">10 €</div><div class="r p" id="p2" style="left:432px;top:1102px">10 €</div><div class="r p" id="p3" style="left:592px;top:1102px">10 €</div><div class="r p" id="p4" style="left:752px;top:1102px">10 €</div>
+<div class="r" id="e2" style="left:240px;top:1206px">40 ÷ 4 = 10 €</div>
+<div class="r" id="e3" style="left:240px;top:1288px">40 − 10 = <span id="res">30 €</span></div>
 <div class="fin">Et toi, tu l’aurais vue&nbsp;?</div>
 <div class="stylo" id="stylo"><svg viewBox="0 0 640 640"><g transform="rotate(-48)"><path d="M0 0L-15 62H15Z" fill="#e9c9a0"/><path d="M0 0L-6 24H6Z" fill="#d9202c"/><rect x="-23" y="60" width="46" height="96" rx="8" fill="#2a2d3a"/><rect x="-23" y="150" width="46" height="430" fill="#d9202c"/><rect x="-23" y="150" width="13" height="430" fill="#f0606a"/><rect x="10" y="150" width="13" height="430" fill="#a8141f"/><rect x="-25" y="560" width="50" height="60" rx="12" fill="#2a2d3a"/></g></svg></div>
 <div class="ombre"></div></div>
