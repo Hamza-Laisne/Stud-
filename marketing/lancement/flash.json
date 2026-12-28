@@ -660,6 +660,17 @@
   ]
  },
  {
+  "id": "flash-maths-pieges-1",
+  "type": "flash",
+  "niv": "pieges",
+  "mat": "maths",
+  "questions": [
+   "−5² ?",
+   "La moitié de 2¹⁰ ?",
+   "√(9 + 16) ?"
+  ]
+ },
+ {
   "id": "erreur-01",
   "type": "erreur",
   "niv": "4e",

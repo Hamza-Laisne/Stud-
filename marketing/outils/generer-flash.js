@@ -3,7 +3,7 @@
 const fs = require('fs'), path = require('path');
 const { decor, logo, corpsQcm, html, nu, n2, ins } = require('./generer-videos-courtes');
 const { FLASH, ERREURS } = require('./flash-questions');
-const HTM = { '6e': '6<sup>e</sup>', '5e': '5<sup>e</sup>', '4e': '4<sup>e</sup>', '3e': '3<sup>e</sup>', '2nde': '2<sup>nde</sup>', '1re': '1<sup>re</sup>', Terminale: 'Terminale' };
+const HTM = { '6e': '6<sup>e</sup>', '5e': '5<sup>e</sup>', '4e': '4<sup>e</sup>', '3e': '3<sup>e</sup>', '2nde': '2<sup>nde</sup>', '1re': '1<sup>re</sup>', Terminale: 'Terminale', pieges: 'pièges' };
 const PERM = [[0, 1, 2], [1, 2, 0], [2, 0, 1], [0, 2, 1], [2, 1, 0], [1, 0, 2]]; // place de la bonne réponse aux trois questions
 const voix = (k, t) => [`../audio/voix-reponse-${'abc'[k]}.mp3`, n2(t)];
 // Début vivant : la question rebondit dès la première image, les réponses arrivent une par une, le compte à rebours bouge chaque seconde
@@ -25,15 +25,15 @@ const accroche = (mat, niv, j) => `<style>@keyframes tampon{0%{transform:rotate(
 .bu{position:absolute;left:62px;top:1424px;width:892px;height:16px;border-radius:8px;background:#0A0F1F}</style>
 <section style="animation:out .12s ${n2(A0 - .12)}s forwards"><div class="sc"><div class="bu"></div><div class="pl">${PILE.map(([x, l], k) => `<i style="left:${x}px;width:${l}px;top:${k * 39 + 19}px"></i>`).join('')}<b>${mat}, ${niv}</b></div><div class="cs"><div><span>Contrôle</span><span>surprise&nbsp;!</span></div></div></div></section>`;
 const rang = {}, liste = [];
-FLASH.forEach(([niv, qs], i) => {
+FLASH.forEach(([niv, qs, sec = 5], i) => { // sec : secondes pour répondre
   const maths = qs[0][0] === 'Maths', cle = (maths ? 'maths-' : 'pc-') + niv.toLowerCase(), v = rang[cle] = (rang[cle] || 0) + 1, nom = `flash-${cle}-${v}`;
-  const j = i % 2 === 1, R = 5.6, Q = 9.1, T = (k) => n2(A0 + k * Q), F = T(3), D = n2(F + 3.8);
+  const j = i % 2 === 1 || niv === 'pieges', R = n2(sec + .6), Q = n2(R + (sec > 5 ? 4.4 : 3.5)), T = (k) => n2(A0 + k * Q), F = T(3), D = n2(F + 3.8);
   const L = qs.map(([mat, q, [bon, x, y], tit, ex, exe], k) => { const ok = PERM[(i * 5 + (i / 6 | 0)) % 6][k], ch = [x, y]; ch.splice(ok, 0, bon); return ['', mat, HTM[niv], q, ch, ok, tit, ex, exe]; });
   const pts = (k) => `<div class="pts">${[0, 1, 2].map((x) => `<i class="${x === k ? 'ici' : x < k ? 'fait' : ''}">${x + 1}</i>`).join('')}</div>`;
-  const sons = [...L.flatMap((_, k) => [[n2(T(k) - .1), 'whoosh', .7, 1], ...sonVif(T(k), R, 5)]), [n2(F - .1), 'whoosh', .8, 1], [n2(F + .1), 'pop', .8, 1]];
+  const sons = [...L.flatMap((_, k) => [[n2(T(k) - .1), 'whoosh', .7, 1], ...sonVif(T(k), R, sec)]), [n2(F - .1), 'whoosh', .8, 1], [n2(F + .1), 'pop', .8, 1]];
   html(nom, `Flash · ${nom}`, D, 1.5, sons, j, `${VIF}${decor(i, !maths, j)}${logo(j)}
 ${accroche(maths ? 'Maths' : 'Physique', niv === 'Terminale' ? 'terminale' : HTM[niv], j)}
-${L.map((l, k) => `<section style="animation:inn .15s ${T(k)}s both,out .15s ${n2(T(k + 1) - .15)}s forwards">${pts(k)}${vif(corpsQcm(l, T(k), R), T(k), R, 5, 1370, { k: 0 })}</section>`).join('\n')}
+${L.map((l, k) => `<section style="animation:inn .15s ${T(k)}s both,out .15s ${n2(T(k + 1) - .15)}s forwards">${pts(k)}${vif(corpsQcm(l, T(k), R), T(k), R, sec, 1370, { k: 0 })}</section>`).join('\n')}
 <p class="a in" style="top:640px"><span style="animation:up .3s ${n2(F + .05)}s both">Alors,</span><span style="animation:up .3s ${n2(F + .3)}s both"><em>3 sur 3&nbsp;?</em></span><span style="animation:up .3s ${n2(F + 1.5)}s both;font-size:64px;letter-spacing:-.02em;margin-top:44px;white-space:nowrap">Ton score en commentaire.</span></p>`, '',
   [[`../audio/${VOIX}.mp3`, .06], ...L.map((l, k) => voix(l[5], T(k) + R + .3)), ['../audio/voix-fin-a.mp3', n2(F + .3)]]);
   liste.push({ id: nom, type: 'flash', niv, mat: maths ? 'maths' : 'pc', questions: L.map((l) => `${nu(l[3])}`) });
