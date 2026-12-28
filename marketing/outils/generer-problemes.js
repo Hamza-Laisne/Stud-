@@ -26,7 +26,7 @@ h1{position:absolute;left:60px;top:300px;width:960px;font:800 78px/1.06 'Bricola
 .g{font:800 84px/1.1 'Bricolage Grotesque';letter-spacing:-.03em}.c{text-align:center}
 @keyframes in{from{opacity:0;transform:translateY(34px) scale(.9)}}@keyframes out{to{opacity:0}}@keyframes tr{from{stroke-dashoffset:101}to{stroke-dashoffset:0}}@keyframes mi{to{transform:scaleX(0)}}
 .m{position:absolute;left:60px;top:1680px;width:900px;height:44px;border:6px solid ${N};border-radius:22px;overflow:hidden;background:#fff;animation:in .2s ${m}s both,out .15s ${R - .1}s forwards}.m i{display:block;height:100%;background:${fond === J ? N : J};transform-origin:0 0;animation:mi 4s ${m}s linear both}${extra}${css}</style></head>
-<body data-duration="${D}" data-cover="${couv}" data-sfx='${JSON.stringify(sfx)}' data-voix='${JSON.stringify([[`../audio/voix-pb2-${nom}-q.mp3`, .02], [`../audio/voix-pb2-${nom}-r${fin ? 3 : ''}.mp3`, +R.toFixed(2)], ...(fin ? [['../audio/voix-pb2-fin.mp3', F + .45]] : [])])}'>
+<body data-duration="${D}" data-cover="${couv}" data-sfx='${JSON.stringify(sfx)}' data-voix='${JSON.stringify([[`../audio/voix-pb2-${nom}-q.mp3`, .02], [`../audio/voix-pb2-${nom}-r${fin ? 4 : ''}.mp3`, +R.toFixed(2)], ...(fin ? [['../audio/voix-pb2-fin.mp3', F + .45]] : [])])}'>
 <img class="logo" src="../../../brand/logo-stud-plus-sur-jaune.svg" alt="Stud+"><h1>${titre}</h1><div class="m"><i></i></div>${c}</body></html>`);
   console.log(nom, D, 's, réponse à', R.toFixed(2));
 }
@@ -67,7 +67,7 @@ const finVelo = (F) => `<div class="z" style="left:-120px;top:-120px;width:1320p
   + el(60, 1230, 'T’avais dit combien&nbsp;?', { t: F + .9, c: 'g c', w: 960, s: 'font-size:88px' }) + el(60, 1385, '<span class="p" style="display:inline-block;font-size:60px">Dis-le en commentaire</span>', { t: F + 2, c: 'c', w: 960 }) + '</div></div>';
 page('velo', { fin: { t: 35.78, h: finVelo }, fond: J, qf: 7.36, rf: 29.84, couv: 6.5, titre: 'Ta vitesse moyenne,<br>c’est combien&nbsp;?',
   extra: `.b{border:6px solid ${N};width:225px;height:112px;display:grid;place-items:center;font-size:46px;position:relative;overflow:hidden}.b i{position:absolute;inset:0;transform-origin:0 0}.b b{position:relative}.e.b{position:absolute}`,
-  sons: (W, Q) => [[Q(1.5)], [Q(4.4)], [W(.35)], [W(1.1), 'whoosh', .6], [W(1.95)], [W(2.6), 'ding', .8], [W(5)], [W(6.5)], [W(8.1)], ...[1, 2, 3].map((i) => [heures(W).a1 + i * heures(W).h]), [heures(W).d1 + heures(W).h], [W(18.2)], [W(21)], [W(24)], [W(27.6), 'ding', .8]],
+  sons: (W, Q) => [[Q(1.5)], [Q(4.4)], [W(.35)], [W(1.1), 'whoosh', .6], [W(1.8)], [W(2.6), 'ding', .8], [W(5)], [W(6.5)], [W(8.1)], ...[1, 2, 3].map((i) => [heures(W).a1 + i * heures(W).h]), [heures(W).d1 + heures(W).h], [W(18.2)], [W(21)], [W(24)], [W(27.6), 'ding', .8]],
   corps: (W, Q, R) => {
     const u = (a) => T(80 + 250 * a, 791 - 157 * a, 1, 1, -32), v = (a) => T(500 + 300 * a, 622 + 188 * a, 1, 1, 32), sommet = T(420, 592);
     // Allure constante : 1 h dure toujours h secondes ; la montée (3 h) et la descente (1 h) sont donc à l'échelle.
@@ -83,7 +83,7 @@ page('velo', { fin: { t: 35.78, h: finVelo }, fond: J, qf: 7.36, rf: 29.84, couv
       + mv(velo(r), [[0, u(0)]], '', '').replace(/animation:k\d+ [\d.]+s linear both(?=">)/, 'transform-origin:100px 162px;' + pos)
       + el(60, 500, '↗ 10 km/h', { t: Q(1.5), c: 'p' }) + el(690, 500, '↘ 30 km/h', { t: Q(4.4), c: 'p' })
       + el(60, 1200, '? km/h', { c: 'g c', w: 960, s: 'font-size:150px', o: R })
-      + el(60, 1090, '20 km/h', { t: W(.35), o: f, c: 'g c', w: 960, s: 'font-size:130px' }) + raye(270, 1150, 540, W(1.1), f) + el(715, 1235, `<div style="transform:rotate(-7deg);background:${RO};color:#fff" class="p">FAUX !</div>`, { t: W(1.95), o: f })
+      + el(60, 1090, '20 km/h', { t: W(.35), o: f, c: 'g c', w: 960, s: 'font-size:130px' }) + raye(270, 1150, 540, W(1.1), f) + el(715, 1235, `<div style="transform:rotate(-7deg);background:${RO};color:#fff" class="p">FAUX !</div>`, { t: W(1.8), o: f })
       + el(60, 1370, '15 km/h', { t: W(2.6), o: f, c: 'g c', w: 960, s: 'font-size:160px' })
       + el(60, 1100, 'Temps pour monter', { t: W(3.9), o: b }) + el(60, 1185, `<div class="b" style="width:876px;overflow:hidden">${plein(W(4.9), W(6.2), '#fff')}</div>`, { t: W(4.3), o: b })
       + el(60, 1340, 'Temps pour descendre', { t: W(6.1), o: b }) + el(60, 1425, `<div class="b" style="width:292px">${plein(W(6.4), W(6.85), '#8fb4ff')}</div>`, { t: W(6.2), o: b })
