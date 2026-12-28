@@ -1,45 +1,6 @@
-// Film « Le pari du prof » : tout est redessiné à chaque image par rendre(t). Chargé dans la page par generer-pari.js.
-const C = { p1: .2, g1: 7.45, b1: 9.5, n1: 13.75, n2: 25.65, b2: 35.9, g2: 38.2, p2: 40.6, b3: 43.5, n3: 46.6 };
+// Épisode « Le pari du prof »
 const T = { gel: 13.2, B: 14.95, C: 28.6, calc: 31.85, D: 35.75, E: 40.5, F: 43.5, G: 46.5 };
-const P = ['#ffe3cb', '#f6cba3', '#cf9468', '#91603f'], CO = ['#e5322d', '#2f5bff', '#ff7f2e', '#1d8a5b', '#8a4fd0'];
-const cl = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), li = (t, a, d) => cl((t - a) / d), mix = (a, b, k) => a + (b - a) * k;
-const eo = (x) => 1 - (1 - x) ** 3, io = (x) => x * x * (3 - 2 * x);
-const reb = (t, a, d = .35) => { const x = li(t, a, d); return x <= 0 ? 0 : x >= 1 ? 1 : 1 + 2.7 * (x - 1) ** 3 + 1.7 * (x - 1) ** 2; }; // apparition avec rebond
-const vx = (n, t) => { const i = (t - C[n]) * 30, e = LEVRES[n]; return i < 0 || i >= e.length - 1 ? 0 : mix(e[i | 0], e[(i | 0) + 1], i % 1); };
-const cligne = (t, s = 0) => (t + s * 1.37) % 3.1 < .12;
-const place = (x, y, k, h, r = 0, cx = 0, cy = 0) => `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${r.toFixed(2)} ${cx} ${cy}) scale(${k})">${h}</g>`;
-const gros = (x, y, k, h) => k <= 0 ? '' : `<g transform="translate(${x} ${y}) scale(${k.toFixed(3)}) translate(${-x} ${-y})">${h}</g>`;
-const defs = `<defs><linearGradient id="mur" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0c2"/><stop offset="1" stop-color="#ffd679"/></linearGradient><linearGradient id="tb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3f8a70"/><stop offset="1" stop-color="#25594a"/></linearGradient><linearGradient id="bois" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6cf96"/><stop offset="1" stop-color="#dfa35f"/></linearGradient></defs>`;
-const cr = (x, y, s, t, c = '#fff', a = 'middle') => `<text x="${x}" y="${y}" font-family="Patrick Hand" font-size="${s}" fill="${c}" text-anchor="${a}">${t}</text>`;
-const ecrit = (t, a, d, x, y, s, txt, c, an) => { const n = Math.ceil(li(t, a, d) * txt.length); return n ? cr(x, y, s, txt.slice(0, n), c, an) : ''; }; // craie lettre à lettre
-const fan = Array.from({ length: 15 }, (_, i) => f(`M${-395 + i * 125} ${40 + Math.sin(cl((i - 3) / 8) * 3.14) * 46}h110l-55 78z`, ['#ff946b', '#fff', '#6fa8e8', '#fff'][i % 4], 4)).join('') + l('M-400 40H-20Q540 132 1100 40H1500', 6);
-const mur = (b = 1330) => `<rect x="-500" y="-500" width="2100" height="3000" fill="url(#mur)"/>${Array.from({ length: 60 }, (_, i) => `<circle cx="${(i % 12) * 150 - 300 + ((i / 12 | 0) % 2) * 75}" cy="${230 + (i / 12 | 0) * 220}" r="9" fill="#fff" opacity=".55"/>`).join('')}<path d="M620-500H1600V0L300 1400H-100Z" fill="#fff" opacity=".18"/><rect x="-500" y="${b - 110}" width="2100" height="110" fill="#f3b95f"/>${l(`M-500 ${b - 110}H1600`, 5)}${Array.from({ length: 20 }, (_, i) => l(`M${i * 98 - 392} ${b - 104}V${b - 6}`, 3, '#d79a43')).join('')}<rect x="-500" y="${b}" width="2100" height="1400" fill="#d9925a"/>${l(`M-500 ${b}H1600`, 6)}`;
-const tab = (x, y, w, h, t) => `<rect x="${x + 10}" y="${y + 16}" width="${w}" height="${h}" rx="20" fill="#7a3a2a" opacity=".2"/><rect x="${x}" y="${y}" width="${w}" height="${h}" rx="18" fill="#c98444" ${o(7)}/><path d="M${x + 12} ${y + 12}H${x + w - 12}" stroke="#f0b877" stroke-width="7" stroke-linecap="round"/><rect x="${x + 28}" y="${y + 28}" width="${w - 56}" height="${h - 56}" rx="8" fill="url(#tb)" ${o(5)}/>${t}`;
-const cahier = (x, y, c) => `<g transform="translate(${x} ${y})">${f('M0 0H150L172 46H-14Z', '#fff')}${f('M0 0H75L78 46H-14Z', c)}${l('M92 14H140M94 28H148', 4, '#a9b8d0')}</g>`;
-const table = (y) => `<ellipse cx="540" cy="${y - 2}" rx="760" ry="16" ${OMB}/><rect x="-300" y="${y}" width="1700" height="46" rx="8" fill="#fff6e2" ${o(6)}/><rect x="-280" y="${y + 46}" width="1660" height="900" fill="url(#bois)" ${o(6)}/><rect x="-280" y="${y + 49}" width="1660" height="22" ${OMB}/>${[180, 900].map((k) => l(`M${k} ${y + 110}q60 14 120 0M${k - 60} ${y + 260}q90-16 170 0`, 5, '#cf9150')).join('')}`;
-const lun = `<circle cx="88" cy="128" r="32" fill="#fff" fill-opacity=".35" ${o(6)}/><circle cx="172" cy="128" r="32" fill="#fff" fill-opacity=".35" ${o(6)}/>${l('M120 126Q130 118 140 126', 6)}`;
-const crav = f('M120 214H140L145 234L141 300L130 316L119 300L115 234Z', '#e5322d', 4);
-const chap = `<g transform="rotate(8 130 0)">${vol('M84 30L130-72L172 26Q128 8 84 30Z', '#ffc531', l('M100-10L150-26M88 16L166-6', 11, '#e5322d'))}<circle cx="130" cy="-74" r="16" fill="#2f5bff" ${o(4)}/></g>`;
-const bul = (x, y, w, h, t, px, py) => `<path d="M${x + 30} ${y}H${x + w - 30}q30 0 30 30v${h - 60}q0 30-30 30H${px + 36}L${px} ${py}L${px - 14} ${y + h}H${x + 30}q-30 0-30-30v-${h - 60}q0-30 30-30z" fill="#fff" ${o(6)}/><text x="${x + w / 2}" y="${y + h / 2 + 21}" text-anchor="middle" font-family="Fredoka" font-weight="600" font-size="62" fill="${N}">${t}</text>`;
-// Bouche ouverte selon le volume de la voix (0 à 1)
-const bouche = (v, repos) => v < .12 ? BO[repos] : (() => { const h = 5 + 20 * v, w = 15 + 9 * v; return vol(`M${130 - w} ${168}Q130 ${162 - v * 4} ${130 + w} 168Q${130 + w} ${168 + h * 1.5} 130 ${168 + h * 1.5}T${130 - w} 168Z`, '#a8323f', `<rect x="${130 - w}" y="160" width="${2 * w}" height="${9 + 5 * v}" fill="#fff"/><ellipse cx="130" cy="${172 + h * 1.5}" rx="${w * .7}" ry="${h * .55}" fill="#f58b8f"/>`); })();
-const bMoust = (v) => `<ellipse cx="130" cy="${182 + v * 6}" rx="${12 + 10 * v}" ry="${3 + 15 * v}" fill="#a8323f" ${o()}/><g transform="translate(0 ${-v * 7}) rotate(${(v * 4).toFixed(1)} 130 165)"><path d="M130 158C112 144 88 150 76 170C98 182 118 178 130 168C142 178 162 182 184 170C172 150 148 144 130 158Z" fill="#e9e6ea" ${o()}/></g>`;
-const PROF = (t, { v = 0, yeux = 'points', bg = null, bd = null, x, y, k, r = 0 }) => {
-  const main1 = bd || bras(`M200 260Q250 250 262 190`, '#4f74c9', 264, 176, P[1]) + l('M264 160V128', 22) + l('M264 160V128', 13, P[1]);
-  return place(x, y + Math.sin(t * 3) * 4 - v * 10, k, perso({ peau: P[1], chauve: true, haut: '#4f74c9', col: 'col', yeux: cligne(t) && yeux === 'points' ? 'ferme' : yeux, bx: bMoust(v), plus: lun + crav, mains: main1 + (bg || '') }), r + Math.sin(t * 2.1) * 1.2, 130 * k, 340 * k);
-};
-const doigt = (t, v) => { const a = Math.sin(t * 9) * 12 * (v > .15); return `<g transform="rotate(${a.toFixed(1)} 200 260)">${bras('M200 260Q250 250 262 190', '#4f74c9', 264, 176, P[1])}${l('M264 160V128', 22)}${l('M264 160V128', 13, P[1])}</g>`; };
-const E1 = { peau: P[3], coif: 'boucles', chev: '#2b1d1a', haut: '#ffc531' }, E2 = { peau: P[0], coif: 'long', chev: '#a3512b', haut: '#f58bab', col: 'raye' }, E3 = { peau: P[2], coif: 'epis', chev: '#2b1d1a', haut: '#79c98d' };
-const deuxBras = (c, p, h) => bras(`M62 280Q${10} ${240 - h * 60} ${6} ${200 - h * 110}`, c, 6, 188 - h * 110, p) + bras(`M198 280Q250 ${240 - h * 60} 254 ${200 - h * 110}`, c, 254, 188 - h * 110, p);
-const larmes = (t, s) => [88, 172].map((x, j) => [0, .33, .66].map((q) => { const u = (t * 1.4 + q + s * .2 + j * .15) % 1; return `<path d="M${x + (j ? 1 : -1) * u * 26} ${140 + u * 90}q-10 15 0 19q10-4 0-19z" fill="#8fd0ff" ${o(3)} opacity="${(1 - u * u).toFixed(2)}"/>`; }).join('')).join('');
-const conf = (t, a) => t < a ? '' : Array.from({ length: 70 }, (_, i) => { const u = t - a, x0 = i % 2 ? 1120 : -40, vx0 = (i % 2 ? -1 : 1) * (160 + (i * 83) % 640), x = x0 + vx0 * (1 - Math.exp(-1.5 * u)) * 1.05, y = 1250 - (700 + (i * 137) % 900) * (1 - Math.exp(-2.2 * u)) + 130 * u * u + 60 * u; return `<rect x="${x.toFixed(0)}" y="${y.toFixed(0)}" width="24" height="14" rx="3" fill="${['#e5322d', '#2f5bff', '#ffc531', '#79c98d', '#f58bab'][i % 5]}" ${o(3)} transform="rotate(${(i * 47 + u * 260 * (i % 3 - 1)).toFixed(0)} ${(x + 12).toFixed(0)} ${(y + 7).toFixed(0)})"/>`; }).join('');
-const calend = (x, y, k, haut, bas, r = 0) => place(x, y, k, `<rect x="-105" y="-105" width="210" height="220" rx="22" fill="#fff" ${o(6)}/><path d="M-105-50V-83Q-105-105-83-105H83Q105-105 105-83V-50Z" fill="#e5322d" ${o(6)}/>${l('M-55-122V-88M55-122V-88', 11)}<text x="0" y="40" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="92" fill="${N}">${haut}</text><text x="0" y="94" text-anchor="middle" font-family="Fredoka" font-weight="600" font-size="44" fill="${N}">${bas}</text>`, r);
-
 /* ---------- Scènes ---------- */
-// La classe : prof au tableau, trois élèves devant.
-const classe = (t, { ecran, etat, prof = '', devant = '' }) => mur() + fan + tab(60, 300, 960, 560, ecran) + prof + [[62, E1, 0], [396, E2, 1], [716, E3, 2]].map(([x, e, i]) => {
-  const s = etat(i); return place(x, 1086 + Math.sin(t * 2.6 + i * 2) * 5 + (s.dy || 0), 1.12, perso({ ...e, yeux: s.yeux === 'points' && cligne(t, i + 1) ? 'ferme' : s.yeux, bouche: s.b, bx: s.v !== undefined ? bouche(s.v, s.b) : null, plus: s.plus || '', mains: s.mains || '' }), s.r || 0, 146, 380);
-}).join('') + table(1450) + cahier(60, 1426, '#2f5bff') + cahier(440, 1426, '#79c98d') + cahier(800, 1426, '#e5322d') + devant;
 const scA = (t) => {
   const v = vx('p1', t), joie = t > 7.5 && t < 9.7, rit = t >= 9.55, h = li(t, 7.5, .15) * (1 - li(t, 9.5, .3));
   const ecran = ecrit(t, C.p1 + .25, 2.2, 540, 408, 66, '2 anniversaires pareils', '#fff') + ecrit(t, C.p1 + 3.4, .7, 540, 498, 74, 'je gagne !', '#ffc531') + ecrit(t, C.p1 + 4.7, 1, 640, 640, 58, 'sinon…', '#cfe8dd', 'start') + ecrit(t, C.p1 + 6.1, .5, 640, 715, 58, 'pas de', '#fff', 'start') + ecrit(t, C.p1 + 6.5, .6, 640, 785, 58, 'contrôle !', '#fff', 'start');
@@ -55,7 +16,7 @@ const scA = (t) => {
 const cf = ['court', 'long', 'boucles', 'couettes', 'epis', 'chignon'], cc = ['#5a3524', '#2b1d1a', '#c26a30', '#2b1d1a', '#8a4a2b', '#e0a83e'], hh = ['#6fa8e8', '#f58bab', '#79c98d', '#ffc531', '#b697e6', '#ff946b'];
 const pos = Array.from({ length: 23 }, (_, i) => { const r = i < 18 ? i / 6 | 0 : 3, c = i < 18 ? i % 6 : i - 18; return [64 + c * 160 + (r === 3 ? 80 : 0), 660 + r * 208]; });
 const ord = [9, 2, 16, 19]; for (let i = 0; i < 23; i++) if (!ord.includes(i)) ord.push(i);
-const mot = (n, s) => C[n] + s / .95, SRC = [mot('n1', 2.64), mot('n1', 6.9), mot('n1', 8.95), mot('n1', 9.66)], TOUT = mot('n1', 10.65), R253 = mot('n2', 1.28);
+const SRC = [mot('n1', 2.64), mot('n1', 6.9), mot('n1', 8.95), mot('n1', 9.66)], TOUT = mot('n1', 10.65), R253 = mot('n2', 1.28);
 const TOUTES = []; ord.forEach((a, k) => ord.slice(k + 1).forEach((b) => TOUTES.push([a, b, k])));
 const trait = (a, b, u, c, w) => { const A = [pos[a][0] + 78, pos[a][1] + 84], B = [pos[b][0] + 78, pos[b][1] + 84]; return u <= 0 ? '' : `<path d="M${A}L${mix(A[0], B[0], u).toFixed(1)} ${mix(A[1], B[1], u).toFixed(1)}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`; };
 const lign = (t, k) => { const n = 22 - k, t0 = k === 0 ? mot('n1', 3.7) : SRC[k] + (k === 1 ? .55 : .12), d = k === 0 ? 1.75 : k === 1 ? 1.25 : .45; return Array.from({ length: n }, (_, m) => [ord[k + 1 + m], li(t, t0 + m * d / n, .16)]); };
@@ -124,19 +85,4 @@ const PLANS = [
   [T.D, scD, 390, 1080, 1.28, 420, 1080, 1.34], [C.g2, scD, 660, 1080, 1.34, 660, 1080, 1.4], [C.g2 + 1.3, scD, 540, 960, 1.06, 540, 960, 1], [T.E, scE, 540, 960, 1, 540, 960, 1.05], [C.p2 + 1.6, scE, 540, 900, 1.22, 540, 900, 1.34],
   [T.F, scF, 540, 960, 1.03, 540, 960, 1], [T.G, scG, 540, 960, 1, 540, 960, 1.04]];
 const SECOUSSES = [[7.5, .5, 14], [T.gel, .25, 18], [R253, .4, 16], [C.g2 + 1.36, .4, 12], [C.p2 + 1.6, .55, 26]], RIDEAUX = [T.B, T.C, T.D, T.E, T.F, T.G];
-const sousTitre = (t) => {
-  const c = SOUS.find((s, i) => t >= s.a && t < s.z); if (!c) return '';
-  const txt = c.m.map(([w]) => w).join(' '), s = Math.min(88, 1640 / Math.max(1, txt.length) * 1.12), k = mix(.86, 1, reb(t, c.a, .18));
-  return `<g transform="translate(540 1625) scale(${k.toFixed(3)})"><text text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="${s.toFixed(0)}" fill="#fff" stroke="${N}" stroke-width="22" paint-order="stroke" stroke-linejoin="round">${c.m.map(([w, a], i) => { const n = c.m[i + 1]; return `<tspan${t >= a && (!n || t < n[1]) ? ' fill="#ffc531"' : ''}>${w}</tspan>`; }).join(' ')}</text></g>`;
-};
-const vue = document.getElementById('v'), etiq = document.getElementById('etiq');
-window.rendre = (t) => {
-  id = 0; const gele = t >= T.gel && t < T.B, ts = gele ? T.gel : t;
-  let i = 0; PLANS.forEach((p, k) => { if (ts >= p[0]) i = k; }); const [a, sc, x0, y0, z0, x1, y1, z1] = PLANS[i], b = PLANS[i + 1] ? PLANS[i + 1][0] : D, u = io(li(ts, a, b - a)), arrive = 1 + .05 * (1 - eo(li(ts, a, .3))) * (i > 0);
-  let x = mix(x0, x1, u), y = mix(y0, y1, u), z = mix(z0, z1, u) * arrive; if (gele) z *= 1 + .14 * eo(li(t, T.gel, .25));
-  SECOUSSES.forEach(([q, d, f0]) => { const k = li(t, q, d); if (k > 0 && k < 1) { x += Math.sin(t * 91) * f0 * (1 - k); y += Math.cos(t * 77) * f0 * (1 - k); } });
-  const rid = RIDEAUX.map((q) => { const k = (t - q + .2) / .4; if (k <= 0 || k >= 1) return ''; const X = mix(-2300, 1700, k); return `<path d="M${X} -300H${X + 1750}L${X + 2250} 2300H${X + 500}Z" fill="#ffc531" ${o(10)}/><path d="M${X + 1750} -300h90l500 2600h-90z" fill="#fff" ${o(8)}/>`; }).join('');
-  const e = (q, d) => { const k = li(t, q, d); return k > 0 && k < 1 ? `<rect x="-300" y="-300" width="1700" height="2700" fill="#fff" opacity="${(.75 * (1 - k)).toFixed(2)}"/>` : ''; };
-  etiq.style.opacity = t > 9.5 && t < T.B ? 0 : 1;
-  vue.innerHTML = defs + `<g ${gele ? 'style="filter:saturate(.15)"' : ''} transform="translate(${(540 - z * x).toFixed(2)} ${(960 - z * y).toFixed(2)}) scale(${z.toFixed(4)})">${sc(ts)}</g>` + e(T.gel, .25) + e(C.p2 + 1.6, .25) + (gele ? gros(540, 470, reb(t, T.gel + .1, .3), `<circle cx="540" cy="470" r="130" fill="#fff" ${o(12)}/>` + `<rect x="478" y="405" width="38" height="130" rx="10" fill="${N}"/><rect x="560" y="405" width="38" height="130" rx="10" fill="${N}"/>`) : '') + rid + sousTitre(t);
-};
+const GEL = [T.gel, T.B], ECLATS = [T.gel, C.p2 + 1.6], CACHE = [[9.5, T.B]];

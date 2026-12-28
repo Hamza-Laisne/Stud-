@@ -36,8 +36,14 @@ const filtre = process.argv[2] || '';
     await page.evaluate(() => document.getAnimations().forEach((a) => a.pause()));
     const n = Math.round(duree * FPS);
     const actives = await page.evaluate(() => document.getAnimations().map((a) => { const c = a.effect.getComputedTiming(); return [c.delay, c.delay + c.duration]; }));
+    if (await page.evaluate(() => !!window.rendre)) { // film redessiné à chaque image : trois pages se partagent le travail
+      const prendre = async (q, r) => { for (let i = r; i < n; i += 3) { await q.evaluate((s) => window.rendre(s), i / FPS); fs.writeFileSync(path.join(tmp, String(i).padStart(5, '0') + '.jpg'), await q.screenshot({ type: 'jpeg', quality: 95 })); } };
+      const autres = await Promise.all([1, 2].map(async () => { const q = await (await browser.newContext({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 })).newPage(); await q.goto('file://' + path.join(SRC, f), { waitUntil: 'networkidle' }); await q.evaluate(() => document.fonts.ready); await q.waitForTimeout(400); await q.evaluate(() => { const d = document.createElement('div'); d.style.cssText = 'position:absolute;inset:0;transform-origin:0 0;transform:translate(40px,45px) scale(.9)'; [...document.body.children].filter((e) => !e.matches('.signes,script,style,link')).forEach((e) => d.append(e)); document.body.append(d); }); return q; }));
+      await Promise.all([page, ...autres].map(prendre)); for (const q of autres) await q.context().close();
+    }
     let derniere = null, prises = 0;
     for (let i = 0; i < n; i++) {
+      if (fs.existsSync(path.join(tmp, String(i).padStart(5, '0') + '.jpg'))) continue;
       const t = (i * 1000) / FPS, avant = t - 1000 / FPS;
       if (!derniere || actives.some(([d, e]) => d <= t && e >= avant)) {
         await page.evaluate((ms) => { document.getAnimations().forEach((a) => { a.currentTime = ms; }); if (window.rendre) window.rendre(ms / 1000); }, t);
