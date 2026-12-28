@@ -12,11 +12,11 @@ const kf = (pts) => { const n = 'k' + nk++; css += `@keyframes ${n}{${pts.map(([
 const mv = (h, pts, c = '', s = '') => `<div class="z ${c}" style="${s}${kf(pts)}">${h}</div>`;
 const T = (x, y, k = 1, o = 1, r = 0) => `transform:translate(${x}px,${y}px) rotate(${r}deg) scale(${k});opacity:${o}`;
 const raye = (x, y, w, t, o) => el(x, y, `<svg width="${w}" height="40"><path d="M6 30L${w - 6} 10" stroke="${RO}" stroke-width="14" stroke-linecap="round" pathLength="100" stroke-dasharray="100 200" style="animation:tr .3s ${t.toFixed(2)}s both"/></svg>`, { o });
-function page(nom, { fond, qf, rf, titre, corps, couv, sons, extra = '' }) {
+function page(nom, { fond, qf, rf, titre, corps, couv, sons, extra = '', fin }) {
   const q = qf / tempo, m = q + .2, R = m + 4.1, W = (t) => R + (t + pauses[nom + '-r'].reduce((a, [c, p]) => a + (t > c ? p : 0), 0)) / tempo;
-  css = ''; nk = 0; D = +(W(rf) + 1).toFixed(1);
-  const Q = (t) => .02 + t / tempo, c = corps(W, Q, R, m);
-  const sfx = [[.02, 'pop', 1, .8], ...[0, 1, 2, 3].map((i) => [+(m + i).toFixed(2), 'tick', 1, 1]), ...sons(W, Q).map(([t, n = 'pop', g = .6]) => [+t.toFixed(2), n, g, 1])];
+  css = ''; nk = 0; const F = fin ? +(R + fin.t + .35).toFixed(2) : 0; D = +(fin ? F + 4.9 : W(rf) + 1).toFixed(1);
+  const Q = (t) => .02 + t / tempo, c = corps(W, Q, R, m) + (fin ? fin.h(F) : '');
+  const sfx = [[.02, 'pop', 1, .8], ...[0, 1, 2, 3].map((i) => [+(m + i).toFixed(2), 'tick', 1, 1]), ...[...sons(W, Q), ...(fin ? [[F - .05, 'whoosh', .8], [F + .45, 'ding', .7], [F + 1.95]] : [])].map(([t, n = 'pop', g = .6]) => [+t.toFixed(2), n, g, 1])];
   fs.writeFileSync(path.join(__dirname, `../videos/src/probleme-${{ pizza: 'pizzas' }[nom] || nom}.html`), `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>${nom}</title>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@500..800&display=swap" rel="stylesheet">
 <style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1920px;overflow:hidden;position:relative;background:${fond};color:${N};font:700 56px/1.2 Inter}
@@ -26,7 +26,7 @@ h1{position:absolute;left:60px;top:300px;width:960px;font:800 78px/1.06 'Bricola
 .g{font:800 84px/1.1 'Bricolage Grotesque';letter-spacing:-.03em}.c{text-align:center}
 @keyframes in{from{opacity:0;transform:translateY(34px) scale(.9)}}@keyframes out{to{opacity:0}}@keyframes tr{from{stroke-dashoffset:101}to{stroke-dashoffset:0}}@keyframes mi{to{transform:scaleX(0)}}
 .m{position:absolute;left:60px;top:1680px;width:900px;height:44px;border:6px solid ${N};border-radius:22px;overflow:hidden;background:#fff;animation:in .2s ${m}s both,out .15s ${R - .1}s forwards}.m i{display:block;height:100%;background:${fond === J ? N : J};transform-origin:0 0;animation:mi 4s ${m}s linear both}${extra}${css}</style></head>
-<body data-duration="${D}" data-cover="${couv}" data-sfx='${JSON.stringify(sfx)}' data-voix='${JSON.stringify([[`../audio/voix-pb2-${nom}-q.mp3`, .02], [`../audio/voix-pb2-${nom}-r.mp3`, +R.toFixed(2)]])}'>
+<body data-duration="${D}" data-cover="${couv}" data-sfx='${JSON.stringify(sfx)}' data-voix='${JSON.stringify([[`../audio/voix-pb2-${nom}-q.mp3`, .02], [`../audio/voix-pb2-${nom}-r${fin ? 3 : ''}.mp3`, +R.toFixed(2)], ...(fin ? [['../audio/voix-pb2-fin.mp3', F + .45]] : [])])}'>
 <img class="logo" src="../../../brand/logo-stud-plus-sur-jaune.svg" alt="Stud+"><h1>${titre}</h1><div class="m"><i></i></div>${c}</body></html>`);
   console.log(nom, D, 's, réponse à', R.toFixed(2));
 }
@@ -58,7 +58,13 @@ page('pizza', { fond: '#fff', qf: 6.32, rf: 34.56, couv: 6.2, titre: 'Même prix
 // — Vélo
 const roue = (x) => `<circle cx="${x}" cy="126" r="36" fill="#fff"/><path d="M${x} 94V158M${x - 32} 126H${x + 32}" stroke-width="4" style="transform-origin:${x}px 126px;ROUE"/>`;
 const velo = (r) => `<svg viewBox="0 0 200 170" width="200" height="170" fill="none" stroke="${N}" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">${(roue(42) + roue(158)).replace(/ROUE/g, r)}<path d="M42 126L74 74H132L96 126ZM74 74L96 126M66 62H86M158 126L126 60H146"/><path d="M76 60L104 22L132 58" stroke="#1e4bff" stroke-width="18"/><path d="M78 60L112 88L96 122" stroke-width="13"/><circle cx="116" cy="4" r="16" fill="${RO}"/></svg>`;
-page('velo', { fond: J, qf: 7.36, rf: 29.84, couv: 6.5, titre: 'Ta vitesse moyenne,<br>c’est combien&nbsp;?',
+// Fin du vélo : la réponse en grand, le cycliste qui roule, la question pour les commentaires.
+const finVelo = (F) => `<div class="z" style="left:-120px;top:-120px;width:1320px;height:2160px;overflow:hidden;background:${J};${kf([[0, 'transform:translateX(1400px)'], [F, 'transform:translateX(1400px)'], [F + .45, 'transform:translateX(0)']])}"><div style="position:absolute;left:120px;top:120px;width:1080px;height:1920px">`
+  + `<img class="logo" src="../../../brand/logo-stud-plus-sur-jaune.svg" alt="Stud+">` + el(60, 400, '15 km/h', { t: F + .4, c: 'g c', w: 960, s: 'font-size:225px' })
+  + el(-120, 1080, `<svg width="1320" height="20"><path d="M0 6H1320" stroke="${N}" stroke-width="12"/><path d="M0 44H1320" stroke="#fff" stroke-width="12" stroke-dasharray="90 70" style="${kf([[0, 'stroke-dashoffset:0'], [F, 'stroke-dashoffset:0', 'linear'], [D, 'stroke-dashoffset:3200']])}"/></svg>`)
+  + mv(velo(kf([[0, 'transform:rotate(0)'], [F, 'transform:rotate(0)', 'linear'], [D, 'transform:rotate(2600deg)']])), [[0, T(-420, 757, 2)], [F + .3, T(-420, 757, 2), 'cubic-bezier(.2,.7,.3,1)'], [F + 1.5, T(330, 757, 2), 'cubic-bezier(.4,0,.6,1)'], [F + 3, T(365, 757, 2), 'cubic-bezier(.4,0,.6,1)'], [D, T(340, 757, 2)]])
+  + el(60, 1230, 'T’avais dit combien&nbsp;?', { t: F + .9, c: 'g c', w: 960, s: 'font-size:88px' }) + el(60, 1385, '<span class="p" style="display:inline-block;font-size:60px">Dis-le en commentaire</span>', { t: F + 2, c: 'c', w: 960 }) + '</div></div>';
+page('velo', { fin: { t: 35.78, h: finVelo }, fond: J, qf: 7.36, rf: 29.84, couv: 6.5, titre: 'Ta vitesse moyenne,<br>c’est combien&nbsp;?',
   extra: `.b{border:6px solid ${N};width:225px;height:112px;display:grid;place-items:center;font-size:46px;position:relative;overflow:hidden}.b i{position:absolute;inset:0;transform-origin:0 0}.b b{position:relative}.e.b{position:absolute}`,
   sons: (W, Q) => [[Q(1.5)], [Q(4.4)], [W(.35)], [W(1.1), 'whoosh', .6], [W(1.95)], [W(2.6), 'ding', .8], [W(5)], [W(6.5)], [W(8.1)], [W(11.7)], [W(13.6)], [W(14.2)], [W(16.6)], [W(18.2)], [W(21)], [W(24)], [W(27.6), 'ding', .8]],
   corps: (W, Q, R) => {
