@@ -3,16 +3,14 @@ const T = { gel: 12.55, B: 14.3, C: 27.95, calc: 31.2, D: 35.1, E: 39.85, F: 42.
 /* ---------- Scènes ---------- */
 const scA = (t) => {
   const v = vx('p1', t), joie = t > 6.85 && t < 9.05, rit = t >= 8.9, h = li(t, 6.85, .15) * (1 - li(t, 8.85, .3)), pari = C.p1 + 1.28, si = C.p1 + 3.9, ouf = C.p1 + 5.48;
-  const ecran = ecrit(t, C.p1 + .1, .5, 680, 385, 60, 'Je parie :', '#cfe8dd') + ecrit(t, pari, 1.9, 680, 455, 64, '2 anniversaires pareils', '#ffc531') + ecrit(t, si, .9, 680, 520, 52, 'Si je me trompe…') + ecrit(t, ouf, .7, 680, 585, 66, 'pas de contrôle !', '#ffc531');
-  return entiere(t, { ecran, prof: PROF(t, { v, x: 95, y: 335, k: .98, yeux: t > pari && t < si || t > 8.95 ? 'malin' : 'points', bd: doigt(t, v) }),
+  const ecran = ecrit(t, C.p1 + .1, .5, 540, 395, 66, 'Je parie :', '#cfe8dd') + ecrit(t, pari, 1.9, 540, 495, 82, '2 anniversaires pareils', '#ffc531') + ecrit(t, si, .9, 612, 630, 56, 'Si je me trompe…', '#fff', 'start') + ecrit(t, ouf, .25, 630, 712, 68, 'pas de', '#ffc531', 'start') + ecrit(t, ouf + .35, .4, 630, 790, 68, 'contrôle !', '#ffc531', 'start');
+  return classe(t, { ecran, prof: PROF(t, { v, x: 90, y: 560, k: 1.75, yeux: t > pari && t < si ? 'malin' : t > 8.95 ? 'malin' : 'points', bd: doigt(t, v) }),
     etat: (i) => {
-      const e = eleve(i), d = (i * 7 % 23) * .035, w = i === 21 ? vx('b1', t) : 0;
-      if (joie) return { yeux: i % 3 ? 'etoiles' : 'rire', b: 'rire', dy: -Math.abs(Math.sin(t * 9 + i)) * 46 * h, r: Math.sin(t * 9 + i * 2) * 4, mains: deuxBras(e.haut, e.peau, .75) };
-      if (rit) return i === 21 ? { yeux: 'rire', b: 'rire', v: Math.max(.2, w), dy: -w * 14, r: Math.sin(t * 22) * 2.4 * w - 4, mains: bras('M196 290Q240 262 226 200', e.haut, 222, 196, e.peau) } : { yeux: 'rire', b: 'rire', dy: -Math.abs(Math.sin(t * 11 + i)) * 7 };
-      if (t > ouf + d) return { yeux: 'etoiles', b: 'oh', dy: -8 * li(t, ouf + d, .2) };
-      if (t > si) return { yeux: 'ronds', b: 'plat' };
-      const q = li(t, pari + .6 + d, .25);
-      return q > .4 ? { yeux: i % 3 ? 'doute' : 'ronds', b: i % 3 ? 'plat' : 'oh', dy: -14 * Math.sin(q * 3.14), r: Math.sin(t * 5 + i) * 2.5 } : { yeux: 'points', b: 'sourire' };
+      if (joie) return { yeux: i === 1 ? 'rire' : 'etoiles', b: 'rire', v: i === 1 ? Math.max(.35, vx('g1', t)) : .7, dy: -Math.abs(Math.sin(t * 9 + i)) * 90 * h, r: Math.sin(t * 9 + i * 2) * 5, mains: deuxBras([E1, E2, E3][i].haut, [E1, E2, E3][i].peau, 1) };
+      if (rit && i === 2) { const w = vx('b1', t); return { yeux: 'rire', b: 'rire', v: Math.max(.2, w), dy: -w * 26, r: Math.sin(t * 22) * 2.4 * w - 4, mains: bras('M196 290Q240 262 226 200', E3.haut, 222, 196, E3.peau).replace('', '') }; }
+      if (rit) return { yeux: 'rire', b: 'rire', dy: -Math.abs(Math.sin(t * 11 + i)) * 12 };
+      if (t > ouf) return { yeux: 'etoiles', b: 'oh', dy: -10 * li(t, ouf, .2) };
+      return { yeux: t > si ? 'ronds' : t > 1.6 ? 'doute' : 'points', b: t > 1.6 && t < si ? 'plat' : 'sourire' };
     } });
 };
 const cf = ['court', 'long', 'boucles', 'couettes', 'epis', 'chignon'], cc = ['#5a3524', '#2b1d1a', '#c26a30', '#2b1d1a', '#8a4a2b', '#e0a83e'], hh = ['#6fa8e8', '#f58bab', '#79c98d', '#ffc531', '#b697e6', '#ff946b'];
@@ -24,10 +22,9 @@ const trait = (a, b, u, c, w) => { const A = [pos[a][0] + 78, pos[a][1] + 84], B
 const lign = (t, k) => { const n = 22 - k, t0 = k === 0 ? mot('n1', 3.7) : SRC[k] + (k === 1 ? .55 : .12), d = k === 0 ? 1.75 : k === 1 ? 1.25 : .45; return Array.from({ length: n }, (_, m) => [ord[k + 1 + m], li(t, t0 + m * d / n, .16)]); };
 // Les 23 élèves ; au premier rang, les trois personnages principaux
 const eleve = (i) => ({ 19: E1, 20: E2, 21: E3 })[i] || { peau: P[(i * 5 + 1) % 4], coif: cf[(i * 7 + (i / 6 | 0)) % 6], chev: cc[(i * 5 + (i / 6 | 0)) % 6], haut: hh[(i * 3 + (i / 6 | 0)) % 6], col: i % 3 === 1 ? 'raye' : 'capuche' };
-// Toute la classe devant le prof
-const entiere = (t, { ecran, etat, prof, devant = '' }) => mur(1540) + fan + tab(90, 290, 900, 345, ecran) + prof + pos.map(([x, y], i) => {
-  const s = etat(i); return `<ellipse cx="${x + 78}" cy="${y + 206}" rx="58" ry="9" ${OMB}/>` + place(x, y + Math.sin(t * 2.6 + i * 2) * 3 + (s.dy || 0), .6, perso({ ...eleve(i), yeux: s.yeux === 'points' && cligne(t, i * .7) ? 'ferme' : s.yeux, bouche: s.b, bx: s.v !== undefined ? bouche(s.v, s.b) : null, plus: s.plus || '', mains: s.mains || '' }), s.r || 0, 78, 200);
-}).join('') + devant;
+// Toute la classe pendant « deux d'entre vous ont le même anniversaire »
+const scTous = (t) => mur(1540) + fan + tab(90, 290, 900, 300, cr(540, 385, 60, 'Une classe de 23 élèves', '#cfe8dd') + ecrit(t, C.p1 + 1.35, 1.7, 540, 500, 84, '2 anniversaires pareils ?', '#ffc531'))
+  + pos.map(([x, y], i) => { const d = C.p1 + 1.9 + (i * 7 % 23) * .05, u = li(t, d, .25); return `<ellipse cx="${x + 78}" cy="${y + 206}" rx="58" ry="9" ${OMB}/>` + place(x, y - 16 * Math.sin(u * 3.14), .6, perso({ ...eleve(i), yeux: cligne(t, i * .7) ? 'ferme' : u > .4 ? (i % 3 ? 'doute' : 'ronds') : 'points', bouche: u > .4 ? (i % 3 ? 'plat' : 'oh') : 'sourire' }), u > .4 ? Math.sin(t * 5 + i) * 2.5 : 0, 78, 200); }).join('');
 const scB = (t) => {
   let k = -1; SRC.forEach((s, i) => { if (t >= s) k = i; }); const tous = t >= TOUT;
   const nb = k < 0 ? 0 : lign(t, k).filter(([, u]) => u >= 1).length, L = k >= 0 ? lign(t, k) : [];
@@ -78,16 +75,17 @@ const scE = (t) => {
   return `<rect x="-500" y="-500" width="2100" height="3000" fill="#ffc531"/><g transform="rotate(${t * 22} 540 1000)">${Array.from({ length: 14 }, (_, i) => `<path d="M540 1000L${540 + 2200 * Math.cos(i * .4488)} ${1000 + 2200 * Math.sin(i * .4488)}L${540 + 2200 * Math.cos(i * .4488 + .22)} ${1000 + 2200 * Math.sin(i * .4488 + .22)}Z" fill="${t > dit ? '#ff7f4d' : '#ffdc7d'}"/>`).join('')}</g>`
     + PROF(t, { v, x: 540 - 130 * 3.5 , y: mix(1900, 430, m) - v * 30, k: 3.5, yeux: 'malin', r: t < dit ? Math.sin(t * 24) * 2 * v : 0, bd: t > dit ? `<g transform="rotate(${Math.sin(t * 16) * 5 * v} 200 260)">${bras('M200 270Q236 268 240 236', '#4f74c9', 240, 224, P[1])}${l('M240 206V172', 22)}${l('M240 206V172', 13, P[1])}</g>` : bras('M200 290Q190 262 160 262', '#4f74c9', 152, 262, P[1]) + bras('M60 290Q70 262 100 262', '#4f74c9', 108, 262, P[1]) }) + table(1470);
 };
-const scF = (t) => entiere(t, { ecran: gros(700, 430, reb(t, T.F + .05), cr(700, 435, 112, 'CONTRÔLE')) + gros(700, 540, reb(t, T.F + .25), cr(700, 545, 112, 'DEMAIN')) + l('M500 580H900', 7, '#ff8d85'),
-  prof: PROF(t, { v: .35 * (Math.sin(t * 14) > 0), x: 130, y: 330 - Math.abs(Math.sin(t * 8)) * 26, k: .98, r: Math.sin(t * 8) * 7, yeux: 'rire', bd: deuxBras('#4f74c9', P[1], .9) }),
-  etat: (i) => { const e = eleve(i), w = vx('b3', t); return { yeux: 'pleure', b: 'non', v: i === 21 && w > .12 ? w : undefined, dy: 6 + Math.sin(t * 16 + i) * 3, r: Math.sin(t * 5 + i) * 4, plus: larmes(t, i * .3), mains: i % 4 === 1 ? bras('M60 290Q20 230 34 130', e.haut, 32, 110, e.peau) + bras('M200 290Q240 230 226 130', e.haut, 228, 110, e.peau) : '' }; } });
-const scG = (t) => entiere(t, { ecran: cr(690, 390, 68, 'Et dans ta classe ?') + gros(690, 470, reb(t, C.n3 + .3), cr(690, 475, 74, 'y en a 2 pareils ?', '#ffc531')),
-  prof: PROF(t, { v: 0, x: 95, y: 335, k: .98, yeux: 'points', bd: doigt(t, 1) }),
-  devant: gros(690, 570, reb(t, C.n3 + 1.75), `<g transform="rotate(${(-2 + Math.sin(t * 6) * 1.5).toFixed(2)} 690 570)"><rect x="400" y="512" width="580" height="112" rx="32" fill="#ffc531" ${o(7)}/><text x="690" y="587" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="50" fill="${N}">Dis-le en commentaire</text></g>`),
-  etat: (i) => { const e = eleve(i), m = i % 3 === 1 || i > 18; return { yeux: i % 2 ? 'rire' : 'points', b: i % 2 ? 'rire' : 'sourire', dy: -Math.abs(Math.sin(t * 5 + i)) * 9, mains: m ? `<g transform="rotate(${Math.sin(t * 9 + i) * 14} 200 280)">${bras('M200 284Q256 250 252 170', e.haut, 252, 156, e.peau)}</g>` : '' }; } });
+const scF = (t) => classe(t, { ecran: gros(540, 440, reb(t, T.F + .05), cr(540, 480, 108, 'CONTRÔLE DEMAIN', '#fff')) + l('M170 520H910', 7, '#ff8d85'),
+  prof: PROF(t, { v: .35 * (Math.sin(t * 14) > 0), x: 312, y: 590 - Math.abs(Math.sin(t * 8)) * 30, k: 1.6, r: Math.sin(t * 8) * 7, yeux: 'rire', bd: deuxBras('#4f74c9', P[1], .9) }),
+  devant: [100, 470, 850].map((x, i) => { const u = li(t, T.F + .3 + i * .14, .35); return u <= 0 ? '' : place(x + 60, mix(700, 1452, u * u), 1, `<path d="M-60-20H70L90 34H-78Z" fill="#fff" ${o(5)}/>${l('M-46-4H50M-54 14H66', 4, '#a9b8d0')}`, (1 - u) * 60); }).join(''),
+  etat: (i) => ({ yeux: 'pleure', b: 'non', v: i === 2 && vx('b3', t) > .12 ? vx('b3', t) : undefined, dy: 14 + Math.sin(t * 16 + i) * 3, r: Math.sin(t * 5 + i) * 4, plus: larmes(t, i), mains: i === 2 ? bras('M60 290Q20 230 34 130', E3.haut, 32, 110, E3.peau) + bras('M200 290Q240 230 226 130', E3.haut, 228, 110, E3.peau) : '' }) });
+const scG = (t) => classe(t, { ecran: cr(540, 420, 78, 'Et dans ta classe ?') + gros(540, 520, reb(t, C.n3 + .3), cr(540, 530, 78, 'y en a 2 pareils ?', '#ffc531')),
+  prof: PROF(t, { v: 0, x: 90, y: 590, k: 1.6, yeux: 'points', bd: doigt(t, 1) }),
+  devant: gros(745, 720, reb(t, C.n3 + 1.75), `<g transform="rotate(${(-3 + Math.sin(t * 6) * 2).toFixed(2)} 745 720)"><rect x="515" y="630" width="470" height="180" rx="34" fill="#ffc531" ${o(7)}/><text x="750" y="705" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="56" fill="${N}">Dis-le</text><text x="750" y="772" text-anchor="middle" font-family="Fredoka" font-weight="700" font-size="56" fill="${N}">en commentaire</text></g>`),
+  etat: (i) => ({ yeux: i === 1 ? 'rire' : 'points', b: i === 1 ? 'rire' : 'sourire', dy: -Math.abs(Math.sin(t * 5 + i)) * 14, mains: `<g transform="rotate(${Math.sin(t * 9 + i) * 14} 200 280)">${bras('M200 284Q256 250 252 170', [E1, E2, E3][i].haut, 252, 156, [E1, E2, E3][i].peau)}</g>` }) });
 /* ---------- Caméra : [début, scène, x, y, zoom au début, puis x, y, zoom à la fin] ---------- */
 const PLANS = [
-[0, scA, 430, 575, 1.5, 440, 570, 1.54], [C.p1 + 1.1, scA, 440, 570, 1.54, 540, 960, 1, 1], [C.p1 + 2.3, scA, 540, 960, 1, 540, 960, 1, 1], [8.75, scA, 540, 960, 1, 700, 1345, 2.1, 1], [9.3, scA, 700, 1345, 2.1, 702, 1345, 2.25, 1],
+  [0, scA, 430, 800, 1.18, 460, 800, 1.24], [C.p1 + 1.2, scTous, 540, 960, 1, 540, 960, 1.05], [C.p1 + 3.75, scA, 540, 960, 1, 540, 960, 1.05], [6.8, scA, 540, 960, 1.05, 540, 960, 1], [8.85, scA, 800, 1240, 1.62, 800, 1230, 1.8],
   [T.B, scB, 540, 960, 1, 540, 960, 1], [T.C, scC, 540, 960, 1, 540, 960, 1.04], [T.calc, scC, 540, 960, 1, 540, 940, 1.05],
   [T.D, scD, 390, 1080, 1.28, 420, 1080, 1.34], [C.g2, scD, 660, 1080, 1.34, 660, 1080, 1.4], [C.g2 + 1.3, scD, 540, 960, 1.06, 540, 960, 1], [T.E, scE, 540, 960, 1, 540, 960, 1.05], [C.p2 + 1.6, scE, 540, 900, 1.22, 540, 900, 1.34],
   [T.F, scF, 540, 960, 1.03, 540, 960, 1], [T.G, scG, 540, 960, 1, 540, 960, 1.04]];
