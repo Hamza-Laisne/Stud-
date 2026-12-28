@@ -19,6 +19,12 @@ SONS = {
     'tick': ('sfx-tick-b.mp3', 0.0, 0.9),
     'ding': ('sfx-ding-b.mp3', 0.0, 2.6),
     'whoosh': ('sfx-whoosh-b.mp3', 0.08, 0.55),
+    'joie': ('sfx-joie.mp3', 0.0, 0.5),
+    'disque': ('sfx-disque.mp3', 0.24, 1.0),
+    'trombone': ('sfx-trombone.mp3', 0.0, 0.4),
+    'boing': ('sfx-boing.mp3', 0.267, 0.6),
+    'deception': ('sfx-deception.mp3', 0.0, 0.5),
+    'dun': ('sfx-dun.mp3', 0.0, 2.6),
 }
 MUSIQUE_GAIN = 0.32
 MUSIQUE_SOUS_VOIX = 0.10

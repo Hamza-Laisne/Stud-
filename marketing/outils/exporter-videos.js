@@ -40,7 +40,7 @@ const filtre = process.argv[2] || '';
     for (let i = 0; i < n; i++) {
       const t = (i * 1000) / FPS, avant = t - 1000 / FPS;
       if (!derniere || actives.some(([d, e]) => d <= t && e >= avant)) {
-        await page.evaluate((ms) => document.getAnimations().forEach((a) => { a.currentTime = ms; }), t);
+        await page.evaluate((ms) => { document.getAnimations().forEach((a) => { a.currentTime = ms; }); if (window.rendre) window.rendre(ms / 1000); }, t);
         derniere = await page.screenshot({ type: 'jpeg', quality: 95 }); prises++;
       }
       fs.writeFileSync(path.join(tmp, String(i).padStart(5, '0') + '.jpg'), derniere);
@@ -62,7 +62,7 @@ const filtre = process.argv[2] || '';
     }
     // Couverture (image fixe pour la grille du profil) : l'instant donné par data-cover.
 if (await page.$('.cov')) await page.evaluate(() => document.body.classList.add('couv'));
-    else await page.evaluate((ms) => document.getAnimations().forEach((a) => { a.currentTime = ms; }), couv * 1000);
+    else await page.evaluate((ms) => { document.getAnimations().forEach((a) => { a.currentTime = ms; }); if (window.rendre) window.rendre(ms / 1000); }, couv * 1000);
     await page.screenshot({ path: path.join(RACINE, nom + '-couverture.png') });
     fs.rmSync(tmp, { recursive: true, force: true });
   }
