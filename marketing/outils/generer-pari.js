@@ -1,7 +1,7 @@
 // « Le pari du prof » (paradoxe des anniversaires). node outils/generer-pari.js
 const C = { p1: .2, g1: 6.8, b1: 8.85, n1: 13.1, n2: 25, b2: 35.25, g2: 37.55, p2: 39.95, b3: 42.85, n3: 45.95 };
 const n1 = (s) => C.n1 + s / .95, n2 = (s) => C.n2 + s / .95;
-const sfx = [[C.p1 + 1.3, 'pop', .5], [C.p1 + 3.75, 'whoosh', .5], [C.p1 + 5.5, 'boing', .8], [6.85, 'joie', 1], [8.8, 'whoosh', .6], [12.55, 'disque', 1], [14.1, 'whoosh', .9],
+const sfx = [[C.p1 + 1.1, 'whoosh', .45], [C.p1 + 1.5, 'pop', .4], [C.p1 + 3.75, 'whoosh', .5], [C.p1 + 5.5, 'boing', .8], [6.85, 'joie', 1], [8.8, 'whoosh', .6], [12.55, 'disque', 1], [14.1, 'whoosh', .9],
   [n1(2.64), 'boing', .7, 1.2], ...Array.from({ length: 22 }, (_, i) => [n1(3.7) + i * 1.75 / 22, 'pop', .3, .8 + i * .035]), [n1(5.76), 'ding', .5], [n1(6.9), 'boing', .7, 1.35], ...Array.from({ length: 21 }, (_, i) => [n1(6.9) + .55 + i * 1.25 / 21, 'pop', .25, .85 + i * .035]), [n1(8.95), 'boing', .5, 1.5], [n1(9.66), 'boing', .5, 1.65],
   ...Array.from({ length: 20 }, (_, i) => [n1(10.65) + i * .07, 'tick', .22, 1 + i * .05]), [n2(1.28), 'ding', 1], [27.75, 'whoosh', .8], ...Array.from({ length: 12 }, (_, i) => [28.15 + i * .2, 'tick', .2]), [n2(4), 'pop', .6], [31.2, 'whoosh', .4], [31.6, 'pop', .4], [31.82, 'pop', .4, 1.1], [32.05, 'pop', .4, 1.2], [n2(7.92), 'ding', 1, 1.1],
   [34.9, 'whoosh', .8], [C.b2 + 1.3, 'pop', .8], [C.g2 + .05, 'boing', .7, 1.2], [C.g2 + 1.36, 'ding', 1, 1.2], [C.g2 + 1.4, 'joie', .55, 1.1], [39.65, 'whoosh', .9], [C.p2 + 1.55, 'dun', 1], [42.65, 'whoosh', .8], [43.1, 'deception', .8], [44.1, 'trombone', 1], ...[0, 1, 2].map((i) => [43.3 + i * .14, 'pop', .5, .7]), [45.65, 'whoosh', .8], [C.n3 + .3, 'pop', .6], [C.n3 + 1.75, 'ding', .6, 1.2]];

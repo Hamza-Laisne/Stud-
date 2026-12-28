@@ -20,6 +20,11 @@ const SRC = [mot('n1', 2.64), mot('n1', 6.9), mot('n1', 8.95), mot('n1', 9.66)],
 const TOUTES = []; ord.forEach((a, k) => ord.slice(k + 1).forEach((b) => TOUTES.push([a, b, k])));
 const trait = (a, b, u, c, w) => { const A = [pos[a][0] + 78, pos[a][1] + 84], B = [pos[b][0] + 78, pos[b][1] + 84]; return u <= 0 ? '' : `<path d="M${A}L${mix(A[0], B[0], u).toFixed(1)} ${mix(A[1], B[1], u).toFixed(1)}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`; };
 const lign = (t, k) => { const n = 22 - k, t0 = k === 0 ? mot('n1', 3.7) : SRC[k] + (k === 1 ? .55 : .12), d = k === 0 ? 1.75 : k === 1 ? 1.25 : .45; return Array.from({ length: n }, (_, m) => [ord[k + 1 + m], li(t, t0 + m * d / n, .16)]); };
+// Les 23 élèves ; au premier rang, les trois personnages principaux
+const eleve = (i) => ({ 19: E1, 20: E2, 21: E3 })[i] || { peau: P[(i * 5 + 1) % 4], coif: cf[(i * 7 + (i / 6 | 0)) % 6], chev: cc[(i * 5 + (i / 6 | 0)) % 6], haut: hh[(i * 3 + (i / 6 | 0)) % 6], col: i % 3 === 1 ? 'raye' : 'capuche' };
+// Toute la classe pendant « deux d'entre vous ont le même anniversaire »
+const scTous = (t) => mur(1540) + fan + tab(90, 290, 900, 300, cr(540, 385, 60, 'Une classe de 23 élèves', '#cfe8dd') + ecrit(t, C.p1 + 1.35, 1.7, 540, 500, 84, '2 anniversaires pareils ?', '#ffc531'))
+  + pos.map(([x, y], i) => { const d = C.p1 + 1.9 + (i * 7 % 23) * .05, u = li(t, d, .25); return `<ellipse cx="${x + 78}" cy="${y + 206}" rx="58" ry="9" ${OMB}/>` + place(x, y - 16 * Math.sin(u * 3.14), .6, perso({ ...eleve(i), yeux: cligne(t, i * .7) ? 'ferme' : u > .4 ? (i % 3 ? 'doute' : 'ronds') : 'points', bouche: u > .4 ? (i % 3 ? 'plat' : 'oh') : 'sourire' }), u > .4 ? Math.sin(t * 5 + i) * 2.5 : 0, 78, 200); }).join('');
 const scB = (t) => {
   let k = -1; SRC.forEach((s, i) => { if (t >= s) k = i; }); const tous = t >= TOUT;
   const nb = k < 0 ? 0 : lign(t, k).filter(([, u]) => u >= 1).length, L = k >= 0 ? lign(t, k) : [];
@@ -36,7 +41,7 @@ const scB = (t) => {
       const q = ord.indexOf(i), src = !tous && q === k, fait = !tous && k > 0 && q < k, touche = !tous && L.find(([b, u]) => b === i && u > .6), ts = touche ? t : 0;
       const a = reb(t, T.B + .1 + i * .028, .3), saut = tous ? Math.abs(Math.sin(t * 7 + i)) * 9 : 0, imp = touche ? Math.max(0, 1 - 0) * Math.abs(Math.sin(t * 8 + i)) * 6 : 0;
       return a <= 0 ? '' : `<g opacity="${fait ? .38 : 1}">` + gros(x + 78, y + 100, a, `<ellipse cx="${x + 78}" cy="${y + 206}" rx="58" ry="9" ${OMB}/>` + (src ? `<circle cx="${x + 78}" cy="${y + 82}" r="${100 + Math.sin(t * 8) * 5}" fill="#ffc531" ${o(6)}/>` : '')
-        + place(x, y - saut - imp, .6, perso({ peau: P[(i * 5 + 1) % 4], coif: cf[(i * 7 + (i / 6 | 0)) % 6], chev: cc[(i * 5 + (i / 6 | 0)) % 6], haut: hh[(i * 3 + (i / 6 | 0)) % 6], col: i % 3 === 1 ? 'raye' : 'capuche', yeux: src ? 'ronds' : cligne(t, i * .7) ? 'ferme' : touche || tous ? 'rire' : 'points', bouche: src ? 'oh' : touche || tous ? 'rire' : 'sourire', plus: src ? chap : '' }))) + '</g>';
+        + place(x, y - saut - imp, .6, perso({ ...eleve(i), yeux: src ? 'ronds' : cligne(t, i * .7) ? 'ferme' : touche || tous ? 'rire' : 'points', bouche: src ? 'oh' : touche || tous ? 'rire' : 'sourire', plus: src ? chap : '' }))) + '</g>';
     }).join('');
 };
 const frac = (x, y, a, b, c = '#fff', s = 56) => cr(x, y, s, a, c) + l(`M${x - 46} ${y + 14}H${x + 46}`, 5, c) + cr(x, y + 64, s, b, c);
@@ -80,7 +85,7 @@ const scG = (t) => classe(t, { ecran: cr(540, 420, 78, 'Et dans ta classe ?') + 
   etat: (i) => ({ yeux: i === 1 ? 'rire' : 'points', b: i === 1 ? 'rire' : 'sourire', dy: -Math.abs(Math.sin(t * 5 + i)) * 14, mains: `<g transform="rotate(${Math.sin(t * 9 + i) * 14} 200 280)">${bras('M200 284Q256 250 252 170', [E1, E2, E3][i].haut, 252, 156, [E1, E2, E3][i].peau)}</g>` }) });
 /* ---------- Caméra : [début, scène, x, y, zoom au début, puis x, y, zoom à la fin] ---------- */
 const PLANS = [
-  [0, scA, 430, 800, 1.18, 460, 800, 1.24], [C.p1 + 3.75, scA, 540, 960, 1, 540, 960, 1.05], [6.8, scA, 540, 960, 1.05, 540, 960, 1], [8.85, scA, 800, 1240, 1.62, 800, 1230, 1.8],
+  [0, scA, 430, 800, 1.18, 460, 800, 1.24], [C.p1 + 1.2, scTous, 540, 960, 1, 540, 960, 1.05], [C.p1 + 3.75, scA, 540, 960, 1, 540, 960, 1.05], [6.8, scA, 540, 960, 1.05, 540, 960, 1], [8.85, scA, 800, 1240, 1.62, 800, 1230, 1.8],
   [T.B, scB, 540, 960, 1, 540, 960, 1], [T.C, scC, 540, 960, 1, 540, 960, 1.04], [T.calc, scC, 540, 960, 1, 540, 940, 1.05],
   [T.D, scD, 390, 1080, 1.28, 420, 1080, 1.34], [C.g2, scD, 660, 1080, 1.34, 660, 1080, 1.4], [C.g2 + 1.3, scD, 540, 960, 1.06, 540, 960, 1], [T.E, scE, 540, 960, 1, 540, 960, 1.05], [C.p2 + 1.6, scE, 540, 900, 1.22, 540, 900, 1.34],
   [T.F, scF, 540, 960, 1.03, 540, 960, 1], [T.G, scG, 540, 960, 1, 540, 960, 1.04]];
