@@ -109,7 +109,7 @@ exports.VRAIFAUX = [
   ['À 60 km/h, on fait 1 km par minute.', true, '60 km en 60 minutes', 'Donc 1 km chaque minute.'],
   ['0,5 × 0,5, c’est plus grand que 0,5.', false, '0,5 × 0,5 = 0,25', 'La moitié d’une moitié, c’est un quart.'],
 ]],
-[M, 'Collège', [
+[M, 'pièges', [
   ['16 % de 25, c’est pareil que 25 % de 16.', true, 'Les deux font 4.', '25 % de 16, c’est 16 ÷ 4.'],
   ['3 articles pour le prix de 2, c’est −50 %.', false, 'Environ −33 %', 'Un article offert sur trois.'],
   ['Un prix qui double, c’est +200 %.', false, 'C’est +100 %.', '20 € → 40 € : on ajoute 20 €.'],
