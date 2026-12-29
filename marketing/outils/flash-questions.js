@@ -144,7 +144,7 @@ exports.VRAIFAUX = [
   ['Le Soleil est une étoile.', true, 'L’étoile la plus proche', 'Toutes les autres sont bien plus loin.'],
   ['En juillet, la Terre est au plus près du Soleil.', false, 'C’est en janvier.', 'L’été vient de l’inclinaison de la Terre.'],
 ]],
-[P, 'Collège', [
+[P, 'pièges', [
   ['En haut d’une montagne, l’eau bout avant 100 °C.', true, 'Environ 85 °C au mont Blanc', 'Là-haut, la pression est plus faible.'],
   ['Quand un glaçon fond, sa masse diminue.', false, 'La masse ne change pas.', '20 g de glace donnent 20 g d’eau.'],
   ['La glace flotte car elle est moins dense que l’eau.', true, '0,92 g/cm³ contre 1 g/cm³', 'L’eau prend plus de place en gelant.'],
