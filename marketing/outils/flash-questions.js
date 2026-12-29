@@ -154,4 +154,9 @@ exports.VRAIFAUX = [
   ['La Terre fait le tour du Soleil en 24 heures.', false, 'En 365 jours environ', '24 h, c’est un tour sur elle-même.'],
   ['L’eau salée conduit mieux le courant que l’eau pure.', true, 'Le sel aide le courant.', 'Il apporte des ions dans l’eau.'],
 ]],
+[M, 'pièges', [
+  [`x${s(2)} est toujours plus grand que x.`, false, `0,5${s(2)} = 0,25`, `Et 1${s(2)} = 1 : pas plus grand non plus.`],
+  ['Si l’arête d’un cube double, son volume est × 8.', true, '2 × 2 × 2 = 8', 'Il double en longueur, largeur et hauteur.'],
+  ['0,999… avec des 9 à l’infini, c’est égal à 1.', true, '3 × 0,333… = 0,999…', 'Or 0,333… = 1/3, et 3 × 1/3 = 1.'],
+]],
 ];
