@@ -52,6 +52,9 @@
   q('deg1', 'diviser', 1, 'qcm', (R) => { let a, b; do { a = R.int(2, 9); b = R.int(2, 20); } while (b % a === 0 || a % b === 0);
     return { q: `${RES}${eqs(`−${a}x`, b)}`, choix: [[E('x', Q(-b, a))], [E('x', n(b + a)), `Entre −${a} et x, c’est une multiplication : on divise par −${a}, on n’ajoute pas ${a}.`], [E('x', Q(b, a)), `Tu as divisé par ${a}. Il faut diviser par −${a}, donc le résultat est négatif.`], [E('x', Q(-a, b)), `C’est l’inverse : on divise ${b} par −${a}, donc ${b} va en haut.`]],
       exp: [E(`−${a}x`, b), [E('x', frac(b, '−' + a)), divise(-a)], [E('x', Q(-b, a)), 'un positif divisé par un négatif est négatif']], eq: [(t) => -a * t, () => b], sol: [-b / a] }; });
+  q('deg1', 'deuxcotes', 1, 'trou', (R) => { const c = R.int(2, 5), k = R.int(2, 5), a = c + k, x = R.nz(-6, 8), b = R.int(1, 12), d = k * x + b; if (!d) return T.find((t) => t.id === 'deg1-deuxcotes').f(R);
+    return { q: `${RES}${eqs(lin(a, b), lin(c, d))}${X1}`, champs: [F(x)], err: [[[d - b, a + c], `Pour enlever ${c}x à droite, on enlève ${c}x des deux côtés : ${a}x − ${c}x = ${k}x.`], [[d + b, k], `Pour enlever ${b} à gauche, ${bouge(b)}.`], [[d - b, 1], `C’est la valeur de ${k}x. Il reste à diviser par ${k}.`], [[-x, 1], `Le signe est faux : ${n(d - b)} ÷ ${k} = ${n(x)}.`]],
+      exp: [E(lin(a, b), lin(c, d)), [E(lin(k, b), n(d)), `on enlève ${c}x des deux côtés`], [E(cx(k), n(d - b)), bouge(b)], [E('x', n(x)), divise(k)]], eq: [(t) => a * t + b, (t) => c * t + d], sol: [x] }; });
   q('deg1', 'tester', 1, 'qcm', (R) => { let a, c, x, b, d; do { a = R.int(3, 8); c = R.int(-4, 2); x = R.nz(-6, 6); b = R.nz(-9, 9); d = (a - c) * x + b; } while (!c || c === 1 || !d || Math.abs(x) === 1);
     const fois = (k) => (k === -1 ? '−' : `${n(k)} × `) + p(x);
     const t = (v) => `Avec ${n(v)}, le membre de gauche vaut ${n(a * v + b)} et celui de droite ${n(c * v + d)}. Ce n’est pas égal.`;
@@ -87,10 +90,16 @@
   q('deg1', 'double', 3, 'trou', (R) => { let k, m, a, b, x, P; do { k = R.int(3, 7); m = R.int(2, k - 1); a = R.int(1, 6); b = R.int(1, 6); P = m * b + k * a; x = P / (k - m); } while (!Number.isInteger(x) || k - m < 2);
     return { q: `${RES}${eqs(`${k}(x − ${a})`, `${m}(x + ${b})`)}${X1}`, champs: [F(x)], err: [[[b + a, k - m], `${k} et ${m} multiplient toute leur parenthèse, y compris ${a} et ${b}.`], [[m * b - k * a, k - m], `Pour enlever −${k * a} à gauche, on ajoute ${k * a} des deux côtés.`]],
       exp: [E(`${k}(x − ${a})`, `${m}(x + ${b})`), [E(`${k}x − ${k * a}`, `${m}x + ${m * b}`), 'on développe'], [E(`${k - m}x − ${k * a}`, m * b), `on enlève ${m}x des deux côtés`], [E(`${k - m}x`, P), `on ajoute ${k * a} des deux côtés`], [E('x', x), divise(k - m)]], eq: [(t) => k * (t - a), (t) => m * (t + b)], sol: [x] }; });
-  erreur('deg1', 'erreur', (R) => { const c = R.int(2, 4), k = R.int(2, 5), a = c + k, b = R.int(2, 9), x = R.int(2, 6), d = k * x + b, cas = R.int(0, 1);
-    return { depart: E(`${a}x + ${b}`, `${c}x + ${d}`), lignes: cas ? [E(`${k}x + ${b}`, d), E(`${k}x`, d - b), E('x', d - b - k)] : [E(`${k}x + ${b}`, d), E(`${k}x`, d + b), E('x', Q(d + b, k))], faux: cas ? 2 : 1,
-      pourquoi: cas ? `${k} multiplie x : on divise par ${k}, on ne soustrait pas ${k}.` : `Pour enlever + ${b} à gauche, on enlève ${b} des deux côtés : ${d} − ${b}, pas ${d} + ${b}.`,
-      exp: [E(`${k}x + ${b}`, d), [E(`${k}x`, d - b), bouge(b)], [E('x', x), divise(k)]], eq: [(t) => a * t + b, (t) => c * t + d], sol: [x] }; });
+  erreur('deg1', 'erreur', (R) => { const c = R.int(2, 4), k = R.int(2, 5), a = c + k, b = R.int(2, 9), x = R.int(2, 6), d = k * x + b, cas = R.int(0, 2);
+    return { depart: E(`${a}x + ${b}`, `${c}x + ${d}`), lignes: [[E(`${a + c}x + ${b}`, d), E(`${a + c}x`, d - b), E('x', Q(d - b, a + c))], [E(`${k}x + ${b}`, d), E(`${k}x`, d + b), E('x', Q(d + b, k))], [E(`${k}x + ${b}`, d), E(`${k}x`, d - b), E('x', d - b - k)]][cas], faux: cas,
+      pourquoi: [`Pour enlever ${c}x à droite, on enlève ${c}x des deux côtés : ${a}x − ${c}x, pas ${a}x + ${c}x.`, `Pour enlever + ${b} à gauche, on enlève ${b} des deux côtés : ${d} − ${b}, pas ${d} + ${b}.`, `${k} multiplie x : on divise par ${k}, on ne soustrait pas ${k}.`][cas],
+      exp: [[E(`${k}x + ${b}`, d), `on enlève ${c}x des deux côtés`], [E(`${k}x`, d - b), bouge(b)], [E('x', x), divise(k)]], eq: [(t) => a * t + b, (t) => c * t + d], sol: [x] }; });
+  q('deg1', 'distribuer', 3, 'trou', (R) => { let a, b, c, d, e, x; do { b = R.int(2, 5); c = R.int(1, 6); d = R.int(1, 4); x = R.nz(-6, 6); a = R.int(1, 12); e = a + b * c - (b + d) * x; } while (!e || Math.abs(e) > 30); const N = a + b * c;
+    return { q: `${RES}${eqs(`${a} − ${b}(x − ${c})`, lin(d, e))}${X1}`, champs: [F(x)], err: [[[a - b * c - e, b + d], `Le − change les deux signes : −${b}(x − ${c}) = −${b}x + ${b * c}.`], [[-x, 1], `Le signe est faux : ${n(e - N)} ÷ (−${b + d}) = ${n(x)}.`]],
+      exp: [E(`${a} − ${b}(x − ${c})`, lin(d, e)), [E(`${a} − ${b}x + ${b * c}`, lin(d, e)), `−${b} × (−${c}) = +${b * c}`], [E(`${N} − ${b}x`, lin(d, e)), `${a} + ${b * c} = ${N}`], [E(`${N} − ${b + d}x`, n(e)), `on enlève ${cx(d)} des deux côtés`], [E(`−${b + d}x`, n(e - N)), `on enlève ${N} des deux côtés`], [E('x', n(x)), divise(-b - d)]], eq: [(t) => a - b * (t - c), (t) => d * t + e], sol: [x] }; });
+  q('deg1', 'croise', 3, 'trou', (R) => { let b, d, t, x, a, c; do { [b, d] = R.un([[2, 3], [2, 5], [3, 4], [3, 5], [4, 5], [2, 7]]); t = R.nz(-4, 4); x = R.nz(-9, 9); a = b * t - x; c = d * t - x; } while (!a || !c || a === c || Math.abs(a) > 20 || Math.abs(c) > 20); const g = lin(1, a), h = lin(1, c);
+    return { q: `${RES}${eqs(frac(g, b), frac(h, d))}${X1}`, champs: [F(x)], err: [[[c - a, d - b], `${d} et ${b} multiplient tout le numérateur, pas seulement x.`], [[-x, 1], `Le signe est faux : x = ${n(x)}.`]],
+      exp: [E(frac(g, b), frac(h, d)), [E(`${d}(${g})`, `${b}(${h})`), 'produit en croix'], [E(lin(d, d * a), lin(b, b * c)), 'on développe'], [E(lin(d - b, d * a), n(b * c)), `on enlève ${b}x des deux côtés`], [E(cx(d - b), n((d - b) * x)), bouge(d * a)], ...(d - b > 1 ? [[E('x', n(x)), divise(d - b)]] : [])], eq: [(z) => (z + a) / b, (z) => (z + c) / d], sol: [x] }; });
 
   /* ---------- Produit nul ---------- */
   q('prod', 'cours', 1, 'trou', () => ({ q: '<p>Complète la propriété.</p><p class="phrase">Un produit est nul si [[0]] de ses facteurs est [[1]]</p>', champs: [{ opts: ['au moins un', 'chacun', 'aucun'], v: 0 }, { opts: ['égal à 1', 'nul', 'positif'], v: 1 }],
@@ -98,6 +107,9 @@
   q('prod', 'simple', 1, 'trou', (R) => { let a, b; do { a = R.int(1, 9); b = R.int(1, 9); } while (a === b);
     return { q: `${DEUX}${eqs(`(x − ${a})(x + ${b})`, '0')}${XX}`, champs: [F(a), F(-b)], ens: true, err: [[[-a, 1], `x − ${a} = 0 donne x = ${a}. Ne recopie pas le signe de la parenthèse.`], [[b, 1], `x + ${b} = 0 donne x = −${b}. Ne recopie pas le signe de la parenthèse.`]],
       exp: [E(`(x − ${a})(x + ${b})`, '0'), [`${E(`x − ${a}`, 0)} ou ${E(`x + ${b}`, 0)}`, 'un des facteurs est nul'], deux(a, '−' + b)], eq: [(t) => (t - a) * (t + b), () => 0], sol: [a, -b] }; });
+  q('prod', 'trois', 1, 'trou', (R) => { let a, b; do { a = R.int(1, 9); b = R.int(1, 9); } while (a === b);
+    return { q: `<p>Cette équation a trois solutions : 0 et deux autres. Écris-les.</p>${eqs(`x(x + ${a})(x − ${b})`, 0)}${XX}`, champs: [F(-a), F(b)], ens: true, err: [[[a, 1], `x + ${a} = 0 donne x = −${a}. Ne recopie pas le signe de la parenthèse.`], [[-b, 1], `x − ${b} = 0 donne x = ${b}. Ne recopie pas le signe de la parenthèse.`], [[0, 1], '0 est déjà donné. Cherche les deux autres.']],
+      exp: [E(`x(x + ${a})(x − ${b})`, 0), [`${E('x', 0)} ou ${E(`x + ${a}`, 0)} ou ${E(`x − ${b}`, 0)}`, 'un des facteurs est nul'], `${E('x', 0)} ou ${deux('−' + a, b)}`], xy: () => [0, 0] }; });
   q('prod', 'facteurx', 1, 'qcm', (R) => { let a, b; do { a = R.int(2, 7); b = R.int(2, 9); } while (b % a === 0 || b * b === a);
     return { q: `${RES}${eqs(`x(${a}x − ${b})`, 0)}`, choix: [[M('x = 0 ou x = ') + M(Q(b, a))], [E('x', Q(b, a)), 'Il manque une solution : le premier facteur, c’est x, et il peut être nul.'], [M('x = 0 ou x = ') + M(Q(a, b)), `${a}x = ${b} donne x = ${b} ÷ ${a}, pas l’inverse.`], [M('x = 0 ou x = ') + M(n(b)), `${a}x = ${b} : il reste à diviser ${b} par ${a}.`]],
       exp: [E(`x(${a}x − ${b})`, 0), [`${E('x', 0)} ou ${E(`${a}x − ${b}`, 0)}`, 'un des facteurs est nul'], [`${E('x', 0)} ou ${E(a + 'x', b)}`, `on ajoute ${b}`], [deux(0, Q(b, a)), divise(a)]], eq: [(t) => t * (a * t - b), () => 0], sol: [0, b / a] }; });
@@ -126,19 +138,25 @@
     return { q: `${DEUX}${eqs(`(x + ${a})(x − ${b})`, `${c}(x + ${a})`)}${XX}`, champs: [F(-a), F(b + c)], ens: true, err: [[[a, 1], `x + ${a} = 0 donne x = −${a}.`], [[b - c, 1], `On soustrait ${c}(x + ${a}) : la parenthèse devient x − ${b} − ${c}.`], [[-b - c, 1], `x − ${b + c} = 0 donne x = ${b + c}.`]],
       exp: [E(`(x + ${a})(x − ${b}) − ${c}(x + ${a})`, 0), [E(`(x + ${a})(x − ${b} − ${c})`, 0), `x + ${a} est en facteur`], E(`(x + ${a})(x − ${b + c})`, 0), [deux('−' + a, b + c), 'un des facteurs est nul']], eq: [(t) => (t + a) * (t - b), (t) => c * (t + a)], sol: [-a, b + c] }; });
   q('prod', 'identite', 3, 'trou', (R) => { const a = R.int(2, 9), s = R.signe();
-    return { q: `<p>Reconnais une identité remarquable. Il n’y a qu’une solution.</p>${eqs(`${c2} ${s > 0 ? '−' : '+'} ${2 * a}x + ${a * a}`, 0)}${X1}`, champs: [F(s * a)], err: [[[-s * a, 1], `(x ${s > 0 ? '−' : '+'} ${a})² = 0 donne x ${s > 0 ? '−' : '+'} ${a} = 0, donc x = ${n(s * a)}.`], [[s * a * a, 1], `${a * a} est le carré de ${a} : l’expression vaut (x ${s > 0 ? '−' : '+'} ${a})².`]],
+    return { q: `<p>Résous l’équation. Elle n’a qu’une solution.</p>${eqs(`${c2} ${s > 0 ? '−' : '+'} ${2 * a}x + ${a * a}`, 0)}${X1}`, champs: [F(s * a)], err: [[[-s * a, 1], `(x ${s > 0 ? '−' : '+'} ${a})² = 0 donne x ${s > 0 ? '−' : '+'} ${a} = 0, donc x = ${n(s * a)}.`], [[s * a * a, 1], `${a * a} est le carré de ${a} : l’expression vaut (x ${s > 0 ? '−' : '+'} ${a})².`]],
       exp: [E(`${c2} ${s > 0 ? '−' : '+'} 2 × x × ${a} + ${carre(a)}`, 0), [E(carre(`(x ${s > 0 ? '−' : '+'} ${a})`), 0), 'identité remarquable'], E(`x ${s > 0 ? '−' : '+'} ${a}`, 0), E('x', n(s * a))], eq: [(t) => t * t - 2 * s * a * t + a * a, () => 0], sol: [s * a] }; });
-  erreur('prod', 'erreur', (R) => { const a = R.int(3, 9), k = R.int(2, 4), b = R.int(1, 9);
-    return { depart: E(`${k}${c2} + ${b}`, `${k * a}x + ${b}`), lignes: [E(k + c2, k * a + 'x'), E(c2, a + 'x'), E('x', a)], faux: 2, pourquoi: 'L’élève a divisé par x. On n’a pas le droit : x peut être égal à 0.',
-      exp: [[E(c2, a + 'x'), `on peut diviser par ${k}, qui n’est pas nul`], [E(`${c2} − ${a}x`, 0), 'on met tout à gauche'], [E(`x(x − ${a})`, 0), 'on factorise'], [deux(0, a), 'la solution 0 avait disparu']], eq: [(t) => k * t * t, (t) => k * a * t], sol: [0, a] }; });
+  erreur('prod', 'erreur', (R) => { const a = R.int(3, 9), k = R.int(2, 4), b = R.int(1, 9), cas = R.int(0, 2), faux0 = [E(`${k}x(x + ${a})`, 0), M(`x = 0 ou x = −${a}`)];
+    return { depart: E(`${k}${c2} + ${b}`, `${k * a}x + ${b}`), lignes: [[E(`${k}${c2} + ${k * a}x`, 0), ...faux0], [E(`${k}${c2} − ${k * a}x`, 0), ...faux0], [E(k + c2, k * a + 'x'), E(c2, a + 'x'), E('x', a)]][cas], faux: cas,
+      pourquoi: [`Pour enlever ${k * a}x à droite, on enlève ${k * a}x des deux côtés : il devient négatif à gauche.`, `Le signe est faux : ${k}x × (−${a}) = −${k * a}x, donc la parenthèse est x − ${a}.`, 'L’élève a divisé par x. On n’a pas le droit : x peut être égal à 0.'][cas],
+      exp: [[E(`${k}${c2} − ${k * a}x`, 0), `on enlève ${b}, puis on met tout à gauche`], [E(`${k}x(x − ${a})`, 0), `on factorise par ${k}x`], [deux(0, a), 'un des facteurs est nul']], eq: [(t) => k * t * t, (t) => k * a * t], sol: [0, a] }; });
+  q('prod', 'deuxcarres', 3, 'trou', (R) => { let a, b; do { a = R.nz(-9, 9); b = R.nz(-9, 9); } while (a === b || a === -b || a === 2 * b); const u = a - b, v = a + b, g = lin(2, a), h = lin(1, b);
+    return { q: `${DEUX}${eqs(carre(`(${g})`), carre(`(${h})`))}${XX}`, champs: [F(-u), F(-v, 3)], ens: true, err: [[[u, 1], `${lin(1, u)} = 0 donne x = ${n(-u)}.`], [[v, 3], `${lin(3, v)} = 0 donne 3x = ${n(-v)} : le signe change.`], [[-v, 1], `3x = ${n(-v)} : il reste à diviser par 3.`]],
+      exp: [[E(`${carre(`(${g})`)} − ${carre(`(${h})`)}`, 0), 'on met tout à gauche'], 'On utilise a² − b² = (a − b)(a + b).', [E(`${g} − (${h})`, lin(1, u)), 'premier facteur'], [E(`${g} + ${h}`, lin(3, v)), 'deuxième facteur'], E(`(${lin(1, u)})(${lin(3, v)})`, 0), [`${E(lin(1, u), 0)} ou ${E(lin(3, v), 0)}`, 'un des facteurs est nul'], deux(n(-u), Q(-v, 3))], eq: [(t) => (2 * t + a) ** 2, (t) => (t + b) ** 2], sol: [-u, -v / 3] }; });
 
   /* ---------- x² = a ---------- */
   q('carre', 'parfait', 1, 'trou', (R) => { const a = R.int(3, 12);
     return { q: `${DEUX}${eqs(c2, a * a)}${XX}`, champs: [F(a), F(-a)], ens: true, err: [[[a * a, 2], `Tu as divisé par 2. Il faut chercher le nombre qui, multiplié par lui-même, donne ${a * a}.`]],
       exp: [E(c2, a * a), [M(`${a} × ${a} = ${a * a}`), 'première solution'], [M(`(−${a}) × (−${a}) = ${a * a}`), 'deuxième solution'], deux(a, '−' + a)], eq: [(t) => t * t, () => a * a], sol: [a, -a] }; });
-  q('carre', 'negatif', 1, 'qcm', (R) => { const r = R.int(2, 10), a = r * r;
-    return { q: `${RES}${eqs(c2, '−' + a)}`, choix: [['Aucune solution'], [M(`x = −${r} ou x = ${r}`), `(−${r})² = ${a}, et ${r}² = ${a}. On n’obtient jamais −${a}.`], [E('x', '−' + r), `Un négatif multiplié par un négatif donne un positif : (−${r})² = ${a}.`]],
-      exp: ['Un carré n’est jamais négatif.', `−${a} est négatif : aucun nombre ne convient.`, M(ens())], eq: [(t) => t * t, () => -a], sol: [] }; });
+  q('carre', 'negatif', 1, 'qcm', (R) => { const r = R.int(2, 10), a = r * r, cas = R.int(0, 1), pm = M(`x = −${r} ou x = ${r}`);
+    return cas ? { q: `${RES}${eqs('−' + c2, '−' + a)}`, choix: [[pm], ['Aucune solution', `Il y a un − de chaque côté : x² = ${a}, qui est positif.`], [E('x', r), `Il manque une solution : (−${r})² = ${a} aussi.`]],
+        exp: [E('−' + c2, '−' + a), [E(c2, a), 'on change le signe des deux côtés'], [pm, `${r} et −${r} ont pour carré ${a}`]], eq: [(t) => -t * t, () => -a], sol: [r, -r] }
+      : { q: `${RES}${eqs(c2, '−' + a)}`, choix: [['Aucune solution'], [pm, `(−${r})² = ${a}, et ${r}² = ${a}. On n’obtient jamais −${a}.`], [E('x', '−' + r), `Un négatif multiplié par un négatif donne un positif : (−${r})² = ${a}.`]],
+        exp: ['Un carré n’est jamais négatif.', `−${a} est négatif : aucun nombre ne convient.`, M(ens())], eq: [(t) => t * t, () => -a], sol: [] }; });
   q('carre', 'exacte', 1, 'qcm', (R) => { const a = R.un([3, 5, 7, 11, 13]), v = n(+Math.sqrt(a).toFixed(2));
     return { q: `<p>Donne les solutions exactes.</p>${eqs(c2, a)}`, choix: [[M(`x = ${rac(a)} ou x = −${rac(a)}`)], [E('x', rac(a)), 'Il manque une solution : le carré de l’opposé est le même.'], [M(`x = ${n(a / 2)} ou x = −${n(a / 2)}`), 'Tu as divisé par 2. L’inverse du carré, c’est la racine carrée.'], [M(`x ≈ ${v} ou x ≈ −${v}`), 'Ce sont des valeurs approchées. On demande les valeurs exactes.']],
       exp: [E(c2, a), `${a} est positif : il y a deux solutions.`, M(`x = ${rac(a)} ou x = −${rac(a)}`)], eq: [(t) => t * t, () => a], sol: [Math.sqrt(a), -Math.sqrt(a)] }; });
@@ -166,9 +184,10 @@
   q('carre', 'canonique', 3, 'trou', (R) => { let a, k; do { a = R.int(2, 7); k = R.int(1, 6); } while (a === k); const c = a * a - k * k;
     return { q: `<p>On admet que ${M(`${c2} − ${2 * a}x${plus(c)} = ${carre(`(x − ${a})`)} − ${k * k}`)}. Écris les deux solutions de :</p>${eqs(`${c2} − ${2 * a}x${plus(c)}`, 0)}${XX}`, champs: [F(a + k), F(a - k)], ens: true, err: [[[-a - k, 1], `x − ${a} = −${k} donne x = ${n(a - k)}.`], [[k * k + a, 1], `On prend d’abord la racine carrée de ${k * k}.`]],
       exp: [[E(`${carre(`(x − ${a})`)} − ${k * k}`, 0), 'on utilise l’autre écriture'], [E(carre(`(x − ${a})`), k * k), `on ajoute ${k * k}`], `${E(`x − ${a}`, k)} ou ${E(`x − ${a}`, '−' + k)}`, [deux(a + k, n(a - k)), `on ajoute ${a}`]], eq: [(t) => t * t - 2 * a * t + c, () => 0], sol: [a + k, a - k] }; });
-  erreur('carre', 'erreur', (R) => { const a = R.int(3, 9), k = R.int(2, 5), b = R.int(1, 9);
-    return { depart: E(`${k}${c2} + ${b}`, k * a * a + b), lignes: [E(k + c2, k * a * a), E(c2, a * a), E('x', a)], faux: 2, pourquoi: `Il manque une solution : (−${a})² = ${a * a} aussi.`,
-      exp: [[E(k + c2, k * a * a), bouge(b)], [E(c2, a * a), divise(k)], deux(a, '−' + a)], eq: [(t) => k * t * t + b, () => k * a * a + b], sol: [a, -a] }; });
+  erreur('carre', 'erreur', (R) => { let a, k, m, b, cas, N; do { a = R.int(3, 9); k = R.int(2, 5); m = R.int(1, 3); b = k * m; cas = R.int(0, 2); N = [a * a + 2 * m, k * a * a - k][cas] || 0; } while (cas < 2 && Number.isInteger(Math.sqrt(N))); const K = k * a * a, fin = M(`x = ${rac(N)} ou x = −${rac(N)}`);
+    return { depart: E(`${k}${c2} + ${b}`, K + b), lignes: [[E(k + c2, K + 2 * b), E(c2, N), fin], [E(k + c2, K), E(c2, N), fin], [E(k + c2, K), E(c2, a * a), E('x', a)]][cas], faux: cas,
+      pourquoi: [`Pour enlever + ${b} à gauche, on enlève ${b} des deux côtés : ${K + b} − ${b}, pas ${K + b} + ${b}.`, `${k} multiplie x² : on divise par ${k}, on ne soustrait pas ${k}.`, `Il manque une solution : (−${a})² = ${a * a} aussi.`][cas],
+      exp: [[E(k + c2, K), bouge(b)], [E(c2, a * a), divise(k)], deux(a, '−' + a)], eq: [(t) => k * t * t + b, () => K + b], sol: [a, -a] }; });
 
   /* ---------- Quotients ---------- */
   q('quot', 'cours', 1, 'trou', () => ({ q: '<p>Complète la propriété.</p><p class="phrase">Un quotient est nul si son [[0]] est nul et si son dénominateur est [[1]]</p>', champs: [{ opts: ['dénominateur', 'numérateur'], v: 1 }, { opts: ['nul aussi', 'différent de 0', 'égal à 1'], v: 1 }],
@@ -176,6 +195,13 @@
   q('quot', 'lire', 1, 'qcm', (R) => { let a, b; do { a = R.int(1, 9); b = R.int(1, 9); } while (a === b);
     return { q: `<p>Quelle est la valeur interdite ?</p>${qs(frac(`x − ${a}`, `x + ${b}`))}`, choix: [[M('−' + b)], [M(b), `Pour x = ${b}, le dénominateur vaut ${2 * b}. Il n’est pas nul.`], [M(a), 'Cette valeur annule le numérateur. C’est permis.'], [M(0), `Pour x = 0, le dénominateur vaut ${b}. Il n’est pas nul.`]],
       exp: ['La valeur interdite rend le dénominateur nul.', E(`x + ${b}`, 0), [E('x', '−' + b), 'valeur interdite']], eq: [(t) => t + b, () => 0], sol: [-b] }; });
+  q('quot', 'nuletinterdit', 1, 'trou', (R) => { let a, b; do { a = R.nz(-9, 9); b = R.nz(-9, 9); } while (Math.abs(a) === Math.abs(b));
+    return { q: `<p>Complète.</p>${qs(frac(lin(1, a), lin(1, b)))}<p class="phrase">Ce quotient est nul pour x = [[0]]</p><p class="phrase">Il n’existe pas pour x = [[1]]</p>`, champs: [F(-a), F(-b)], err: [[[-b, 1], `Pour x = ${n(-b)}, c’est le dénominateur qui est nul.`], [[a, 1], `${lin(1, a)} = 0 donne x = ${n(-a)}.`]],
+      exp: [[E(lin(1, a), 0), 'le quotient est nul quand le numérateur est nul'], E('x', n(-a)), [E(lin(1, b), 0), 'il n’existe pas quand le dénominateur est nul'], E('x', n(-b))], xy: () => [0, 0] }; });
+  q('quot', 'tester', 1, 'qcm', (R) => { const cas = R.int(0, 2); let a, b, x, v; do { a = R.int(1, 9); b = R.int(1, 6); x = R.int(2, 9); v = (x + a) / (x - b); } while (cas < 2 && (!Number.isInteger(v) || v < 2 || v > 12)); if (cas === 2) { x = b; v = R.int(2, 6); } const m = cas === 1 ? v + 1 : v;
+    const L = [`Oui, ${x} est solution`, `Non, le quotient ne vaut pas ${m}`, `Non, ${x} est interdit`], calc = cas < 2 ? `Pour x = ${x}, le quotient vaut ${x + a} ÷ ${x - b} = ${v}.` : `Pour x = ${x}, le dénominateur vaut ${x} − ${b} = 0 : on ne peut pas diviser.`;
+    return { q: `<p>Le nombre ${x} est-il solution de cette équation ?</p>${eqs(frac(`x + ${a}`, `x − ${b}`), m)}`, ordre: [[0, 1, 2], [1, 0, 2], [1, 2, 0]][cas], choix: [[L[cas]], ...[0, 1, 2].filter((i) => i !== cas).map((i) => [L[i], calc])],
+      exp: cas < 2 ? [`On remplace x par ${x}.`, [M(`${frac(`${x} + ${a}`, `${x} − ${b}`)} = ${frac(x + a, x - b)} = ${v}`), 'membre de gauche'], cas ? `${v} n’est pas égal à ${m} : ${x} n’est pas solution.` : `Les deux membres sont égaux : ${x} est solution.`] : [`On remplace x par ${x}.`, [M(`${x} − ${b} = 0`), 'le dénominateur est nul'], `${x} est une valeur interdite : il ne peut pas être solution.`], ...(cas ? {} : { eq: [(t) => (t + a) / (t - b), () => m], sol: [x] }) }; });
   q('quot', 'nul', 1, 'trou', (R) => { let a, b; do { a = R.nz(-9, 9); b = R.nz(-9, 9); } while (a === -b || a === b);
     return { q: `${RES}${eqs(frac(lin(1, -a), lin(1, b)), 0)}${X1}`, champs: [F(a)], err: [[[-b, 1], `${n(-b)} annule le dénominateur : c’est la valeur interdite.`], [[-a, 1], `${lin(1, -a)} = 0 donne x = ${n(a)}.`]],
       exp: [[`Valeur interdite : ${M(n(-b))}`, 'elle annule le dénominateur'], [E(lin(1, -a), 0), 'le numérateur doit être nul'], E('x', n(a)), `${n(a)} n’est pas interdit : c’est la solution.`], eq: [(t) => (t - a) / (t + b), () => 0], sol: [a] }; });
@@ -193,21 +219,29 @@
   q('quot', 'croix', 2, 'trou', (R) => { const C = croix(R), { a, b, c, d, P, k } = C;
     return { q: `<p>Complète les étapes. La valeur interdite est ${c}.</p>${eqs(frac(lin(a, b), `x − ${c}`), d)}${eqs(lin(a, b), `${d}x − [[0]]`)}${X1.replace('[[0]]', '[[1]]')}`, champs: [F(d * c), F(P, k)], err: [[[c, 1], `${d} multiplie toute la parenthèse : ${d}(x − ${c}) = ${d}x − ${d * c}.`]],
       exp: croixExp(C), eq: [(t) => (a * t + b) / (t - c), () => d], sol: [P / k] }; });
-  q('quot', 'piege', 2, 'qcm', (R) => { const a = R.int(2, 9);
-    return { q: `${RES}${eqs(frac(`${c2} − ${a * a}`, `x − ${a}`), 0)}`, choix: [[E('x', '−' + a)], [M(`x = ${a} ou x = −${a}`), `${a} est interdit : il rend le dénominateur nul.`], [E('x', a), `${a} est interdit : il rend le dénominateur nul.`], ['Aucune solution', `−${a} convient : le numérateur est nul et le dénominateur vaut −${2 * a}.`]],
-      exp: [[`Valeur interdite : ${M(a)}`, 'elle annule le dénominateur'], [E(`${c2} − ${a * a}`, 0), 'le numérateur doit être nul'], deux(a, '−' + a), [E('x', '−' + a), `on enlève ${a}, qui est interdit`]], eq: [(t) => (t * t - a * a) / (t - a), () => 0], sol: [-a] }; });
+  q('quot', 'piege', 2, 'qcm', (R) => { const a = R.int(2, 9), cas = R.int(0, 2); let c = [-a, a, 0][cas]; if (cas === 2) do c = R.nz(-9, 9); while (Math.abs(c) === a);
+    const D = lin(1, c), v = -c, les2 = M(`x = ${a} ou x = −${a}`), interdit = `${n(v)} est interdit : il rend le dénominateur nul.`, ok = (z) => `${n(z)} convient : le numérateur est nul et le dénominateur vaut ${n(z + c)}.`;
+    const C = [[[E('x', '−' + a)], [les2, interdit], [E('x', a), interdit], ['Aucune solution', ok(-a)]], [[E('x', a)], [les2, interdit], [E('x', '−' + a), interdit], ['Aucune solution', ok(a)]], [[les2], [E('x', a), `Il manque une solution. ${ok(-a)}`], [E('x', '−' + a), `Il manque une solution. ${ok(a)}`], ['Aucune solution', ok(a)]]][cas];
+    return { q: `${RES}${eqs(frac(`${c2} − ${a * a}`, D), 0)}`, choix: C,
+      exp: [[`Valeur interdite : ${M(n(v))}`, 'elle annule le dénominateur'], [E(`${c2} − ${a * a}`, 0), 'le numérateur doit être nul'], deux(a, '−' + a), cas < 2 ? [E('x', n(-v)), `on enlève ${n(v)}, qui est interdit`] : `${n(v)} n’est pas dans la liste : on garde les deux solutions.`], eq: [(t) => (t === v ? NaN : (t * t - a * a) / (t + c)), () => 0], sol: [[-a], [a], [a, -a]][cas] }; });
   q('quot', 'resoudre', 3, 'trou', (R) => { const C = croix(R), { a, b, c, d, P, k } = C;
     return { q: `${RES}${eqs(frac(lin(a, b), `x − ${c}`), d)}${X1}`, champs: [F(P, k)], err: [[[b + c, k], `${d} multiplie toute la parenthèse : ${d}(x − ${c}) = ${d}x − ${d * c}.`], [[k, P], 'C’est l’inverse.'], [[c, 1], `${c} est la valeur interdite.`]],
       exp: croixExp(C), eq: [(t) => (a * t + b) / (t - c), () => d], sol: [P / k] }; });
-  q('quot', 'vide', 3, 'qcm', (R) => { const a = R.int(2, 6), b = R.int(2, 7);
-    return { q: `${RES}${eqs(frac(`${a}x − ${a * b}`, `x − ${b}`), 0)}`, choix: [['Aucune solution'], [E('x', b), `${b} annule bien le numérateur, mais aussi le dénominateur : il est interdit.`], [E('x', '−' + b), `Pour x = −${b}, le numérateur vaut −${2 * a * b}. Il n’est pas nul.`], [E('x', 0), `Pour x = 0, le numérateur vaut −${a * b}. Il n’est pas nul.`]],
-      exp: [[`Valeur interdite : ${M(b)}`, 'elle annule le dénominateur'], [E(`${a}x − ${a * b}`, 0), 'le numérateur doit être nul'], E('x', b), `${b} est interdit : il n’y a aucune solution.`], eq: [(t) => (a * t - a * b) / (t - b), () => 0], sol: [] }; });
+  q('quot', 'vide', 3, 'qcm', (R) => { const a = R.int(2, 6), b = R.int(2, 7), vide = R.int(0, 1); let c = b; if (!vide) do c = R.int(1, 9); while (c === b);
+    const N = `${a}x − ${a * b}`, neg = [E('x', '−' + b), `Pour x = −${b}, le numérateur vaut −${2 * a * b}. Il n’est pas nul.`];
+    return { q: `${RES}${eqs(frac(N, `x − ${c}`), 0)}`, choix: vide ? [['Aucune solution'], [E('x', b), `${b} annule bien le numérateur, mais aussi le dénominateur : il est interdit.`], neg, [E('x', 0), `Pour x = 0, le numérateur vaut −${a * b}. Il n’est pas nul.`]]
+        : [[E('x', b)], ['Aucune solution', `${b} convient : le numérateur est nul et le dénominateur vaut ${n(b - c)}.`], neg, [E('x', c), `${c} rend le dénominateur nul : il est interdit.`]],
+      exp: [[`Valeur interdite : ${M(c)}`, 'elle annule le dénominateur'], [E(N, 0), 'le numérateur doit être nul'], E('x', b), vide ? `${b} est interdit : il n’y a aucune solution.` : `${b} n’est pas interdit : c’est la solution.`], eq: [(t) => (t === c ? NaN : (a * t - a * b) / (t - c)), () => 0], sol: vide ? [] : [b] }; });
   q('quot', 'deuxinterdites', 3, 'trou', (R) => { let a, b, c; do { a = R.int(1, 9); b = R.int(1, 9); c = R.int(2, 9); } while (a === b);
     return { q: `<p>Ce quotient a deux valeurs interdites. Lesquelles ?</p>${qs(frac(`x + ${c}`, `(x − ${a})(x + ${b})`))}${qs('x ≠ [[0]] et x ≠ [[1]]')}`, champs: [F(a), F(-b)], ens: true, err: [[[-a, 1], `x − ${a} = 0 donne x = ${a}.`], [[b, 1], `x + ${b} = 0 donne x = −${b}.`], [[-c, 1], 'Cette valeur annule le numérateur. C’est le dénominateur qu’il faut regarder.']],
       exp: [[E(`(x − ${a})(x + ${b})`, 0), 'le dénominateur est nul'], [`${E(`x − ${a}`, 0)} ou ${E(`x + ${b}`, 0)}`, 'produit nul'], [deux(a, '−' + b), 'les deux valeurs interdites']], eq: [(t) => (t - a) * (t + b), () => 0], sol: [a, -b] }; });
-  erreur('quot', 'erreur', (R) => { const c = R.int(2, 5), d = R.int(3, 6), a = 2, b = R.int(1, 9), k = d - a, P = b + d * c;
-    return { depart: E(frac(`2x + ${b}`, `x − ${c}`), d), lignes: [E(`2x + ${b}`, `${d}(x − ${c})`), E(`2x + ${b}`, `${d}x − ${c}`), E(b + c, cx(k))], faux: 1, pourquoi: `${d} multiplie toute la parenthèse : ${d}(x − ${c}) = ${d}x − ${d * c}.`,
-      exp: [[E(`2x + ${b}`, `${d}x − ${d * c}`), 'on développe'], [E(P, cx(k)), `on enlève 2x et on ajoute ${d * c}`], ...(k > 1 ? [[E('x', Q(P, k)), divise(k)]] : [])], eq: [(t) => (a * t + b) / (t - c), () => d], sol: [P / k] }; });
+  erreur('quot', 'erreur', (R) => { const c = R.int(2, 5), d = R.int(3, 6), b = R.int(1, 5), k = d - 2, P = b + d * c, g = `2x + ${b}`, cas = R.int(0, 2);
+    return { depart: E(frac(g, `x − ${c}`), d), lignes: [[E(g, `${d} + x − ${c}`), E(`x + ${b}`, n(d - c)), E('x', n(d - c - b))], [E(g, `${d}(x − ${c})`), E(g, `${d}x − ${c}`), E(b + c, cx(k))], [E(g, `${d}(x − ${c})`), E(g, `${d}x − ${d * c}`), E(n(b - d * c), cx(k))]][cas], faux: cas,
+      pourquoi: [`Pour enlever le dénominateur, on multiplie : ${d} × (x − ${c}). On n’ajoute pas.`, `${d} multiplie toute la parenthèse : ${d}(x − ${c}) = ${d}x − ${d * c}.`, `Pour enlever − ${d * c} à droite, on ajoute ${d * c} des deux côtés : ${b} + ${d * c}, pas ${b} − ${d * c}.`][cas],
+      exp: [[E(g, `${d}(x − ${c})`), `on multiplie par x − ${c}`], [E(g, `${d}x − ${d * c}`), 'on développe'], [E(P, cx(k)), `on enlève 2x et on ajoute ${d * c}`], ...(k > 1 ? [[E('x', Q(P, k)), divise(k)]] : [])], eq: [(t) => (2 * t + b) / (t - c), () => d], sol: [P / k] }; });
+  q('quot', 'deuxquotients', 3, 'trou', (R) => { let a, c, b, d; do { a = R.int(2, 9); c = R.int(1, 8); b = R.nz(-6, 6); d = R.nz(-6, 6); } while (a <= c || b === d || c * b === a * d || a - c > 5); const N = c * b - a * d, k = a - c, g = lin(1, b), h = lin(1, d);
+    return { q: `${RES}${eqs(frac(a, g), frac(c, h))}${X1}`, champs: [F(N, k)], err: [[[-N, k], 'Le signe est faux : vérifie quand tu regroupes les nombres.'], [[b - d, k], `${a} et ${c} multiplient toute la parenthèse.`], [[N, 1], `C’est la valeur de ${k}x. Il reste à diviser par ${k}.`], [[-b, 1], `${n(-b)} est une valeur interdite.`], [[-d, 1], `${n(-d)} est une valeur interdite.`]].filter(([v]) => v[1] === 1 && v[0] === N ? k > 1 : true),
+      exp: [[`Valeurs interdites : ${M(n(-b))} et ${M(n(-d))}`, 'elles annulent un dénominateur'], [E(`${a}(${h})`, c === 1 ? g : `${c}(${g})`), 'produit en croix'], [E(lin(a, a * d), lin(c, c * b)), 'on développe'], [E(lin(k, a * d), n(c * b)), `on enlève ${cx(c)} des deux côtés`], [E(cx(k), n(N)), bouge(a * d)], ...(k > 1 ? [[E('x', Q(N, k)), divise(k)]] : [])], eq: [(t) => a / (t + b), (t) => c / (t + d)], sol: [N / k] }; });
 
   /* ---------- Isoler ---------- */
   const iso = (id, niv, f, v, bon, faux, exp, ctx) => q('isol', id, niv, 'qcm', () => ({ q: `<p>${ctx} Exprime ${M(v)}.</p>${qs(f)}`, choix: [[M(`${v} = ${bon}`)], ...faux.map(([h, m]) => [M(`${v} = ${h}`), m])], exp: [M(f), ...exp] }));
@@ -288,6 +322,12 @@
 
   // indices écrits à la main ; '' = pas d'indice (il donnerait la réponse). Sans entrée ici, l'indice est la première étape
   const indices = {
+    'deg1-distribuer': 'Développe d’abord, en faisant attention au signe devant la parenthèse.',
+    'deg1-croise': 'Fais le produit en croix, avec des parenthèses autour des numérateurs.',
+    'prod-trois': 'Il y a trois facteurs. Chacun peut être nul.',
+    'prod-deuxcarres': 'Mets tout à gauche, puis utilise a² − b² = (a − b)(a + b).',
+    'quot-nuletinterdit': 'Regarde le numérateur pour « nul », et le dénominateur pour « n’existe pas ».',
+    'quot-deuxquotients': 'Cherche les valeurs interdites, puis fais le produit en croix.',
     'deg1-fractions': 'Écris les deux fractions avec le même dénominateur.',
     'prod-simple': 'Un produit est nul si un de ses facteurs est nul : écris une petite équation par parenthèse.',
     'prod-coef': 'Un produit est nul si un de ses facteurs est nul : écris une petite équation par parenthèse.',
@@ -300,7 +340,7 @@
     'prod-commun': 'Mets tout à gauche, puis cherche la parenthèse qui apparaît deux fois.',
     'prod-communs': 'Mets tout à gauche, puis cherche la parenthèse qui apparaît deux fois.',
     'prod-identite': 'Cherche un nombre a tel que l’expression soit égale à (x + a)² ou à (x − a)².',
-    'carre-negatif': 'Multiplie un nombre négatif par lui-même : quel est le signe du résultat ?',
+    'carre-negatif': 'Isole d’abord x², puis demande-toi si un carré peut avoir ce signe.',
     'carre-nombre': 'Isole d’abord x², puis regarde le signe de l’autre côté.',
     'carre-racine': 'Écris le nombre sous la forme : un carré (4, 9, 16, 25, 36…) × un autre nombre.',
     'carre-fraction': 'Cherche le nombre qui, multiplié par lui-même, donne le haut. Fais pareil avec le bas.',
