@@ -71,18 +71,19 @@ const Kit = (() => {
   const num = (q, i, r, err, exp, u) => ({ q: ph(q), i, r, err, exp, ...(u ? { u } : {}) });
   const trou = (q, i, rs, err, exp, ens) => ({ q: ph(q), i, rs, err, exp, ...(ens ? { ens } : {}) });
   const juste = (q, i, v, non, exp) => ({ q: ph(q), i, vf: !!v, non, exp });
-  // figure de géométrie : P = { A: [x, y] }, s = segments ['AB', 'CD r'], lab = ['AB', '5 cm', côté], ang = ['BAC', '35°'] (« ┐ » = angle droit), dir = place des noms, cer = [centre, rayon]
-  const geo = ({ P, s = [], lab = [], ang = [], dir = {}, cer = [], pol = [], pt = [], W = 270, H = 200, nom = true, txt = [], gr }) => {
+  // figure de géométrie : P = { A: [x, y] }, s = segments ['AB', 'CD r'], lab = ['AB', '5 cm', côté], ang = ['BAC', '35°'] (« ┐ » = angle droit), dir = place des noms, cer = [centre, rayon], cod = ['AB', nombre de petits traits], dr = angles droits
+  const geo = ({ P, s = [], lab = [], ang = [], dir = {}, cer = [], pol = [], pt = [], W = 270, H = 200, nom = true, txt = [], gr, cod = [], dr = [] }) => {
     const V = [...Object.values(P), ...(gr ? [[gr[0], gr[2]], [gr[1], gr[3]]] : [])], C = cer.map(([c, r]) => [...P[c], r]), xs = [...V.map((p) => p[0]), ...C.flatMap(([x, , r]) => [x - r, x + r])], ys = [...V.map((p) => p[1]), ...C.flatMap(([, y, r]) => [y - r, y + r])], x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
     const k = Math.min(W / (x1 - x0 || 1), H / (y1 - y0 || 1)), X = ([x, y]) => [arr((x - x0) * k, 1), arr((y1 - y) * k, 1)], G = [arr((V.reduce((a, p) => a + p[0], 0) / V.length - x0) * k), arr((y1 - V.reduce((a, p) => a + p[1], 0) / V.length) * k)], w = (x1 - x0) * k, h = (y1 - y0) * k; let o = '';
     if (gr) { let g = ''; for (let x = gr[0]; x <= gr[1]; x++) g += `M${X([x, gr[2]])}L${X([x, gr[3]])}`; for (let y = gr[2]; y <= gr[3]; y++) g += `M${X([gr[0], y])}L${X([gr[1], y])}`; o += `<path d="${g}" style="fill:none;stroke:#dde2ea;stroke-width:1"/>`; }
     const pts = (c) => c.match(/[A-Z]['’]?/g).map((c) => X(P[c]));
     for (const [c, cl = 'f2'] of pol) o += `<path class="${cl}" style="stroke:none" d="M${pts(c).join('L')}Z"/>`;
     for (const [x, y, r] of C) { const [a, b] = X([x, y]); o += `<circle cx="${a}" cy="${b}" r="${arr(r * k, 1)}" class="sg"/>`; }
-    for (const [c, t, r0 = 24] of ang) { const [A, B, D] = pts(c), u = (Q) => { const a = Q[0] - B[0], b = Q[1] - B[1], l = Math.hypot(a, b); return [a / l, b / l]; }, a = u(A), b = u(D), f = ([x, y], r) => [arr(B[0] + x * r, 1), arr(B[1] + y * r, 1)];
+    for (const [c, t, r0 = 24] of [...ang, ...dr.map((c) => [c, '┐'])]) { const [A, B, D] = pts(c), u = (Q) => { const a = Q[0] - B[0], b = Q[1] - B[1], l = Math.hypot(a, b); return [a / l, b / l]; }, a = u(A), b = u(D), f = ([x, y], r) => [arr(B[0] + x * r, 1), arr(B[1] + y * r, 1)];
       if (t === '┐') { o += `<path class="sg q" d="M${f(a, 12)}L${f([a[0] + b[0], a[1] + b[1]], 12)}L${f(b, 12)}"/>`; continue; }
       const m = [a[0] + b[0], a[1] + b[1]], l = Math.hypot(...m) || 1, g = f([m[0] / l, m[1] / l], r0 + 6 + 5 * String(nu(t)).length); o += `<path class="sg q" d="M${f(a, r0)}A${r0} ${r0} 0 0 ${a[0] * b[1] - a[1] * b[0] > 0 ? 1 : 0} ${f(b, r0)}"/><text class="v q" x="${g[0]}" y="${g[1] + 4}">${t}</text>`; }
     for (const e of s) { const [c, cl = ''] = e.split(' '); o += `<path class="sg ${cl}" d="M${pts(c).join('L')}"/>`; }
+    for (const [c, k = 1] of cod) { const [A, B] = pts(c), l = Math.hypot(B[0] - A[0], B[1] - A[1]) || 1, a = [(B[0] - A[0]) / l, (B[1] - A[1]) / l]; for (let i = 0; i < k; i++) { const d = (i - (k - 1) / 2) * 5, x = (A[0] + B[0]) / 2 + a[0] * d, y = (A[1] + B[1]) / 2 + a[1] * d; o += `<path class="sg q" d="M${arr(x - a[1] * 6, 1)} ${arr(y + a[0] * 6, 1)}L${arr(x + a[1] * 6, 1)} ${arr(y - a[0] * 6, 1)}"/>`; } }
     for (const [c, t, cote] of lab) { const [A, B] = pts(c), m = [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2], l = Math.hypot(B[0] - A[0], B[1] - A[1]) || 1; let v = [-(B[1] - A[1]) / l, (B[0] - A[0]) / l]; if (cote ? cote < 0 : (m[0] - G[0]) * v[0] + (m[1] - G[1]) * v[1] < 0) v = [-v[0], -v[1]]; const d = 12 + Math.abs(v[0]) * 3.4 * nu(t).length; o += `<text class="v" x="${arr(m[0] + v[0] * d, 1)}" y="${arr(m[1] + v[1] * d + 4, 1)}">${t}</text>`; }
     for (const c of pt) { const [a, b] = X(P[c]); o += `<circle class="pt" cx="${a}" cy="${b}" r="3.5"/>`; }
     for (const [x, y, t] of txt) { const [a, b] = X([x, y]); o += `<text class="v" x="${a}" y="${b + 4}">${t}</text>`; }

@@ -67,7 +67,7 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}
 .fr{display:inline-flex;flex-direction:column;vertical-align:middle;text-align:center;line-height:1.2;margin:0 .1em}.fr i{font-style:normal;padding:0 .22em}.fr i:first-child{border-bottom:1.5px solid;padding-bottom:.06em}.fr i:last-child{padding-top:.08em}
 .ra{display:inline-flex;align-items:stretch;vertical-align:middle;margin:0 .06em}.ra svg{width:.62em;flex:none;overflow:visible}.ra path{fill:none;stroke:currentColor;stroke-width:1.6;vector-effect:non-scaling-stroke}.ra>span{border-top:1.6px solid;padding:.08em .1em 0 .12em}
 .eq{font-size:clamp(23px,5.8vw,28px);margin:18px 0;overflow-x:auto;overflow-y:hidden;padding:4px 2px}
-.fig{display:block;width:100%;height:auto;margin:18px 0 6px;font:600 16px var(--b)}.fig text{fill:var(--ink)}.fig rect,.fig path{stroke:var(--ink);stroke-width:2.5;fill:none}.fig .f1{fill:var(--jaune)}.fig .f2{fill:var(--clair)}.fig .f0{fill:#fff}
+.fig{display:block;width:100%;height:auto;margin:18px 0 6px;font:600 16px var(--b)}.fig text{fill:var(--ink)}.fig rect,.fig path{stroke:var(--ink);stroke-width:2.5;fill:none}.fig .f1{fill:var(--jaune)}.fig .f2{fill:var(--clair)}.fig .fb{fill:#cfe3ff}.fig .f0{fill:#fff}
 .donnees{margin:12px 0}.donnees li{padding:10px 14px;background:var(--clair);border-radius:12px}.donnees li+li{margin-top:8px}
 
 /* Séance */
