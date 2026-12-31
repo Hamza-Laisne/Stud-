@@ -134,3 +134,4 @@ footer{border-top:1px solid var(--trait);padding:20px 0 calc(26px + env(safe-are
 .eq .m{white-space:normal}.eq{line-height:1.55}.fr{white-space:nowrap}.pg{font-size:1.9em;line-height:0;vertical-align:-.16em;font-weight:300}
 .eq.serie{font-size:21px;line-height:1.5}.eq.serie .m{white-space:normal}
 .choix code,.etapes code{overflow-wrap:anywhere;white-space:normal}
+.m .dg{font-family:Inter,sans-serif;font-weight:500;font-size:.94em}
