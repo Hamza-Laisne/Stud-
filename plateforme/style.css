@@ -39,16 +39,18 @@ button,input,select{font:inherit;color:inherit}button{cursor:pointer}
 .vit{display:grid;place-items:center;background:var(--clair);border-radius:14px;min-height:104px;padding:10px 14px;font-size:25px;overflow:hidden}
 .ouvert{display:grid;gap:20px;align-items:center;text-decoration:none;color:inherit;margin-top:22px}.ouvert h3{font-size:30px}.ouvert h3+p{margin-top:6px}.ouvert .note{margin-top:8px}
 .note{color:var(--gris);font-size:15px}
-.demo .note{margin:0}.demo .eq{margin:6px 0 14px}.demo .choix{margin:0;gap:9px}.demo .choix button{min-height:54px;padding:6px 14px;font-size:20px}.demo .dit{min-height:3.1em;margin-top:14px;font-size:16px}
+.demo .note{margin:0}.demo .eq{margin:6px 0 14px}.demo .choix{margin:0;gap:9px}.demo .choix button{min-height:54px;padding:6px 14px;font-size:20px}.demo .dit:empty{display:none}.demo .dit{margin-top:14px;font-size:16px}
 .avance{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--gris);font-weight:500}.ouvert .avance{margin-top:14px}.avance .jauge{flex:1;max-width:260px}
 .jauge{display:block;height:12px;border:2px solid var(--ink);border-radius:9px;background:#fff;overflow:hidden}.jauge i{display:block;height:100%;background:var(--jaune);border-right:2px solid var(--ink)}.jauge i[style*=":0%"]{border:0}
 .series{display:grid;gap:18px;margin-top:22px}
 .serie{display:grid;grid-template-rows:auto auto 1fr auto;gap:6px;text-align:left;padding:14px 14px 18px;border:2px solid var(--ink);border-radius:20px;background:#fff;transition:transform .12s,box-shadow .12s}
 .serie strong{font:800 21px/1.15 var(--d);letter-spacing:-.02em;margin:10px 4px 0}.serie .but{color:var(--gris);font-size:15.5px;margin:0 4px 10px}.serie .avance{margin:0 4px}
-@media(hover:hover){.serie:hover{box-shadow:5px 5px 0 var(--ink);transform:translate(-2px,-2px)}.choix button:not(:disabled):hover{background:var(--clair)}}
+@media(hover:hover){.serie:hover,.tuiles button:hover{box-shadow:5px 5px 0 var(--ink);transform:translate(-2px,-2px)}.choix button:not(:disabled):hover{background:var(--clair)}}
 .duo{display:grid;gap:24px}.duo .carte{display:flex;flex-direction:column;align-items:flex-start;gap:12px}.duo .bt{margin-top:auto}
 .mat{margin-top:40px}.mat ol{columns:2 280px;column-gap:40px;margin-top:8px}.mat li{break-inside:avoid;padding:11px 0;border-bottom:1px solid var(--trait);color:var(--gris)}
 .reprise{display:flex;flex-wrap:wrap;gap:12px 20px;align-items:center;justify-content:space-between;background:var(--clair);border-radius:18px;padding:14px 20px;margin-bottom:32px;font-weight:600}
+.tuiles{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:20px}.tuiles button{min-height:74px;padding:8px 4px;border:2px solid var(--ink);border-radius:16px;background:#fff;display:grid;place-content:center;gap:2px;text-align:center;transition:transform .12s,box-shadow .12s}
+.tuiles strong{font:800 23px/1.1 var(--d)}.tuiles span{font-size:14px;color:var(--gris)}.tuiles .fait{background:var(--clair)}.tuiles .top{background:var(--jaune)}.tuiles .fait span,.tuiles .top span{color:var(--ink);font-weight:700}
 
 /* Écriture des maths */
 .m{font-family:var(--c);font-size:1.17em;line-height:1.2;white-space:nowrap}.m .m{font-size:1em}.m em{font-family:Lettre,var(--c);font-style:italic}.m .g{margin-right:.1em}
@@ -94,8 +96,8 @@ summary small{display:block;font-weight:400;font-size:14.5px;color:var(--gris)}.
 .parserie p{display:flex;gap:16px;align-items:center;justify-content:space-between;margin:0;padding:8px 0;font-weight:500}.parserie .points{flex:none}.parserie .points i{width:26px;flex:none}
 footer{border-top:1px solid var(--trait);padding:20px 0 calc(26px + env(safe-area-inset-bottom,0px));font-size:15px;color:var(--gris)}footer .w{display:flex;flex-wrap:wrap;gap:4px 24px;align-items:center;justify-content:space-between}footer a{color:inherit;display:inline-flex;align-items:center;min-height:44px}
 
-@media(min-width:640px){.series{grid-template-columns:1fr 1fr}.duo{grid-template-columns:1fr 1fr}.ouvert{grid-template-columns:230px 1fr auto}.jeu{max-width:760px}.q{border:3px solid var(--ink);border-radius:24px;box-shadow:6px 6px 0 var(--ink);padding:26px 32px 34px;margin-top:22px}}
-@media(min-width:900px){.series{grid-template-columns:repeat(3,1fr)}.hero .grille{grid-template-columns:1.15fr .85fr}}
+@media(min-width:640px){.tuiles{grid-template-columns:repeat(5,1fr);gap:12px}.series{grid-template-columns:1fr 1fr}.duo{grid-template-columns:1fr 1fr}.ouvert{grid-template-columns:230px 1fr auto}.jeu{max-width:760px}.q{border:3px solid var(--ink);border-radius:24px;box-shadow:6px 6px 0 var(--ink);padding:26px 32px 34px;margin-top:22px}}
+@media(min-width:900px){.tuiles{grid-template-columns:repeat(10,1fr)}.series{grid-template-columns:repeat(3,1fr)}.hero .grille{grid-template-columns:1.15fr .85fr}}
 @media(min-width:1000px){.jeu:not(.ctrl){max-width:1080px;display:grid;grid-template-columns:minmax(0,1fr) 330px;gap:0 36px;align-items:start}.jeu .barre{grid-column:1/-1}.jeu .aide{border:0;margin-top:14px}.aide .etapes li{display:block}.aide .etapes small{display:block}.aide{font-size:16px}}
 @media(max-width:639px){.enseance .haut .w{display:none}.enseance .haut{border:0}#demo{display:none}.etapes li{display:block;padding:8px 0}.etapes li>span,.etapes small{display:block}.sec{padding-top:36px}.act .bt{flex:1 1 100%}.carte{padding:22px}.retours{padding:18px 14px 14px}.etapes{padding:6px 14px}}
 @media(max-width:380px){.champ{width:2.9em}.eq{font-size:21px}}

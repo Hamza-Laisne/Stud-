@@ -12,3 +12,5 @@ Page autonome : `index.html` (ouvrir le fichier suffit). Aucun compte : la progr
 - `exp` : chaque étape est `calcul` ou `[calcul, « ce qu'on a fait »]`.
 - `indices` : une phrase écrite à la main par modèle quand la première étape ne suffit pas, sans donner la réponse.
 - `node plateforme/verifier.js` tire 3 000 questions par modèle et contrôle solutions, choix, messages et textes.
+- `melange` : les thèmes des 10 questions d'une série mélangée. L'application en tire 20 séries par niveau, toujours les mêmes et sans énoncé répété. Refaire une série change les nombres.
+- Pas de formule de physique dans un chapitre de maths.
