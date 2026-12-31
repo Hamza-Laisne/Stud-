@@ -15,7 +15,7 @@ const Kit = (() => {
   const T = (t, e) => `<p>${t}</p>${e == null ? '' : String(e).split(' ; ').length > 5 ? eq(e).replace('eq', 'eq serie') : eq(e)}`;
   const vec = (h) => `<span class="ve">${h}</span>`;
   // « AB→ » écrit dans un texte devient un vrai vecteur
-  const fle = (x) => (typeof x === 'string' ? x.replace(/(^|[^A-Za-zÀ-ÿ])([A-Z]{2}|[uvw])→/g, (_, a, b) => a + vec(b)).replace(/P\([^()]{2,9}\)/g, (t) => t.replace(/ /g, '\u00a0')).replace(/\b(d)e (élèves|adhérents)/g, 'd’$2') : Array.isArray(x) ? x.map(fle) : x);
+  const fle = (x) => (typeof x === 'string' ? x.replace(/,(\d)([ \u00a0])€/g, (_, a, b) => `,${a}0${b}€`).replace(/(^|[^A-Za-zÀ-ÿ])([A-Z]{2}|[uvw])→/g, (_, a, b) => a + vec(b)).replace(/P\([^()]{2,9}\)/g, (t) => t.replace(/ /g, '\u00a0')).replace(/\b(d)e (élèves|adhérents)/g, 'd’$2') : Array.isArray(x) ? x.map(fle) : x);
   const coord = (x, y) => `(${typeof x === 'number' ? n(x) : x} ; ${typeof y === 'number' ? n(y) : y})`;
   const colonne = (x, y) => `<span class="co"><i>${typeof x === 'number' ? n(x) : x}</i><i>${typeof y === 'number' ? n(y) : y}</i></span>`;
   const poly = (...c) => { let s = ''; const d = c.length - 1; c.forEach((a, i) => { const e = d - i; if (!a) return; const v = Math.abs(a), x = e ? 'x' + (e > 1 ? `<sup>${e}</sup>` : '') : '', t = (v === 1 && e ? '' : n(v)) + x; s += s ? (a < 0 ? ' − ' : ' + ') + t : (a < 0 ? '−' : '') + t; }); return s || '0'; };
@@ -65,7 +65,12 @@ const Kit = (() => {
   // sommets d'un triangle à partir de ses côtés a = BC, b = CA, c = AB, [BC] en bas ; vrai ou faux et corrigé d'une phrase au hasard
   const tri = (a, b, c) => { const x = (a * a + c * c - b * b) / (2 * a); return { A: [x, Math.sqrt(c * c - x * x)], B: [0, 0], C: [a, 0] }; };
   const vf = (R, L, i) => { const [t, v, e] = R.un(L); return { q: `<p>${t}</p>`, vf: !!v, non: e, i, exp: [v ? 'C’est vrai.' : 'C’est faux.', e] }; };
-  const ch = (q, i, ok, W, exp) => ({ q, i, ch: [ok, ...W], exp });
+  // écritures courtes : choix, nombre à trouver, plusieurs cases à remplir, vrai ou faux calculé
+  const ph = (q) => (q[0] === '<' ? q : `<p>${q}</p>`);
+  const ch = (q, i, ok, W, exp) => ({ q: ph(q), i, ch: [ok, ...W], exp });
+  const num = (q, i, r, err, exp, u) => ({ q: ph(q), i, r, err, exp, ...(u ? { u } : {}) });
+  const trou = (q, i, rs, err, exp, ens) => ({ q: ph(q), i, rs, err, exp, ...(ens ? { ens } : {}) });
+  const juste = (q, i, v, non, exp) => ({ q: ph(q), i, vf: !!v, non, exp });
   // figure de géométrie : P = { A: [x, y] }, s = segments ['AB', 'CD r'], lab = ['AB', '5 cm', côté], ang = ['BAC', '35°'] (« ┐ » = angle droit), dir = place des noms, cer = [centre, rayon]
   const geo = ({ P, s = [], lab = [], ang = [], dir = {}, cer = [], pol = [], pt = [], W = 270, H = 200, nom = true, txt = [], gr }) => {
     const V = [...Object.values(P), ...(gr ? [[gr[0], gr[2]], [gr[1], gr[3]]] : [])], C = cer.map(([c, r]) => [...P[c], r]), xs = [...V.map((p) => p[0]), ...C.flatMap(([x, , r]) => [x - r, x + r])], ys = [...V.map((p) => p[1]), ...C.flatMap(([, y, r]) => [y - r, y + r])], x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
@@ -88,7 +93,7 @@ const Kit = (() => {
   // programme en blocs : chaîne = un bloc, [chaîne, [blocs], 'sinon', [blocs]] = bloc qui en contient d'autres ; {x} = case blanche
   const blocs = (L) => { const c = (t) => (/^quand|^définir/.test(t) ? 'e' : /^(répéter|si|sinon)/.test(t) ? 'b' : /^(avancer|tourner|aller|s’orienter)/.test(t) ? 'm' : /^dire|^demander/.test(t) ? 'd' : /^(stylo|effacer|relever)/.test(t) ? 's' : 'v'), h = (t) => t.replace(/\{([^}]*)\}/g, '<i>$1</i>'), r = (l) => l.map((x) => (Array.isArray(x) ? `<div class="bl bb">${x.map((y) => (Array.isArray(y) ? `<div class="bi">${r(y)}</div>` : `<div>${h(y)}</div>`)).join('')}</div>` : `<div class="bl b${c(x)}">${h(x)}</div>`)).join(''); return `<div class="blocs">${r(L)}</div>`; };
   // espaces insécables devant la ponctuation double et les unités, dans le texte seulement
-  const insec = (h) => h.split(/(<[^>]*>)/).map((t) => (t[0] === '<' ? t : t.replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u202f').replace(/ ([;:?!»%€°])/g, '\u00a0$1').replace(/-t-(?=[a-z])/g, '‑t‑').replace(/« /g, '«\u00a0').replace(/(\d) (?=(?:[kcdm]?m[²³]?|[kmc]?g|[cm]?L|h|min|s|km\/h|m\/s|kWh|ans?|points?)(?![A-Za-zÀ-ÿ0-9]))/g, '$1\u00a0'))).join('');
+  const insec = (h) => h.split(/(<[^>]*>)/).map((t) => (t[0] === '<' ? t : t.replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u202f').replace(/ ([;:?!»%€°])/g, '\u00a0$1').replace(/-t-(?=[a-z])/g, '‑t‑').replace(/« /g, '«\u00a0').replace(/(\d) (?=(?:[kcdm]?m[²³]?|[kmc]?g|[cm]?L|h|min|s|km\/h|m\/s|kWh?|W|L\/min|minutes?|heures?|ans?|points?)(?![A-Za-zÀ-ÿ0-9]))/g, '$1\u00a0'))).join('');
   // Chapitre : d = { id, code, titre, intro, niveau, matiere, themes: [[id, titre, but, vitrine, méthode, exemple, piège]…], minutes }
   const chapitre = (d, ecrire) => {
     const series = fle(d.themes).map(([id, titre, but, vitrine, methode, exemple, piege]) => ({ id, titre, but, vitrine: m(vitrine), methode, exemple: exemple.map((x) => (Array.isArray(x) ? [m(x[0]), x[1]] : m(x))), piege })), questions = []; let s = '';
@@ -108,6 +113,6 @@ const Kit = (() => {
     const c = { id: d.id, matiere: d.matiere || 'maths', niveau: d.niveau || '2de', titre: d.titre, intro: d.intro, series, questions, nb: d.nb || 10, melange: Array.from({ length: 10 }, (_, k) => f[k % f.length]), controle };
     if (typeof window !== 'undefined') (window.CHAPITRES = window.CHAPITRES || []).push(c); return c;
   };
-  return { hist, blocs, geo, tri, vf, ch, ...B, M, frac, n, p, pw, F, m, eq, T, vec, coord, colonne, poly, tab, py, graphe, lisse, courbe, union, tabvar, signes, arr, inf, I, ineg, droite, chapitre };
+  return { hist, blocs, geo, tri, vf, ch, num, trou, juste, ...B, M, frac, n, p, pw, F, m, eq, T, vec, coord, colonne, poly, tab, py, graphe, lisse, courbe, union, tabvar, signes, arr, inf, I, ineg, droite, chapitre };
 })();
 if (typeof module !== 'undefined') module.exports = Kit;
