@@ -2,8 +2,8 @@
 const Maths = (() => {
   const pgcd = (a, b) => (b ? pgcd(b, a % b) : Math.abs(a));
   const n = (v) => String(v).replace('-', '−').replace('.', ',');
-  // une lettre seule est une variable : elle s'écrit en italique
-  const M = (h) => `<span class="m">${String(h).replace(/<[^>]+>|[A-Za-zÀ-ÿℓρ]+/g, (t) => (/^[A-Za-zℓρ]$/.test(t) ? `<em>${t}</em>` : t))}</span>`;
+  // une lettre seule est une variable, en italique ; une unité d'une lettre s'écrit avec U + 2060 devant (voir seconde)
+  const M = (h) => `<span class="m">${String(h).replace(/<[^>]+>|[A-Za-zÀ-ÿℓρπ\u2060]+/g, (t) => (/^[A-Za-zℓρπ]$/.test(t) ? `<em${/[A-Z]/.test(t) ? ' class="g"' : ''}>${t}</em>` : t))}</span>`;
   const frac = (a, b) => `<span class="fr"><i>${a}</i><b class="sr"> sur </b><i>${b}</i></span>`;
   // nombre rationnel p/q, simplifié
   const Q = (p, q = 1) => { if (q < 0) { p = -p; q = -q; } const g = pgcd(p, q) || 1; p /= g; q /= g; return q === 1 ? n(p) : (p < 0 ? '−' : '') + frac(Math.abs(p), q); };
@@ -12,7 +12,12 @@ const Maths = (() => {
   const lin = (a, b, x = 'x') => (a === 0 ? n(b) : cx(a, x) + plus(b));
   const par = (a, b) => `(${lin(a, b)})`;
   const c2 = 'x<sup>2</sup>';
-  const rac = (v) => `√<span class="rac">${v}</span>`;
+  const rac = (v) => `<span class="ra"><svg viewBox="0 0 10 20" preserveAspectRatio="none" aria-hidden="true"><path d="M.3 12.2 2.6 10.8 5.6 19 9.8 .7"/></svg><b class="sr">racine de </b><span>${v}</span></span>`;
+  const seconde = '\u2060s';
+  // espaces insécables avant les unités, la ponctuation double et autour des signes, hors formules
+  const ins = (h) => { let d = 0; return String(h).replace(/<[^>]+>| (?=(?:€|%|cm|km|ans|m)(?![A-Za-zÀ-ÿ])|[?!:»])| ([=+−×÷>]) /g, (t, s) => {
+    if (t[0] === '<') { if (d) d += /^<span/.test(t) ? 1 : t === '</span>' ? -1 : 0; else if (/^<span class="m"/.test(t)) d = 1; return t; }
+    return d ? t : s ? `\u00a0${s}\u00a0` : '\u00a0'; }); };
   const ens = (...v) => (v.length ? `S = {${v.join(' ; ')}}` : 'S = ∅');
   // « −3,5 », « -7/2 », « x = 4 » → [numérateur, dénominateur], ou null
   const lire = (s) => {
@@ -31,6 +36,6 @@ const Maths = (() => {
       nz: (a, b) => { let v; do v = R.int(a, b); while (!v); return v; }, melange: (l) => { l = [...l]; for (let i = l.length - 1; i > 0; i--) { const j = R.int(0, i); [l[i], l[j]] = [l[j], l[i]]; } return l; } };
     return R;
   };
-  return { pgcd, n, M, frac, Q, cx, plus, lin, par, c2, rac, ens, lire, egal, proche, hasard };
+  return { pgcd, n, M, frac, Q, cx, plus, lin, par, c2, rac, ens, seconde, ins, lire, egal, proche, hasard };
 })();
 if (typeof module !== 'undefined') module.exports = Maths;

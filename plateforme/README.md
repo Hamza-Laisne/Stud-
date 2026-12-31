@@ -5,3 +5,10 @@ Page autonome : `index.html` (ouvrir le fichier suffit). Aucun compte : la progr
 - `chapitres/<matière>-<niveau>-<chapitre>.js` : un fichier par chapitre (séries, méthodes, questions). L'ajouter aussi dans `index.html`.
 - `catalogue.py` : relit les manuels et refait `catalogue.js` (liste des chapitres « Bientôt »). Le `titre` du chapitre doit être celui du manuel.
 - `verifier.js` : `node plateforme/verifier.js` tire 3 000 fois chaque question et vérifie solutions, choix et messages.
+
+## Écrire un chapitre
+
+- `niv` va de 1 à 3. Chaque série compte au moins 3 modèles par niveau, et une séance va du facile au difficile.
+- `exp` : chaque étape est `calcul` ou `[calcul, « ce qu'on a fait »]`.
+- `indices` : une phrase écrite à la main par modèle quand la première étape ne suffit pas, sans donner la réponse.
+- `node plateforme/verifier.js` tire 3 000 questions par modèle et contrôle solutions, choix, messages et textes.
