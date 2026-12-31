@@ -11,9 +11,9 @@ for (const f of fs.readdirSync(path.join(__dirname, 'chapitres'))) {
     if (/NaN|undefined|null|Infinity|\[object|−−|\+ −|- |--|(^|[^\d,])1x|(^|[^\d,/])0x/.test(txt(tout))) ko(t.id, 'texte suspect : ' + txt(tout).slice(0, 220));
     if (Q.eq && Array.isArray(Q.sol)) {
       for (const x of Q.sol) if (Math.abs(Q.eq[0](x) - Q.eq[1](x)) > 1e-9) ko(t.id, `solution fausse ${x} : ${txt(Q.q)}`);
-      if (Q.champs && t.id !== 'carre-racine') { const v = Q.champs.map((c) => c.v[0] / c.v[1]), s = Q.sol;
+      const liste = Q.champs?.some((c) => c.opts); if (Q.champs && !liste && t.id !== 'carre-racine') { const v = Q.champs.map((c) => c.v[0] / c.v[1]), s = Q.sol;
         if (Q.ens ? s.length !== v.length || !s.every((x) => v.some((y) => Math.abs(x - y) < 1e-9)) || new Set(v).size !== v.length : !s.some((x) => Math.abs(x - v.at(-1)) < 1e-9)) ko(t.id, `champs ${v} ≠ solutions ${s}`); }
-      if (Q.ens || !Q.champs) for (let x = -60; x <= 60; x += .5) { const d = Math.abs(Q.eq[0](x) - Q.eq[1](x)); if (d < 1e-9 && !Q.sol.some((s) => Math.abs(s - x) < 1e-9)) ko(t.id, `solution oubliée ${x} : ${txt(Q.q)}`); }
+      if (Q.ens || !Q.champs || liste) for (let x = -60; x <= 60; x += .5) { const d = Math.abs(Q.eq[0](x) - Q.eq[1](x)); if (d < 1e-9 && !Q.sol.some((s) => Math.abs(s - x) < 1e-9)) ko(t.id, `solution oubliée ${x} : ${txt(Q.q)}`); }
     }
     if (Q.sol === 'tous') for (const x of [-3, 0, 5.5]) if (Math.abs(Q.eq[0](x) - Q.eq[1](x)) > 1e-9) ko(t.id, 'pas toujours vrai');
     if (Q.xy) for (const x of [-2, 0, 3]) { const [a, b] = Q.xy(x); if (Math.abs(a - b) > 1e-9) ko(t.id, 'y faux'); }

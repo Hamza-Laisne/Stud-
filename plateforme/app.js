@@ -12,6 +12,9 @@ let S = null, tic = 0, dernier = null, efface = false;
 
 const chap = (id) => CHAPITRES.find((c) => c.id === id);
 const tire = ({ id, g }) => { const c = CHAPITRES.find((x) => x.questions.some((q) => q.id === id)), t = c.questions.find((q) => q.id === id), Q = t.f(hasard(g)); if (Q.choix) Q.ordre = hasard(g + 1).melange(Q.choix.map((_, i) => i)); return { ...Q, s: t.s, id, serie: c.series.find((s) => s.id === t.s) }; };
+// une séance gardée n'est reprise que si toutes ses questions existent encore
+const valide = (s) => !!s && !!chap(s.ch) && s.L.every((l) => chap(s.ch).questions.some((q) => q.id === l.id));
+if (!valide(P.s)) P.s = null;
 const graine = () => Math.floor(Math.random() * 2147483000) + 1;
 const cle = (c, s) => c + '/' + s;
 const bons = (c, s) => (P.n[cle(c, s)] || []).reduce((a, b) => a + b, 0);
@@ -21,7 +24,7 @@ const pied = () => `<footer><div class="w"><a href="https://studplus.fr">Cours �
 const montrer = (h, haut = true, enseance = false) => { clearInterval(tic); document.body.classList.toggle('enseance', enseance); vue.innerHTML = h; if (haut) { scrollTo(0, 0); vue.focus({ preventScroll: true }); } };
 
 /* ---------- Accueil ---------- */
-const reprise = () => { const s = P.s; if (!s || !chap(s.ch)) return ''; const f = s.R.filter(Boolean).length; return `<div class="reprise"><span>${s.mode === 'controle' ? 'Contrôle blanc en cours' : 'Série en cours'} : ${f} sur ${s.L.length}</span><button class="bt" data-a="reprendre">Reprendre</button></div>`; };
+const reprise = () => { const s = P.s; if (!valide(s)) return ''; const f = s.R.filter(Boolean).length; return `<div class="reprise"><span>${s.mode === 'controle' ? 'Contrôle blanc en cours' : 'Série en cours'} : ${f} sur ${s.L.length}</span><button class="bt" data-a="reprendre">Reprendre</button></div>`; };
 const accueil = (haut) => {
   droite.textContent = ''; document.title = 'Stud+ Entraînement';
   const L = CATALOGUE[P.mat][P.niv] || [], prets = CHAPITRES.filter((c) => c.matiere === P.mat && c.niveau === P.niv), bientot = L.filter((t) => !prets.some((c) => c.titre === t));
@@ -144,7 +147,7 @@ document.addEventListener('keydown', (e) => { if (!S || e.ctrlKey || e.metaKey |
   if (e.key === 'Enter' && e.target.matches('input.champ')) { e.preventDefault(); const v = $('[data-a=valider],[data-a=avance]'); v?.click(); }
   else if (/^[1-4a-d]$/i.test(e.key) && ch.length && !e.target.matches('input,select')) ch[/\d/.test(e.key) ? e.key - 1 : e.key.toLowerCase().charCodeAt(0) - 97]?.click(); });
 addEventListener('hashchange', () => { if (S?.mode === 'controle' && P.s) memoriser(); route(); });
-const depart = (d) => { if (d?.S && chap(d.S.ch)) { S = d.S; P.s = S; seance(); } else route(false); };
+const depart = (d) => { if (valide(d?.S)) { S = d.S; P.s = S; seance(); } else route(false); };
 const hot = window.claude?.hot; hot?.snapshot?.(() => { if (P.s && S && S.mode === 'controle') memoriser(); return { S: P.s && S ? S : null }; });
 hot?.ready ? hot.ready(depart) : depart(hot?.data);
 }
