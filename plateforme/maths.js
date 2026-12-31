@@ -3,7 +3,8 @@ const Maths = (() => {
   const pgcd = (a, b) => (b ? pgcd(b, a % b) : Math.abs(a));
   const n = (v) => String(v).replace('-', '−').replace('.', ',');
   // une lettre seule est une variable, en italique
-  const M = (h) => `<span class="m">${String(h).replace(/<\/?[a-z][^>]*>|[A-Za-zÀ-ÿℓρπ]+/g, (t) => (/^[A-Za-zℓρπ]$/.test(t) ? `<em${/[A-Z]/.test(t) ? ' class="g"' : ''}>${t}</em>` : /^([abckmn][xy]|ab|xy)$/.test(t) ? t.replace(/./g, '<em>$&</em>') : t))}</span>`;
+  // une unité après un nombre reste droite : 18 m, 7 h
+  const M = (h) => `<span class="m">${String(h).replace(/(\d|\]\]) (km\/h|km\/s|m\/s|kg\/m³|g\/cm³|L\/min|m³\/h|hab\/km²|kWh|kW|Wh|mL|min|m|h|g|L|s|t|V|A|W|N|J)(?![\wÀ-ÿ(²³])/g, '$1 <span class="u">$2</span>').replace(/<span class="u">[^<]*<\/span>|<\/?[a-z][^>]*>|[A-Za-zÀ-ÿℓρπ]+/g, (t) => (/^[A-Za-zℓρπ]$/.test(t) ? `<em${/[A-Z]/.test(t) ? ' class="g"' : ''}>${t}</em>` : /^([abckmn][xy]|ab|xy)$/.test(t) ? t.replace(/./g, '<em>$&</em>') : t))}</span>`;
   const frac = (a, b) => `<span class="fr"><i>${a}</i><b class="sr"> sur </b><i>${b}</i></span>`;
   // nombre rationnel p/q, simplifié
   const Q = (p, q = 1) => { if (q < 0) { p = -p; q = -q; } const g = pgcd(p, q) || 1; p /= g; q /= g; return q === 1 ? n(p) : (p < 0 ? '−' : '') + frac(Math.abs(p), q); };

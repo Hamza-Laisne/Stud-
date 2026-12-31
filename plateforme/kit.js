@@ -8,9 +8,9 @@ const Kit = (() => {
   // valeur → fraction exacte [p, q] ; accepte 3, 0,25 (nombre) ou [p, q]
   const F = (v) => { let a, b; if (Array.isArray(v)) [a, b] = v; else { b = 1; a = +v; while (b < 1e7 && Math.abs(a - Math.round(a)) > 1e-7) { b *= 10; a = +v * b; } a = Math.round(a); } if (b < 0) { a = -a; b = -b; } const g = pgcd(a, b) || 1; return [a / g, b / g]; };
   const nu = (h) => String(h).replace(/<b class="sr">.*?<\/b>/g, '').replace(/<span style="text-decoration:overline">/g, '¯').replace(/<\/?[a-z][^>]*>/g, '');
-  const mots = (h) => { const t = nu(h); return /[A-Za-zÀ-ÿ’]{3,}/.test(t.replace(/\b(ou|et|sin|cos|tan)\b/g, '')) || /(^|\s)(Il|il|On|on|en|un|le|la|de|du|au|si|Si|se|ne|à)\s/.test(t); };
+  const mots = (h) => { const t = nu(h).replace(/[A-Z]{2,}['’]?/g, ''); return /[A-Za-zÀ-ÿ’]{3,}/.test(t.replace(/\b(ou|et|sin|cos|tan)\b/g, '')) || /(^|\s)(Il|il|On|on|en|un|le|la|de|du|au|si|Si|se|ne|à)\s/.test(t); };
   // une formule passe en écriture mathématique, une phrase reste en texte
-  const m = (h) => { h = typeof h === 'number' ? n(h) : String(h); return /class="(m|fig|tab)\b|<pre|<code/.test(h) || mots(h) ? h : M(h); };
+  const m = (h) => { h = typeof h === 'number' ? n(h) : String(h); return /class="(m|fig|tab)\b|<pre|<code/.test(h) || mots(h.replace(/(\d|\]\]) (km\/h|km\/s|m\/s|kg\/m³|g\/cm³|L\/min|m³\/h|hab\/km²|kWh|kW|Wh|mL|min)(?![\wÀ-ÿ])/g, '$1')) ? h : M(h); };
   const eq = (h) => `<div class="eq">${M(h)}</div>`;
   const T = (t, e) => `<p>${t}</p>${e == null ? '' : eq(e)}`;
   const vec = (h) => `<span class="ve">${h}</span>`;
@@ -62,6 +62,33 @@ const Kit = (() => {
     for (const [p1, p2, f, g] of L) { s += `<path class="sg r" d="M${P(p1)} 24H${P(p2)}"/>`; const c = (v, k, d) => (Number.isFinite(v) ? `<path class="cr" d="M${X(v) + (k ? d : -d) * 6} 13H${X(v)}V35H${X(v) + (k ? d : -d) * 6}"/>` : ''); s += c(p1, f, 1) + c(p2, g, -1); }
     for (const [v, k] of pts) s += `<circle class="pt" cx="${X(v)}" cy="24" r="4.5"/><text class="no" x="${X(v)}" y="10">${k}</text>`;
     return `<div class="fig"><svg viewBox="-12 -8 ${W + 30} 60" style="max-width:${W + 30}px" role="img" aria-label="Droite graduée">${s}</svg></div>`; };
+  // sommets d'un triangle à partir de ses côtés a = BC, b = CA, c = AB, [BC] en bas ; vrai ou faux et corrigé d'une phrase au hasard
+  const tri = (a, b, c) => { const x = (a * a + c * c - b * b) / (2 * a); return { A: [x, Math.sqrt(c * c - x * x)], B: [0, 0], C: [a, 0] }; };
+  const vf = (R, L, i) => { const [t, v, e] = R.un(L); return { q: `<p>${t}</p>`, vf: !!v, non: e, i, exp: [v ? 'C’est vrai.' : 'C’est faux.', e] }; };
+  const ch = (q, i, ok, W, exp) => ({ q, i, ch: [ok, ...W], exp });
+  // figure de géométrie : P = { A: [x, y] }, s = segments ['AB', 'CD r'], lab = ['AB', '5 cm', côté], ang = ['BAC', '35°'] (« ┐ » = angle droit), dir = place des noms, cer = [centre, rayon]
+  const geo = ({ P, s = [], lab = [], ang = [], dir = {}, cer = [], pol = [], pt = [], W = 270, H = 200, nom = true, txt = [], gr }) => {
+    const V = [...Object.values(P), ...(gr ? [[gr[0], gr[2]], [gr[1], gr[3]]] : [])], C = cer.map(([c, r]) => [...P[c], r]), xs = [...V.map((p) => p[0]), ...C.flatMap(([x, , r]) => [x - r, x + r])], ys = [...V.map((p) => p[1]), ...C.flatMap(([, y, r]) => [y - r, y + r])], x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys);
+    const k = Math.min(W / (x1 - x0 || 1), H / (y1 - y0 || 1)), X = ([x, y]) => [arr((x - x0) * k, 1), arr((y1 - y) * k, 1)], G = [arr((V.reduce((a, p) => a + p[0], 0) / V.length - x0) * k), arr((y1 - V.reduce((a, p) => a + p[1], 0) / V.length) * k)], w = (x1 - x0) * k, h = (y1 - y0) * k; let o = '';
+    if (gr) { let g = ''; for (let x = gr[0]; x <= gr[1]; x++) g += `M${X([x, gr[2]])}L${X([x, gr[3]])}`; for (let y = gr[2]; y <= gr[3]; y++) g += `M${X([gr[0], y])}L${X([gr[1], y])}`; o += `<path d="${g}" style="fill:none;stroke:#dde2ea;stroke-width:1"/>`; }
+    const pts = (c) => c.match(/[A-Z]['’]?/g).map((c) => X(P[c]));
+    for (const [c, cl = 'f2'] of pol) o += `<path class="${cl}" style="stroke:none" d="M${pts(c).join('L')}Z"/>`;
+    for (const [x, y, r] of C) { const [a, b] = X([x, y]); o += `<circle cx="${a}" cy="${b}" r="${arr(r * k, 1)}" class="sg"/>`; }
+    for (const [c, t, r0 = 24] of ang) { const [A, B, D] = pts(c), u = (Q) => { const a = Q[0] - B[0], b = Q[1] - B[1], l = Math.hypot(a, b); return [a / l, b / l]; }, a = u(A), b = u(D), f = ([x, y], r) => [arr(B[0] + x * r, 1), arr(B[1] + y * r, 1)];
+      if (t === '┐') { o += `<path class="sg q" d="M${f(a, 12)}L${f([a[0] + b[0], a[1] + b[1]], 12)}L${f(b, 12)}"/>`; continue; }
+      const m = [a[0] + b[0], a[1] + b[1]], l = Math.hypot(...m) || 1, g = f([m[0] / l, m[1] / l], r0 + 6 + 5 * String(nu(t)).length); o += `<path class="sg q" d="M${f(a, r0)}A${r0} ${r0} 0 0 ${a[0] * b[1] - a[1] * b[0] > 0 ? 1 : 0} ${f(b, r0)}"/><text class="v q" x="${g[0]}" y="${g[1] + 4}">${t}</text>`; }
+    for (const e of s) { const [c, cl = ''] = e.split(' '); o += `<path class="sg ${cl}" d="M${pts(c).join('L')}"/>`; }
+    for (const [c, t, cote] of lab) { const [A, B] = pts(c), m = [(A[0] + B[0]) / 2, (A[1] + B[1]) / 2], l = Math.hypot(B[0] - A[0], B[1] - A[1]) || 1; let v = [-(B[1] - A[1]) / l, (B[0] - A[0]) / l]; if (cote ? cote < 0 : (m[0] - G[0]) * v[0] + (m[1] - G[1]) * v[1] < 0) v = [-v[0], -v[1]]; const d = 12 + Math.abs(v[0]) * 3.4 * nu(t).length; o += `<text class="v" x="${arr(m[0] + v[0] * d, 1)}" y="${arr(m[1] + v[1] * d + 4, 1)}">${t}</text>`; }
+    for (const c of pt) { const [a, b] = X(P[c]); o += `<circle class="pt" cx="${a}" cy="${b}" r="3.5"/>`; }
+    for (const [x, y, t] of txt) { const [a, b] = X([x, y]); o += `<text class="v" x="${a}" y="${b + 4}">${t}</text>`; }
+    if (nom) for (const c in P) { if (c === c.toLowerCase()) continue; const A = X(P[c]); let v = dir[c] ? [dir[c][0], -dir[c][1]] : [A[0] - G[0], A[1] - G[1]]; const l = Math.hypot(...v) || 1; o += `<text class="no" x="${arr(A[0] + v[0] / l * 15, 1)}" y="${arr(A[1] + v[1] / l * 15 + 5, 1)}">${c}</text>`; }
+    return `<div class="fig"><svg viewBox="-34 -26 ${arr(w + 68)} ${arr(h + 52)}" style="max-width:${arr(w + 68)}px;margin:auto" role="img" aria-label="Figure">${o}</svg></div>`; };
+  // diagramme : barres collées (histogramme, noms = bornes) ou séparées (noms = étiquettes)
+  const hist = (noms, eff, { colle = true, x = '', y = 'Effectif', pas } = {}) => { const m = Math.max(...eff), g = pas || (m > 20 ? 5 : m > 8 ? 2 : 1), top = Math.ceil(m / g) * g, H = 150, w = Math.min(44, 230 / eff.length), W = w * eff.length, Y = (v) => arr(H - v / top * H, 1); let o = ''; for (let v = 0; v <= top; v += g) o += `<path d="M0 ${Y(v)}H${W}" style="stroke:#dde2ea;fill:none"/><text class="v" style="text-anchor:end;font-weight:400" x="-6" y="${Y(v) + 4}">${v}</text>`; eff.forEach((e, i) => { const q = colle ? 0 : w * .18; o += `<rect x="${arr(i * w + q, 1)}" y="${Y(e)}" width="${arr(w - 2 * q, 1)}" height="${arr(H - Y(e), 1)}" style="fill:#FFD43B;stroke:#111;stroke-width:1.5"/>`; }); noms.forEach((t, i) => { o += `<text class="v" style="font-weight:400" x="${arr(i * w + (colle ? 0 : w / 2), 1)}" y="${H + 17}">${t}</text>`; }); return `<div class="fig"><svg viewBox="-32 -24 ${W + 48} ${H + (x ? 62 : 46)}" style="max-width:${W + 48}px;margin:auto" role="img" aria-label="Diagramme">${o}<text class="v" style="text-anchor:start" x="-30" y="-11">${y}</text>${x ? `<text class="v" x="${W / 2}" y="${H + 35}">${x}</text>` : ''}</svg></div>`; };
+  // programme en blocs : chaîne = un bloc, [chaîne, [blocs], 'sinon', [blocs]] = bloc qui en contient d'autres ; {x} = case blanche
+  const blocs = (L) => { const c = (t) => (/^quand|^définir/.test(t) ? 'e' : /^(répéter|si|sinon)/.test(t) ? 'b' : /^(avancer|tourner|aller|s’orienter)/.test(t) ? 'm' : /^dire|^demander/.test(t) ? 'd' : /^(stylo|effacer|relever)/.test(t) ? 's' : 'v'), h = (t) => t.replace(/\{([^}]*)\}/g, '<i>$1</i>'), r = (l) => l.map((x) => (Array.isArray(x) ? `<div class="bl b">${x.map((y) => (Array.isArray(y) ? `<div class="bi">${r(y)}</div>` : `<div>${h(y)}</div>`)).join('')}</div>` : `<div class="bl ${c(x)}">${h(x)}</div>`)).join(''); return `<div class="blocs">${r(L)}</div>`; };
+  // espaces insécables devant la ponctuation double et les unités, dans le texte seulement
+  const insec = (h) => h.split(/(<[^>]*>)/).map((t) => (t[0] === '<' ? t : t.replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u202f').replace(/ ([;:?!»%€°])/g, '\u00a0$1').replace(/-t-(?=[a-z])/g, '‑t‑').replace(/« /g, '«\u00a0').replace(/(\d) (?=(?:[kcdm]?m[²³]?|[kmc]?g|[cm]?L|h|min|s|km\/h|m\/s|kWh|ans?|points?)(?![A-Za-zÀ-ÿ0-9]))/g, '$1\u00a0'))).join('');
   // Chapitre : d = { id, code, titre, intro, niveau, matiere, themes: [[id, titre, but, vitrine, méthode, exemple, piège]…], minutes }
   const chapitre = (d, ecrire) => {
     const series = fle(d.themes).map(([id, titre, but, vitrine, methode, exemple, piege]) => ({ id, titre, but, vitrine: m(vitrine), methode, exemple: exemple.map((x) => (Array.isArray(x) ? [m(x[0]), x[1]] : m(x))), piege })), questions = []; let s = '';
@@ -75,12 +102,12 @@ const Kit = (() => {
       o.err = (Q.err || []).filter(([v]) => (Array.isArray(v) ? v.every(Number.isFinite) && v[1] : Number.isFinite(v))).map(([v, e]) => [F(v), e]).filter(([v]) => !(o.ens ? o.champs : o.champs.slice(0, 1)).some((c) => memes(c.v, v)));
       return o;
     };
-    const q = (niv, nom, f) => questions.push({ id: `${d.code}-${s}-${nom}`, s, niv, f: (R) => { for (let k = 0; k < 4000; k++) { const Q = f(R), o = Q && finir(Q); if (o) return o; } throw new Error('aucun tirage possible'); } });
+    const q = (niv, nom, f) => questions.push({ id: `${d.code}-${s}-${nom}`, s, niv, f: (R) => { for (let k = 0; k < 4000; k++) { const Q = f(R), o = Q && finir(Q); if (o) { o.q = insec(o.q); o.i = insec(o.i); o.exp = o.exp.map((e) => (Array.isArray(e) ? e.map(insec) : insec(e))); if (o.err) o.err = o.err.map(([v, e]) => [v, insec(e)]); if (o.choix) o.choix = o.choix.map((x) => x.map((y) => (typeof y === 'string' ? insec(y) : y))); return o; } } throw new Error('aucun tirage possible'); } });
     ecrire(q, (x) => { s = x; });
     const f = series.map((x) => x.id), controle = { minutes: d.minutes || 20 }; f.forEach((x) => { controle[x] = 0; }); for (let k = 0; k < 10; k++) controle[f[k % f.length]]++;
     const c = { id: d.id, matiere: d.matiere || 'maths', niveau: d.niveau || '2de', titre: d.titre, intro: d.intro, series, questions, nb: d.nb || 10, melange: Array.from({ length: 10 }, (_, k) => f[k % f.length]), controle };
     if (typeof window !== 'undefined') (window.CHAPITRES = window.CHAPITRES || []).push(c); return c;
   };
-  return { ...B, M, frac, n, p, pw, F, m, eq, T, vec, coord, colonne, poly, tab, py, graphe, lisse, courbe, union, tabvar, signes, arr, inf, I, ineg, droite, chapitre };
+  return { hist, blocs, geo, tri, vf, ch, ...B, M, frac, n, p, pw, F, m, eq, T, vec, coord, colonne, poly, tab, py, graphe, lisse, courbe, union, tabvar, signes, arr, inf, I, ineg, droite, chapitre };
 })();
 if (typeof module !== 'undefined') module.exports = Kit;
