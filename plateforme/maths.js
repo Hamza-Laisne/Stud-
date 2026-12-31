@@ -1,0 +1,36 @@
+// Écriture des maths en HTML et lecture des réponses des élèves
+const Maths = (() => {
+  const pgcd = (a, b) => (b ? pgcd(b, a % b) : Math.abs(a));
+  const n = (v) => String(v).replace('-', '−').replace('.', ',');
+  // une lettre seule est une variable : elle s'écrit en italique
+  const M = (h) => `<span class="m">${String(h).replace(/<[^>]+>|[A-Za-zÀ-ÿℓρ]+/g, (t) => (/^[A-Za-zℓρ]$/.test(t) ? `<em>${t}</em>` : t))}</span>`;
+  const frac = (a, b) => `<span class="fr"><i>${a}</i><b class="sr"> sur </b><i>${b}</i></span>`;
+  // nombre rationnel p/q, simplifié
+  const Q = (p, q = 1) => { if (q < 0) { p = -p; q = -q; } const g = pgcd(p, q) || 1; p /= g; q /= g; return q === 1 ? n(p) : (p < 0 ? '−' : '') + frac(Math.abs(p), q); };
+  const cx = (a, x = 'x') => (a === 1 ? x : a === -1 ? '−' + x : n(a) + x);
+  const plus = (b) => (b === 0 ? '' : b > 0 ? ' + ' + n(b) : ' − ' + n(-b));
+  const lin = (a, b, x = 'x') => (a === 0 ? n(b) : cx(a, x) + plus(b));
+  const par = (a, b) => `(${lin(a, b)})`;
+  const c2 = 'x<sup>2</sup>';
+  const rac = (v) => `√<span class="rac">${v}</span>`;
+  const ens = (...v) => (v.length ? `S = {${v.join(' ; ')}}` : 'S = ∅');
+  // « −3,5 », « -7/2 », « x = 4 » → [numérateur, dénominateur], ou null
+  const lire = (s) => {
+    s = String(s).replace(/\s/g, '').replace(/[−–]/g, '-').replace(/,/g, '.').replace(/^x=/i, '').replace(/^\+/, '').replace(/^-\((.*)\)$/, '-$1');
+    const m = s.match(/^(-?)(\d+(?:\.\d+)?|\.\d+)(?:\/(-?)(\d+(?:\.\d+)?))?$/); if (!m) return null;
+    const dec = (t) => (t.split('.')[1] || '').length, k = 10 ** Math.max(dec(m[2]), dec(m[4] || ''));
+    const p = Math.round(+m[2] * k) * (m[1] ? -1 : 1) * (m[3] ? -1 : 1), q = Math.round(+(m[4] || 1) * k);
+    return q ? [p, q] : null;
+  };
+  const egal = (a, b) => a[0] * b[1] === a[1] * b[0];
+  const proche = (a, b) => Math.abs(a[0] / a[1] - b[0] / b[1]) < .02;
+  // Hasard reproductible : une même graine redonne la même question
+  const hasard = (g) => {
+    const f = () => { g = (g + 0x6D2B79F5) | 0; let t = Math.imul(g ^ (g >>> 15), 1 | g); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
+    const R = { f, int: (a, b) => a + Math.floor(f() * (b - a + 1)), un: (l) => l[Math.floor(f() * l.length)], signe: () => (f() < .5 ? -1 : 1),
+      nz: (a, b) => { let v; do v = R.int(a, b); while (!v); return v; }, melange: (l) => { l = [...l]; for (let i = l.length - 1; i > 0; i--) { const j = R.int(0, i); [l[i], l[j]] = [l[j], l[i]]; } return l; } };
+    return R;
+  };
+  return { pgcd, n, M, frac, Q, cx, plus, lin, par, c2, rac, ens, lire, egal, proche, hasard };
+})();
+if (typeof module !== 'undefined') module.exports = Maths;
