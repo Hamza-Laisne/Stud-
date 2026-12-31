@@ -8,6 +8,11 @@ Page autonome : `index.html` (ouvrir le fichier suffit). Aucun compte : la progr
 
 ## Écrire un chapitre
 
+- Un fichier par chapitre dans `chapitres/`, écrit avec `kit.js` : `K.chapitre({ id, code, titre, intro, themes }, (q, S) => …)`. Prendre `maths-2de-inequations.js` comme modèle.
+- 4 thèmes de 9 modèles, 3 par niveau. Le titre est exactement celui du catalogue.
+- Une question : `q` (énoncé), `i` (indice), `exp` (étapes), puis `r` (une réponse) ou `rs` (plusieurs) avec `err` (les erreurs prévues), ou `ch` (choix), ou `vf` (vrai ou faux) avec `non`.
+- Après un nouveau fichier : `python3 plateforme/page.py` l'ajoute à la page.
+
 - `niv` va de 1 à 3. Chaque série compte au moins 3 modèles par niveau, et une séance va du facile au difficile.
 - `exp` : chaque étape est `calcul` ou `[calcul, « ce qu'on a fait »]`.
 - `indices` : une phrase écrite à la main par modèle quand la première étape ne suffit pas, sans donner la réponse.

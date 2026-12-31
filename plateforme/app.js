@@ -1,18 +1,19 @@
 // Plateforme Stud+ : accueil, chapitre, entraînement, contrôle blanc, erreurs à refaire
 {
-const { M, n: ecrire, ins, lire, egal, proche, hasard } = Maths, $ = (s) => document.querySelector(s), vue = $('#vue'), droite = $('#droite');
+const { M, ins, lire, egal, proche, hasard } = Maths, ecrire = Kit.n, $ = (s) => document.querySelector(s), vue = $('#vue'), droite = $('#droite');
 const esc = (t) => String(t).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
-const MAT = { maths: 'Maths', 'physique-chimie': 'Physique-chimie' }, TACTILE = matchMedia('(pointer:coarse)').matches, LONG = 8, DIX = 10, NB = 20, VERSION = 3;
+const MAT = { maths: 'Maths', 'physique-chimie': 'Physique-chimie' }, TACTILE = matchMedia('(pointer:coarse)').matches, LONG = 8, DIX = 10, VERSION = 3;
 const CLE = 'studplus-entrainement-1';
 // P : ce que l'appareil retient. n = derniers résultats par série, e = modèles à refaire, c = notes des contrôles, s = séance en cours
 // m = séries mélangées : { « chapitre/niveau-numéro » : { b: meilleur score, t: nombre de fois } }, dif = niveau affiché, on = onglet du chapitre
-let P = { n: {}, e: [], c: [], vu: {}, k: 0, m: {}, dif: 1, on: 'series', s: null, mat: 'maths', niv: '2de' };
+let P = { n: {}, e: [], c: [], vu: {}, k: 0, m: {}, dif: 1, on: 'themes', s: null, mat: 'maths', niv: '2de' };
 try { P = { ...P, ...JSON.parse(localStorage.getItem(CLE) || '{}') }; } catch {}
 const garder = () => { try { localStorage.setItem(CLE, JSON.stringify(P)); } catch {} };
+const nbs = (c) => c.nb || 20;
 let S = null, tic = 0, dernier = null, efface = false;
 
 const chap = (id) => CHAPITRES.find((c) => c.id === id);
-const tire = ({ id, g }) => { const c = CHAPITRES.find((x) => x.questions.some((q) => q.id === id)), t = c.questions.find((q) => q.id === id), Q = t.f(hasard(g)); if (Q.choix) Q.ordre = Q.ordre || hasard(g + 1).melange(Q.choix.map((_, i) => i)); Q.q = ins(Q.q); Q.exp = Q.exp.map((x) => (Array.isArray(x) ? x.map(ins) : ins(x))); if (Q.choix) Q.choix = Q.choix.map((x) => x.map(ins)); if (Q.err) Q.err = Q.err.map(([v, m]) => [v, ins(m)]); return { ...Q, s: t.s, niv: t.niv, aide: c.indices?.[id], id, serie: c.series.find((s) => s.id === t.s) }; };
+const tire = ({ id, g }) => { const c = CHAPITRES.find((x) => x.questions.some((q) => q.id === id)), t = c.questions.find((q) => q.id === id), Q = t.f(hasard(g)); if (Q.choix) Q.ordre = Q.ordre || hasard(g + 1).melange(Q.choix.map((_, i) => i)); Q.q = ins(Q.q); Q.exp = Q.exp.map((x) => (Array.isArray(x) ? x.map(ins) : ins(x))); if (Q.choix) Q.choix = Q.choix.map((x) => x.map(ins)); if (Q.err) Q.err = Q.err.map(([v, m]) => [v, ins(m)]); return { ...Q, s: t.s, niv: t.niv, aide: Q.i ?? c.indices?.[id], id, serie: c.series.find((s) => s.id === t.s) }; };
 // une séance gardée n'est reprise que si toutes ses questions existent encore
 const valide = (s) => !!s && s.version === VERSION && !!chap(s.ch) && s.L.every((l) => chap(s.ch).questions.some((q) => q.id === l.id));
 if (!valide(P.s)) P.s = null;
@@ -22,24 +23,27 @@ const bons = (c, s) => (P.n[cle(c, s)] || []).reduce((a, b) => a + b, 0);
 const jauge = (p, l) => `<div class="jauge" role="img" aria-label="${l}"><i style="width:${Math.round(p * 100)}%"></i></div>`;
 const pluriel = (n, m) => `${n} ${m}${n > 1 ? 's' : ''}`;
 const pied = () => `<footer><div class="w"><a href="https://studplus.fr">Cours à domicile : studplus.fr</a>${efface ? `<span>Tout effacer ? <button class="lien" data-a="effacer">Oui</button> <button class="lien" data-a="garder">Non</button></span>` : `<button class="lien" data-a="demander">Effacer ma progression</button>`}</div></footer>`;
-const montrer = (h, haut = true, enseance = false) => { clearInterval(tic); document.body.classList.toggle('enseance', enseance); vue.innerHTML = h; if (haut) { scrollTo(0, 0); vue.focus({ preventScroll: true }); } };
+// une ligne de calcul trop longue rétrécit un peu au lieu de déborder
+const ajuster = () => vue.querySelectorAll('.eq').forEach((e) => { e.style.fontSize = ''; const k = e.clientWidth / e.scrollWidth; if (k < 1) e.style.fontSize = `${Math.max(.62, k * .98) * parseFloat(getComputedStyle(e).fontSize)}px`; });
+addEventListener('resize', () => ajuster());
+const montrer = (h, haut = true, enseance = false) => { clearInterval(tic); document.body.classList.toggle('enseance', enseance); vue.innerHTML = h; ajuster(); if (haut) { scrollTo(0, 0); vue.focus({ preventScroll: true }); } };
 
 /* ---------- Séries mélangées ---------- */
-// NB séries par niveau, DIX questions prises dans tout le chapitre. Elles sont toujours les mêmes, et aucune question n'est posée deux fois
+// nbs(c) séries par niveau, DIX questions prises dans tout le chapitre. Elles sont toujours les mêmes, et aucune question n'est posée deux fois
 const NIV = ['Facile', 'Moyen', 'Difficile'], plans = {};
 const plan = (c, d) => plans[c.id + d] || (plans[c.id + d] = faire(c, d));
 const faire = (c, d) => {
   const R = hasard(7000 + d), vues = new Set(), fam = c.series.map((s) => s.id), tas = {}, i = {}; let g = d * 100000;
   for (const f of fam) { tas[f] = R.melange(c.questions.filter((q) => q.s === f && q.niv === d && !/cours/.test(q.id))); i[f] = 0; }
   const prend = (f, pris) => { for (let k = 0; k < tas[f].length; k++) { const q = tas[f][i[f]++ % tas[f].length]; if (pris.has(q.id)) continue; for (let e = 0; e < 25; e++) { const t = q.f(hasard(++g)).q; if (!vues.has(t)) { vues.add(t); pris.add(q.id); return { id: q.id, g, f }; } } } return null; };
-  return Array.from({ length: NB }, () => { const pris = new Set(), L = c.melange.map((f) => prend(f, pris)).filter(Boolean); for (let k = 0; L.length < DIX && k < 60; k++) { const x = prend(fam[k % fam.length], pris); if (x) L.push(x); }
+  return Array.from({ length: nbs(c) }, () => { const pris = new Set(), L = c.melange.map((f) => prend(f, pris)).filter(Boolean); for (let k = 0; L.length < DIX && k < 60; k++) { const x = prend(fam[k % fam.length], pris); if (x) L.push(x); }
     let O = L; for (let k = 0; k < 200; k++) { O = R.melange(L); if (O.every((x, j) => !j || x.f !== O[j - 1].f)) break; } return O.map(({ id, g }) => ({ id, g })); });
 };
 const fait = (c, d, k) => P.m[`${c.id}/${d}-${k}`];
-const faites = (c, d) => Array.from({ length: NB }, (_, k) => fait(c, d, k + 1)).filter(Boolean).length;
+const faites = (c, d) => Array.from({ length: nbs(c) }, (_, k) => fait(c, d, k + 1)).filter(Boolean).length;
 const total = (c) => [1, 2, 3].reduce((a, d) => a + faites(c, d), 0);
 // la prochaine série jamais faite, en partant du niveau affiché
-const prochaine = (c, d = P.dif, k0 = 0) => { for (let k = k0 + 1; k0 && k <= NB; k++) if (!fait(c, d, k)) return `${d}-${k}`; for (const e of [d, 1, 2, 3]) for (let k = 1; k <= NB; k++) if (!fait(c, e, k)) return `${e}-${k}`; return ''; };
+const prochaine = (c, d = P.dif, k0 = 0) => { for (let k = k0 + 1; k0 && k <= nbs(c); k++) if (!fait(c, d, k)) return `${d}-${k}`; for (const e of [d, 1, 2, 3]) for (let k = 1; k <= nbs(c); k++) if (!fait(c, e, k)) return `${e}-${k}`; return ''; };
 const nomSerie = (v) => { const [d, k] = v.split('-'); return `Série ${k}, ${NIV[d - 1].toLowerCase()}`; };
 
 /* ---------- Accueil ---------- */
@@ -49,36 +53,37 @@ const DEMO = { eq: M('x<sup>2</sup> = 7x'), choix: [['x = 7', 0, 'En divisant pa
 const demo = (v) => `<div class="carte demo"><p class="note">Essaie : résous l’équation</p><div class="eq">${DEMO.eq}</div><div class="choix">${DEMO.choix.map(([t, ok], i) => `<button data-a="demo" data-v="${i}" class="${v == null ? '' : ok ? 'ok' : i === v ? 'ko' : ''}"${v == null ? '' : ' disabled'}><b>${'ABC'[i]}</b><span>${M(t)}</span></button>`).join('')}</div><p class="dit" aria-live="polite">${v == null ? '' : DEMO.choix[v][2]}</p></div>`;
 const accueil = (haut) => {
   droite.textContent = ''; document.title = 'Stud+ Entraînement';
-  const L = CATALOGUE[P.mat][P.niv] || [], prets = CHAPITRES.filter((c) => c.matiere === P.mat && c.niveau === P.niv), bientot = L.filter((t) => !prets.some((c) => c.titre === t));
+  const L = CATALOGUE[P.mat][P.niv] || [], prets = CHAPITRES.filter((c) => c.matiere === P.mat && c.niveau === P.niv).sort((a, b) => L.indexOf(a.titre) - L.indexOf(b.titre)), bientot = L.filter((t) => !prets.some((c) => c.titre === t));
   montrer(`<div class="hero"><div class="w grille"><div><h1>Entraîne-toi en maths et en physique</h1><p>Des QCM et des réponses à trou, corrigés étape par étape. Les nombres changent à chaque fois.</p>
 <div class="seg" role="group" aria-label="Matière">${Object.entries(MAT).map(([k, v]) => `<button data-a="mat" data-v="${k}" aria-pressed="${k === P.mat}">${v}</button>`).join('')}</div>
 <div class="seg" role="group" aria-label="Niveau">${Object.keys(CATALOGUE[P.mat]).map((k) => `<button data-a="niv" data-v="${k}" aria-pressed="${k === P.niv}">${k}</button>`).join('')}</div></div><div id="demo">${demo()}</div></div></div>
 <div class="w sec">${reprise()}<h2>${MAT[P.mat]}, ${P.niv}</h2>
-${prets.map((c) => { const t = total(c), T = 3 * NB; return `<a class="carte ouvert" href="#${c.id}"><div class="vit">${c.series[0].vitrine}</div><div><h3>${c.titre}</h3><p>${c.intro}</p>${t ? `<div class="avance">${jauge(t / T, `${t} séries faites sur ${T}`)}<span>${t} sur ${T}</span></div>` : `<p class="note">${T} séries et des contrôles blancs</p>`}</div><span class="bt j">${t ? 'Continuer' : 'Commencer'}</span></a>`; }).join('') || `<p style="margin-top:12px">Aucun chapitre n’est encore ouvert ici. Le premier est <button class="lien" style="color:inherit" data-a="premier">Équations, en maths 2de</button>.</p>`}
+${prets.length ? `<div class="chaps">${prets.map((c, k) => { const t = total(c), N = 3 * nbs(c); return `<a class="chapi" href="#${c.id}"><b>${k + 1}</b><span><strong>${c.titre}</strong><small>${c.intro}</small>${t ? `<span class="avance">${jauge(t / N, `${t} séries faites sur ${N}`)}<span>${t} sur ${N}</span></span>` : ''}</span></a>`; }).join('')}</div>` : `<p style="margin-top:12px">Aucun chapitre n’est encore ouvert ici. <button class="lien" style="color:inherit" data-a="premier">Voir les maths de 2de</button></p>`}
 ${bientot.length ? `<details class="mat"${innerWidth >= 640 ? ' open' : ''}><summary>${pluriel(bientot.length, 'chapitre')} en préparation</summary><ol>${bientot.map((t) => `<li>${t}</li>`).join('')}</ol></details>` : ''}</div>${pied()}`, haut);
 };
 
 /* ---------- Chapitre ---------- */
 const erreurs = (c) => P.e.filter((id) => c.questions.some((q) => q.id === id));
 const etat = (c, s) => { const r = P.n[cle(c.id, s.id)] || [], b = bons(c.id, s.id); return { b, f: r.length, mot: !r.length ? 'À commencer' : r.length === LONG && b >= LONG - 1 ? 'Maîtrisé' : `${b} juste${b > 1 ? 's' : ''} sur ${r.length}` }; };
-const ONGLETS = { series: 'Séries', themes: 'Thèmes', controle: 'Contrôle', methodes: 'Méthodes' };
+// le premier thème jamais commencé
+const aApprendre = (c) => c.series.find((s) => !(P.n[cle(c.id, s.id)] || []).length);
+const ONGLETS = { themes: 'Apprendre', series: 'S’entraîner', controle: 'Se tester' };
 const dansOnglet = {
   series: (c) => { const e = erreurs(c), d = P.dif, suite = prochaine(c); return `<h2>Tout le chapitre, mélangé</h2><p class="sous">10 questions par série. À toi de reconnaître la méthode.</p>
-<div class="niveaux" role="group" aria-label="Difficulté">${NIV.map((t, k) => `<button data-a="dif" data-v="${k + 1}" aria-pressed="${k + 1 === d}"><strong>${t}</strong><span>${faites(c, k + 1)} sur ${NB}</span></button>`).join('')}</div>
-<div class="tuiles">${Array.from({ length: NB }, (_, k) => { const v = `${d}-${k + 1}`, x = fait(c, d, k + 1); return `<button data-a="mix" data-v="${v}" class="${x ? (x.b >= 9 ? 'top' : 'fait') : v === suite ? 'suite' : ''}" aria-label="Série ${k + 1}, ${x ? `meilleur score ${x.b} sur ${DIX}` : 'à faire'}"><strong>${k + 1}</strong>${x ? `<span>${x.b}/${DIX}</span>` : ''}</button>`; }).join('')}</div>
+<div class="niveaux" role="group" aria-label="Difficulté">${NIV.map((t, k) => `<button data-a="dif" data-v="${k + 1}" aria-pressed="${k + 1 === d}"><strong>${t}</strong><span>${faites(c, k + 1)} sur ${nbs(c)}</span></button>`).join('')}</div>
+<div class="tuiles">${Array.from({ length: nbs(c) }, (_, k) => { const v = `${d}-${k + 1}`, x = fait(c, d, k + 1); return `<button data-a="mix" data-v="${v}" class="${x ? (x.b >= 9 ? 'top' : 'fait') : v === suite ? 'suite' : ''}" aria-label="Série ${k + 1}, ${x ? `meilleur score ${x.b} sur ${DIX}` : 'à faire'}"><strong>${k + 1}</strong>${x ? `<span>${x.b}/${DIX}</span>` : ''}</button>`; }).join('')}</div>
 ${e.length ? `<div class="reprise bas"><span>${pluriel(e.length, 'question')} à refaire, avec d’autres nombres</span><button class="bt b" data-a="erreurs">Refaire mes erreurs</button></div>` : ''}`; },
-  themes: (c) => `<h2>Un thème à la fois</h2><p class="sous">8 questions par série, de la plus simple à la plus difficile.</p><div class="series">${c.series.map((s) => { const x = etat(c, s); return `<button class="serie" data-a="serie" data-v="${s.id}"><span class="vit">${s.vitrine}</span><strong>${s.titre}</strong><span class="but">${s.but}</span><span class="avance">${jauge(x.b / LONG, `${x.b} sur ${LONG}`)}<span>${x.mot}</span></span></button>`; }).join('')}</div>`,
+  themes: (c) => `<h2>Un thème à la fois</h2><p class="sous">Lis la méthode, puis fais 8 questions, de la plus simple à la plus difficile.</p><div class="themes">${c.series.map((s, k) => { const x = etat(c, s); return `<section class="theme"><b class="num${x.f ? ' vu' : ''}">${k + 1}</b><div><h3>${s.titre}</h3><p class="but">${s.but}</p><div class="avance">${jauge(x.b / LONG, `${x.b} sur ${LONG}`)}<span>${x.mot}</span></div><details class="voir"><summary>La méthode</summary><div class="dans">${methode(s)}</div></details><button class="bt ${s.id === aApprendre(c)?.id ? 'j' : 'b'}" data-a="serie" data-v="${s.id}">${x.f ? 'Refaire 8 questions' : 'Faire les 8 questions'}</button></div></section>`; }).join('')}</div>`,
   controle: (c) => { const notes = P.c.filter((x) => x.ch === c.id).slice(-6); return `<div class="blanc"><div><h2>Contrôle blanc</h2><p class="sous">Comme en classe : sans indice, et la correction arrive à la fin.</p><ul class="faits"><li><strong>10</strong> questions</li><li><strong>${c.controle.minutes}</strong> minutes</li><li><strong>20</strong> points</li></ul><button class="bt j" data-a="controle">Lancer le contrôle</button></div>
 <div class="notes"><h3>Tes notes</h3>${notes.length ? `<ol>${notes.map((x) => `<li><i style="height:${Math.max(4, x.note * 5)}%"></i><span>${ecrire(x.note)}</span></li>`).join('')}</ol>` : '<p>Elles s’affichent ici après ton premier contrôle.</p>'}</div></div>`; },
-  methodes: (c) => `<h2>Les méthodes</h2><p class="sous">L’essentiel de chaque thème, avec un exemple et le piège à éviter.</p><div class="methodes deux">${c.series.map((s, k) => `<details${k ? '' : ' open'}><summary>${s.titre}</summary><div class="dans">${methode(s)}</div></details>`).join('')}</div>`,
 };
 const chapitre = (c, haut) => {
   droite.textContent = `${MAT[c.matiere]}, ${c.niveau}`; document.title = `${c.titre} · Stud+ Entraînement`;
-  if (!dansOnglet[P.on]) P.on = 'series';
+  if (!dansOnglet[P.on]) P.on = 'themes';
   const suite = prochaine(c), t = total(c), s = valide(P.s) && P.s.ch === c.id ? P.s : null;
-  const act = s ? `<button class="bt" data-a="reprendre">Reprendre : ${s.mode === 'mix' ? nomSerie(s.serie).replace('S', 's') : s.mode === 'controle' ? 'contrôle blanc' : 'ma série'}</button><span>${s.R.filter(Boolean).length} sur ${s.L.length}</span>` : suite ? `<button class="bt" data-a="mix" data-v="${suite}">${t ? 'Continuer' : 'Commencer'} : ${nomSerie(suite).replace('S', 's')}</button>` : '';
+  const act = s ? `<button class="bt" data-a="reprendre">Reprendre : ${s.mode === 'mix' ? nomSerie(s.serie).replace('S', 's') : s.mode === 'controle' ? 'contrôle blanc' : 'ma série'}</button><span>${s.R.filter(Boolean).length} sur ${s.L.length}</span>` : !t && aApprendre(c) ? `<button class="bt" data-a="serie" data-v="${aApprendre(c).id}">${c.series.some((x) => etat(c, x).f) ? 'Continuer' : 'Commencer'} : ${aApprendre(c).titre}</button>` : suite ? `<button class="bt" data-a="mix" data-v="${suite}">${t ? 'Continuer' : 'Commencer'} : ${nomSerie(suite).replace('S', 's')}</button>` : '';
   montrer(`<div class="hero bas"><div class="w"><a class="retour" href="#">← Tous les chapitres</a><div class="titre"><div><h1>${c.titre}</h1><p>${c.intro}</p><div class="act">${act}</div></div>
-<div class="carte bilan3"><p><strong>${t}</strong> sur ${3 * NB} séries</p>${NIV.map((x, k) => `<div><span>${x}</span>${jauge(faites(c, k + 1) / NB, `${x} : ${faites(c, k + 1)} sur ${NB}`)}</div>`).join('')}</div></div>
+<div class="carte bilan3"><p><strong>${t}</strong> sur ${3 * nbs(c)} séries mélangées</p>${NIV.map((x, k) => `<div><span>${x}</span>${jauge(faites(c, k + 1) / nbs(c), `${x} : ${faites(c, k + 1)} sur ${nbs(c)}`)}</div>`).join('')}</div></div>
 <div class="onglets" role="group" aria-label="Parties du chapitre">${Object.entries(ONGLETS).map(([k, v]) => `<button data-a="onglet" data-v="${k}" aria-pressed="${k === P.on}">${v}</button>`).join('')}</div></div></div>
 <div class="w sec">${dansOnglet[P.on](c)}</div>${pied()}`, haut);
 };
@@ -117,13 +122,14 @@ const juger = (Q, rep) => {
   const L = Q.champs.map((c, k) => (c.opts ? (rep[k] === '' || rep[k] == null ? null : +rep[k]) : lire(rep[k] ?? ''))), C = Q.champs; let par;
   if (Q.ens) { const pris = new Set(); par = L.map((v) => { const j = v ? C.findIndex((c, i) => !pris.has(i) && egal(c.v, v)) : -1; if (j >= 0) pris.add(j); return j >= 0; }); }
   else par = L.map((v, k) => (C[k].opts ? v === C[k].v : !!v && egal(v, C[k].v)));
-  const ok = par.every(Boolean); let msg = '';
+  let ok = par.every(Boolean), msg = '';
+  if (ok && Q.irr) { const j = L.findIndex(([a, b]) => b > 1 && Maths.pgcd(a, b) > 1); if (j >= 0) { ok = false; par[j] = false; return { rep, ok, par, msg: 'La valeur est juste, mais la fraction se simplifie encore.' }; } }
   if (!ok && !C[0].opts) {
     const faux = L.map((v, k) => (par[k] ? null : v));
     const e = (Q.err || []).find(([v]) => (Q.ens ? faux : faux.slice(0, 1)).some((x) => x && egal(x, v)));
     if (Q.ens && L.length > 1 && L[0] && L[1] && egal(L[0], L[1])) msg = 'Tu as écrit deux fois la même solution. Il y en a une autre.';
     else if (e) msg = e[1];
-    else if (faux.some((x, k) => x && (Q.ens ? C : [C[k]]).some((c) => c.v[1] !== 1 && proche(x, c.v)))) msg = 'C’est une valeur arrondie. Donne la valeur exacte, sous forme de fraction.';
+    else if (faux.some((x, k) => x && (Q.ens ? C : [C[k]]).some((c) => !/^(1|2|5|10|20|25|50|100|1000)$/.test(c.v[1]) && proche(x, c.v)))) msg = 'C’est une valeur arrondie. Donne la valeur exacte, sous forme de fraction.';
     else if (Q.eq && (Q.ens || C.length === 1) && !/^(isol|prob)|interdite/.test(Q.id)) { const v = faux.find(Boolean); if (v) msg = essai(Q, v); }
   }
   return { rep, ok, par, msg };
@@ -138,11 +144,11 @@ const seance = (haut = true) => {
   const ind = !juge && !ctrl ? indice(Q) : '', seul = Q.champs?.length === 1;
   montrer(`<div class="w jeu${ctrl || mix ? ' ctrl' : ''}"><div class="barre"><button class="x" data-a="quitter" aria-label="Quitter">×</button>${ctrl ? `<span class="fil">${N - reste} réponse${N - reste > 1 ? 's' : ''} sur ${N}</span><strong id="temps">${temps()}</strong>` : `<div class="points" role="img" aria-label="Question ${S.i + 1} sur ${N}">${S.L.map((_, i) => `<i class="${S.R[i] ? (S.R[i].ok ? 'ok' : 'ko') : i === S.i ? 'ici' : ''}"></i>`).join('')}</div><strong>${S.i + 1} / ${N}</strong>`}</div>
 ${ctrl ? `<div class="pas">${S.L.map((_, i) => `<button data-a="aller" data-v="${i}" class="${plein(S.R[i]) ? 'fait' : ''}"${i === S.i ? ' aria-current="step"' : ''} aria-label="Question ${i + 1}">${i + 1}</button>`).join('')}</div>` : ''}
-<div class="q"><p class="tete"><span>${mix && !juge ? 'Série ' + S.serie.slice(2) : Q.serie.titre}</span><span class="niv n${Q.niv}">${NIV[Q.niv - 1]}</span></p><div class="en">${enonce(Q, r, juge)}</div>${Q.choix ? boutons(Q, r, juge) : ''}${Q.champs?.some((x) => x.v && !x.opts) && !juge ? clavier(seul, ctrl) : ''}<p class="alerte" role="alert" hidden></p>
+<div class="q"><p class="tete"><span>${ctrl || (mix && !juge) ? c.titre : `${c.titre} › ${Q.serie.titre}`}</span><span class="niv n${Q.niv}">${NIV[Q.niv - 1]}</span></p><div class="en">${enonce(Q, r, juge)}</div>${Q.choix ? boutons(Q, r, juge) : ''}${Q.champs?.some((x) => x.v && !x.opts) && !juge ? clavier(seul, ctrl) : ''}<p class="alerte" role="alert" hidden></p>
 ${juge ? `<div class="retours${r.ok ? '' : r.nsp ? ' ko nsp' : ' ko'}" id="retours"><h3>${r.ok ? 'Bonne réponse !' : r.nsp ? 'Voici comment faire' : 'Pas tout à fait'}</h3>${r.msg ? `<p>${r.msg}</p>` : ''}${etapes(Q.exp)}</div><div class="act colle"><button class="bt j" data-a="suivant">${S.i + 1 < N ? 'Question suivante' : 'Voir mon résultat'}</button>${r.ok || mix ? '' : '<button class="bt b" data-a="pareil">Une autre du même type</button>'}</div>`
     : ctrl ? `<div class="act">${S.i + 1 < N ? '<button class="bt j" data-a="avance">Question suivante</button>' : ''}<button class="bt ${S.i + 1 < N ? 'b' : 'j'}" data-a="rendre">Rendre ma copie</button></div>`
       : `<p class="indice" id="indice" hidden><strong>Indice :</strong> ${ind}</p><div class="act">${Q.champs ? `<button class="bt j" data-a="valider"${TACTILE && seul && !Q.champs[0].opts ? ' hidden' : ''}>Valider</button>` : ''}${ind ? '<button class="lien" data-a="indice">Un indice</button>' : ''}<button class="lien" data-a="saispas">Je ne sais pas</button></div>`}</div>
-${ctrl || (mix && !juge) ? '' : `<details class="aide"${innerWidth >= 1000 && !mix ? ' open' : ''}><summary>La méthode</summary><div class="dans">${methode(Q.serie)}</div></details>`}</div>`, haut, true);
+${ctrl || (mix && !juge) ? '' : `<details class="aide"${(innerWidth >= 1000 && !mix) || (S.mode === 'serie' && !S.i && !juge) ? ' open' : ''}><summary>La méthode</summary><div class="dans">${methode(Q.serie)}</div></details>`}</div>`, haut, true);
   if (juge) { $('#annonce').textContent = r.ok ? 'Bonne réponse' : 'Mauvaise réponse'; if (!haut) $('#retours').scrollIntoView({ block: 'nearest', behavior: 'smooth' }); $('[data-a=suivant]').focus({ preventScroll: true }); }
   else { const f = $('input.champ'); if (f) { dernier = f; f.focus({ preventScroll: true }); } }
   if (ctrl) tic = setInterval(() => { if (Date.now() >= S.fin) return rendre(true); $('#temps').textContent = temps(); }, 1000);
