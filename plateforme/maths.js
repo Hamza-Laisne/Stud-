@@ -3,7 +3,7 @@ const Maths = (() => {
   const pgcd = (a, b) => (b ? pgcd(b, a % b) : Math.abs(a));
   const n = (v) => String(v).replace('-', '−').replace('.', ',');
   // une lettre seule est une variable, en italique
-  const M = (h) => `<span class="m">${String(h).replace(/<\/?[a-z][^>]*>|[A-Za-zÀ-ÿℓρπ]+/g, (t) => (/^[A-Za-zℓρπ]$/.test(t) ? `<em${/[A-Z]/.test(t) ? ' class="g"' : ''}>${t}</em>` : t))}</span>`;
+  const M = (h) => `<span class="m">${String(h).replace(/<\/?[a-z][^>]*>|[A-Za-zÀ-ÿℓρπ]+/g, (t) => (/^[A-Za-zℓρπ]$/.test(t) ? `<em${/[A-Z]/.test(t) ? ' class="g"' : ''}>${t}</em>` : /^([abckmn][xy]|ab|xy)$/.test(t) ? t.replace(/./g, '<em>$&</em>') : t))}</span>`;
   const frac = (a, b) => `<span class="fr"><i>${a}</i><b class="sr"> sur </b><i>${b}</i></span>`;
   // nombre rationnel p/q, simplifié
   const Q = (p, q = 1) => { if (q < 0) { p = -p; q = -q; } const g = pgcd(p, q) || 1; p /= g; q /= g; return q === 1 ? n(p) : (p < 0 ? '−' : '') + frac(Math.abs(p), q); };

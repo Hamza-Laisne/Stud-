@@ -2,7 +2,7 @@
 const { lire, egal, hasard } = require('./maths'), fs = require('fs'), path = require('path');
 const CAT = new Function(fs.readFileSync(path.join(__dirname, 'catalogue.js'), 'utf8') + ';return CATALOGUE')();
 let nb = 0, pb = {}; const ids = new Set(); const ko = (id, m) => { (pb[id] = pb[id] || new Set()).size < 4 && pb[id].add(m); };
-const txt = (h) => h.replace(/<pre.*?<\/pre>/gs, '').replace(/<\/(div|p|t[dh]|text|i)>/g, ' ; ').replace(/<b class="sr"> sur <\/b>/g, '/').replace(/<\/?[a-z][^>]*>/g, '');
+const txt = (h) => h.replace(/<span style="text-decoration:overline">/g, '¯').replace(/<pre.*?<\/pre>/gs, '').replace(/<\/(div|p|t[dh]|text|i)>/g, ' ; ').replace(/<b class="sr"> sur <\/b>/g, '/').replace(/<\/?[a-z][^>]*>/g, '');
 for (const f of fs.readdirSync(path.join(__dirname, 'chapitres'))) {
   if (process.argv[2] && !f.includes(process.argv[2])) continue; const ch = require('./chapitres/' + f);
   for (const q of ch.questions) { if (ids.has(q.id)) ko(q.id, 'identifiant déjà pris dans un autre chapitre'); ids.add(q.id); }
