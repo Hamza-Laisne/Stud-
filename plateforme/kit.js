@@ -8,7 +8,7 @@ const Kit = (() => {
   // valeur → fraction exacte [p, q] ; accepte 3, 0,25 (nombre) ou [p, q]
   const F = (v) => { let a, b; if (Array.isArray(v)) [a, b] = v; else { b = 1; a = +v; while (b < 1e7 && Math.abs(a - Math.round(a)) > 1e-7) { b *= 10; a = +v * b; } a = Math.round(a); } if (b < 0) { a = -a; b = -b; } const g = pgcd(a, b) || 1; return [a / g, b / g]; };
   const nu = (h) => String(h).replace(/<b class="sr">.*?<\/b>/g, '').replace(/<span style="text-decoration:overline">/g, '¯').replace(/<\/?[a-z][^>]*>/g, '');
-  const mots = (h) => { const t = nu(h).replace(/[A-Z]{2,}['’]?/g, ''); return /[A-Za-zÀ-ÿ’]{3,}/.test(t.replace(/\b(ou|et|sin|cos|tan)\b/g, '')) || /(^|\s)(Il|il|On|on|en|un|le|la|de|du|au|si|Si|se|ne|à)\s/.test(t); };
+  const mots = (h) => { const t = nu(String(h).replace(/<su[bp]>.*?<\/su[bp]>/g, '')).replace(/[A-Z]{2,}['’]?/g, ''); return /[A-Za-zÀ-ÿ’]{3,}/.test(t.replace(/\b(ou|et|sin|cos|tan)\b/g, '')) || /(^|\s)(Il|il|On|on|en|un|le|la|de|du|au|si|Si|se|ne|à)\s/.test(t); };
   // une formule passe en écriture mathématique, une phrase reste en texte
   const m = (h) => { h = typeof h === 'number' ? n(h) : String(h); return /class="(m|fig|tab)\b|<pre|<code/.test(h) || mots(h.replace(/(\d|\]\]) (km\/h|km\/s|m\/s|kg\/m³|g\/cm³|L\/min|m³\/h|hab\/km²|kWh|kW|Wh|mL|min)(?![\wÀ-ÿ])/g, '$1')) ? h : M(h); };
   const eq = (h) => `<div class="eq">${M(h)}</div>`;
@@ -47,9 +47,9 @@ const Kit = (() => {
     return { a, b, P, ys, net, f: lisse(P), y: (x) => ys[x - a], sol, zones, ext, fig: (o = {}) => graphe({ x: [a - 1, b + 1], y: [lo - 1, hi + 1], f: [lisse(P)], dom: [a, b], pts: [[a, ys[0]], [b, ys.at(-1)]], u: 26, ...o }) }; };
   const union = (Z) => Z.map((z) => I(...z)).join(' ∪ ');
   // tableau de variations ; cache = positions des valeurs à ne pas écrire
-  const tabvar = (xs, ys, { nom = 'f', cache = [] } = {}) => { const g = 64, u = 84, W = g + u * xs.length, X = (i) => g + u * (i + .5), Y = (i) => (ys[i] > (ys[i ? i - 1 : 1]) ? 66 : 128); let s = `<path class="ax" d="M1 1H${W}V148H1ZM1 40H${W}M${g} 1V148"/><text x="${g / 2}" y="27" font-style="italic">x</text><text x="${g / 2}" y="100"><tspan font-style="italic">${nom}</tspan>(<tspan font-style="italic">x</tspan>)</text>`;
-    xs.forEach((x, i) => { s += `<text x="${X(i)}" y="27">${typeof x === 'number' ? n(x) : x}</text>`; if (!cache.includes(i)) s += `<text x="${X(i)}" y="${Y(i)}">${n(ys[i])}</text>`; if (i) { const h = ys[i] > ys[i - 1], x1 = X(i - 1) + 20, x2 = X(i) - 20, y1 = h ? 116 : 68, y2 = h ? 68 : 116, t = Math.atan2(y2 - y1, x2 - x1), Q = (r) => `${arr(x2 - 9 * Math.cos(t + r), 1)} ${arr(y2 - 9 * Math.sin(t + r), 1)}`; s += `<path class="fl" d="M${x1} ${y1}L${x2} ${y2}M${Q(.5)}L${x2} ${y2}L${Q(-.5)}"/>`; } });
-    return `<div class="fig tv"><svg viewBox="0 0 ${W + 2} 150" style="max-width:${W}px" role="img" aria-label="Tableau de variations">${s}</svg></div>`; };
+  const tabvar = (xs, ys, { nom = 'f', cache = [], txt = [] } = {}) => { const g = 64, u = 84, W = g + u * xs.length, X = (i) => g + u * (i + .5), Y = (i) => (ys[i] > (ys[i ? i - 1 : 1]) ? 66 : 128); let s = `<path class="ax" d="M1 1H${W}V148H1ZM1 40H${W}M${g} 1V148"/><text x="${g / 2}" y="27" font-style="italic">x</text><text x="${g / 2}" y="100"><tspan font-style="italic">${nom}</tspan>(<tspan font-style="italic">x</tspan>)</text>`;
+    xs.forEach((x, i) => { s += `<text x="${X(i)}" y="27">${typeof x === 'number' ? n(x) : x}</text>`; if (!cache.includes(i)) s += `<text x="${X(i)}" y="${Y(i)}">${txt[i] !== undefined ? txt[i] : n(ys[i])}</text>`; if (i) { const h = ys[i] > ys[i - 1], x1 = X(i - 1) + 20, x2 = X(i) - 20, y1 = h ? 116 : 68, y2 = h ? 68 : 116, t = Math.atan2(y2 - y1, x2 - x1), Q = (r) => `${arr(x2 - 9 * Math.cos(t + r), 1)} ${arr(y2 - 9 * Math.sin(t + r), 1)}`; s += `<path class="fl" d="M${x1} ${y1}L${x2} ${y2}M${Q(.5)}L${x2} ${y2}L${Q(-.5)}"/>`; } });
+    return `<div class="fig tv"><svg viewBox="0 0 ${W + 2} 150" style="max-width:${W}px" role="img" aria-label="Tableau de variations : ${ys.slice(1).map((y, i) => (y > ys[i] ? 'monte' : 'descend')).join(', puis ')}">${s}</svg></div>`; };
   // tableau de signes : signes(['−∞', 2, '+∞'], [['2x − 4', '−0+']]) ; « | » = valeur interdite
   const signes = (xs, L) => tab([['x', ...xs.flatMap((x, i) => (i ? ['', typeof x === 'number' ? n(x) : x] : [x]))].map((c) => (c === '' ? c : M(c))), ...L.map(([k, s]) => [M(k), '', ...[...s].map((c) => (c === '|' ? '‖' : c)), ''])], { signes: 1 });
   // intervalle : I(−2, 3, 1, 0) → [−2 ; 3[ ; une borne infinie est toujours ouverte
@@ -107,7 +107,7 @@ const Kit = (() => {
     const finir = (Q) => { for (const k of ['q', 'i', 'exp', 'err', 'ch', 'non']) if (Q[k]) Q[k] = fle(Q[k]);
       const o = { ...Q, i: Q.i || '', exp: Q.exp.map((x) => (Array.isArray(x) ? [m(x[0]), x[1]] : m(x))) };
       if (Q.vf !== undefined) { o.q = `<p>Vrai ou faux ?</p>${Q.q}`; o.choix = Q.vf ? [['Vrai'], ['Faux', Q.non]] : [['Faux'], ['Vrai', Q.non]]; o.ordre = Q.vf ? [0, 1] : [1, 0]; return o; }
-      if (Q.ch) { const vus = new Set([nu(m(Q.ch[0]))]); o.choix = [[m(Q.ch[0])]]; for (const [t, e] of Q.ch.slice(1)) { const k = nu(m(t)); if (!vus.has(k) && o.choix.length < 4) { vus.add(k); o.choix.push([m(t), e]); } } if (o.choix.length < 3) return null; return o; }
+      if (Q.ch) { const cle = (t) => nu(m(t)) + (/aria-label="Tableau de variations[^"]*/.exec(t) || ''), vus = new Set([cle(Q.ch[0])]); o.choix = [[m(Q.ch[0])]]; for (const [t, e] of Q.ch.slice(1)) { const k = cle(t); if (!vus.has(k) && o.choix.length < 4) { vus.add(k); o.choix.push([m(t), e]); } } if (o.choix.length < 3) return null; return o; }
       o.champs = (Q.rs || [Q.r]).map((v) => ({ v: F(v) })); if (!/\[\[0\]\]/.test(Q.q)) o.q += `<div class="eq">${Q.lab ? M(Q.lab + ' ') : ''}[[0]]${Q.u ? `<span class="un"> ${Q.u}</span>` : ''}</div>`;
       if (o.ens && new Set(o.champs.map((c) => c.v.join())).size < o.champs.length) return null;
       o.err = (Q.err || []).filter(([v]) => (Array.isArray(v) ? v.every(Number.isFinite) && v[1] : Number.isFinite(v))).map(([v, e]) => [F(v), e]).filter(([v]) => !(o.ens ? o.champs : o.champs.slice(0, 1)).some((c) => memes(c.v, v)));

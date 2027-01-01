@@ -12,11 +12,13 @@ const garder = () => { try { localStorage.setItem(CLE, JSON.stringify(P)); } cat
 const nbs = (c) => c.nb || 20;
 let S = null, tic = 0, dernier = null, efface = false;
 
+// un chapitre n'est chargé que lorsqu'on l'ouvre ; l'accueil se contente de SOMMAIRE
+window.CHAPITRES = window.CHAPITRES || [];
 const chap = (id) => CHAPITRES.find((c) => c.id === id);
+const charger = (id, fin) => { const f = (SOMMAIRE.find((c) => c.id === id) || {}).f; if (!f || chap(id)) return fin(true); const e = document.createElement('script'); e.src = `chapitres/${f}.js`; e.onload = () => fin(true); e.onerror = () => { e.remove(); fin(false); }; document.head.append(e); };
 const tire = ({ id, g }) => { const c = CHAPITRES.find((x) => x.questions.some((q) => q.id === id)), t = c.questions.find((q) => q.id === id), Q = t.f(hasard(g)); if (Q.choix) Q.ordre = Q.ordre || hasard(g + 1).melange(Q.choix.map((_, i) => i)); Q.q = ins(Q.q); Q.exp = Q.exp.map((x) => (Array.isArray(x) ? x.map(ins) : ins(x))); if (Q.choix) Q.choix = Q.choix.map((x) => x.map(ins)); if (Q.err) Q.err = Q.err.map(([v, m]) => [v, ins(m)]); return { ...Q, s: t.s, niv: t.niv, aide: Q.i ?? c.indices?.[id], id, serie: c.series.find((s) => s.id === t.s) }; };
 // une séance gardée n'est reprise que si toutes ses questions existent encore
 const valide = (s) => !!s && s.version === VERSION && !!chap(s.ch) && s.L.every((l) => chap(s.ch).questions.some((q) => q.id === l.id));
-if (!valide(P.s)) P.s = null;
 const graine = () => Math.floor(Math.random() * 2147483000) + 1;
 const cle = (c, s) => c + '/' + s;
 const bons = (c, s) => (P.n[cle(c, s)] || []).reduce((a, b) => a + b, 0);
@@ -53,7 +55,7 @@ const DEMO = { eq: M('x<sup>2</sup> = 7x'), choix: [['x = 7', 0, 'En divisant pa
 const demo = (v) => `<div class="carte demo"><p class="note">Essaie : résous l’équation</p><div class="eq">${DEMO.eq}</div><div class="choix">${DEMO.choix.map(([t, ok], i) => `<button data-a="demo" data-v="${i}" class="${v == null ? '' : ok ? 'ok' : i === v ? 'ko' : ''}"${v == null ? '' : ' disabled'}><b>${'ABC'[i]}</b><span>${M(t)}</span></button>`).join('')}</div><p class="dit" aria-live="polite">${v == null ? '' : DEMO.choix[v][2]}</p></div>`;
 const accueil = (haut) => {
   droite.textContent = ''; document.title = 'Stud+ Entraînement';
-  const L = CATALOGUE[P.mat][P.niv] || [], prets = CHAPITRES.filter((c) => c.matiere === P.mat && c.niveau === P.niv).sort((a, b) => L.indexOf(a.titre) - L.indexOf(b.titre)), bientot = L.filter((t) => !prets.some((c) => c.titre === t));
+  const L = CATALOGUE[P.mat][P.niv] || [], prets = SOMMAIRE.filter((c) => c.matiere === P.mat && c.niveau === P.niv).sort((a, b) => L.indexOf(a.titre) - L.indexOf(b.titre)), bientot = L.filter((t) => !prets.some((c) => c.titre === t));
   montrer(`<div class="hero"><div class="w grille"><div><h1>Entraîne-toi en maths et en physique</h1><p>Des QCM et des réponses à trou, corrigés étape par étape. Les nombres changent à chaque fois.</p>
 <div class="seg" role="group" aria-label="Matière">${Object.entries(MAT).map(([k, v]) => `<button data-a="mat" data-v="${k}" aria-pressed="${k === P.mat}">${v}</button>`).join('')}</div>
 <div class="seg" role="group" aria-label="Niveau">${Object.keys(CATALOGUE[P.mat]).map((k) => `<button data-a="niv" data-v="${k}" aria-pressed="${k === P.niv}">${k}</button>`).join('')}</div></div><div id="demo">${demo()}</div></div></div>
@@ -177,7 +179,8 @@ ${ctrl || mix ? `<div class="carte parserie">${c.series.map((s) => { const l = Q
 };
 
 /* ---------- Actions ---------- */
-const route = (haut = true) => { const h = location.hash.slice(1), c = chap(h); S = null; c ? chapitre(c, haut) : accueil(haut); };
+const route = (haut = true) => { const h = location.hash.slice(1), c = chap(h); S = null; if (c) return chapitre(c, haut); if (!SOMMAIRE.some((x) => x.id === h)) return accueil(haut);
+  vue.classList.add('attend'); charger(h, (ok) => { vue.classList.remove('attend'); if (location.hash.slice(1) !== h || S) return; ok ? route(haut) : montrer(`<div class="w sec"><h2>Le chapitre n’a pas pu s’ouvrir</h2><p style="margin:12px 0 20px">Vérifie ta connexion, puis réessaie.</p><button class="bt j" data-a="chapitre">Réessayer</button></div>`, haut); }); };
 const A = {
   mat: (v) => { P.mat = v; garder(); accueil(false); }, niv: (v) => { P.niv = v; garder(); accueil(false); }, premier: () => { P.mat = 'maths'; P.niv = '2de'; garder(); accueil(false); },
   serie: (v) => lancer('serie', v), controle: () => lancer('controle'), erreurs: () => lancer('erreurs'), mix: (v) => { P.dif = +v[0]; lancer('mix', v); }, onglet: (v) => { P.on = v; garder(); route(false); $(`[data-a=onglet][data-v="${v}"]`)?.focus({ preventScroll: true }); }, dif: (v) => { P.dif = +v; garder(); route(false); $(`[data-a=dif][data-v="${v}"]`)?.focus({ preventScroll: true }); },
@@ -203,7 +206,7 @@ document.addEventListener('keydown', (e) => { if (!S || e.ctrlKey || e.metaKey |
   if (e.key === 'Enter' && e.target.matches('input.champ')) { e.preventDefault(); const v = $('[data-a=valider],[data-a=avance]'); v?.click(); }
   else if (/^[1-4a-d]$/i.test(e.key) && ch.length && !e.target.matches('input,select')) ch[/\d/.test(e.key) ? e.key - 1 : e.key.toLowerCase().charCodeAt(0) - 97]?.click(); });
 addEventListener('hashchange', () => { if (S?.mode === 'controle' && P.s) memoriser(); route(); });
-const depart = (d) => { if (valide(d?.S)) { S = d.S; P.s = S; seance(); } else route(false); };
+const depart = (d) => { const s = d?.S || P.s; charger(s?.ch, () => { if (!valide(P.s)) P.s = null; if (valide(d?.S)) { S = d.S; P.s = S; seance(); } else route(false); }); };
 const hot = window.claude?.hot; hot?.snapshot?.(() => { if (P.s && S && S.mode === 'controle') memoriser(); return { S: P.s && S ? S : null }; });
 hot?.ready ? hot.ready(depart) : depart(hot?.data);
 }
