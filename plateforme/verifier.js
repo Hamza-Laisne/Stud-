@@ -10,7 +10,7 @@ for (const f of fs.readdirSync(path.join(__dirname, 'chapitres'))) {
   if (new Set(ch.questions.map((q) => q.id)).size !== ch.questions.length) ko(ch.id, 'identifiants en double');
   for (const k of Object.keys(ch.indices || {})) if (!ch.questions.some((q) => q.id === k)) ko(k, 'indice sans question');
   for (const s of ch.series) for (const [v, m] of (ch.matiere === 'maths' ? [[1, 3], [2, 3], [3, 3]] : [[1, 2], [2, 2], [3, 2]])) if (ch.questions.filter((q) => q.s === s.id && q.niv === v).length < m) ko(s.id, `moins de ${m} modèles de niveau ${v}`);
-  for (const t of ch.questions) for (let g = 1; g <= 3000; g++) {
+  for (const t of ch.questions) for (let g = 1; g <= (+process.env.N || 3000); g++) {
     let Q; try { Q = t.f(hasard(g * 7919)); } catch (e) { ko(t.id, 'erreur ' + e.message); break; } nb++;
     const tout = [Q.q, ...Q.exp.flat(), ...(Q.choix || []).flat(), ...(Q.err || []).map((e) => e[1])].join(' ');
     if (/NaN|undefined|\bnull\b|Infinity|\[object|−−|\+ −|- |--|(^|[^\d,])1x|(^|[^\d,/])0x/.test(txt(tout))) { const k = txt(tout), j = k.search(/NaN|undefined|\bnull\b|Infinity|\[object|−−|\+ −|- |--|(^|[^\d,])1x|(^|[^\d,/])0x/); ko(t.id, 'texte suspect : …' + k.slice(Math.max(0, j - 90), j + 40)); };

@@ -8,9 +8,9 @@ const Kit = (() => {
   // valeur → fraction exacte [p, q] ; accepte 3, 0,25 (nombre) ou [p, q]
   const F = (v) => { let a, b; if (Array.isArray(v)) [a, b] = v; else { b = 1; a = +v; while (b < 1e7 && Math.abs(a - Math.round(a)) > 1e-7) { b *= 10; a = +v * b; } a = Math.round(a); } if (b < 0) { a = -a; b = -b; } const g = pgcd(a, b) || 1; return [a / g, b / g]; };
   const nu = (h) => String(h).replace(/<b class="sr">.*?<\/b>/g, '').replace(/<span style="text-decoration:overline">/g, '¯').replace(/<\/?[a-z][^>]*>/g, '');
-  const mots = (h) => { const t = nu(String(h).replace(/<su[bp]>.*?<\/su[bp]>/g, ' ')).replace(/[A-Z]{2,}['’]?/g, ''); return /[A-Za-zÀ-ÿ’]{3,}/.test(t.replace(/\b(ou|et|sin|cos|tan)\b/g, '')) || /(^|\s)(Il|il|On|on|en|un|le|la|de|du|au|si|Si|se|ne|à)\s/.test(t); };
+  const mots = (h) => { const t = nu(String(h).replace(/<su[bp]>.*?<\/su[bp]>/g, ' ')).replace(/[A-Z]{2,}['’]?/g, ''); return /[A-Za-zÀ-ÿœŒ’]{3,}/.test(t.replace(/\b(ou|et|sin|cos|tan)\b/g, '')) || /(^|\s)(Il|il|On|on|en|un|le|la|de|du|au|si|Si|se|ne|à)\s/.test(t) || /^Or$|Wi-Fi|^\d+ ans?$|^L\d( et L\d)*$/.test(t); };
   // une formule passe en écriture mathématique, une phrase reste en texte
-  const m = (h) => { h = typeof h === 'number' ? n(h) : String(h); return /class="(m|fig|tab)\b|<pre|<code/.test(h) || mots(h.replace(/(\d|\]\]) (km\/h|km\/s|m\/s|kg\/m³|g\/cm³|L\/min|m³\/h|hab\/km²|kWh|kW|Wh|mL|min)(?![\wÀ-ÿ])/g, '$1')) ? h : M(h); };
+  const m = (h) => { h = typeof h === 'number' ? n(h) : String(h); if (/^[\dA-Z(][\dA-Za-z₀-₉⁺⁻²³()+→\s]*$/.test(h) && /[₀-₉⁺⁻→]/.test(h) && !/^[UIPREQV][₀-₉]/.test(h)) return h; if (/^[A-Z][a-z]? : \d+ et \d/.test(h)) return h; return /class="(m|fig|tab|u f)\b|<pre|<code/.test(h) || mots(h.replace(/(\d|\]\]) (km\/h|km\/s|m\/s|kg\/m³|g\/cm³|L\/min|m³\/h|hab\/km²|kWh|kW|Wh|mL|min)(?![\wÀ-ÿ])/g, '$1')) ? h : M(h); };
   const eq = (h) => `<div class="eq">${M(h)}</div>`;
   const T = (t, e) => `<p>${t}</p>${e == null ? '' : String(e).split(' ; ').length > 5 ? eq(e).replace('eq', 'eq serie') : eq(e)}`;
   const vec = (h) => `<span class="ve">${h}</span>`;
@@ -102,9 +102,9 @@ const Kit = (() => {
   // programme en blocs : chaîne = un bloc, [chaîne, [blocs], 'sinon', [blocs]] = bloc qui en contient d'autres ; {x} = case blanche
   const blocs = (L) => { const c = (t) => (/^quand|^définir/.test(t) ? 'e' : /^(répéter|si|sinon)/.test(t) ? 'b' : /^(avancer|tourner|aller|s’orienter)/.test(t) ? 'm' : /^dire|^demander/.test(t) ? 'd' : /^(stylo|effacer|relever)/.test(t) ? 's' : 'v'), h = (t) => t.replace(/\{([^}]*)\}/g, '<i>$1</i>'), r = (l) => l.map((x) => (Array.isArray(x) ? `<div class="bl bb">${x.map((y) => (Array.isArray(y) ? `<div class="bi">${r(y)}</div>` : `<div>${h(y)}</div>`)).join('')}</div>` : `<div class="bl b${c(x)}">${h(x)}</div>`)).join(''); return `<div class="blocs">${r(L)}</div>`; };
   // espaces insécables devant la ponctuation double et les unités, dans le texte seulement
-  const insec = (h) => h.split(/(<[^>]*>)/).map((t) => (t[0] === '<' ? t : t.replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u202f').replace(/ ([;:?!»%€°])/g, '\u00a0$1').replace(/-t-(?=[a-z])/g, '‑t‑').replace(/« /g, '«\u00a0').replace(/(\d) h (?=\d\d(?!\d))/g, '$1\u00a0h\u00a0').replace(/(\d) (?=(?:[kcdm]?m[²³]?|[kmc]?g|[cm]?L|h|min|s|km\/h|m\/s|kWh?|W|L\/min|minutes?|heures?|ans?|points?)(?![A-Za-zÀ-ÿ0-9]))/g, '$1\u00a0'))).join('');
+  const insec = (h) => h.split(/(<[^>]*>)/).map((t) => (t[0] === '<' ? t : t.replace(/(\d) (?=\d{3}(?!\d))/g, '$1\u202f').replace(/ ([;:?!»%€°])/g, '\u00a0$1').replace(/-t-(?=[a-z])/g, '‑t‑').replace(/« /g, '«\u00a0').replace(/(\d) h (?=\d\d(?!\d))/g, '$1\u00a0h\u00a0').replace(/(\d) (?=(?:[kcdm]?m[²³]?|[kmc]?g|[cm]?L|h|min|s|km\/h|m\/s|[kMGT]?Wh?|[mkM]?[VAJΩ]|dB|k?Hz|[mk]?N|m?mol(?:\/L)?|k?Pa|hPa|K|al|g\/L|L\/min|minutes?|heures?|ans?|points?)(?![A-Za-zÀ-ÿ0-9]))/g, '$1\u00a0'))).join('');
   // ---------- physique-chimie ----------
-  const maj = (t) => t[0].toUpperCase() + t.slice(1), chi = (t) => `<span class="u f">${t}</span>`;
+  const maj = (t) => t[0].toUpperCase() + t.slice(1), chi = (t) => `<span class="u f ch">${t}</span>`;
   // classer : L = [[objet, numéro de la catégorie, explication]…], C = catégories
   const cat = (R, f, C, L, i) => { const [t, k, e] = R.un(L); return { ...ch(f(t), i, C[k], R.melange(C.filter((_, j) => j !== k)).map((c) => [c, e]), [e, C[k]]), deux: C.length < 3 }; };
   // trouver l'objet d'une catégorie : Q = { numéro: question }
