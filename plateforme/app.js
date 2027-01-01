@@ -123,7 +123,7 @@ const juger = (Q, rep) => {
   if (Q.choix) return { rep, ok: rep === 0, msg: rep ? Q.choix[rep]?.[1] : '' };
   const L = Q.champs.map((c, k) => (c.opts ? (rep[k] === '' || rep[k] == null ? null : +rep[k]) : lire(rep[k] ?? ''))), C = Q.champs; let par;
   if (Q.ens) { const pris = new Set(); par = L.map((v) => { const j = v ? C.findIndex((c, i) => !pris.has(i) && egal(c.v, v)) : -1; if (j >= 0) pris.add(j); return j >= 0; }); }
-  else par = L.map((v, k) => (C[k].opts ? v === C[k].v : !!v && egal(v, C[k].v)));
+  else par = L.map((v, k) => (C[k].opts ? v === C[k].v : !!v && (egal(v, C[k].v) || (Q.tol && Math.abs(v[0] / v[1] - C[k].v[0] / C[k].v[1]) <= Q.tol * Math.abs(C[k].v[0] / C[k].v[1]) + 1e-12))));
   let ok = par.every(Boolean), msg = '';
   if (ok && Q.irr) { const j = L.findIndex(([a, b]) => b > 1 && Maths.pgcd(a, b) > 1); if (j >= 0) { ok = false; par[j] = false; return { rep, ok, par, msg: 'La valeur est juste, mais la fraction se simplifie encore.' }; } }
   if (!ok && !C[0].opts) {
@@ -131,6 +131,7 @@ const juger = (Q, rep) => {
     const e = (Q.err || []).find(([v]) => (Q.ens ? faux : faux.slice(0, 1)).some((x) => x && egal(x, v)));
     if (Q.ens && L.length > 1 && L[0] && L[1] && egal(L[0], L[1])) msg = 'Tu as écrit deux fois la même solution. Il y en a une autre.';
     else if (e) msg = e[1];
+    else if (Q.pc) { if (faux.some((x, k) => x && Math.abs(x[0] / x[1] - C[k].v[0] / C[k].v[1]) < .03 * Math.abs(C[k].v[0] / C[k].v[1]))) msg = 'Presque. Vérifie ton dernier calcul et ton arrondi.'; }
     else if (faux.some((x, k) => x && (Q.ens ? C : [C[k]]).some((c) => !/^(1|2|5|10|20|25|50|100|1000)$/.test(c.v[1]) && proche(x, c.v)))) msg = 'C’est une valeur arrondie. Donne la valeur exacte, sous forme de fraction.';
     else if (Q.eq && (Q.ens || C.length === 1) && !/^(isol|prob)|interdite/.test(Q.id)) { const v = faux.find(Boolean); if (v) msg = essai(Q, v); }
   }
