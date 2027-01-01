@@ -238,9 +238,13 @@ const SOMMAIRE = [
   {"f": "pc-tle-acide-base", "id": "acide-base-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Transformations acide-base", "intro": "Un ion hydrogène passe d’une espèce à une autre.", "nb": 5},
   {"f": "pc-tle-analyse", "id": "analyse-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Analyser un système par des méthodes physiques", "intro": "pH, couleur, courant, pression : mesurer sans détruire.", "nb": 5},
   {"f": "pc-tle-cinetique", "id": "cinetique-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Suivi temporel et cinétique chimique", "intro": "À quelle vitesse une réaction avance-t-elle ?", "nb": 5},
+  {"f": "pc-tle-electrolyse", "id": "electrolyse-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Électrolyse et stockage d’énergie", "intro": "Forcer une réaction avec un courant.", "nb": 5},
   {"f": "pc-tle-evolution", "id": "evolution-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Évolution spontanée d’un système chimique", "intro": "Jusqu’où va une réaction, et dans quel sens ?", "nb": 5},
+  {"f": "pc-tle-force", "id": "force-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Force des acides et des bases", "intro": "Certains acides réagissent à fond avec l’eau, d’autres presque pas.", "nb": 5},
   {"f": "pc-tle-mecanismes", "id": "mecanismes-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Mécanismes réactionnels", "intro": "Ce qui se passe entre les molécules, étape par étape.", "nb": 5},
   {"f": "pc-tle-nucleaire", "id": "nucleaire-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Transformations nucléaires", "intro": "Des noyaux instables, et une loi pour prévoir.", "nb": 5},
+  {"f": "pc-tle-organique", "id": "organique-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Structure et optimisation en chimie organique", "intro": "Lire une molécule dessinée, et mieux la fabriquer.", "nb": 5},
   {"f": "pc-tle-piles", "id": "piles-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Piles électrochimiques", "intro": "Faire passer les électrons par un fil.", "nb": 5},
+  {"f": "pc-tle-strategies", "id": "strategies-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Stratégies de synthèse en plusieurs étapes", "intro": "Choisir un chemin pour fabriquer une molécule.", "nb": 5},
   {"f": "pc-tle-titrages", "id": "titrages-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Titrages pH-métrique et conductimétrique", "intro": "Trouver une concentration en repérant l’équivalence.", "nb": 5},
 ];
