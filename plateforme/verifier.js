@@ -24,7 +24,7 @@ for (const f of fs.readdirSync(path.join(__dirname, 'chapitres'))) {
     if (Q.xy) for (const x of [-2, 0, 3]) { const [a, b] = Q.xy(x); if (Math.abs(a - b) > 1e-9) ko(t.id, 'y faux'); }
     if (Q.ordre && (Q.ordre.length !== Q.choix.length || new Set(Q.ordre).size !== Q.choix.length)) ko(t.id, 'ordre faux'); if (Q.exp.length < 2) ko(t.id, 'explication trop courte');
     if (Q.err) { if (Q.verif && !Q.verif()) ko(t.id, 'vérification fausse : ' + txt(Q.q)); const vus = Q.err.map(([v]) => v[0] / v[1]); if (vus.some((x) => !Number.isFinite(x) && x === x) || vus.some(Number.isNaN)) Q.err = Q.err.filter(([v]) => v[1]); }
-    if (Q.choix) { if (new Set(Q.choix.map((c) => c[0])).size !== Q.choix.length) ko(t.id, 'choix identiques : ' + Q.choix.map((c) => txt(c[0])).join(' | ')); if (Q.choix.slice(1).some((c) => !c[1])) ko(t.id, 'choix sans explication'); if (Q.choix.length < 3 && Q.vf === undefined) ko(t.id, 'moins de 3 choix'); }
+    if (Q.choix) { if (new Set(Q.choix.map((c) => c[0])).size !== Q.choix.length) ko(t.id, 'choix identiques : ' + Q.choix.map((c) => txt(c[0])).join(' | ')); if (Q.choix.slice(1).some((c) => !c[1])) ko(t.id, 'choix sans explication'); if (Q.choix.length < 3 && Q.vf === undefined && !Q.deux) ko(t.id, 'moins de 3 choix'); }
     if (Q.champs) { const trous = [...Q.q.matchAll(/\[\[(\d)\]\]/g)].map((m) => +m[1]); if (trous.length !== Q.champs.length) ko(t.id, 'trous et champs différents');
       for (const [v] of Q.err || []) if (Q.champs[0].v && Q.champs.some((c) => egal(c.v, v)) && (Q.ens || egal(Q.champs[0].v, v))) ko(t.id, `message d’erreur sur une bonne réponse (${v}) : ${txt(Q.q)}`); }
   }

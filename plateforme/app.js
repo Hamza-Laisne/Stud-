@@ -37,7 +37,7 @@ const plan = (c, d) => plans[c.id + d] || (plans[c.id + d] = faire(c, d));
 const faire = (c, d) => {
   const R = hasard(7000 + d), vues = new Set(), fam = c.series.map((s) => s.id), tas = {}, i = {}; let g = d * 100000;
   for (const f of fam) { tas[f] = R.melange(c.questions.filter((q) => q.s === f && q.niv === d && !/cours/.test(q.id))); i[f] = 0; }
-  const prend = (f, pris) => { for (let k = 0; k < tas[f].length; k++) { const q = tas[f][i[f]++ % tas[f].length]; if (pris.has(q.id)) continue; for (let e = 0; e < 25; e++) { const t = q.f(hasard(++g)).q; if (!vues.has(t)) { vues.add(t); pris.add(q.id); return { id: q.id, g, f }; } } } return null; };
+  const prend = (f, pris) => { for (let k = 0; k < tas[f].length; k++) { const q = tas[f][i[f]++ % tas[f].length]; if (pris.has(q.id)) continue; for (let e = 0; e < 25; e++) { const x = q.f(hasard(++g)), t = x.cle || x.q; if (!vues.has(t)) { vues.add(t); pris.add(q.id); return { id: q.id, g, f }; } } } return null; };
   return Array.from({ length: nbs(c) }, () => { const pris = new Set(), L = c.melange.map((f) => prend(f, pris)).filter(Boolean); for (let k = 0; L.length < DIX && k < 60; k++) { const x = prend(fam[k % fam.length], pris); if (x) L.push(x); }
     let O = L; for (let k = 0; k < 200; k++) { O = R.melange(L); if (O.every((x, j) => !j || x.f !== O[j - 1].f)) break; } return O.map(({ id, g }) => ({ id, g })); });
 };
