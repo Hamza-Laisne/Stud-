@@ -235,4 +235,12 @@ const SOMMAIRE = [
   {"f": "pc-6e-mouvement", "id": "mouvement-6e", "matiere": "physique-chimie", "niveau": "6e", "titre": "Mouvements et vitesse", "intro": "Décrire un mouvement, puis calculer une vitesse.", "nb": 5},
   {"f": "pc-6e-signaux", "id": "signaux-6e", "matiere": "physique-chimie", "niveau": "6e", "titre": "Signaux et information", "intro": "Qui envoie, qui reçoit, et comment coder un message.", "nb": 5},
   {"f": "pc-6e-terre", "id": "terre-6e", "matiere": "physique-chimie", "niveau": "6e", "titre": "La Terre, le système solaire et le climat", "intro": "Notre place dans l’espace, et pourquoi le climat change.", "nb": 5},
+  {"f": "pc-tle-acide-base", "id": "acide-base-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Transformations acide-base", "intro": "Un ion hydrogène passe d’une espèce à une autre.", "nb": 5},
+  {"f": "pc-tle-analyse", "id": "analyse-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Analyser un système par des méthodes physiques", "intro": "pH, couleur, courant, pression : mesurer sans détruire.", "nb": 5},
+  {"f": "pc-tle-cinetique", "id": "cinetique-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Suivi temporel et cinétique chimique", "intro": "À quelle vitesse une réaction avance-t-elle ?", "nb": 5},
+  {"f": "pc-tle-evolution", "id": "evolution-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Évolution spontanée d’un système chimique", "intro": "Jusqu’où va une réaction, et dans quel sens ?", "nb": 5},
+  {"f": "pc-tle-mecanismes", "id": "mecanismes-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Mécanismes réactionnels", "intro": "Ce qui se passe entre les molécules, étape par étape.", "nb": 5},
+  {"f": "pc-tle-nucleaire", "id": "nucleaire-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Transformations nucléaires", "intro": "Des noyaux instables, et une loi pour prévoir.", "nb": 5},
+  {"f": "pc-tle-piles", "id": "piles-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Piles électrochimiques", "intro": "Faire passer les électrons par un fil.", "nb": 5},
+  {"f": "pc-tle-titrages", "id": "titrages-tle", "matiere": "physique-chimie", "niveau": "Terminale", "titre": "Titrages pH-métrique et conductimétrique", "intro": "Trouver une concentration en repérant l’équivalence.", "nb": 5},
 ];
