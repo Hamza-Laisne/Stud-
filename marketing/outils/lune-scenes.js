@@ -1,12 +1,12 @@
 // Épisode « Une feuille jusqu'à la Lune » : 0,1 mm × 2 à chaque pli.
-const T = { B: 10.5, C: 24.95, esp: 29.25, L: 32.45, F: 39.9, P: 45.65, G: 48.95 }, Q42 = mot('p2', 1.31);
+const T = { B: 11.1, C: 25.55, esp: 29.85, L: 33.05, F: 40.5, P: 46.25, G: 49.55 }, Q42 = mot('p2', 1.31);
 const papier = (w, h, x = 0, y = 0, r = 0) => `<g transform="translate(${x} ${y}) rotate(${r})"><rect x="${-w / 2}" y="${-h / 2}" width="${w}" height="${h}" rx="4" fill="#fff" ${o(6)}/>${h > 60 ? [.3, .5, .7].map((q) => l(`M${-w * .32} ${-h / 2 + h * q}H${w * .32}`, 4, '#a9b8d0')).join('') : ''}</g>`;
 const lune = (x, y, r, yeux, b) => `<circle cx="${x}" cy="${y}" r="${r}" fill="#fff3c4" ${o(7)}/><circle cx="${x - r * .55}" cy="${y - r * .45}" r="${r * .16}" fill="#ecd894"/><circle cx="${x + r * .6}" cy="${y + r * .42}" r="${r * .2}" fill="#ecd894"/><circle cx="${x + r * .3}" cy="${y - r * .66}" r="${r * .11}" fill="#ecd894"/>` + place(x - 130 * r / 110, y - 145 * r / 110, r / 110, YE[yeux] + BO[b]);
 const main2 = (t, v) => { const a = Math.sin(t * 3) * 4 + 6 * v; return `<g transform="rotate(${a.toFixed(1)} 200 260)">${papier(92, 124, 268, 104, 8)}${bras('M200 260Q250 250 262 190', '#4f74c9', 264, 172, P[1])}</g>`; };
 const scA = (t) => {
-  const v = Math.max(vx('p1', t), vx('p2', t)), b = vx('b1', t), g = vx('g1', t), d = t >= Q42, choc = t >= C.b2, trace = li(t, C.p1 + 1.1, .7);
+  const v = Math.max(vx('p1', t), vx('p2', t)), b = vx('b1', t), g = vx('g1', t), d = t >= Q42, choc = t >= C.b2, trace = li(t, C.p1 + 1.75, .7);
   const ecran = d ? gros(775, 610, reb(t, Q42, .4), cr(775, 690, 300, '42', '#ffc531')) + ecrit(t, Q42 + .25, .3, 775, 800, 84, 'plis !')
-    : ecrit(t, C.p1 + .05, .8, 540, 415, 84, 'Combien de plis ?') + (trace ? `<g opacity="${trace}">` + `<circle cx="850" cy="540" r="62" fill="none" stroke="#ffc531" stroke-width="8"/><circle cx="830" cy="520" r="9" fill="#ffc531"/><circle cx="872" cy="560" r="12" fill="#ffc531"/>` + `</g><path d="M600 790L${600 + 195 * trace} ${790 - 195 * trace}" stroke="#fff" stroke-width="8" stroke-dasharray="4 20" stroke-linecap="round"/>` : '') + ecrit(t, C.p1 + 1.75, .3, 850, 675, 58, 'la Lune', '#ffc531');
+    : ecrit(t, C.p1 + .05, .8, 540, 415, 84, 'Combien de plis ?') + (trace ? `<g opacity="${trace}">` + `<circle cx="850" cy="540" r="62" fill="none" stroke="#ffc531" stroke-width="8"/><circle cx="830" cy="520" r="9" fill="#ffc531"/><circle cx="872" cy="560" r="12" fill="#ffc531"/>` + `</g><path d="M600 790L${600 + 195 * trace} ${790 - 195 * trace}" stroke="#fff" stroke-width="8" stroke-dasharray="4 20" stroke-linecap="round"/>` : '') + ecrit(t, C.p1 + 2.4, .3, 850, 675, 58, 'la Lune', '#ffc531');
   const bulB = mot('b1', .96), bulG = mot('g1', 1.89), sort = 1 - li(t, Q42 + .75, .15);
   return classe(t, { ecran, prof: PROF(t, { v, x: 90, y: 560, k: 1.75, yeux: t > C.p2 ? 'malin' : 'points', bd: main2(t, v) }),
     devant: t > C.b2 - .1 ? '' : gros(842, 1040, reb(t, bulB) * sort, bul(610, 900, 410, 130, '1 000 000 !', 850, 1090)) + gros(500, 1040, reb(t, bulG) * sort, bul(270, 900, 310, 130, '10 000 !', 520, 1090)) + croix(815, 965, reb(t, C.p2 + .1) * sort) + croix(425, 965, reb(t, C.p2 + .2) * sort),
@@ -15,7 +15,7 @@ const scA = (t) => {
       if (d) return { yeux: 'ronds', b: 'oh', dy: -40 * Math.sin(li(t, Q42, .3) * 3.14) };
       if (i === 2 && t > C.b1 && t < C.g1) return { yeux: 'rire', b: 'rire', v: Math.max(.15, b), dy: -b * 24, r: Math.sin(t * 20) * 2 * b, mains: `<g transform="rotate(${Math.sin(t * 10) * 10} 200 280)">${bras('M200 284Q256 250 252 170', E3.haut, 252, 156, E3.peau)}</g>` };
       if (i === 1 && t > C.g1 && t < C.p2) return { yeux: t < C.g1 + .95 ? 'doute' : 'points', b: 'sourire', v: g, dy: -g * 20, r: -3 * g };
-      return { yeux: t > 1.6 && t < C.b1 ? 'ronds' : t > C.g1 && i === 2 ? 'doute' : 'points', b: t > C.g1 && t < C.p2 && i === 2 ? 'plat' : 'sourire' };
+      return { yeux: t > 2.2 && t < C.b1 ? 'ronds' : t > C.g1 && i === 2 ? 'doute' : 'points', b: t > C.g1 && t < C.p2 && i === 2 ? 'plat' : 'sourire' };
     } });
 };
 // Pliage vu de côté : la moitié droite bascule par-dessus la gauche.
