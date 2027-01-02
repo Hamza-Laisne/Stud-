@@ -31,14 +31,15 @@ addEventListener('resize', () => ajuster());
 const montrer = (h, haut = true, enseance = false) => { clearInterval(tic); document.body.classList.toggle('enseance', enseance); vue.innerHTML = h; ajuster(); if (haut) { scrollTo(0, 0); vue.focus({ preventScroll: true }); } };
 
 /* ---------- Séries mélangées ---------- */
-// nbs(c) séries par niveau, DIX questions prises dans tout le chapitre. Elles sont toujours les mêmes, et aucune question n'est posée deux fois
+// nbs(c) séries par niveau, DIX questions prises dans tout le chapitre. Elles sont toujours les mêmes, et une question ne revient que si tout le stock du niveau est épuisé, jamais dans la même série
 const NIV = ['Facile', 'Moyen', 'Difficile'], plans = {};
 const plan = (c, d) => plans[c.id + d] || (plans[c.id + d] = faire(c, d));
 const faire = (c, d) => {
   const R = hasard(7000 + d), vues = new Set(), fam = c.series.map((s) => s.id), tas = {}, i = {}; let g = d * 100000;
   for (const f of fam) { tas[f] = R.melange(c.questions.filter((q) => q.s === f && q.niv === d && !/cours/.test(q.id))); i[f] = 0; }
-  const prend = (f, pris) => { for (let k = 0; k < tas[f].length; k++) { const q = tas[f][i[f]++ % tas[f].length]; if (pris.has(q.id)) continue; for (let e = 0; e < 25; e++) { const x = q.f(hasard(++g)), t = x.cle || x.q; if (!vues.has(t)) { vues.add(t); pris.add(q.id); return { id: q.id, g, f }; } } } return null; };
-  return Array.from({ length: nbs(c) }, () => { const pris = new Set(), L = c.melange.map((f) => prend(f, pris)).filter(Boolean); for (let k = 0; L.length < DIX && k < 60; k++) { const x = prend(fam[k % fam.length], pris); if (x) L.push(x); }
+  const prend = (f, pris) => { for (let k = 0; k < tas[f].length; k++) { const q = tas[f][i[f]++ % tas[f].length]; if (pris.has(q.id)) continue; for (let e = 0; e < 25; e++) { const x = q.f(hasard(++g)), t = x.cle || x.q; if (!vues.has(t)) { vues.add(t); pris.add(q.id); return { id: q.id, g, f, t }; } } } return null; };
+  return Array.from({ length: nbs(c) }, () => { const pris = new Set(), L = c.melange.map((f) => prend(f, pris)).filter(Boolean); for (let k = 0; L.length < DIX && k < 40; k++) { const x = prend(fam[k % fam.length], k < 20 ? pris : new Set()); if (x) L.push(x); }
+    for (let k = 0; L.length < DIX && k < 200; k++) { const f = fam[k % fam.length], q = tas[f].length && tas[f][i[f]++ % tas[f].length], x = q && q.f(hasard(++g)), t = x && (x.cle || x.q); if (x && !L.some((y) => y.t === t)) L.push({ id: q.id, g, f, t }); }
     let O = L; for (let k = 0; k < 200; k++) { O = R.melange(L); if (O.every((x, j) => !j || x.f !== O[j - 1].f)) break; } return O.map(({ id, g }) => ({ id, g })); });
 };
 const fait = (c, d, k) => P.m[`${c.id}/${d}-${k}`];
@@ -95,13 +96,15 @@ const methode = (s) => `<ul class="methode">${s.methode.map((x) => `<li>${x}</li
 /* ---------- Séances ---------- */
 // les questions vues il y a le plus longtemps passent en premier ; P.vu garde l'ordre de passage
 const fraiches = (R, c, serie, niv, nb) => R.melange(c.questions.filter((q) => q.s === serie && niv.includes(q.niv))).sort((a, b) => (P.vu[a.id] || 0) - (P.vu[b.id] || 0)).slice(0, nb).map((q) => q.id);
+// des nombres au hasard pour chaque modèle ; un modèle pris deux fois donne deux questions différentes
+const tirer = (c, ids) => { const deja = new Set(), plein = new Set(), tout = (x) => x.q + (x.choix || []).map((y) => y[0]).sort(); return ids.map((id) => { const { f } = c.questions.find((q) => q.id === id); let g, x; for (let k = 0; k < 60; k++) { g = graine(); x = f(hasard(g)); if (k < 40 ? !deja.has(x.cle || x.q) : !plein.has(tout(x))) break; } deja.add(x.cle || x.q); plein.add(tout(x)); return { id, g }; }); };
 const choisir = (c, mode, serie) => {
   const R = hasard(graine()), rg = (id) => { const q = c.questions.find((x) => x.id === id); return c.series.findIndex((s) => s.id === q.s) * 10 + q.niv; }; let ids;
-  if (mode === 'mix') { const [d, k] = serie.split('-'), t = fait(c, d, k); return plan(c, +d)[k - 1].map(({ id, g }) => ({ id, g: t ? graine() : g })); }
-  if (mode === 'serie') { const fort = bons(c.id, serie) >= LONG - 1, d = fort ? [1, 3, 4] : [3, 3, 2]; ids = d.flatMap((k, i) => fraiches(R, c, serie, [i + 1], k)); if (ids.length < LONG) ids.push(...fraiches(R, c, serie, [1, 2, 3], 99).filter((id) => !ids.includes(id)).slice(0, LONG - ids.length)); ids.sort((a, b) => rg(a) - rg(b)); }
+  if (mode === 'mix') { const [d, k] = serie.split('-'), L = plan(c, +d)[k - 1]; return fait(c, d, k) ? tirer(c, L.map((l) => l.id)) : L.map(({ id, g }) => ({ id, g })); }
+  if (mode === 'serie') { const fort = bons(c.id, serie) >= LONG - 1, d = fort ? [1, 3, 4] : [3, 3, 2]; ids = d.flatMap((k, i) => fraiches(R, c, serie, [i + 1], k)); if (ids.length < LONG) ids.push(...fraiches(R, c, serie, [1, 2, 3], 99).filter((id) => !ids.includes(id)).slice(0, LONG - ids.length)); for (const t = [...ids]; ids.length < LONG;) ids.push(...R.melange(t).slice(0, LONG - ids.length)); ids.sort((a, b) => rg(a) - rg(b)); }
   else if (mode === 'erreurs') ids = R.melange(erreurs(c)).slice(0, 10);
   else { ids = c.series.flatMap((s) => { const k = c.controle[s.id]; return k > 1 ? [...fraiches(R, c, s.id, [1, 2], k - 1), ...fraiches(R, c, s.id, [3], 1)] : fraiches(R, c, s.id, [2, 3], k); }); ids.sort((a, b) => rg(a) - rg(b)); }
-  return ids.map((id) => ({ id, g: graine() }));
+  return tirer(c, ids);
 };
 const lancer = (mode, serie) => { const c = chap(location.hash.slice(1)); S = { version: VERSION, ch: c.id, mode, serie, L: choisir(c, mode, serie), i: 0, R: [] }; if (mode === 'controle') S.fin = Date.now() + c.controle.minutes * 60000; P.s = S; garder(); seance(); };
 
